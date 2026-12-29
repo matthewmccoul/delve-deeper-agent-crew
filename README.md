@@ -13,7 +13,7 @@ Windows 10 or 11, 64-bit, with a graphics card that can run Unreal Engine 5. Not
 
 **Keys:** WASD and mouse to move and look. Left mouse swings, right mouse blocks. E interacts, F searches, T lights a torch, Tab opens your pack, N the map, Z rests, X flees, 1 to 6 are quick slots. Esc has a Help page.
 
-**Watch the crew make him:** [the run, cut to about eleven minutes](https://drive.google.com/file/d/11qAYO2iRWMKc3ph9NzrH76t9QfZZNMEl/view).
+**Watch the crew make him:** [the run, cut to about eleven minutes](https://drive.google.com/file/d/1xnZjAqXlNW1r7B283ZDWWQRn3Ix6hOG9/view) and [the same recording uncut, 65 minutes](https://drive.google.com/file/d/1uTg0lnfyPL71KDg68mYhEONXSfVmpDG8/view).
 
 ![The dragon breathing fire after a joke, in the game](pictures/dragon_fire.jpg)
 
