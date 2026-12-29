@@ -1,8 +1,8 @@
 # Delve Deeper: the AI crew that builds the game
 
-**Play it:** [Download the Windows game from Google Drive](https://drive.google.com/drive/folders/1DBXhbUnVymwxBVlEZ1d-7OmIxIlHe3tm)
+**Play it:** [Download the Windows game from itch.io](https://matthewmccoul.itch.io/delve-deeper)
 
-1. On the Drive page, click **Download**. The file is too big for Google to scan, so click **Download anyway**.
+1. On the itch.io page, click **Download**. It is free.
 2. Right-click the ZIP and choose **Extract All**.
 3. Open the `DelveDeeper_A7` folder and double-click **DelveDeeperTest.exe**. If Windows says it protected your PC, click **More info**, then **Run anyway**. The game isn't signed, and that is why Windows asks.
 4. On the first page: type a name, click **Neutral**, press **+** beside Strength six times to reach 12, click **Warrior**, click **Begin**. You are in town.
@@ -13,7 +13,7 @@ Windows 10 or 11, 64-bit, with a graphics card that can run Unreal Engine 5. Not
 
 **Keys:** WASD and mouse to move and look. Left mouse swings, right mouse blocks. E interacts, F searches, T lights a torch, Tab opens your pack, N the map, Z rests, X flees, 1 to 6 are quick slots. Esc has a Help page.
 
-**Watch the crew make him:** [the run, cut to about eleven minutes](https://drive.google.com/drive/folders/1DBXhbUnVymwxBVlEZ1d-7OmIxIlHe3tm) and [the same recording uncut, 65 minutes](https://drive.google.com/drive/folders/1DBXhbUnVymwxBVlEZ1d-7OmIxIlHe3tm).
+**Watch the crew make him:** [the run, cut to about eleven minutes](https://drive.google.com/file/d/11qAYO2iRWMKc3ph9NzrH76t9QfZZNMEl/view).
 
 ![The dragon breathing fire after a joke, in the game](pictures/dragon_fire.jpg)
 
