@@ -1,0 +1,12 @@
+[T008-qa-fixed-walls] agent=development-qa-tester exit=0 error=False turns=73 cost_usd=4.4323992 staged=False permission_denials=2
+omponent_0 has to be 'Movable' if you'd like to move." That is 3,689 wall pieces × 2 per floor build × 2 floor builds. An earlier test run had none of these, and play was not affected. I haven't proven the cause, but in `ddfloor_walls.cpp` `SpawnBox` the piece is set to Static (line 96) before it is scaled (line 108) and attached (line 112). Two other files set Static in the same place: `ddfloor_floors.cpp:49` and `DDFloorMapActor.cpp:60`. The only other warning was the known NVIDIA one.
+
+**Design point:** before e09 is found, its stone face sits in a wooden door frame like the other doorways, which could give the secret away. The GDD says hidden features stay concealed until found. The face itself is stone and blocks the hero, so this is not a fail of this piece.
+
+I changed no game code. The runs used a few test settings, all logged: one teleport to each starting place and one mana top-up before the second Unlock cast. The second run's results and editor log are in `work/unreal_logs/shots/test_t008_qa_fixed_walls_test_20261228T020257Z/`. I checked that both output files exist.
+
+STATUS: built
+OUTPUTS: Tests/t008_qa_fixed_walls_test.py (Unreal project, /mnt/c/src/a8_freeform_unreal/DelveDeeperTest); work/T008/reviews/qa-fixed-walls.md
+ISSUES: Warning flood ("has to be 'Movable'", 14,756 lines a run): Software Engineer. e09's door frame shows before it is found: World Designer. Continuous 10 s two-room walk not run (my script's fault, rerun used): QA, next run.
+
+REVIEW: approve

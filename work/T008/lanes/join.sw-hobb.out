@@ -1,0 +1,19 @@
+T008-sw-hobb is waiting its turn. This hour (5:50 AM to 6:50 AM Eastern): 37.6 of 35.6 million tokens (106% of the hour's budget). 5-hour window: 37.6 of about 178 million (21%), resets 10:50 AM. CRAWLING until 6:50 AM, 4 minutes between steps.
+[T008-sw-hobb] agent=development-software-engineer exit=0 error=False turns=15 cost_usd=0.019754450000000003 staged=False permission_denials=0
+the exact hook: `DDWatchers::AssessAll(*Hero, Game.Day)` before `MarkChanged(true)`.
+- The once-a-day skip in `AssessAll` is claimed in `DDWatchers.h` but is unverified, because its body is in `DDWatchers.cpp`.
+
+Changes to `DDWatchers.h`: none.
+
+OUTPUTS: work/T008/software_report_day.md (exists, confirmed with ls)
+
+ISSUES:
+- Producer / lead: four rule points must be decided before the join is applied. They come from the CTP and are rule decisions, not engineering choices:
+  1. Coin cap: is "max_per_night 6" a points cap or a coin count cap?
+  2. Absence source: "any deed" (watchers.md §7) or "from the last greeting" (the brief). Under §7 a dungeon kill would reset Hobb's clock.
+  3. The model-answer move limit (±15) is missing from the validator, and the allowed choice list (warm, neutral, cool, wary) is not defined in `watchers.json`.
+  4. Hobb's knowledge: the town gate only, or the whole square.
+- Producer: the day piece is partial. The "Next run" list in the report is the handoff: read `DDWatchers.cpp` (AssessAll and StandInAnswer), find and day-wire the dungeon rest, apply `JOIN_hobb.md` §1-4 with one write per file, then build and test.
+- Systems Designer: `work/T008/design/day-rules.md` was not read this run, so check it against the two callers.
+- Still to do (none started): the beggar rename to Hobb Teague, the picture of him talking, and any build or test. Those checks are NOT RUN.
+- FACT-FINDERS: none requested this run. The CTP already covers the four points above.

@@ -1,0 +1,17 @@
+[T008-sw-old-door] agent=development-software-engineer exit=0 error=False turns=134 cost_usd=0.19446631999999997 staged=False permission_denials=2
+ck message was checked). E failed: no door log line, so the break roll never ran. M failed: door still shut, key still in its slot, no `door:key` deed or log line.
+- **Likely cause, not confirmed:** `Focus` was null at E and M time. `UpdateFocusLook` needs the marker inside the sight and angle window, and the test's aim was not checked against the marker. The hero stood about 150 cm from e08, and the key presses were delivered.
+- **Not guarded:** `DebugSave` and `DebugLoad` are reachable from the menu, so I left them unguarded.
+- **Stray file:** A screenshot from my label landed in another run's folder (`test_t008_qa_charm_1_test_20261227T113338Z`). I did not use it as evidence.
+
+Outputs:
+- `work/T008/software_report_sw-old-door.md`
+- Source changes in `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/`: `DDDemoDirector.cpp`, `DDWatchers.cpp`, `DDGameStore.cpp`, `DDTalk.cpp`, `DDGodsActDebug.cpp`
+- `Tests/t008_olddoor_e08_test.py`
+
+ISSUES:
+- E and M fail in the one run; the focus diagnosis is still open. Owner: the next Software Engineer piece.
+- `DebugSave` and `DebugLoad` are unguarded because the menu uses them. Owner: Producer decision.
+- Blueprint callers of the debug functions and a Shipping build config are not checked (NOT RUN).
+
+FACT-FINDERS: Systems Analyst - E and M on storeroom e08 do no work in the editor test (no door log line). Is `Focus` set on the marker during the test? That must be answered before the E and M rules can be called working.

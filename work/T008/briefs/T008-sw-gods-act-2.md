@@ -1,0 +1,5 @@
+piece: watchers
+
+The rest of `work/T008/design/gods-act-rules.md` (done-list items 3 and 4), after sw-gods-act (`work/T008/software_report_sw-gods-act.md`). (1) **place_enemy**, section 2: one creature of the god's kind at one of the six named nodes, saved so a reload keeps exactly one, gone when killed or at the next day advance; then switch it on. (2) The drop weights by favor, section 4, from `gods_act.json`. (3) A test of all of it with no walking: set a god's score, rest, and read the `god_act` log lines, the drops, the stat and the placed creature. Read only the lines you need and write early. Another lane may be building: make your edits in one go, build, and run it once.
+
+The done-list is `demo_done_list.md` in the crew folder. Game: `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/`. Decisions are the team's to make; put nothing back to the lead. Rough is fine; the rule must work and no game rule is left out. When in doubt, lean on the fact-finders. Build it, have it looked at once by everyone who needs to look, and ask when you are unsure. Asking never means stopping. We are smarter together.

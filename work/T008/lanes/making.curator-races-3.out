@@ -1,0 +1,15 @@
+[T008-curator-races-3] agent=development-asset-curator exit=0 error=False turns=64 cost_usd=0.11105117000000003 staged=False permission_denials=1
+T008/assets/races/yeti_views/ (front, threequarter, closeup), work/T008/assets/races/build_races.py, work/T008/assets/races/stitch_yeti_3.py, work/T008/assets/yeti/, work/T008/register/T008-curator-races-3.md
+ISSUES:
+- Tusks not visible in the close-up. Owner: asset curator, next run (lengthen or re-anchor), or the Producer may accept without tusks.
+- Fur fringe edges are coarse and jagged. Owner: asset curator, next run.
+- Strap runs round the body only as far as the front and back views show; not checked from the back. Owner: asset curator.
+- The yeti is a placeholder: no real rigged yeti asset exists. Owner: Producer, to decide whether a free yeti model is sought.
+- The three yeti parts need rows in `work/placeholders.csv` (status open). Owner: chat session, joining from the T008 register file.
+- MakeHuman base body (CC0 per T006 record) and elvs shirt (CC-BY, licence line OPEN) are not re-checked. Owner: asset curator, next run.
+- Unreal import not run. Owner: Software Engineer, when integrating.
+- Art direction fit for the yeti needs the user's eye. Owner: Producer, to have the review team look once.
+
+REVIEW: needs human look (I could not judge art-direction fit alone)
+
+FACT-FINDERS: CTP - Is the yeti's face and fur still reading as a broken or off-model asset to a player, and does the missing tusk matter for the demo? The look is in work/T008/assets/races/yeti_3.png; the question is whether to keep iterating on the fur edges and tusks or to accept this as a placeholder.

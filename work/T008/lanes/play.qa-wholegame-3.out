@@ -1,0 +1,20 @@
+[T008-qa-wholegame-3] agent=development-qa-tester exit=0 error=False turns=255 cost_usd=15.7270646 staged=False permission_denials=1
+Test/Tests/t008_whole_game.py
+ISSUES:
+- Software Engineer:
+  - no loot after a won fight;
+  - the boss faces away from the hero;
+  - the town figure is silent;
+  - the clerk page won't close on Back;
+  - a mine death recorded with `spot=adventurers_hall` in the crawler run;
+  - "ObjectInstance is null" once, after a save.
+- Systems Designer: how a level-1 hero should pay or get past a 100-gold toll on about 16 gold earned.
+- Systems Designer and World Designer: is the road round the ore lift meant to be the way, while the wraiths on the direct road kill every level-1 warrior?
+- QA (me, next run):
+  - rerun the second-potion check;
+  - fix the two stalled walks;
+  - force a dungeon ambush;
+  - try fighting the boss.
+- Producer: another agent's screenshot (label `t008_locks_running`) was saved into my run folder at 20:31:16 while my editor was open, so two tests may have shared one editor.
+- FACT-FINDERS: CTP + Systems Analyst - are the two Mine wraiths in the ore lift (e10/e11) meant to kill every level-1 warrior on the direct road, and is the e63/c_9_2..c_9_4/room_9_5/e18 detour the road a player is meant to take? A player who doesn't find the detour can't win at level 1.
+- FACT-FINDERS: CTP + Systems Analyst - with no fight loot and one 4-gold chest on the road, a level-1 hero reaches the bandit boss with about 13 gold against a 100-gold toll. Which way past him (toll, fight, standing) should a first-floor player be able to afford, so QA can test the win without adding gold?

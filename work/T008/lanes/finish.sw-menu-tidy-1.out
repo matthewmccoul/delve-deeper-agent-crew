@@ -1,0 +1,21 @@
+[T008-sw-menu-tidy-1] agent=development-software-engineer exit=0 error=False turns=114 cost_usd=0.14041699 staged=False permission_denials=2
+ted).
+- Back with an active hero (starting a hero writes saves).
+- Escape on the creation page.
+- The Save & Load click was rejected by the harness ("shorter match"), but the page was already Save & Load, so that picture is from the start state.
+
+Left alone: the Resume guard, `sw-preview-5` (character picture), and the debug notes.
+
+OUTPUTS:
+- `work/T008/software_report_sw-menu-tidy-1.md`
+- `Source/DelveDeeperTest/DDMenuCreate.cpp` and `Source/DelveDeeperTest/DDMenu.cpp` (in `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/`)
+- `Tests/t008_sw_menu_tidy_test.py` (in `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/`)
+- `work/unreal_logs/build_20261227T124527Z.log`
+- `work/unreal_logs/shots/test_t008_sw_menu_tidy_test_20261227T125847Z/` (editor log, results, pictures)
+
+ISSUES:
+- Design choice for the team (Producer, please route): with no game and no hero, Back is hidden, so the only exits are Begin and closing the window. Should it be left out, or should it ask "quit to desktop?" A FACT-FINDERS line is below.
+- Escape on the creation page is unchecked (NOT RUN). Owner: QA, when it tests.
+- The 1280 x 720 check is NOT RUN. Owner: QA.
+
+FACT-FINDERS: CTP - With no game and no hero, the creation page's Back is now hidden, so a new player's only exits are Begin and closing the window. Should it be left out, or ask "quit to desktop?" The lead has asked the team to decide, so this needs a team answer before the design is final, and the answer will go in `work/T008/design/decisions-*.md`.

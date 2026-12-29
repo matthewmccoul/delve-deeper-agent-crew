@@ -1,0 +1,19 @@
+T008-sw-rest-2 is waiting its turn. This hour (10:50 AM to 11:50 AM Eastern): 68.2 of 65.9 million tokens (104% of the hour's budget). 5-hour window: 68.2 of about 329 million (21%), resets 3:50 PM. CRAWLING until 11:50 AM, 4 minutes between steps.
+[T008-sw-rest-2] agent=development-software-engineer exit=0 error=False turns=18 cost_usd=0.03540901 staged=False permission_denials=0
+ the `DungeonRest` store function, the `EDDRestOutcome` enum, the `dungeon_rest` rules section, and a build that compiled. Z is confirmed free in the input map.
+
+The report at `work/T008/software_report_sw-rest-2.md` lists the remaining items with a plan for each: the Z key and question page (modelled on the inn page), the hunted refusal, the ambush spawn, the words, the test, and the build and run. It also lists the open questions for the next run.
+
+Files checked with `ls`:
+- `work/T008/software_report_sw-rest-2.md`: exists (5,659 bytes)
+- `work/T008/briefs/T008-sw-rest-2.md`: exists (the brief)
+
+STATUS: blocked
+OUTPUTS: work/T008/software_report_sw-rest-2.md
+ISSUES:
+- Producer: this run ended before items 1–7 of the brief were done. A fresh run is needed, ideally split into three pieces: the key and question page (`DDDemoCharacter`), the ambush spawn (`DDSceneLayout`), and the words and test.
+- Systems Designer: the 25% ambush chance and the "few steps away" distance are PROPOSAL values and need approval. Fatigue is still TBD.
+- Producer: confirm that "nearby" means the same area in `floor.json` before the ambush spawn is written.
+- Narrative Designer: no words are written yet. The report lists the four lines they will need to supply.
+
+FACT-FINDERS: Systems Analyst - the hunted check and the duplicated `InnRest`/`DungeonRest` logic were raised in the earlier run and are still open. The next run should get the Systems Analyst's view on both before it writes the hunted check.

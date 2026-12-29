@@ -1,0 +1,13 @@
+[T008-sw-float-1] agent=development-software-engineer exit=0 error=False turns=127 cost_usd=0.24286301999999987 staged=False permission_denials=1
+t_results.txt
+
+ISSUES:
+- **Item 2 (float over the Debug Notes box), owner: Producer, to route to the software systems engineer.** In `sw_float_hit.png` and `sw_float_miss.png` the float sits over the Debug Notes box. I did not find the cause from reading the code.
+  - FACT-FINDERS: systems/float - Does the float clock run in game time (dilated by slomo) or wall time? Is one full-width HUD top band acceptable, or should it follow each box?
+- **Item 3 (crawler not visible at 120 cm), owner: Producer and team.** The crawler is not clearly visible in the level view or the tilted view. I did not change the camera.
+  - FACT-FINDERS: systems/UI - The crawler is not visible at 120 cm even when the view is tilted down. The team needs to decide the camera-side answer.
+- **Float duration (1.2 s, PROPOSAL), owner: Producer or human coordinator (GDD lines 636–638).** It is unchanged.
+  - FACT-FINDERS: critical-thinking - Who decides the float duration?
+- **Log id (item 5), owner: team.** Developer DDEVENT lines still print `mon_1` (DDTalk.cpp ~640; combat lines too). The on-screen box and message log do say "Cave crawler".
+  - FACT-FINDERS: systems/talk - Should developer log ids show the display name "Cave crawler", or does `mon_1` stay?
+- **Test-check defects and hero death, owner: QA Tester and Producer.** Row 11 (talk) is a FAIL caused by the helper's said-count and log match, though the talk did happen. Row 16 is a FAIL because the hero died in fight 1, so the crawler was not killed.

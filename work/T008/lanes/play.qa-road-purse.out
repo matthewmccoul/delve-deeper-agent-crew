@@ -1,0 +1,11 @@
+[T008-qa-road-purse] agent=development-qa-tester exit=0 error=False turns=194 cost_usd=13.6920468 staged=False permission_denials=2
+road_purse_test_20261227T040739Z/
+ISSUES:
+- The brief named no output path, so I chose `work/T008/qa_report_qa-road-purse.md` myself. Producer, please confirm or move it.
+- Software Engineer: the purse comes back after the dungeon reloads, so the 100 gold can be collected again. Cause at `DDDemoDirector.cpp:441`; the "taken" flag is never saved.
+- Systems Designer: the wraiths can't be beaten with what the starting gold buys (4 potions at most, no restock).
+- Systems Designer: the warrior's 6% search chance; the search formula is still to be decided in the GDD.
+- Software Engineer, to confirm: the failed 4th potion buy left no shop message that I could find.
+- QA, next run: e09/e13/e16 and a fair wraith fight are still untested. The stop limit is used up, so the next run needs a new brief.
+- Review: the brief asks for review by everyone who needs to look. I can't start agents. Producer, please send the report to the Systems Designer, World Designer, Software Engineer and Systems Analyst.
+- FACT-FINDERS: Critical Thinking Pipeline, then the Systems Analyst - Is it intended that a new warrior can't beat the ore-lift wraiths, with the long detour as the only way to the barracks purse? And is a 6% search chance meant to keep the secret route (e09) nearly closed? Both decide what the Systems Designer should change. The lead wants a working full demo, and right now the direct road and the secret route are both closed to a new warrior. Evidence: work/T008/qa_report_qa-road-purse.md.

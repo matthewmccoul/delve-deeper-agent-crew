@@ -1,0 +1,144 @@
+{
+ "version": "0.1",
+ "task": "T007-world-chests",
+ "status": "PROPOSAL (not approved by the user). Seven chests and three drop tables for the one floor. Coordinates are Unreal cm, matching dungeon_layout.json pieces. Walls are not in the data; back_wall lines are declared from door footprints and need confirming (see chests.md ISSUES).",
+ "units": "cm; pos is the chest centre on the floor (z 0); yaw is the direction the front faces, Unreal yaw (0 = +x, 90 = +y, 180 = -x, 270 = -y); size is the chest box before yaw [x, y, z].",
+ "chest_model": {
+  "id": "chest_wood_iron",
+  "size": [70, 45, 50],
+  "opens": true,
+  "note": "PROPOSAL. Model not built in this task; owner Asset Curator (model) and Software Engineer (open/close and loot). Lock: 0 = open; 1 to 5 = difficulty of the lock, same scale as hidden.json. The door data has no difficulty number (see ISSUES)."
+ },
+ "lock_scale": {
+  "0": "open",
+  "1": "easy",
+  "2": "medium (PROPOSAL for the three locked chests)",
+  "3": "hard",
+  "4": "very hard",
+  "5": "hardest"
+ },
+ "chests": [
+  {
+   "id": "chest_01",
+   "name": "Entry hall chest, by the gallery door",
+   "node": "entry_hall",
+   "place": "Entry hall, north-west corner, beside the door from the sewer grate (e02)",
+   "pos": [5300, 635, 0],
+   "yaw": 90,
+   "back_wall": {"axis": "y", "at": 600, "side": "north"},
+   "table": "poor",
+   "lock": 0
+  },
+  {
+   "id": "chest_02",
+   "name": "Dead-end chest, bunk room",
+   "node": "room_2_5",
+   "place": "Room 2,5: dead end, far from the ore-lift route",
+   "pos": [1550, 3695, 0],
+   "yaw": 90,
+   "back_wall": {"axis": "y", "at": 3545, "side": "north"},
+   "table": "common",
+   "lock": 0
+  },
+  {
+   "id": "chest_03",
+   "name": "Side-room chest, locked",
+   "node": "room_1_7",
+   "place": "Room 1,7: side room off the west passages",
+   "pos": [950, 5295, 0],
+   "yaw": 90,
+   "back_wall": {"axis": "y", "at": 5200, "side": "south"},
+   "table": "common",
+   "lock": 2
+  },
+  {
+   "id": "chest_04",
+   "name": "Side-room chest, camp bunk",
+   "node": "room_6_6",
+   "place": "Room 6,6: side room with bunks, reached through the south passage",
+   "pos": [4500, 5105, 0],
+   "yaw": 270,
+   "back_wall": {"axis": "y", "at": 5200, "side": "south"},
+   "table": "poor",
+   "lock": 0
+  },
+  {
+   "id": "chest_05",
+   "name": "Secret-room chest, rich, locked",
+   "node": "room_7_11",
+   "place": "Room 7,11: behind the secret door e57 from the south passage",
+   "pos": [5300, 9105, 0],
+   "yaw": 270,
+   "back_wall": {"axis": "y", "at": 10000, "side": "south"},
+   "table": "rich",
+   "lock": 2
+  },
+  {
+   "id": "chest_06",
+   "name": "Dead-end chest, south-east, locked",
+   "node": "room_12_9",
+   "place": "Room 12,9: dead end in the south-east, past the bandit side",
+   "pos": [9905, 7300, 0],
+   "yaw": 180,
+   "back_wall": {"axis": "x", "at": 10050, "side": "east"},
+   "table": "common",
+   "lock": 2
+  },
+  {
+   "id": "chest_07",
+   "name": "Boss-room chest (the best)",
+   "node": "boss_room",
+   "place": "Boss room, east side, out of the route to the descent; the boss is nearby",
+   "pos": [6705, 4950, 0],
+   "yaw": 180,
+   "back_wall": {"axis": "x", "at": 6800, "side": "east"},
+   "table": "rich",
+   "lock": 0
+  }
+ ],
+ "tables": {
+  "poor": {
+   "gold": [2, 5],
+   "draws": 1,
+   "items": [
+    {"id": "torch_dark", "weight": 4},
+    {"id": "con_potion", "weight": 3},
+    {"id": "con_crystal", "weight": 2},
+    {"id": "con_key", "weight": 1}
+   ],
+   "favor_mult": 1.0,
+   "avg_worth_gold": 6.6,
+   "note": "PROPOSAL. Worth = gold average 3.5 + item average 3.1 (shop buy prices)."
+  },
+  "common": {
+   "gold": [4, 10],
+   "draws": 2,
+   "items": [
+    {"id": "torch_dark", "weight": 3},
+    {"id": "con_potion", "weight": 3},
+    {"id": "con_crystal", "weight": 2},
+    {"id": "con_key", "weight": 2}
+   ],
+   "favor_mult": 1.0,
+   "avg_worth_gold": 14.0,
+   "note": "PROPOSAL. Worth = gold average 7 + 2 draws x item average 3.5 (shop buy prices)."
+  },
+  "rich": {
+   "gold": [8, 14],
+   "draws": 2,
+   "items": [
+    {"id": "torch_dark", "weight": 2},
+    {"id": "con_potion", "weight": 2},
+    {"id": "con_crystal", "weight": 2},
+    {"id": "con_key", "weight": 1},
+    {"id": "wpn_sword", "weight": 1},
+    {"id": "shd_round", "weight": 1},
+    {"id": "hlm_iron", "weight": 1},
+    {"id": "arm_leather", "weight": 1}
+   ],
+   "favor_mult": 1.0,
+   "avg_worth_gold": 22.8,
+   "note": "PROPOSAL. Worth = gold average 11 + 2 draws x item average 5.9 (shop buy prices). The weapon, shield and armour are one in eleven each."
+  }
+ }
+}

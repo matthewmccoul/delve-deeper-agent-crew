@@ -1,0 +1,10 @@
+piece: preview
+
+The magenta is gone from the hero on the character creation page. Two things are left. Read `work/T008/software_report_sw-preview-5.md` first, if it is there: leave out whatever that job has mended already.
+
+1. The hero is drawn before their colours are in. `sw_human.png` (7:23 AM Eastern) is plain grey, skin and clothes. `sw_yeti.png` is grey fur, and `sw_yeti_arrow.png`, the same yeti drawn again a moment later by one press of the turn arrow, has skin and dark trousers. `Redraw` in `DDCreatePreview.cpp` draws at once and once more on the next tick, which is too early while textures and materials are still loading. Draw again about ten times a second for the first three seconds after the page opens and after every change of looks, on the same ticker, and stop then. If the engine can say that the textures and shaders are ready (stream them in fully, or `IsCompiling`), go on until it says so.
+2. The light is too strong: in `sw_yeti_arrow.png` everything pale is pure white. With post-processing off nothing softens it. Bring `Light` (3000) and `FillLight` (1500) down until the palest skin keeps its colour and shading, and the darkest is still easy to see. The camera stands farther from a tall body, so set the light by the distance, and every race is lit alike.
+
+One build, one run. Pictures of the human and the yeti as the page first shows them, three seconds after, with nothing pressed, and of the human in the darkest skin. A Python call may set the skin if a click can't. Look at them: the skin must match the highlighted square, and the clothes must have their colour. Ten lines: `work/T008/software_report_sw-preview-6.md`.
+
+Game: `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/`. Other engineers have files open in the same tree: save whole edits at once, and check that your files were in the build that you test. `unreal_test.sh` waits its own turn. When in doubt, lean on the fact-finders. Build it, have it looked at once by everyone who needs to look, and ask when you are unsure. Asking never means stopping. We are smarter together.

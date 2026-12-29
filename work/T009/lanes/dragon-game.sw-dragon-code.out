@@ -1,0 +1,13 @@
+note: the check of the agent files found something, and the run went on with .claude/agents: cross-set duplicate name 'development-producer': .claude/agents/development-producer.md and agent_design/development_candidates/development-producer.md differ; cross-set duplicate name 'development-qa-test-runner': .claude/agents/development-qa-test-runner.md and agent_design/development_candidates/development-qa-test-runner.md differ; cross-set duplicate name 'development-qa-test-writer': .claude/agents/development-qa-test-writer.md and agent_design/development_candidates/development-qa-test-wr
+[T009-sw-dragon-code] agent=development-software-engineer exit=0 error=False turns=42 cost_usd=1.7871488 staged=False permission_denials=1
+ngs work in Unreal 5.8.
+- Whether the jokes and fire work in the game, using `walk_up_test.py`.
+
+STATUS: built
+OUTPUTS: work/T009/software_report_sw-dragon-code.md; work/T009/code/contracts/dragon.md; work/T009/briefs/piece-joker.md; work/T009/briefs/piece-import.md; work/T009/briefs/piece-joker-fix1.md; /mnt/c/src/a7_submission/DelveDeeperTest/Source/DelveDeeperTest/DDDragonJoker.h; /mnt/c/src/a7_submission/DelveDeeperTest/Source/DelveDeeperTest/DDDragonJoker.cpp; /mnt/c/src/a7_submission/DelveDeeperTest/Source/DelveDeeperTest/DDSceneLayout.cpp (3 small edits); /mnt/c/src/a7_submission/DelveDeeperTest/Tests/t009_dragon_import.py
+ISSUES:
+- sw-dragon-in (Software Engineer): add the dragon to the `"npcs"` list in `npc_dialogue.json` as `{"id":"dragon","name":"Dragon","subjects":[],"jokes":[{"setup","punchline"}...]}`. Without the jokes, the dragon won't talk.
+- Asset Curator: the fire's material or slot name must contain "fire", or the import won't make it see-through. If it doesn't match, the script prints the real names.
+- Producer, about the lead's words: I wrote the player's line as "<setup> who?" (the setup's last punctuation removed, then "who?"). That is my reading of the lead's "[setup], who".
+- sw-dragon-in: in the walk-up, check that E is offered from in front of the 400 cm dragon. It is set to work within 360 cm of the dragon's centre.
+- Ledger rows to look at: T009-coder-dragon1-1, T009-coder-dragon1-2, T009-coder-dragon2-1. The three coders cost about $0.06 in all.

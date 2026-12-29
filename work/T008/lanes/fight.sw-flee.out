@@ -1,0 +1,11 @@
+[T008-sw-flee] agent=development-software-engineer exit=0 error=False turns=92 cost_usd=0.13123950000000004 staged=False permission_denials=2
+" HUD hint is not built.
+
+FACT-FINDERS: research - Does the GDD or any approved spec limit free attacks on a fleeing adventurer by reach (for example 1.5× weapon or monster reach), or do they apply at any distance? The current build uses any distance, and the answer changes whether far-off monsters still strike on a flee.
+FACT-FINDERS: Critical Thinking Pipeline - Should a calm talk (StopForTalk) end a fight, and should talk be refused while a creature is hunting (`DDTalker.cpp:192, :437`)? Both conflict with flee-rules section 1 and affect how the fight, flee and talk systems fit together.
+
+Report: `work/T008/software_report_sw-flee.md`
+
+STATUS: built
+OUTPUTS: `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/DDDemoCharacter.h`; `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/DDDemoCharacter.cpp`; `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/DDSceneCreature.h`; `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/DDSceneCreature.cpp`; `/home/matth/ELVTR-AI-Dev-Course/crew/a8_freeform/work/T008/software_report_sw-flee.md`; `work/unreal_logs/build_20261227T075901Z.log`
+ISSUES: rules.json flee keys not wired (Systems Designer / Software Engineer); HUD "X: Flee" not built (team); free-attack reach is a team decision; calm talk does not end a fight and talk is refused while hunting (team, DDTalker.cpp:192, :437); no editor run (NOT RUN); duplicate build I started (Producer to record in the ledger)

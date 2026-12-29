@@ -1,0 +1,10 @@
+[T008-sw-preview-7] agent=development-software-engineer exit=0 error=False turns=138 cost_usd=0.23335271 staged=False permission_denials=2
+STATUS: needs-revision
+
+OUTPUTS: work/T008/software_report_sw-preview-7.md; Saved/Screenshots/T008/sw_human.png, sw_human_again.png, sw_yeti.png, sw_human_ls_0005.png, sw_human_ls_002.png, sw_human_ls_default.png; work/unreal_logs/shots/test_t008_sw_preview_test_20261227T124256Z/; Source/DelveDeeperTest/DDCreatePreview.cpp/.h, DDBodies.cpp, DDViewArms.cpp; Tests/t008_sw_preview_test.py
+
+ISSUES:
+- FACT-FINDERS: research - Why does the human stay grey (not the palest skin, clothes uncoloured) after linear-light tint ratios and distance-squared lights? Check UE 5.8 SceneCapture2D FinalColorLDR into an RGBA8 render target: sRGB encoding, and whether the material's base colour is applied as expected.
+- Producer: a Python-callable skin setter (e.g. a UFUNCTION PressSkinTone(int32) on UDDMenu) is needed to test the darkest skin. This touches DDMenu.h and DDMenuCreate.cpp, which are outside this brief; decision needed.
+- Producer: DDCreatePreviewProbe.cpp is empty but still in place; it should be deleted (this engineer has no delete tool).
+- Software Engineer (next run): pick the light value only after the colour cause is found; sweep wider (below 0.005) if the picture then shows the cause is light level.

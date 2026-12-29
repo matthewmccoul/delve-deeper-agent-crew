@@ -1,0 +1,12 @@
+[T008-qa-fatigue] agent=development-qa-tester exit=0 error=False turns=90 cost_usd=4.5696442 staged=False permission_denials=0
+e night still counted as ambushed, but the log says "0 x mon_1", "no free spot for creature 1 in entry_hall" and "no creature placed". So no fight followed. That is outside this brief and I didn't test it further. It goes to the Software Engineer through you.
+- **I rewrote the test script.** The t008-test-scripts note allows it. The engineer's version stopped at the first ambush, never reached the inn step, and had no revival or Weary check.
+- **The "You are growing weary" line didn't show after the load.** That is correct: the rule shows it only when fatigue rises past 60 in play, and loading a save is not that. Nobody has tested the line in play yet.
+
+The pictures are in `DelveDeeperTest/Saved/Screenshots/T008/` and `work/unreal_logs/shots/test_t008_fatigue_test_20261227T092646Z/`. The run log is `work/unreal_logs/test_t008_fatigue_test_20261227T092646Z.log`. The editor log had no new warnings apart from the two ambush lines.
+
+STATUS: built
+OUTPUTS: work/T008/qa_report_qa-fatigue.md (also changed, as the t008-test-scripts note allows: /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Tests/t008_fatigue_test.py)
+ISSUES:
+- Software Engineer (through the Producer): an ambushed rest in entry_hall placed no creature ("0 x mon_1", "no free spot", "no creature placed"; editor.log lines 7078–7080). The fatigue rule held, but the ambush had no fight. Possible bug, outside this brief.
+- Not tested: the "growing weary" line when fatigue rises past 60 in play. The brief did not ask for it.

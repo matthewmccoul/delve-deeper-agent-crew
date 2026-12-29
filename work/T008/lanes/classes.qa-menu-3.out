@@ -1,0 +1,19 @@
+[T008-qa-menu-3] agent=development-qa-tester exit=0 error=False turns=70 cost_usd=3.3977632 staged=False permission_denials=1
+e before any game is loaded:** the Backup, debug save/load and New Character buttons all show. I did not test what they do there.
+- **Tab labels:** the menu tab labels are cut off. This is cosmetic.
+
+What I could not press:
+- **Esc:** I used the pause-menu test call instead, because Esc ends the editor's play session.
+- **Hero B:** the living hero was made by a direct store call, not by the buttons.
+- **The death:** it was set by the test hook, not by a fight.
+
+No new editor warnings, and no popups in the pictures I looked at. I mended nothing in the game.
+
+STATUS: built
+OUTPUTS: work/T008/qa_report_qa-menu-3.md
+ISSUES:
+- The brief named no path for the test script. I put it in the game's Tests folder as in earlier runs: `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Tests/t008_qa_menu_3_test.py`. It changes nothing in the game. My ls was blocked because the folder is outside this session's allowed folders. The script did run (EXIT=0).
+- Startup opening Save & Load is a Producer decision written into the code (`DDDemoGameMode.cpp` 200-211). The human coordinator should review it, through the Producer.
+- The old death lines left in the message log after a restore go to the UI/UX Designer or Software Engineer, through the Producer. Owner to be decided.
+- For the Development Systems Analyst: after a death, the older autosave file still holds the living hero (report, Findings 3).
+- What the save page's buttons do with no game loaded is untested. It could go into a later QA brief.

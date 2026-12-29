@@ -1,0 +1,15 @@
+[T008-sw-fixed-walls-5] agent=development-software-engineer exit=0 error=False turns=32 cost_usd=0.046008999999999994 staged=False permission_denials=3
+ded`, `[1/4] Compile DDPerfView.cpp`, `[2/4] Link`. No warnings or errors in `DDPerfView` (EXECUTED, compile and link only).
+- The Round 5 section is in `work/T008/software_report_sw-fixed-walls.md`, ahead of ISSUES.
+
+**Producer's check:** run `-game -DDPerfView` and read the pick line. Pass means `torches` > 0 and no `perf_view_error`. The picture still has to show the hero in the chosen room (NOT RUN).
+
+**ISSUES**
+- Owner: Producer. Run the view once with `-game -DDPerfView` and read the pick line. Log for this build: `work/unreal_logs/build_20261228T011938Z.log`.
+- Owner: development-software-engineer. Round 5 build PASS; the view is unverified until the Producer's run.
+- Owner: development-software-engineer. The loop counts every `APointLight` actor in the level. The source has none besides the wall torches, but a light placed by hand in the `.umap` would also count if it lies in a room's reach box. I cannot read the binary map from here; the view run will show any extra count.
+- Owner: Producer. `ls` on the Unreal folder is blocked by the sandbox; I confirmed `DDPerfView.cpp` with Glob instead.
+- No FACT-FINDERS request: the change is small and the doubt above can be settled by the view run.
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-fixed-walls.md; C:\src\a8_freeform_unreal\DelveDeeperTest\Source\DelveDeeperTest\DDPerfView.cpp (WSL: /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/DDPerfView.cpp); work/unreal_logs/build_20261228T011938Z.log

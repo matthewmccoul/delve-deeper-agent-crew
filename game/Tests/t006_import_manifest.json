@@ -1,0 +1,255 @@
+{
+ "bandit": {
+  "mtime": 1798063676,
+  "rule": "T006-rig-v4",
+  "size": 5205676
+ },
+ "bandit_boss": {
+  "mtime": 1798063676,
+  "rule": "T006-rig-v4",
+  "size": 7620256
+ },
+ "barrel": {
+  "mtime": 1798021363,
+  "size": 105080
+ },
+ "bench": {
+  "mtime": 1798021419,
+  "size": 89668
+ },
+ "bld_hall": {
+  "mtime": 1798050888,
+  "size": 849912
+ },
+ "bld_healer": {
+  "mtime": 1798050860,
+  "size": 819104
+ },
+ "bld_inn": {
+  "mtime": 1798050840,
+  "size": 955152
+ },
+ "bld_seer": {
+  "mtime": 1798050874,
+  "size": 780060
+ },
+ "bld_shop": {
+  "mtime": 1798050825,
+  "size": 812628
+ },
+ "bunk": {
+  "mtime": 1798021360,
+  "size": 83848
+ },
+ "cart": {
+  "mtime": 1798021322,
+  "size": 185224
+ },
+ "carving": {
+  "mtime": 1798019663,
+  "size": 102204
+ },
+ "control_lever": {
+  "mtime": 1798019720,
+  "size": 94408
+ },
+ "crate": {
+  "mtime": 1798021382,
+  "size": 73600
+ },
+ "descent_stairs": {
+  "mtime": 1798019564,
+  "size": 46776
+ },
+ "desk": {
+  "mtime": 1798021447,
+  "size": 91504
+ },
+ "door_frame": {
+  "mtime": 1798039063,
+  "size": 275500
+ },
+ "door_locked": {
+  "mtime": 1798039063,
+  "size": 560436
+ },
+ "door_plain": {
+  "mtime": 1798039062,
+  "size": 553136
+ },
+ "door_secret": {
+  "mtime": 1798019621,
+  "size": 1620524
+ },
+ "door_stuck": {
+  "mtime": 1798039063,
+  "size": 551512
+ },
+ "door_town": {
+  "mtime": 1798019636,
+  "size": 724676
+ },
+ "fence": {
+  "mtime": 1798021401,
+  "size": 85132
+ },
+ "furnace": {
+  "mtime": 1798019632,
+  "size": 98740
+ },
+ "healer": {
+  "mtime": 1798036172,
+  "rule": "T006-rig-v4",
+  "size": 7984624
+ },
+ "hobb": {
+  "mtime": 1798032444,
+  "rule": "T006-rig-v4",
+  "size": 9692888
+ },
+ "house_a": {
+  "mtime": 1798051472,
+  "size": 396548
+ },
+ "house_b": {
+  "mtime": 1798051473,
+  "size": 392012
+ },
+ "house_c": {
+  "mtime": 1798051473,
+  "size": 392920
+ },
+ "innkeeper": {
+  "mtime": 1798036949,
+  "rule": "T006-rig-v4",
+  "size": 9383696
+ },
+ "lamp_post": {
+  "mtime": 1798050940,
+  "size": 18468
+ },
+ "market_stall": {
+  "mtime": 1798021444,
+  "size": 172772
+ },
+ "mine_cart": {
+  "mtime": 1798021235,
+  "size": 110224
+ },
+ "mine_entrance": {
+  "mtime": 1798043629,
+  "rule": "T006-vc-v3",
+  "size": 3795184
+ },
+ "mon_1": {
+  "mtime": 1798063652,
+  "rule": "T006-rig-v4",
+  "size": 2536680
+ },
+ "mon_2": {
+  "mtime": 1798063652,
+  "rule": "T006-rig-v4",
+  "size": 2982748
+ },
+ "mon_3": {
+  "mtime": 1798063676,
+  "rule": "T006-rig-v4",
+  "size": 2479552
+ },
+ "mysterious_figure": {
+  "mtime": 1798044789,
+  "rule": "T006-rig-v4",
+  "size": 6918712
+ },
+ "ore_lift": {
+  "mtime": 1798019609,
+  "size": 127284
+ },
+ "ore_pile": {
+  "mtime": 1798021290,
+  "size": 140868
+ },
+ "ore_shed": {
+  "mtime": 1798021356,
+  "size": 162400
+ },
+ "pine_a": {
+  "mtime": 1798019703,
+  "size": 139344
+ },
+ "pine_b": {
+  "mtime": 1798019718,
+  "size": 142044
+ },
+ "purse": {
+  "mtime": 1798019976,
+  "size": 47860
+ },
+ "rock_a": {
+  "mtime": 1798021209,
+  "size": 79680
+ },
+ "rock_b": {
+  "mtime": 1798021220,
+  "size": 78900
+ },
+ "rubble": {
+  "mtime": 1798021327,
+  "size": 73580
+ },
+ "seer": {
+  "mtime": 1798036659,
+  "rule": "T006-rig-v4",
+  "size": 8242620
+ },
+ "sewer_drain": {
+  "mtime": 1798021289,
+  "size": 112968
+ },
+ "shelf": {
+  "mtime": 1798021429,
+  "size": 95160
+ },
+ "shopkeeper": {
+  "mtime": 1798036164,
+  "rule": "T006-rig-v4",
+  "size": 10607224
+ },
+ "signpost": {
+  "mtime": 1798021415,
+  "size": 67052
+ },
+ "storeroom_seal": {
+  "mtime": 1798020725,
+  "size": 66412
+ },
+ "support_beam": {
+  "mtime": 1798021344,
+  "size": 90636
+ },
+ "table": {
+  "mtime": 1798021404,
+  "size": 92400
+ },
+ "torch_barrel": {
+  "mtime": 1798066985,
+  "size": 835288
+ },
+ "torch_hand": {
+  "mtime": 1798066981,
+  "size": 224656
+ },
+ "town_gate": {
+  "mtime": 1798021378,
+  "size": 116396
+ },
+ "town_terrain": {
+  "mtime": 1798043027,
+  "rule": "T006-vc-v3",
+  "size": 22291444
+ },
+ "well": {
+  "mtime": 1798021247,
+  "size": 147872
+ }
+}

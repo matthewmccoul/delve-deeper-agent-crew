@@ -1,0 +1,15 @@
+[T008-sw-clerk] agent=development-software-engineer exit=0 error=False turns=78 cost_usd=0.08778101999999997 staged=False permission_denials=2
+reation page. In play, the line was said, but `after_talk_hall_clerk.png` shows only the dialogue box, and the log has no page-open entry after the talk. The first click logged "no button 'Make a new character'", so it may not have hit the subject button.
+- **Extra shot:** an earlier manual screenshot (`manual_hall_clerk_check_08-02-51.png`) is beyond the one picture the brief asked for.
+
+**Other notes**
+- The T007 body parts show a skeleton mismatch in `Tests/t007_import_result.txt` (lines 150–171). That is not the clerk, I did not touch it, and it is still open.
+- Another run overwrote the shared results file, so my talk row is only in the editor log.
+
+The report is in `work/T008/software_report.md`, with status needs-revision. I ran out of budget before a rerun, so the next run needs to fix the view, rerun once the editor is free, and check the page after the talk.
+
+FACT-FINDERS: none requested; the budget ran out before a rerun.
+
+STATUS: needs-revision
+OUTPUTS: work/T008/software_report.md; Tests/t007_import.py; Tests/t008_clerk_shot.py; Tests/dd_moves.py; work/unreal_logs/test_t007_import_20261225T120443Z.log; Saved/Screenshots/T008/hall_clerk_desk.png; Saved/Screenshots/T008/after_talk_hall_clerk.png
+ISSUES: clerk view placement and a clean clerk picture (next software-engineer run); creation page not confirmed after the hall talk, and the click on "Make a new character" needs checking (Producer, then next run); pre-existing T007 body SKELETON mismatch (not mine, open).

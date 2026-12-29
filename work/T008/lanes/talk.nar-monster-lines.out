@@ -1,0 +1,17 @@
+[T008-nar-monster-lines] agent=development-narrative-designer exit=0 error=False turns=21 cost_usd=0.8810052 staged=False permission_denials=0
+"They refuse.") for a lookup in the file. The file has wiring notes for the engineer.
+
+Blanks such as `{item}`, `{price}`, `{gift_item}`, `{hint_thing}`, `{direction}`, `{distance}`, `{loot_item}` and `{hero}` are filled from game state. No line hard-codes a number, item or place.
+
+**Checks:** I ran a Python check on the file. All 78 lines are there, every blank is one the file defines, and every line is at most 110 characters before blanks are filled. I did not run the game.
+
+STATUS: built
+OUTPUTS: work/T008/design/monster_lines.json
+ISSUES:
+- Software Engineer (via Producer): wire the file into `ADDTalker::MonsterTalk`, using the wiring notes in the file. Two things are missing:
+  - **Hint names:** `HintId` is a raw id, so it needs a readable name for `{hint_thing}`.
+  - **Choosing a gift:** the game still gives the first item in the pack (`FirstPackItem`). That keeps the golem's liked-gift line from ever showing, because it likes only gold and the game never offers gold as a gift.
+- Software Engineer / World Designer: the button labels in `choice_labels` are a suggestion. The UI/UX Designer may change them.
+- Producer: the temp note asks for a row in `work/T007/packets/unfinished.md`, but my brief doesn't name that path, so I didn't write it. Please add it or brief it.
+- Bandit and boss lines stay in `talk_lines.json` v3. The boss is still unnamed (`{boss_name}`).
+- Review: Systems Designer (does each line still fit the rule it answers?) and QA Tester (once it's wired in).

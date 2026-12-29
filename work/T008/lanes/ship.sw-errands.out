@@ -1,0 +1,16 @@
+[T008-sw-errands] agent=development-software-engineer exit=0 error=False turns=25 cost_usd=0.03928949999999999 staged=False permission_denials=2
+etter and the Figure's watcher score accessor, which I have not read.
+- **Why I stopped:** slay and bring are new errand kinds with their own states, events, turn order and save fields. Adding them to the core now, in one pass with my limited room, would leave the core, JSON and save format out of step, and I could not test the result.
+
+Outputs written: `work/T008/software_report_sw-errands.md` (confirmed present). `work/T008/design/errand-rules.md` is unchanged, because there is nothing built to record there.
+
+OUTPUTS: work/T008/software_report_sw-errands.md
+
+FACT-FINDERS: Systems Analyst - Decide where slay/bring errand turn logic should live (in the core dd::quest state machine, or in a game-side layer above Offer/Observe/Report). The core currently hard-codes the one ore-lift errand (quest.cpp transition table ~487–500 and save validation ~755–762). The choice decides how much of the working ore-lift errand is touched. Team decision, to go in work/T008/design/decisions-errands.md.
+
+ISSUES:
+- Errand layer placement (core vs game-side): team decision, Systems Analyst to advise. Owner: Producer to route.
+- Day and Stage fixes in `DDTownFigure.cpp` (lines 53, 98, 103, 114): next Software Engineer brief, needs the store's calendar-day and watcher-score accessors.
+- Three new Figure lines (handover, withdrawn, bring-equipped-only): Narrative Designer to confirm.
+- Errand-rules.md engineering-status section not appended, since nothing was built.
+- No build or test run (NOT RUN).

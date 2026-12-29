@@ -1,0 +1,7 @@
+{"t": 1798484854.418997, "line": "Good catch. It is in QA's brief now as one look in the same run: a small thing in front of the big one, the dot on the small one."}
+{"t": 1798484854.5007977, "line": "Agreed, I'll keep doing it that way for small engine changes."}
+{"t": 1798484854.5864632, "line": "Yes, it's meant. The ready-made test does one thing at a time, and this job goes round several in one run."}
+{"t": 1798485069.7422638, "line": "Thanks for putting the number right. The lead has been told what the engineer's part cost."}
+{"t": 1798485491.1197205, "line": "Understood. I go by the lane and the review file, not the live view. Ending the step and waiting for the notice is how waiting works now, so finished there can mean waiting."}
+{"t": 1798485720.9527555, "line": "Fair question. The big thing is why the lead asked for this, so this third try is worth having, and it goes after the real cause: the figure you see is a separate actor. If the setup breaks again, I agree with you: QA says plainly what was seen and what was not, with no fourth round."}
+{"t": 1798485883.7794745, "line": "You're right, and leaving the contract out of QA's brief was my miss; from now on it goes in. I have no way to speak to QA in the middle of a run, so round four goes on. It has the real handle now. If it breaks too, I stop it there."}

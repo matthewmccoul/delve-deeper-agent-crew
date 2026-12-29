@@ -1,0 +1,17 @@
+[T008-sw-talk-box-1] agent=development-software-engineer exit=0 error=False turns=99 cost_usd=0.12547165999999998 staged=False permission_denials=1
+ker.cpp` in `Source/DelveDeeperTest/`. Nothing was written to `work/T008/code/`.
+
+Build evidence: `build_20261227T093505Z.log` compiled DDTalker.cpp and finished with Succeeded. `build_20261227T093137Z.log` compiled DDTalk.cpp and DDTalker.cpp with no errors on their lines. The failures in that run were in other pieces' files (`MeleeMissPctOf` in `DDGameStore_Play.cpp` and `DDMenuPack.cpp`). No C4458 appears in any log from this morning. The last retry said "Target is up to date" with zero actions, so it confirms nothing new.
+
+The report is at `work/T008/software_report_sw-talk-box-1.md`.
+
+Open items:
+- The team should confirm that chests count as rooms and that hidden spots read as "a secret door". Hidden spots are loose stone, rubble and floor gaps.
+- The bandit rule assumes the talk opens on a bandit creature. I did not check that separately.
+- The `DDTalk.h` comment for HintId still lists body and ore_lift. It is cosmetic and I left it.
+
+FACT-FINDERS: Systems Designer and Narrative Designer - confirm the hint wording, the chest and hidden-spot kind choices, and the trade speech, because a fixed wording now ships in the demo.
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-talk-box-1.md; Source/DelveDeeperTest/DDTalk.h; Source/DelveDeeperTest/DDTalk.cpp; Source/DelveDeeperTest/DDTalker.cpp
+ISSUES: the team confirms the chest and hidden-spot mapping and the trade speech (Systems Designer, Narrative Designer); the Producer routes the FACT-FINDERS line. QA owns any test.

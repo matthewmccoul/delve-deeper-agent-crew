@@ -1,0 +1,17 @@
+[T008-sw-hand-cold-2] agent=development-software-engineer exit=0 error=False turns=87 cost_usd=0.13614411999999998 staged=False permission_denials=2
+nd the town makes it cold. The measured hand is cool in the town, and the imported skin colour is warm. Before anything is mended, can the Analyst say whether the cool cast comes from the hand's material or from the light on it, and how to measure it when the hand breathes and sways?
+
+OUTPUTS:
+- `work/T008/software_report_hand_cold.md` (confirmed with ls)
+- `Tests/t008_hand_colour.py` (project script, `C:\src\a8_freeform_unreal\DelveDeeperTest\Tests\`)
+- `Saved/Screenshots/T008/t008_hand_colour_results.txt`
+- `Saved/Screenshots/T008/hand_probe_*.png` (run 2 single pictures and run 3 `_s1` to `_s3` pictures)
+- `work/unreal_logs/shots/test_t008_hand_colour_20261225T180333Z/window_log.txt`
+
+ISSUES:
+- Producer: the fixed box is unreliable because of breath and walk. Choose: freeze the hand's cycle (a small change to the hand's animation code, Software Engineer to make) or use a colour mask.
+- Producer, through the Systems Analyst: the warm-base premise conflicts with the cool rendered hand (see the FACT-FINDERS line).
+- Software Engineer: confirm whether the Specular parameter exists on the hand's material instances. The read returns 0.000 everywhere, so the specular test is void.
+- Producer: the 148/94 numbers from 10:11 AM have an unknown box, so they cannot be matched exactly to mine.
+- Owner of the icons: missing `Texture2D /DelveDeeperContent/Icons/icon_torch_dark`. Not related to the hand.
+- Environment note only: TSR 16-bit VALU warning on NVIDIA drivers older than 610.00.

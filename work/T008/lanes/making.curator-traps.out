@@ -1,0 +1,10 @@
+[T008-curator-traps] agent=development-asset-curator exit=0 error=False turns=44 cost_usd=0.07253830999999998 staged=False permission_denials=1
+ause the engineer's brief needs both states.
+- **Wall pivot (Software Engineer):** the wall pieces pivot at the back-centre of the face (z=0 at the back, x and y centred). The "about 120 cm" placement refers to the face centre. Please confirm.
+- **Plate rim height (World Designer):** the plates are 4 cm high at the rim, so a character can step over them. Say if the plate must be lower or higher.
+- **Stand-in flame:** the torchlight pictures use a stand-in flame shape whose position is guessed. The torch view shows the lighting, not a checked flame.
+- **Gust soot (style review):** the soot patches on the gust wall read as a dark checker pattern at a distance. It is acceptable for a placeholder, but a reviewer should judge whether it reads as soot.
+- **Not tested:** no Unreal import, no Unreal screenshot, no scale check in the game. The models are placeholders with generated textures; the register rows say so.
+- **Review:** the placement and look need a style review (art direction fit) and an engineer check before others build on them.
+
+FACT-FINDERS: Development Systems Analyst - Please review the trap pieces' placement and style: placeholder models for the pit, darts plate and wall, and gust plate and wall (work/T008/assets/traps/traps.png), against the style guide and the trap design. The open questions are the units (metres, not the centimetres the brief asks for), the pit as two files, and the wall pivot at the face centre. Say whether any of these should block integration.

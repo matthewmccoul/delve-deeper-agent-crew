@@ -1,0 +1,16 @@
+T008-sys-talk-2 is waiting its turn. This hour (6:50 AM to 7:50 AM Eastern): 51.9 of 45.6 million tokens (114% of the hour's budget). 5-hour window: 97.1 of about 228 million (43%), resets 10:50 AM. CRAWLING until 7:50 AM, 4 minutes between steps.
+[T008-sys-talk-2] agent=development-systems-designer exit=0 error=False turns=34 cost_usd=0.06613367000000002 staged=False permission_denials=1
+
+OUTPUTS: work/T008/design/talk-rules.md, work/T008/design/talk_rules.json
+ISSUES:
+- Level for the talk roll: which level value the caller passes to `SearchChancePct` (highest class or per-class). Owner: Systems Designer with Software Engineer.
+- Old talk-past function: the name `TalkPassChancePct` (from the CTP and brief) was not found in the code copies I searched. Owner: Software Engineer, to confirm the name and remove it.
+- Kill XP after the hero has taken a group's talk loot: proposed to still pay. Owner: Systems Designer to confirm.
+- Judging plus one talk or gift stage can give two stages in one day (each is capped separately). Owner: playtest.
+- Rest cycling: each rest is a day, so a hero can climb one stage per day for the calendar cost only. Owner: playtest.
+- Item gift value uses shop buy price, and the category mapping is needed. Owner: Software Engineer.
+- Whether the boss's own favor feeds the faction score (the GDD says it does) is not modelled. Owner: Systems Designer with the owner.
+- Example gold (150 for the good talker) is assumed; floor gold values are not set. Owner: Systems Designer.
+- Approval: the GDD names a human coordinator as the approver of rule changes, not the Producer. Not recorded here.
+
+FACT-FINDERS: research - find whether the old talk-past function (`TalkPassChancePct`) exists in any code copy under the crew folder or the Rep-One source tree, and report its exact name and file. Needed to finish rule 9, and the search so far found nothing.

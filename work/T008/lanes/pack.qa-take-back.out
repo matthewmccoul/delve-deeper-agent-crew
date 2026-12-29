@@ -1,0 +1,17 @@
+[T008-qa-take-back] agent=development-qa-tester exit=0 error=False turns=41 cost_usd=1.5516906000000001 staged=False permission_denials=2
+ trap kills the hero: PASS.** At 1 HP the pit trap was set off: HP went 1→0, the hero died, and XP stayed at 5. I set the trap off through the store's `spring_trap` call, not by walking onto the plate, so the result can't vary from run to run. That call is the `SpringTrap` code the brief names. The first trap in the same run, which the hero lived through, gave XP 0→5 as expected.
+- **Editor log:** one warning, the known NVIDIA driver note. Nothing new from the game, and no popups in the screenshots.
+- **What I changed:** only the test script `Tests/t008_sw_mapmarks_test.py`. The pickup step now finds the pile again, the earlier trap step now picks another trap so the pit stays armed for the death check, and the death check is new. I did not touch the game.
+
+Paths:
+- run log: `work/unreal_logs/test_t008_sw_mapmarks_test_20261227T164555Z.log`
+- results and timed screenshots: `work/unreal_logs/shots/test_t008_sw_mapmarks_test_20261227T164555Z/`
+- large-map pictures: `Saved/Screenshots/T008/…002_large_marks_on.png` and `…004_large_marks_off.png`, in the Unreal project folder
+
+STATUS: built
+OUTPUTS: work/T008/reviews/qa-take-back.md
+ISSUES:
+- Narrative Designer (content, low): picking your own dropped torch back up prints "You find Dark wood torch tucked away where nobody was looking." That line is worded for finding hidden loot. This is a content finding, not a test failure.
+- Still not tested: saving and reloading after a pile is taken. It was not in this brief.
+
+REVIEW: approve

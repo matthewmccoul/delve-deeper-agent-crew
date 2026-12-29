@@ -1,0 +1,21 @@
+# Lane: talk
+
+- [x] narrative-designer nar-monster-lines | timeout: 2400 -> 2:38 AM, built
+- [x] systems-designer des-negotiate | timeout: 1800 -> 2:41 AM, built
+- [x] software-engineer sw-monster-talk | timeout: 5400 -> 2:53 AM, blocked
+- [x] software-engineer sw-fight-talk | timeout: 3600 -> 3:53 AM, stopped with no closing reply
+- [x] software-engineer sw-monster-talk-2 | timeout: 3600 -> 4:23 AM, needs-revision
+- [x] software-engineer sw-monster-talk-3 | timeout: 6000 -> 4:26 AM, blocked
+- [x] qa-tester qa-run-a | timeout: 6000 -> 4:26 AM, running since 4:26 AM
+- [x] software-engineer sw-talk-box-1 | timeout: 6000 -> 4:54 AM, built
+- [x] software-engineer sw-talk-box-2 | timeout: 6000 -> 5:10 AM, built
+- [x] software-engineer sw-talk-box-3 | timeout: 6000 -> 5:53 AM, built
+- [x] qa-tester qa-run-a2 | timeout: 6000 -> 6:28 AM, built
+- [x] qa-tester qa-charm-1 | timeout: 6000 -> 6:43 AM, built
+- [x] software-engineer sw-plaque | timeout: 6000 -> 6:55 AM, ended without a status word
+- [x] software-engineer sw-float-1 | timeout: 6000 -> 7:20 AM, needs-revision
+- [x] software-engineer sw-fight-view-1 | timeout: 6000 -> 7:40 AM, needs-revision
+- [x] software-engineer sw-test-tools-1 | timeout: 6000 -> 9:31 AM, built
+- [x] software-engineer sw-no-mana | timeout: 6000 -> 11:17 AM, built
+- [x] qa-tester qa-spell-talk | timeout: 6000 -> 11:32 AM, approved
+- [x] qa-tester qa-win-save | timeout: 6000 -> 12:29 PM, approved

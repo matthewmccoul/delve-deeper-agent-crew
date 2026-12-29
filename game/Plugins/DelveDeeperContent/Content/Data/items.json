@@ -1,0 +1,29 @@
+{
+  "status": "PROPOSAL",
+  "version": 1,
+  "task": "T007",
+  "author": "development-systems-designer",
+  "note": "Price is what the shop asks (1 to 24 gold). Sell is what the shop pays (about half). Weapons: dmg_min..dmg_max before stat mod, swing_s between swings, reach_cm. armor/block: armor adds to armour total; block is the shield's block percent. needs: class that must hold it, or null. Torches go in the weapon slot. Reach (T007, Producer decision): reach_cm is the length of the sweep from the eye; the sweep adds 40 cm more to the body. Bare hands (wpn_fist) and the torch 180; knife 200; one-handed weapons 220; longer weapons 250. wpn_fist is the bare hand: it is never sold, dropped or equipped.",
+  "items": [
+    {"id": "wpn_fist", "slot": "weapon", "name": "Bare hands", "material": "none", "price": 0, "sell": 0, "dmg_min": 1, "dmg_max": 3, "swing_s": 0.6, "reach_cm": 180, "stat": "str", "armor": 0, "block": 0, "spell_bonus": 0, "needs": null},
+    {"id": "wpn_knife", "slot": "weapon", "name": "Knife", "material": "iron", "price": 3, "sell": 1, "dmg_min": 1, "dmg_max": 3, "swing_s": 0.6, "reach_cm": 200, "stat": "str", "armor": 0, "block": 0, "spell_bonus": 0, "needs": null},
+    {"id": "wpn_hatchet", "slot": "weapon", "name": "Hatchet", "material": "iron", "price": 6, "sell": 3, "dmg_min": 2, "dmg_max": 5, "swing_s": 0.9, "reach_cm": 220, "stat": "str", "armor": 0, "block": 0, "spell_bonus": 0, "needs": null},
+    {"id": "wpn_sword", "slot": "weapon", "name": "Sword", "material": "steel", "price": 14, "sell": 7, "dmg_min": 3, "dmg_max": 7, "swing_s": 1.0, "reach_cm": 220, "stat": "str", "armor": 0, "block": 0, "spell_bonus": 0, "needs": null},
+    {"id": "wpn_staff", "slot": "weapon", "name": "Staff", "material": "dwarf wood", "price": 10, "sell": 5, "dmg_min": 1, "dmg_max": 3, "swing_s": 0.8, "reach_cm": 250, "stat": "str", "armor": 0, "block": 0, "spell_bonus": 2, "needs": "mage"},
+    {"id": "torch_dark", "slot": "weapon", "name": "Dark wood torch", "material": "dark wood", "price": 2, "sell": 1, "dmg_min": 1, "dmg_max": 2, "swing_s": 0.8, "reach_cm": 180, "stat": "str", "armor": 0, "block": 0, "spell_bonus": 0, "needs": null, "torch_seconds": 3600},
+    {"id": "shd_plank", "slot": "shield", "name": "Plank shield", "material": "wood", "price": 4, "sell": 2, "armor": 0, "block": 10, "needs": null},
+    {"id": "shd_round", "slot": "shield", "name": "Round shield", "material": "banded wood", "price": 9, "sell": 4, "armor": 0, "block": 15, "needs": null},
+    {"id": "shd_dwarf", "slot": "shield", "name": "Dwarf shield", "material": "dwarf steel", "price": 22, "sell": 11, "armor": 0, "block": 25, "needs": null},
+    {"id": "hlm_cap", "slot": "helmet", "name": "Leather cap", "material": "leather", "price": 2, "sell": 1, "armor": 1, "block": 0, "needs": null},
+    {"id": "hlm_iron", "slot": "helmet", "name": "Iron helm", "material": "iron", "price": 8, "sell": 4, "armor": 2, "block": 0, "needs": null},
+    {"id": "hlm_dwarf", "slot": "helmet", "name": "Dwarf helm", "material": "dwarf steel", "price": 20, "sell": 10, "armor": 3, "block": 0, "needs": null},
+    {"id": "arm_padded", "slot": "armor", "name": "Padded coat", "material": "cloth", "price": 5, "sell": 2, "armor": 2, "block": 0, "needs": null},
+    {"id": "arm_leather", "slot": "armor", "name": "Leather jerkin", "material": "leather", "price": 10, "sell": 5, "armor": 3, "block": 0, "needs": null},
+    {"id": "arm_mail", "slot": "armor", "name": "Chain mail", "material": "iron rings", "price": 18, "sell": 9, "armor": 5, "block": 0, "needs": null},
+    {"id": "con_potion", "slot": "consumable", "name": "Healing potion", "material": "glass", "price": 3, "sell": 1, "effect": "heal", "amount": 12, "needs": null},
+    {"id": "con_crystal", "slot": "consumable", "name": "Mana crystal", "material": "crystal", "price": 4, "sell": 2, "effect": "mana", "amount": 10, "needs": null},
+    {"id": "con_key", "slot": "consumable", "name": "Magic key", "material": "dwarf iron", "price": 6, "sell": 3, "effect": "open_lock_once", "amount": 1, "needs": null},
+    {"id": "loot_gold", "slot": "ground", "name": "Coins", "material": "gold", "price": 0, "sell": 0, "effect": "gold", "amount": 1, "needs": null},
+    {"id": "loot_sack", "slot": "ground", "name": "Dropped sack", "material": "cloth", "price": 0, "sell": 0, "effect": "carries_item", "amount": 1, "needs": null}
+  ]
+}

@@ -1,0 +1,7 @@
+piece: whole-game
+
+The lead's words: "coordinate with the systems analyst to use 5-7 fact-finder missions across at least 2 kinds of fact-finder teams to look over the GDD and the game and find what still needs doing for the demo to be complete, and how to structure/order that work. This is the \"Demo_Homestretch_review\" #1. we're approaching demo game territory."
+
+Added by the Producer. You design the missions; the Producer launches them. Read `/mnt/c/src/Rep-One/fact_finders/README.md`. Teams: research (up to nine researchers answer one question each, web or our own files, then a reviewer), reader squad (reads large sets of files in full), CTP (questions a problem from every side). The GDD is `08_Final_GDD_Extracted.txt` in the crew folder. The record of what is built: `work_order.md` (old, Dec 25), `work/T008/packets/status_report.md`, software reports in `work/T008`, and the code and content in `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/` (Source, Plugins, Tests). A quick search found missing: taking a second class, paid healing, backups; all three are now queued in lane `finish`. The look mechanic is being built in lane `look`.
+
+Write 5 to 7 missions, at least two kinds of team, no two doing the same work. For each give: a heading `## Mission N: <title>`; `team:` research, squad or ctp; what to find out; what to make from it; and the files, one per line as full paths (for a squad, every file it must read; keep a squad under about 300 KB). A mission that needs another's results says so under `after:`. Change nothing.

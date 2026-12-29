@@ -1,0 +1,9 @@
+T008-curator-races-6 is waiting its turn. This hour (10:50 AM to 11:50 AM Eastern): 62.9 of 65.9 million tokens (95% of the hour's budget). 5-hour window: 62.9 of about 329 million (19%), resets 3:50 PM. CRAWLING until 11:50 AM, 4 minutes between steps.
+[T008-curator-races-6] agent=development-asset-curator exit=0 error=False turns=45 cost_usd=0.08005378 staged=False permission_denials=0
+es-6.md`. The source and licence rows are unchanged, and the yeti placeholders stay open.
+
+FACT-FINDERS: research - Hip skin on the Human and Dwarf models shows beside the trousers under the shirt hem, and it is skin-coloured (about 114,48,14), so it is outside the cloth and my hide-under-cloth rule (3.5 cm) does not reach it. Need: the usual way to pull skin under a trouser top in a glTF body (MakeHuman or similar) and to check whether the trousers' top should be extended instead, and a cheap way to confirm which faces sit outside the cloth.
+
+STATUS: needs-revision
+OUTPUTS: work/T008/assets/races/four_races_6.png; work/T008/assets/races/side_by_side_6.py; work/T008/assets/races/closeups_6/human/torch_closeup.png; work/T008/assets/races/closeups_6/dwarf/torch_closeup.png; work/T008/assets/races/build_races.py; work/T008/assets/races/look/human_look.glb; work/T008/assets/races/look/dwarf_look.glb; work/T008/assets/races/look/elf_look.glb; work/T008/register/T008-curator-races-6.md
+ISSUES: (1) Hip skin on Human and Dwarf still shows beside the trousers, owner: curator next round. (2) Shirt and trouser seam specks still visible, owner: curator next round (cover cloth_legs). (3) Elf has no trousers or boots in its look because elf clothes_1 is shirt only; owner: Producer/user to decide a source. (4) Elf coat-front dark patches unidentified, owner: curator next round. (5) Build logs not saved as files (stdout only), owner: curator. (6) Yeti placeholders stay open, owner: Producer.

@@ -1,0 +1,17 @@
+note: the check of the agent files found something, and the run went on with .claude/agents: cross-set duplicate name 'development-style-guide': .claude/agents/development-style-guide.md and agent_design/development_candidates/development-style-guide.md differ
+[T008-style-dragon] agent=development-style-guide exit=0 error=False turns=57 cost_usd=1.5461768 staged=False permission_denials=0
+d colours).
+
+**What could be better later** (polish, none of it blocking under the "sloppy is fine" note):
+- **Surfaces (M1, partial):** the body is smooth and flat-shaded, with no scales, scars or wear.
+- **Head (M4, partial):** the shape is plain and a little dog-like from the side. A longer jaw, a heavier brow and swept-back horns would fix it.
+
+**Scoring:** only Palette, Materials and Animation applied, so each was scaled up to make 100: Palette 37.5/37.5, Materials 25/37.5, Animation 25/25. I couldn't score two rules: whether it matches the other creatures (M5) and whether it moves with weight (A1). I had no in-game shot, and the tool showed only one frame of the GIF.
+
+STATUS: built
+OUTPUTS: work/T008/reviews/style-dragon.md
+ISSUES:
+- **Dialogue (Producer / Narrative Designer):** the knock-knock lines weren't in the files I was given, so this review doesn't cover them. If someone checks them against the style guide later, two rules seem to clash with the lead's own script: N2 (no meta jokes or real-world references) and N4 (exclamation marks only for shouted or threatening lines, while the lead wrote "[punchline!]"). Under the T008 review note, the lead's words win, so neither should block it.
+- **Placement (QA Tester / World Designer):** whether the dragon is "next to the dungeon entrance, out of the way of the arch" is not something I could check. The next style round needs an in-game shot of the dragon at the gate plus the full GIF to score M5 and A1.
+
+REVIEW: approve

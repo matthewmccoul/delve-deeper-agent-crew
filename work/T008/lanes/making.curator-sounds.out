@@ -1,0 +1,15 @@
+[T008-curator-sounds] agent=development-asset-curator exit=0 error=False turns=24 cost_usd=0.05189133000000002 staged=False permission_denials=1
+seams were checked by numbers (RMS, peak, seam step), not by ear.
+- Three files hit the peak limit before reaching the -20 dBFS RMS target, so they sit quieter than the rest: chest open (-23.8), torch crackle (-24.9), town loop (-21.0). The Software Engineer can add 3–4 dB in the engine, or the script can change the peak.
+- No game code plays sound yet. Call sites in `sounds.md` marked "confirm" were inferred from names and text, not read in full. The Software Engineer must place every call.
+- Unreal import was not run.
+
+**Fact-finders:** Asking for a second listener is not needed for this batch. A sound judgment needs a human or the reviewers, since no listening tool is in this crew.
+
+STATUS: built
+OUTPUTS: work/T008/assets/sounds/ (17 WAVs, make_sounds.py, make_sounds.log, sounds.md); work/T008/register/T008-curator-sounds.md; work/T007/packets/unfinished.md (one row appended)
+ISSUES:
+- Human review (user or reviewers): listen to all 17 sounds and approve or reject the sound direction. Owner: Producer, for the user.
+- Software Engineer: place the sound calls listed in `sounds.md` (the "confirm" rows first), and add gain to the three quiet files if they sound too low.
+- Producer: join the register rows into `work/asset_sources.md` and `work/placeholders.csv` at the end of T008, and set the register's asset IDs as the chat session chooses.
+- Asset Curator (me, later): replace these placeholders with licensed recordings only if the review asks; none is needed to run the build.

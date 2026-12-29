@@ -1,0 +1,9 @@
+[T008-sw-talk-names] agent=development-software-engineer exit=0 error=False turns=252 cost_usd=0.3973522199999999 staged=False permission_denials=2
+game day under the one-gift-a-day rule. The team needs to decide between a day step and accepting the refusal. I have not changed the rule.
+- Producer: the editor log shows two new minimap footprint overlap warnings (foreman_office and puzzle_clue_site at 5,2; smelter_hall and puzzle_controls_site at 6,4). They do not come from this piece and I have not investigated them.
+- Lead and Producer: UDDGameStore::DebugSetTalkScore is BlueprintCallable and ships in the build. Confirm that it stays test-only.
+- Systems Designer: a crawler set to neutral attacks once the hero swings. Confirm that this is intended.
+
+FACT-FINDERS: CTP - Hit and miss words over a target must stay one steady on-screen size and inside the view. The pictures from the run (Saved/Screenshots/T008/t008_pic_hit.png and t008_pic_miss.png) show the swing but not the words, and the crawler is out of frame. Does a picture run with the target in frame need to happen, and is the distance scaling in DDCombat.cpp Tick (a proposal) the right rule?
+FACT-FINDERS: CTP - The brief wants a gift of gold and a gift of an item both to go through on one in-game day, but the team's one-gift-a-day rule refuses the second. Which should give: a day step (rest in town) or accepting the refusal? The engineer will not change the rule.
+FACT-FINDERS: Development Systems Analyst - UDDGameStore::DebugSetTalkScore is a test-only setter, BlueprintCallable, and shows nothing in play. Should it ship in the build, or sit behind a test-only flag?

@@ -1,0 +1,18 @@
+T008-curator-chests-2 is waiting its turn. This hour (11:50 AM to 12:50 PM Eastern): 74.0 of 58.4 million tokens (127% of the hour's budget). 5-hour window: 144.3 of about 292 million (49%), resets 3:50 PM. CRAWLING until 12:50 PM, 4 minutes between steps.
+[T008-curator-chests-2] agent=development-asset-curator exit=0 error=False turns=28 cost_usd=0.06865521000000001 staged=False permission_denials=0
+for both are in `work/T008/register/T008-curator-chests-2.md`: three self-generated sources and three `open` placeholder rows.
+
+Stopping after one round, as the brief asks. Two items are not in the model:
+- **U2 (2 px Torch amber outline on the targeted chest):** an engine/UI item for the Software Engineer.
+- **M2 (warm pool of light on the floor):** an environment item for the World Designer and Software Engineer.
+
+The lid top dust reads a little pale and blotchy in daylight. The style reviewer should say whether it reads as dust or as camouflage.
+
+STATUS: built
+OUTPUTS: work/T008/assets/chests/chest_base_PLACEHOLDER.glb, work/T008/assets/chests/chest_lid_PLACEHOLDER.glb, work/T008/assets/chests/chest_hoard_PLACEHOLDER.glb, work/T008/assets/chests/chests.png, work/T008/assets/chests/build_chests.py, work/T008/assets/chests/build_log.txt, work/T008/assets/chests/scenes/scene_closed.glb, work/T008/assets/chests/scenes/scene_open_hoard.glb, work/T008/register/T008-curator-chests-2.md
+ISSUES:
+- Style reviewer and lead: look once at `chests.png` (one-round limit; the lid-top dust read is the question).
+- Software Engineer: U2 engine outline on the targeted chest (not in the model).
+- World Designer and Software Engineer: M2 warm floor light pool (environment).
+- Chat session (Producer): join the register rows from `work/T008/register/T008-curator-chests-2.md` into `work/asset_sources.md` and `work/placeholders.csv`; I did not edit them.
+- Unreal import: not tested; no claim made.

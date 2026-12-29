@@ -1,0 +1,17 @@
+[T011-sw-reach] agent=development-software-engineer exit=0 error=False turns=42 cost_usd=1.9261580000000005 staged=False permission_denials=2
+g, about an NVIDIA graphics driver setting. Nothing from this change, and no errors.
+- **The rule:**
+  - You're in reach when you're within 280 cm of the nearest side of the box. Torch holders keep their 170 and the old rule.
+  - Pointing anywhere on the box counts. The old 11-degree allowance for near misses is now measured to the nearest point of the box.
+  - Doors and trap plates use the box distance too.
+  - A big creature's own body no longer hides it from you, and walls still block.
+  - A torch still gives way to anything else, and the old look mode (`dd.Look.Legacy 1`) is untouched.
+- **Who did what:** three coder runs wrote the code, about $0.05 in all. I wrote no game code.
+
+**Not tried in the game yet:** a big monster, a door, a trap plate, and torch holders among other things. Doors and plates go through separate code, so QA should cover them; their brief is ready.
+
+STATUS: built
+OUTPUTS: work/T011/software_report_sw-reach.md, work/T011/code/contracts/reach.md, work/T011/briefs/piece-A.md, work/T011/briefs/piece-B.md, work/T011/briefs/piece-A2.md; game source: DDDemoInteractable.h/.cpp, DDDemoCharacter.cpp, DDDoors.cpp, DDTraps.cpp (edits marked `// T011 reach:`)
+ISSUES:
+- Producer: send QA (work/T011/briefs/T011-qa-reach.md) to cover the big monster, door, trap plate and torch holders, then alarm the lead as asked.
+- Known edge, left alone: if the spot your aim lands on is hidden behind something nearer, that thing is skipped for a moment even if part of it shows.

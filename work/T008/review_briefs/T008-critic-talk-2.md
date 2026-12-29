@@ -1,0 +1,2 @@
+piece: negotiate
+The talking rules and their words came back changed. Look once more, only at what you sent back and what was changed since. Your own report is `work/T008/critic/talk_round1.md`; the makers' lists of changes are in the replies of `sys-talk-3` and `narr-talk-2`, and the Producer's settlements are in `work/T008/briefs/T008-sys-talk-3.md`. Write your report to `work/T008/critic/critic_report.md`. End with one line, `REVIEW: approve` or `REVIEW: reject - why`.

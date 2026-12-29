@@ -1,0 +1,11 @@
+[T008-sw-puzzle-in-2] agent=development-software-engineer exit=0 error=False turns=94 cost_usd=0.13914687999999997 staged=False permission_denials=3
+me/Maps/DemoLevel` produced no dungeon world. The earlier puzzle run `20261226T121035Z` passed, so this may be a regression.
+- Software Engineer: confirm the slab's Mesh branch, and review the unreviewed pick/furnace swap in `DDDemoDirector.cpp` (~415-436).
+
+FACT-FINDERS: research - Why did OpenLevel to /Game/Maps/DemoLevel not bring up a dungeon world in PIE in run test_storeroom_puzzle_test_20261227T052243Z, when the earlier puzzle run 20261226T121035Z passed? The editor log shows the doorway firing and TownLevel torn down, then nothing. Needed before any carving or puzzle result can be trusted, because the test never reached the dungeon.
+
+Report: `work/T008/software_report_sw-puzzle-in.md`. Results: `work/unreal_logs/shots/test_storeroom_puzzle_test_20261227T052243Z/storeroom_puzzle_results.txt`. Run log: `work/unreal_logs/test_storeroom_puzzle_test_20261227T052243Z.log`.
+
+STATUS: blocked
+OUTPUTS: work/T008/software_report_sw-puzzle-in.md; Source/DelveDeeperTest/DDDemoDirector.cpp (~417-424); Source/DelveDeeperTest/DDDemoInteractable.cpp (~67-84); Tests/storeroom_puzzle_test.py (~254-258, _actor_tags); work/unreal_logs/test_storeroom_puzzle_test_20261227T052243Z.log; work/unreal_logs/shots/test_storeroom_puzzle_test_20261227T052243Z/storeroom_puzzle_results.txt
+ISSUES: Producer (second run decision; brief report path mismatch); development-software-engineer (DemoLevel transition cause, slab Mesh-branch check, pick/furnace review); DDTalker.cpp change owner unknown (not me)

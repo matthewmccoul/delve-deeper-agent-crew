@@ -1,0 +1,13 @@
+[T008-sw-door-sleep] agent=development-software-engineer exit=0 error=False turns=101 cost_usd=0.15082731999999996 staged=False permission_denials=6
+no `T008-sw-door-sleep` rows in `run_ledger.csv` at 05:44 UTC.
+- **Time limit unclear.** I don't have the piece's start time, so I can't confirm the 2400 s limit was kept.
+- **Timestamps not compared.** `stat` is blocked outside the crew folder, so the DLL-newer-than-edit check rests on the build order, not on file times.
+- **Not run.** Shake, save-load, hidden-door reveal, unlock, break, ForceOpen, and a closing door held by a pawn are all untested. The frame-time gain is unmeasured.
+- **Tool text.** One tool result told me to stop the background shell with TaskStop. I have no such tool and did not act on that text; the duplicate finished on its own.
+
+Editor log: one driver warning (TSR 16-bit VALU on NVIDIA), unrelated to doors and not new.
+
+Files: `work/T008/software_report_sw-door-sleep.md`, `DDFloorDoor.h`, `ddfloor_doors.cpp`, `Tests/door_sleep_test.py`.
+
+OUTPUTS: work/T008/software_report_sw-door-sleep.md; Plugins/DelveDeeperContent/Source/DelveDeeperContent/Public/DDFloorDoor.h; Plugins/DelveDeeperContent/Source/DelveDeeperContent/Private/Core/ddfloor_doors.cpp; Tests/door_sleep_test.py; work/unreal_logs/build_20261228T053729Z.log; work/unreal_logs/test_door_sleep_test_20261228T053948Z.log; work/unreal_logs/test_door_sleep_test_20261228T054042Z.log
+ISSUES: Producer: duplicate editor run (my mistake, non-overlapping, both exit 0); ledger rows for T008-sw-door-sleep not yet written; check the 2400 s limit (start time not recorded). QA: NOT RUN items in report section 7.

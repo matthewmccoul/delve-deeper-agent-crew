@@ -1,0 +1,15 @@
+[T008-sw-hold] agent=development-software-engineer exit=0 error=False turns=86 cost_usd=0.11148332000000002 staged=False permission_denials=2
+oCharacter.cpp`, `DDCombat.cpp`, `DDSpell.cpp`, and `Plugins/DelveDeeperContent/Content/Data/words.json` (rest text only)
+
+ISSUES:
+1. Talk is refused while a creature is hunting (`DDTalker.cpp` lines 192 and 437). The design says talk and negotiate work during a fight. Not changed, since it is outside this brief. Owner: the talk/negotiate piece or the team.
+2. A calm-by-talk (liked gift) does not end the fight, because `StopForTalk()` does not change the creature's state and `IsHunting()` stays true. Owner: the team, for a design decision.
+3. The rule assumes every fight start (sight roll, boss at hostile, hero strike, rest ambush) goes through the Notice state. Not verified. Owner: QA Tester, in the gameplay test.
+4. The "hit" text sits 30 cm above the number. Layout is for UI/UX to confirm.
+5. The fight log lines are literal strings in code, not in `words.json`.
+6. Part 2 (fleeing, sw-flee) is not built here.
+7. `DDAmbush`, `DDDemoHUD` and `DDMenu` were recompiled in build 074326Z but were not my edits. Not reviewed. Owner: Producer.
+
+FACT-FINDERS: development-systems-analyst - Talk is refused while a creature is hunting (DDTalker.cpp:192, :437), but flee-rules section 1 says talk and negotiate work during a fight. Which is the rule, and who changes the talk gate?
+
+FACT-FINDERS: development-systems-analyst - A calm-by-talk (liked gift, bTalkStopped) does not end the fight because IsHunting() stays true. Should a calm talk end the fight, and if so, which state should it set?

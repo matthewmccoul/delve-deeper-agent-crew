@@ -1,0 +1,14 @@
+[T008-sw-dungeon-in-package] agent=development-software-engineer exit=0 error=False turns=53 cost_usd=0.09016537 staged=False permission_denials=4
+` is staged by `DelveDeeperContent.Build.cs`. Two engine assets, `/Engine/BasicShapes` Cube and BasicShapeMaterial, are not confirmed cooked, and a few runtime-built paths are unchecked. The report lists them.
+- **Step 4 (edited):** `DDDemoHUD.cpp` lines 989–990 now hide the speaker tags "Demo", "Log" and "Info". The text stays and only the prefix goes.
+- **Step 5 (EXECUTED):** `orchestration/unreal_build.sh` for `DelveDeeperTestEditor` ended with "Result: Succeeded" and EXIT=0, and it compiled `DDDemoHUD.cpp`. Log: `work/unreal_logs/build_20261227T183225Z.log`. This shows the C++ compiles, not that the package works.
+
+NOT RUN: the packaged build, Ada's save check (dungeon opens, E at the descent wins), and any editor test.
+
+OUTPUTS: `work/T008/software_report_sw-dungeon-in-package.md`; edited build-copy files `Config/DefaultGame.ini` and `Source/DelveDeeperTest/DDDemoHUD.cpp`. Both exist (confirmed with `ls` and Glob). The `ls` on the build copy was blocked by the allowlist, so I confirmed those two with Glob.
+
+ISSUES:
+- Producer: sync `/mnt/c/src/a8_package/DelveDeeperTest/Config/DefaultGame.ini` from the build copy before packaging, or the package will not list the maps.
+- FACT-FINDERS: research team - In UE 5.8 packaged builds, is `/Engine/BasicShapes` (Cube, BasicShapeMaterial) cooked without being listed, and does the `DelveDeeperContent.Build.cs` RuntimeDependencies wildcard stage `Content/Data` in a package? Both decide whether a packaged dungeon loads.
+
+STATUS: built

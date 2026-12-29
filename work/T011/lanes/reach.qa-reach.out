@@ -1,0 +1,19 @@
+[T011-qa-reach] agent=development-qa-tester exit=0 error=False turns=8 cost_usd=1.8231118 staged=False permission_denials=0
+. From 225 cm off his nearest side, which is 690 cm from his middle, with the dot on his upper body, the prompt showed "Talk to Hobb" and he answered.
+- **Small thing in front of the giant:** with the shopkeeper in front of giant Hobb and the dot on her, E went to her, not to him.
+- **Editor log:** no errors and no popups.
+
+Pictures: `work/unreal_logs/shots/test_reach_tour_test_20261228T191401Z/` (stops 1-4) and `…T192709Z/` (stops 5-6). The stop pictures themselves are in the project's `Saved/Screenshots/T008/`.
+
+**Is this what we wanted?** Yes.
+
+Runs 2-4 broke before the giant could be made, each time because the script looked for his figure the wrong way. That was the script's fault, not the game's. After the helpers' tries had failed, I mended that one line in `Tests/reach_tour_test.py` myself.
+
+REVIEW: approve
+
+STATUS: built
+OUTPUTS: work/T011/reviews/qa-reach.md
+ISSUES:
+- On giant Hobb, the orange box drawn around the selected thing outlined only his crate, not his whole figure. E still worked, so it is minor. It may only happen with a figure made big while the game runs (owner: Software Engineer, look only if a big monster shows the same).
+- The trap plate and a real big monster were not walked up to. Torch placing was not tried because there was no torch in the pack.
+- `Tests/reach_tour_test.py` is left with `ONLY_BIG = True`, and checking it left a `Tests/__pycache__` folder. Both are test-only and can be tidied by whoever wants to reuse the script (owner: Producer).

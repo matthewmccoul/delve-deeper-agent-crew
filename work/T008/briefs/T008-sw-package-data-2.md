@@ -1,0 +1,5 @@
+piece: whole-game
+
+The trial packaging compiled and cooked with no errors, and stopped at staging: `DelveDeeperContent.Build.cs` line 29 adds `$(PluginDir)/Content/Data`, a folder, and Unreal tries to copy it as a file ("doesn't exist"). `RuntimeDependencies.Add` takes a whole folder as `$(PluginDir)/Content/Data/...`. Make that change, as loose files (NonUFS) if the loader reads them from the disk, and check with a quick read that every file the game reads at runtime by path (`DDRulesFile::DataFolder`, `kChestDataRel`, `GetContentDir`) is under that folder. One editor build to see that the build file is accepted. The Producer runs the packaging again. Log: `work/unreal_logs/package_20261227T075649Z.log`, last 40 lines only.
+
+Game: `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/`. Do not touch `C:\src\a8_package`. Decisions are the team's to make. When in doubt, lean on the fact-finders. Build it, have it looked at once by everyone who needs to look, and ask when you are unsure. Asking never means stopping. We are smarter together.

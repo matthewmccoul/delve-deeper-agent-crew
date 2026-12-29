@@ -1,0 +1,16 @@
+[T008-narr-shop-line] agent=development-narrative-designer exit=0 error=False turns=7 cost_usd=0.3803104 staged=False permission_denials=0
+on 1.0 · T008 · development-narrative-designer · PROPOSAL · I read only the brief, the shopkeeper entries in `npc_dialogue.json` and `watcher_lines.json`, and the GDD's "Watchers and Town Characters" · evidence: STATIC (I read the files), and the JSON check was EXECUTED.
+
+**The line** (id `shopkeeper_talk_06`, said at any standing):
+> "Bring me something I've never had on these shelves, and I'll pay you fair for it. Rare goods are the only kind that still surprise me."
+
+- **Where it would go:** at the end of the lines under `npcs[id=shopkeeper]`, in the subject "Talk to the shopkeeper", after "Come back alive and I'll still be here…".
+- **Fit:** it's a plain string with no blanks to fill, like the five lines already there, so it can be added without new code.
+- **Voice:** short, practical and about money, like his other lines.
+- **Ties to a game rule:** it hints at the GDD rule that his favour rises when he's sold new, rare or valuable items, without giving any numbers away.
+
+STATUS: built
+OUTPUTS: work/T008/design/shop_line_test.json
+ISSUES:
+- Review, for the Producer to arrange: the lead wants this line put through every normal step: created, reviewed, coded, reviewed again. The next steps are a narrative review of this line, then a Software Engineer entry that is coded and reviewed but not written into the game.
+- The line uses "fair" in passing. If the Systems Designer wants the line to say nothing at all about how pricing works, I can rewrite it. Owner: Systems Designer.

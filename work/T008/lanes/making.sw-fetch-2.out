@@ -1,0 +1,15 @@
+T008-sw-fetch-2 is waiting its turn. This hour (3:50 PM to 4:50 PM Eastern): 61.3 of 58.1 million tokens (105% of the hour's budget). 5-hour window: 61.3 of about 291 million (21%), resets 8:50 PM. CRAWLING until 4:50 PM, 4 minutes between steps.
+[T008-sw-fetch-2] agent=development-software-engineer exit=0 error=False turns=211 cost_usd=0.34912557999999977 staged=False permission_denials=3
+tware_report_sw-fetch-2.md`; `Source/DelveDeeperTest/DDMenuShop.cpp`; `Plugins/DelveDeeperContent/Content/Data/words.json`; `Tests/t008_healer_wait_test.py`; `work/unreal_logs/test_t008_healer_wait_test_20261225T231021Z.log`; `work/unreal_logs/shots/test_t008_healer_wait_test_20261225T231021Z/`
+
+ISSUES:
+- Creation-page Begin stays disabled after the test's clicks; cause unconfirmed. Owner: Software Engineer, next pass.
+- Mended step 6 test not rerun. Owner: Software Engineer.
+- 10 gold in the brief versus 20 in the game. Owner: Systems Designer / Producer.
+- `DDMenu.cpp` pauses the world while any page is open, so travel timers stall. Design question. Owner: Systems Designer / Producer.
+- On-page living-hero and New character buttons not verified in game. Owner: QA Tester.
+- Screenshots do not show Slate menus. Owner: Producer / QA Tester.
+- One `DDMenuShop.cpp` edit failed because another agent changed the file. Owner: whoever else is editing it.
+- Editor warnings not mine, not assessed: minimap footprint overlaps at 5,2 and 6,4; "Max iterations 8 hit" for `DDDemoCharacter_0`. Owner: World Designer / Software Engineer.
+- FACT-FINDERS: research - Is the 10-gold figure in the brief a rule the design owns (StartGold is 20 in rules.json)? Needed before the test's gold check is set.
+- FACT-FINDERS: Systems Analyst - Why would a creation page's Begin stay disabled after Name, Neutral, Warrior and 8 "+" clicks logged as OK? Need a way to read the page's form state from a test hook.

@@ -1,0 +1,17 @@
+[T008-sw-fight-view-5] agent=development-software-engineer exit=0 error=False turns=76 cost_usd=0.10776724 staged=False permission_denials=2
+iew-5.md` (the report, 10 lines)
+- `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Tests/t008_sw_fight_view5_test.py`
+- `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Saved/Screenshots/T008/t008_sw_fight_view5_results.txt`
+- `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Saved/Screenshots/T008/t008_sw_fight_view5_001_fv5_golem_midswing.png` (shows the dead hero, with no prompts)
+- `work/unreal_logs/build_20261227T145819Z.log`
+
+**ISSUES**
+- Producer: approve a second run with a live hero? Without it, the fight-keep stays unproven.
+- Producer: the HUD showed HP 13/13 while the death prompt was up. This is unresolved.
+- The editor log has one new warning, a TSR 16-bit VALU notice from the D3D12 renderer. It is unrelated.
+- The golem may not attack a dead hero. This is unknown.
+
+FACT-FINDERS: analyst - The fight-keep run had a dead hero for all 60 swings. The HeroDown gate in UpdateFocusLook skips the candidate loop, so there was no focus and no angle log. The test cannot judge the 35-degree keep until the hero is alive. Does a second run need approval, and does the golem attack a dead hero?
+
+OUTPUTS: work/T008/software_report_sw-fight-view-5.md; Tests/t008_sw_fight_view5_test.py; Saved/Screenshots/T008/t008_sw_fight_view5_results.txt; Saved/Screenshots/T008/t008_sw_fight_view5_001_fv5_golem_midswing.png; work/unreal_logs/build_20261227T145819Z.log
+ISSUES: second run needs Producer approval; HUD HP vs death prompt conflict (Producer/analyst); FACT-FINDERS line to analyst as above.

@@ -1,0 +1,21 @@
+[T008-des-flee] agent=development-systems-designer exit=0 error=False turns=26 cost_usd=0.8326152 staged=False permission_denials=0
+ff from wherever they are, and the creatures go home and ignore the hero for 10 s.
+- **When fleeing fails:** only when the hero can't act. A `CanAct` check must be built now so stun and paralysis can plug into it later; today it only fails for a dead hero.
+- **Flee XP:** 5, through the normal XP routine so the XP cap applies. That is about 1/8 of a cave crawler kill (40). There's no XP if the free attacks kill the hero.
+
+**Choices you may want to revisit:**
+- The free attacks hit from any distance, because the GDD says "each enemy". If that feels wrong in play, the fallback is to limit them to creatures within 1.5× reach.
+- I set no cap on flee XP. Each flee costs HP from the free attacks, so farming it shouldn't pay; QA should watch for it.
+
+STATUS: built
+OUTPUTS: work/T008/design/flee-rules.md
+ISSUES:
+- **Software Engineer (sw-hold, sw-flee):** build sections 1–2:
+  - a fight-on flag from creature states;
+  - movement lock, rest refusal and the 15 s safety rule;
+  - the X key, a `CanAct` check that stun and paralysis can plug into later, free attacks, the 10 s ignore window, and `AwardEvent(flee)`;
+  - new keys in `rules.json`: `flee.ignore_after_s`, `fight.no_reach_failsafe_s`, `flee.free_attack_blockable`.
+- **UI/UX:** show "X: Flee" on the HUD while a fight is on.
+- **QA:** run the 10 tests in the file once it's built.
+- **Producer:** send this to the Systems Analyst, Software Engineer and QA for the one review.
+- **Not done:** I did not run Unreal for this design piece.

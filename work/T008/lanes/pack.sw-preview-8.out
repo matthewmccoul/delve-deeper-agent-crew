@@ -1,0 +1,11 @@
+[T008-sw-preview-8] agent=development-software-engineer exit=0 error=False turns=117 cost_usd=0.15051533000000009 staged=False permission_denials=3
+rief says "close to its square is enough". Whether the palest skin meets that is a Producer call.
+- I added a FACT-FINDERS research line: why the capture path leaves the palest skin at about 60% of its swatch brightness. It affects every creation-preview colour, so it is wider than this piece.
+- `DDMenuCreate.cpp` is shared with sw-menu-tidy-1. I only checked my `dd.skin` block, not that piece's later edits.
+- `DDCreatePreviewProbe.cpp` is gone from the source; only build intermediates remain. I left them alone.
+
+FACT-FINDERS: research - Why does the creation preview's SceneCapture2D (FinalColorLDR) path, with the skin tint, leave the palest skin at about 60% of its swatch brightness (face patch about (148,129,113) against (242,210,182))? Is this sRGB or linear-light handling in the tint, or the capture path? It affects every creation-preview colour, so it is wider than this piece.
+
+STATUS: needs-revision
+OUTPUTS: work/T008/software_report_sw-preview-8.md; Source/DelveDeeperTest/DDCreatePreview.cpp; Source/DelveDeeperTest/DDMenuCreate.cpp; Tests/t008_sw_preview_test.py; work/unreal_logs/build_20261227T125822Z.log; work/unreal_logs/build_20261227T131816Z.log; work/unreal_logs/test_t008_sw_preview_test_20261227T125955Z.log; work/unreal_logs/test_t008_sw_preview_test_20261227T132248Z.log
+ISSUES: palest skin greyer than its square (Producer to judge against "close enough"); FACT-FINDERS research line above; shared DDMenuCreate.cpp with sw-menu-tidy-1 (Producer to route the check)

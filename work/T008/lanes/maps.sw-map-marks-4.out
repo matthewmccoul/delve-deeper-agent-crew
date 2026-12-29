@@ -1,0 +1,11 @@
+T008-sw-map-marks-4 is waiting its turn. This hour (9:03 PM to 10:03 PM Eastern): $11.57 of $15.00. 5-hour window: $54.49 of $75.00 (73%), resets 10:03 PM. CRAWLING until 10:03 PM, 2 minutes between steps.
+[T008-sw-map-marks-4] agent=development-software-engineer exit=0 error=False turns=85 cost_usd=0.09700024000000002 staged=False permission_denials=3
+ intended.
+- **Test:** the run finished with EXIT=0 and every row passed. The chest pictures, checked by eye at full size, show the chest over the arrow on its own square, one square away, and two squares away. The editor log has no new warnings. The test log file itself is empty, so the evidence is in `work/unreal_logs/shots/test_t008_minimap_test_20261227T034026Z/`.
+- **Report:** `work/T008/software_report_sw-map-marks-4.md` is written and I confirmed it exists.
+
+FACT-FINDERS: none needed. The one open question is a design choice, so it goes to the UI/UX Designer, not a fact-finding team.
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-map-marks-4.md; /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/DDMinimap.h; /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/DDMinimap.cpp; /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Tests/t008_minimap_test.py; work/unreal_logs/build_20261227T032724Z.log; work/unreal_logs/shots/test_t008_minimap_test_20261227T034026Z/
+ISSUES: UI/UX Designer (confirm the same-square chest look, arrow at 0.7); Producer (`DDMenuCreate.cpp` line 27 was changed by another engineer during this run; find out who and confirm it is intended); carried from earlier runs: UI/UX to confirm ColPanel alpha (1.0 vs 0.92) and the small-map fog colour, Narrative to confirm the "Way down" label; known editor warnings (TSR 16-bit VALU, DDEVENT footprint overlaps at 5,2 and 6,4, GetSimulationTimeStep max iterations) are unchanged.

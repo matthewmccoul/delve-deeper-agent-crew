@@ -1,0 +1,15 @@
+T008-sw-chests-2 is waiting its turn. This hour (5:50 AM to 6:50 AM Eastern): 39.3 of 35.6 million tokens (110% of the hour's budget). 5-hour window: 39.3 of about 178 million (22%), resets 10:50 AM. CRAWLING until 6:50 AM, 4 minutes between steps.
+[T008-sw-chests-2] agent=development-software-engineer exit=0 error=False turns=102 cost_usd=0.14022153999999995 staged=False permission_denials=3
+warnings (new, not from chest work):** minimap footprints overlap at 5,2 (foreman_office and puzzle_clue_site) and at 6,4 (smelter_hall and puzzle_controls_site). There is also a driver note about TSR 16-bit VALU.
+
+OUTPUTS: work/T008/sw_chests_report.md; Tests/t008_chest_test.py; Tests/t008_chest_result.txt; Saved/Screenshots/T008/chest_shut.png; Saved/Screenshots/T008/chest_open.png (both in the project folder `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/`); Source/DelveDeeperTest/DDChest.cpp; Source/DelveDeeperTest/DDDemoDirector.cpp; Plugins/DelveDeeperContent/Content/Data/words.json
+
+ISSUES:
+- The hero dies during or just after the chest opens; the cause is unknown. Owner: Producer, then a fresh engineer. A second test change is the brief's second mend, so it needs the Producer's OK.
+- No clean open-chest picture yet. Owner: the same.
+- The fall-back to SafeLocation is unverified in game. Owner: QA.
+- The chest_drawn "items 2" versus one message. Owner: the chest engineer.
+- The clerk and kill checks (CHEST-06, CHEST-07) are not run. Owner: QA.
+- The minimap footprint overlaps at 5,2 and 6,4 are for the World Designer.
+
+FACT-FINDERS: Development Systems Analyst - In the chest-open test the hero's HP falls from 9 to 0 during or just after the chest is opened, with no trap or fall message in the log. Please find the cause (chest, trap plate, or the SafeLocation fall-back) before the open picture can be accepted. This is the reason the open-chest picture is a death screen.

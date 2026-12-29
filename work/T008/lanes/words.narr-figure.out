@@ -1,0 +1,12 @@
+T008-narr-figure is waiting its turn. This hour (6:50 AM to 7:50 AM Eastern): 48.3 of 45.6 million tokens (106% of the hour's budget). 5-hour window: 93.4 of about 228 million (41%), resets 10:50 AM. CRAWLING until 7:50 AM, 4 minutes between steps.
+[T008-narr-figure] agent=development-narrative-designer exit=0 error=False turns=28 cost_usd=0.04401223 staged=False permission_denials=0
+on Engineer.** Vauthe's `seen:show` deed (the show in the square) conflicts with his `sees` line in `work/T008/design/watchers.json`, which says he does not see the open square. The lines rely on town talk, which the rule allows. The `sees` line or the deed needs aligning.
+- **Owner: Development AI Integration Engineer.** `work/T008/design/watchers.json` uses keys such as `hobb.morning_after.up`, `hobb.greeting_by_stage` and `hobb.gave_coin`. This file uses `hobb_teague` and the band structure from T007 (`hobb_bands`). The key names need matching before the engine reads them.
+- **Owner: Systems Designer.** The T007 rumour tier `none` is not in the watcher tier list (wrong/vague/clear/useful). The morning-after lines also have 2 per direction in `hobb_bands` and 3 elsewhere. The game may need a single count.
+- **Owner: Systems Designer.** The move that lands on neutral has no authored line. The rule is open.
+- **Owner: user (through the Producer).** The gods' identities and action limits are still PROPOSAL until the user approves them. Hobb's standing with the boss is still OPEN in `watchers.json`.
+- **Owner: Software Engineer.** Nothing has been run in game, so none of these lines has been heard or read in game. QA should check that the blanks are filled and the stage lines match.
+
+STATUS: built
+OUTPUTS: work/T008/design/watcher_lines.json
+ISSUES: see the list above (owners: Systems Designer, Producer, Development AI Integration Engineer, Software Engineer, user via Producer)

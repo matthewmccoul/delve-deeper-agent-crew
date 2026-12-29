@@ -1,0 +1,20 @@
+[T008-des-fatigue] agent=development-systems-designer exit=0 error=False turns=17 cost_usd=0.621356 staged=False permission_denials=0
+the healer spec.
+- **The floor stays winnable:** a hero who doesn't fight takes 30 minutes to become Weary, and one who fights every minute takes about 18. At worst they deal about 20% less damage per second. The inn is free and always succeeds, so walking back to town always clears it.
+
+The spec also gives the settings to add to `rules.json` and 9 test steps for QA.
+
+STATUS: built
+OUTPUTS: work/T008/design/fatigue-rules.md
+ISSUES:
+- Software Engineer (sw-fatigue): build the rule.
+  - The fatigue number is saved with each character.
+  - The 30-second timer runs only in the dungeon and stops while paused.
+  - The slowdown goes on the swing timer (DDCombat.cpp:370) and the spell cooldowns (:562).
+  - Successful rests clear it (DDGameStore_World.cpp InnRest and DungeonRest Rested); ambushed rests don't.
+  - The "fight ends" bonus depends on the fight states in flee-rules.md being built. Until they are, the timer alone is enough to ship.
+  - `rules.json`: add a `fatigue` block and set `dungeon_rest.fatigue_restored` to "all".
+  - QA needs test hooks to set the fatigue number and to force an ambush.
+- UI/UX: the stats line shows "Fatigue N", and "Weary" shows beside HP while it applies.
+- Producer: the temp note asks for a row in work/T007/packets/unfinished.md, but my brief didn't name that path, so I didn't write it. Please add the row or route it.
+- Team: whether the healer's "heals all afflictions" should also clear fatigue. Today it doesn't, which agrees with healer-rules.md.

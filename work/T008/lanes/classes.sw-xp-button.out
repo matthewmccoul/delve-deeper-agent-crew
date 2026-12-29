@@ -1,0 +1,22 @@
+[T008-sw-xp-button] agent=development-software-engineer exit=0 error=False turns=39 cost_usd=0.06939560999999998 staged=False permission_denials=1
+.
+
+**Not done:**
+- **MissPct display mismatch** (DDMenuPack.cpp, about l.270–272): it uses the selected class's level and Str only, not the best-held melee rule the store uses. Not mended.
+- **Leveling test script:** not written (planned as `Tests/dd_leveling_two_class.py`).
+- **Per-level table:** not produced.
+- **Build, editor run and log check:** not run.
+- **Unverified in code:** the inn's cap lift on the rest path, and the rest-page class choice with two classes.
+
+**Rules judged by reading only:** the XP cap (499 at level 1), rest-gated levels on the selected class only, one skill point per level, and best-held HP, mana and melee/spell bonus are correct on paper. These still need the editor test before they count as working.
+
+The report is at `work/T008/software_report_sw-xp-button.md`.
+
+ISSUES:
+- Owner: next development-software-engineer job on piece `classes`: build the button, write and run the leveling test, produce the table, mend MissPct.
+- FACT-FINDERS: Systems Analyst - Which level should notice, negotiation, ambush and healer price use when a hero holds several classes? The GDD is silent; `BestHeldLevel` is a PROPOSAL. Needed before the leveling table can be judged.
+- FACT-FINDERS: Systems Designer (via Producer) - Confirm the Thief Dex 12 and Mage Int 12 requirements, and that the level-9 cap uses `xp_need[10] = 20000`.
+
+OUTPUTS: `work/T008/software_report_sw-xp-button.md`; `Source/DelveDeeperTest/DDMenuPack.cpp` (edited, not built)
+
+ISSUES: see the list above.

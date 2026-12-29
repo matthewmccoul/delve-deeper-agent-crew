@@ -1,0 +1,14 @@
+[T008-des-negotiate] agent=development-systems-designer exit=0 error=False turns=24 cost_usd=1.3373882000000001 staged=False permission_denials=0
+ice, the group's stage (60% at threatening up to 100% at allied) and the group's taste for that kind of item (150% liked, 50% disliked). If it is worth at least the asking price, the items are swapped with no change given back. Otherwise the hero pays the difference in gold, and the trade is refused if they are short. Trading never lowers favor, and the first buy or trade pays 5 XP once.
+
+The spec also covers worked examples, the code and `talk_rules.json` changes for the Software Engineer, and nine numbered tests for QA. The first test is the done-list check: over 1,000 tries, a Charisma 16 hero succeeds about 40% of the time against about 20% for Charisma 8.
+
+I confirmed the file exists with Glob rather than `ls`, because my role limits Bash to Python.
+
+STATUS: built
+OUTPUTS: work/T008/design/negotiate-rules.md
+ISSUES:
+- Software Engineer (sw-monster-talk): build Trade, the taste term and the failure severity, and add the new keys to the game's `talk_rules.json`. I may not write to the game folder. NOT RUN in Unreal.
+- Narrative Designer: write text for each group's taste, plus new lines for a bad failure (`<choice>_no_bad`), a trade (`trade`) and a trade the hero can't afford (`trade_short`), in `monster_lines.json`.
+- Producer: row 19 of `work/T007/packets/unfinished.md` still says negotiation is "fight and flee only", which is out of date. The brief didn't name that file, so I didn't change it.
+- QA: the trade prices next to the shop's prices need checking in a playtest.

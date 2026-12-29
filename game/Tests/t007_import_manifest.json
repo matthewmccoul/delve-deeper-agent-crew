@@ -1,0 +1,476 @@
+{
+ "/Game/T006": {
+  "bandit": {
+   "mtime": 1798088945,
+   "rule": "T006-rig-v4",
+   "size": 5235648
+  },
+  "bandit_boss": {
+   "mtime": 1798088946,
+   "rule": "T006-rig-v4",
+   "size": 7654168
+  },
+  "clerk": {
+   "mtime": 1798165362,
+   "rule": "T006-rig-v4",
+   "size": 7607120
+  },
+  "mon_1": {
+   "mtime": 1798088684,
+   "rule": "T006-rig-v4",
+   "size": 2601516
+  },
+  "mon_2": {
+   "mtime": 1798156497,
+   "rule": "T006-rig-v4",
+   "size": 2793024
+  },
+  "mon_2_meshonly_tmp": {
+   "mtime": 1798156494,
+   "rule": "T006-rig-v4",
+   "size": 2682180
+  },
+  "mon_3": {
+   "mtime": 1798157120,
+   "rule": "T006-rig-v4",
+   "size": 2704548
+  }
+ },
+ "/Game/T007": {
+  "arm_leather": {
+   "mtime": 1798156409,
+   "size": 395740
+  },
+  "arm_mail": {
+   "mtime": 1798156413,
+   "size": 299132
+  },
+  "arm_padded": {
+   "mtime": 1798156406,
+   "size": 261252
+  },
+  "arms_f": {
+   "mtime": 1798125869,
+   "rule": "T006-rig-v4",
+   "size": 504400
+  },
+  "arms_m": {
+   "mtime": 1798125857,
+   "rule": "T006-rig-v4",
+   "size": 504388
+  },
+  "chest_base": {
+   "mtime": 1798156810,
+   "size": 333396
+  },
+  "chest_hoard": {
+   "mtime": 1798160586,
+   "size": 1039872
+  },
+  "chest_lid": {
+   "mtime": 1798156810,
+   "size": 240112
+  },
+  "clerk": {
+   "mtime": 1798165362,
+   "rule": "T006-rig-v4",
+   "size": 7607120
+  },
+  "clerk_v2": {
+   "mtime": 1798164406,
+   "rule": "T006-rig-v4",
+   "size": 9315384
+  },
+  "clerk_v3": {
+   "mtime": 1798164860,
+   "rule": "T006-rig-v4",
+   "size": 8130568
+  },
+  "con_crystal": {
+   "mtime": 1798089010,
+   "size": 18104
+  },
+  "con_key": {
+   "mtime": 1798095532,
+   "size": 113516
+  },
+  "con_potion": {
+   "mtime": 1798089010,
+   "size": 15740
+  },
+  "fx_firebolt_core": {
+   "mtime": 1798088843,
+   "size": 23212
+  },
+  "fx_frost_shard": {
+   "mtime": 1798088843,
+   "size": 6220
+  },
+  "hand_cast": {
+   "mtime": 1798160381,
+   "size": 361740
+  },
+  "hand_knife": {
+   "mtime": 1798154568,
+   "size": 394952
+  },
+  "hand_shd_dwarf": {
+   "mtime": 1798160379,
+   "size": 439076
+  },
+  "hand_shd_plank": {
+   "mtime": 1798160010,
+   "size": 435600
+  },
+  "hand_shd_round": {
+   "mtime": 1798160378,
+   "size": 452344
+  },
+  "hand_torch_dark": {
+   "mtime": 1798158913,
+   "size": 416012
+  },
+  "hand_wpn_fist": {
+   "mtime": 1798158907,
+   "size": 369904
+  },
+  "hand_wpn_hatchet": {
+   "mtime": 1798158909,
+   "size": 437004
+  },
+  "hand_wpn_knife": {
+   "mtime": 1798158908,
+   "size": 504908
+  },
+  "hand_wpn_staff": {
+   "mtime": 1798158912,
+   "size": 577276
+  },
+  "hand_wpn_sword": {
+   "mtime": 1798158910,
+   "size": 544664
+  },
+  "hlm_cap": {
+   "mtime": 1798095530,
+   "size": 150096
+  },
+  "hlm_dwarf": {
+   "mtime": 1798095527,
+   "size": 258012
+  },
+  "hlm_iron": {
+   "mtime": 1798157045,
+   "size": 355232
+  },
+  "loot_gold": {
+   "mtime": 1798089011,
+   "size": 20984
+  },
+  "loot_sack": {
+   "mtime": 1798156403,
+   "size": 210892
+  },
+  "search_stone": {
+   "mtime": 1798088843,
+   "size": 7080
+  },
+  "shd_dwarf": {
+   "mtime": 1798091470,
+   "size": 113860
+  },
+  "shd_plank": {
+   "mtime": 1798091452,
+   "size": 177552
+  },
+  "shd_round": {
+   "mtime": 1798091459,
+   "size": 183408
+  },
+  "trap_gust": {
+   "mtime": 1798088843,
+   "size": 15000
+  },
+  "trap_plate": {
+   "mtime": 1798088843,
+   "size": 9700
+  },
+  "wpn_hatchet": {
+   "mtime": 1798091445,
+   "size": 152724
+  },
+  "wpn_knife": {
+   "mtime": 1798091442,
+   "size": 157780
+  },
+  "wpn_staff": {
+   "mtime": 1798091450,
+   "size": 215740
+  },
+  "wpn_sword": {
+   "mtime": 1798091447,
+   "size": 166048
+  }
+ },
+ "/Game/T007/body_f": {
+  "beard_1": {
+   "mtime": 1798099222,
+   "rule": "T006-rig-v4",
+   "size": 1468136
+  },
+  "body": {
+   "mtime": 1798091745,
+   "rule": "T006-rig-v4",
+   "size": 1268492
+  },
+  "clothes_1": {
+   "mtime": 1798096149,
+   "rule": "T006-rig-v4",
+   "size": 1969584
+  },
+  "clothes_2": {
+   "mtime": 1798102651,
+   "rule": "T006-rig-v4",
+   "size": 5165836
+  },
+  "clothes_3": {
+   "mtime": 1798102652,
+   "rule": "T006-rig-v4",
+   "size": 3710612
+  },
+  "face_1": {
+   "mtime": 1798107116,
+   "rule": "T006-rig-v4",
+   "size": 3189276
+  },
+  "face_2": {
+   "mtime": 1798107126,
+   "rule": "T006-rig-v4",
+   "size": 3208840
+  },
+  "face_3": {
+   "mtime": 1798107136,
+   "rule": "T006-rig-v4",
+   "size": 3202448
+  },
+  "hair_1": {
+   "mtime": 1798095592,
+   "rule": "T006-rig-v4",
+   "size": 1766560
+  },
+  "hair_2": {
+   "mtime": 1798095798,
+   "rule": "T006-rig-v4",
+   "size": 980368
+  },
+  "hair_3": {
+   "mtime": 1798095594,
+   "rule": "T006-rig-v4",
+   "size": 1937748
+  },
+  "hair_4": {
+   "mtime": 1798095872,
+   "rule": "T006-rig-v4",
+   "size": 1066136
+  }
+ },
+ "/Game/T007/body_m": {
+  "beard_1": {
+   "mtime": 1798095576,
+   "rule": "T006-rig-v4",
+   "size": 1468136
+  },
+  "body": {
+   "mtime": 1798091730,
+   "rule": "T006-rig-v4",
+   "size": 1268472
+  },
+  "clothes_1": {
+   "mtime": 1798095562,
+   "rule": "T006-rig-v4",
+   "size": 1969580
+  },
+  "clothes_2": {
+   "mtime": 1798102646,
+   "rule": "T006-rig-v4",
+   "size": 4166092
+  },
+  "clothes_3": {
+   "mtime": 1798095581,
+   "rule": "T006-rig-v4",
+   "size": 2702432
+  },
+  "face_1": {
+   "mtime": 1798107086,
+   "rule": "T006-rig-v4",
+   "size": 3188800
+  },
+  "face_2": {
+   "mtime": 1798107096,
+   "rule": "T006-rig-v4",
+   "size": 3208792
+  },
+  "face_3": {
+   "mtime": 1798107105,
+   "rule": "T006-rig-v4",
+   "size": 3202240
+  },
+  "hair_1": {
+   "mtime": 1798095573,
+   "rule": "T006-rig-v4",
+   "size": 1766560
+  },
+  "hair_2": {
+   "mtime": 1798095797,
+   "rule": "T006-rig-v4",
+   "size": 980368
+  },
+  "hair_3": {
+   "mtime": 1798095575,
+   "rule": "T006-rig-v4",
+   "size": 1937748
+  },
+  "hair_4": {
+   "mtime": 1798095872,
+   "rule": "T006-rig-v4",
+   "size": 1066136
+  }
+ },
+ "pictures": {
+  "/Game/T007/Effects/fx_block": {
+   "mtime": 1798088885,
+   "size": 8116
+  },
+  "/Game/T007/Effects/fx_blood": {
+   "mtime": 1798088885,
+   "size": 5225
+  },
+  "/Game/T007/Effects/fx_firebolt_burst": {
+   "mtime": 1798088884,
+   "size": 67010
+  },
+  "/Game/T007/Effects/fx_firebolt_flame": {
+   "mtime": 1798088884,
+   "size": 38263
+  },
+  "/Game/T007/Effects/fx_frost_burst": {
+   "mtime": 1798088885,
+   "size": 47406
+  },
+  "/Game/T007/Effects/fx_frost_mist": {
+   "mtime": 1798088885,
+   "size": 117365
+  },
+  "/Game/T007/Effects/fx_gust": {
+   "mtime": 1798088885,
+   "size": 24989
+  },
+  "/Game/T007/Effects/fx_heal_motes": {
+   "mtime": 1798088885,
+   "size": 8097
+  },
+  "/Game/T007/Effects/fx_hit": {
+   "mtime": 1798088885,
+   "size": 34269
+  },
+  "/Game/T007/Effects/fx_swing": {
+   "mtime": 1798088885,
+   "size": 9693
+  },
+  "/Game/T007/Effects/fx_unlock_ring": {
+   "mtime": 1798088885,
+   "size": 46308
+  },
+  "/Game/T007/Icons/icon_arm_leather": {
+   "mtime": 1798156413,
+   "size": 40723
+  },
+  "/Game/T007/Icons/icon_arm_mail": {
+   "mtime": 1798156417,
+   "size": 58893
+  },
+  "/Game/T007/Icons/icon_arm_padded": {
+   "mtime": 1798156409,
+   "size": 35464
+  },
+  "/Game/T007/Icons/icon_con_crystal": {
+   "mtime": 1798089011,
+   "size": 18060
+  },
+  "/Game/T007/Icons/icon_con_key": {
+   "mtime": 1798095533,
+   "size": 15830
+  },
+  "/Game/T007/Icons/icon_con_potion": {
+   "mtime": 1798089010,
+   "size": 14143
+  },
+  "/Game/T007/Icons/icon_hlm_cap": {
+   "mtime": 1798095532,
+   "size": 45019
+  },
+  "/Game/T007/Icons/icon_hlm_dwarf": {
+   "mtime": 1798095530,
+   "size": 42989
+  },
+  "/Game/T007/Icons/icon_hlm_iron": {
+   "mtime": 1798095527,
+   "size": 40049
+  },
+  "/Game/T007/Icons/icon_loot_gold": {
+   "mtime": 1798089011,
+   "size": 3794
+  },
+  "/Game/T007/Icons/icon_loot_sack": {
+   "mtime": 1798156406,
+   "size": 34340
+  },
+  "/Game/T007/Icons/icon_shd_dwarf": {
+   "mtime": 1798091479,
+   "size": 67548
+  },
+  "/Game/T007/Icons/icon_shd_plank": {
+   "mtime": 1798091459,
+   "size": 46023
+  },
+  "/Game/T007/Icons/icon_shd_round": {
+   "mtime": 1798091470,
+   "size": 59068
+  },
+  "/Game/T007/Icons/icon_spell_firebolt": {
+   "mtime": 1798114028,
+   "size": 2145
+  },
+  "/Game/T007/Icons/icon_spell_frost": {
+   "mtime": 1798114028,
+   "size": 10928
+  },
+  "/Game/T007/Icons/icon_spell_mend": {
+   "mtime": 1798114028,
+   "size": 7814
+  },
+  "/Game/T007/Icons/icon_spell_unlock": {
+   "mtime": 1798114028,
+   "size": 9532
+  },
+  "/Game/T007/Icons/icon_torch_dark": {
+   "mtime": 1798114027,
+   "size": 5863
+  },
+  "/Game/T007/Icons/icon_wpn_hatchet": {
+   "mtime": 1798091447,
+   "size": 15537
+  },
+  "/Game/T007/Icons/icon_wpn_knife": {
+   "mtime": 1798091445,
+   "size": 16596
+  },
+  "/Game/T007/Icons/icon_wpn_staff": {
+   "mtime": 1798091452,
+   "size": 8311
+  },
+  "/Game/T007/Icons/icon_wpn_sword": {
+   "mtime": 1798091450,
+   "size": 12798
+  }
+ }
+}

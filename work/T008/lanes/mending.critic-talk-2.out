@@ -1,0 +1,10 @@
+[T008-critic-talk-2] agent=development-critic exit=0 error=False turns=65 cost_usd=0.14370175500000001 staged=False permission_denials=3
+he human coordinator (GDD:636).
+- Systems Designer: Finding 2 (hostile-on-failure clauses at talk-rules.md:55, 57, 62 and talk_rules.json:100, 113, 131). The dungeon and loot clauses are unreachable with the stated deltas; the peace clause fires only from 20–24. The user decides whether the clause stays.
+- Systems Designer: Finding 3 (loot count): talk-rules.md:61, 120 and talk_rules.json:136 state a count that talk_lines.json:231 says is open.
+- Systems Designer and user: Finding 4 (bandit triggers): GDD:285 names robbery and repeated offence; the talk rules name only attack.
+- Producer: the Producer's settlements brief (work/T008/briefs/T008-sys-talk-3.md) was denied to this run. Confirm it exists and put it in the next brief for the piece if the rules cite it.
+- Narrative Designer: talk_lines.md is stale version 1 outside the named paths; talk_lines.json v2 still cites the version 1 file in its inputs_read list.
+- FACT-FINDERS: Systems Analyst - whether the boss turn-back cost and pursuit, and the rule that a failed talk drops a group into hostile, can be settled without the user, since GDD lines 264, 275–276 and 385–390 are silent on walking away from the boss and on what a failed talk does to a stage; and whether the Producer's settlements brief (work/T008/briefs/T008-sys-talk-3.md) exists, since this Critic could not read it in this run.
+
+REVIEW: reject - the boss turn-back with no cost and no pursuit settles a point the GDD leaves open, and the user has not decided it.

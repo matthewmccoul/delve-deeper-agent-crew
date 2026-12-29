@@ -1,0 +1,10 @@
+piece: day
+One line for Hobb. Giving him a coin works now, but in the game he says two things after each other: "Gladly, friend, I'd take it. I can't take it yet, though. Hold on to it till I can." and then "Thank you kindly. That'll buy me bread tonight." The first is a placeholder from before it worked. It is in `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Plugins/DelveDeeperContent/Content/Data/npc_dialogue.json`, under "Give him a coin", with the note "(Giving coins is not finished yet.)".
+
+He says that first line as the hand comes out, before the game knows whether there is gold and whether he already had a coin today. So it has to fit all of those. His real answers are in `hobb_lines.json`, in the same folder; read them so that yours goes well in front of each.
+
+Write the line, with one or two others to take turns with it, and an empty note, as a small file: `work/T008/design/hobb_coin_line.json`, with the fields `lines` and `unfinished`. The Producer puts it into the game. Say also, in one sentence each, what he should say when the hero has no gold, and when he already had his coin today: the game says nothing then.
+
+A second small thing, for the traps. There are three of them now, and all three say the gust's line when they go off: "The trap goes off. A blast of grit and stale air hits you full in the face." Write one line each for the pit (the floor drops a little way under the hero, who climbs out at its edge) and for the darts (two darts from the wall, and either may miss). Write one more each for a failed try at disarming them; the gust's is "Your fingers slip and the trap clicks over. A gust rolls out of the wall and puts out the torch in your hand." Put the four in `work/T008/design/trap_lines.json` under the names `trap_sprung_pit`, `trap_sprung_dart_volley`, `disarm_failed_pit` and `disarm_failed_dart_volley`.
+
+Build it, have it looked at once by everyone who needs to look, and ask when you are unsure. Asking never means stopping. We are smarter together.

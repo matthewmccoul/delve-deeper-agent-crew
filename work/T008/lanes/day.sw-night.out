@@ -1,0 +1,7 @@
+[T008-sw-night] agent=development-software-engineer exit=0 error=False turns=1 cost_usd=0.5415545500000001 staged=False permission_denials=0
+The background wait (`bj0138zif`) finished. It was only a ten-minute sleep for the editor queue, so nothing changes. The T008 watchers report is already written and unchanged: `work/T008/software_report_sw-night.md`.
+
+STATUS: needs-revision
+OUTPUTS: work/T008/software_report_sw-night.md
+ISSUES: Unchanged from the report. The band-gate decision (Producer and Systems Designer) blocks the "fitting words" check; robbery has no hook (Systems Designer and Producer); ambush and Wait pages are not built (Software Engineer, next job).
+FACT-FINDERS: Systems Analyst - Whether a single small deed should show a line on the town-talks page, given the band-gate question in the report (see the earlier request, evidence in editor.log lines 2436 and 7395).

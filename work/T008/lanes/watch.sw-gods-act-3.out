@@ -1,0 +1,12 @@
+[T008-sw-gods-act-3] agent=development-software-engineer exit=0 error=False turns=54 cost_usd=0.3452704 staged=False permission_denials=0
+ge arrives (O-2).
+
+FACT-FINDERS: squad - Review the placed-kill path in `ResolveMonsterKill` (`DDGameStore_Play.cpp` ~1085–1088). A placed creature's kill clears the placement with no death record and no deed, so check whether that breaks any saved state or deed-based rule.
+
+FACT-FINDERS: analyst - Drop rolls happen only on a kill, so a band-0 monster drops something only about 40% of the time. Should the in-game test repeat kills to show the drop rate, or is the simulation enough?
+
+FACT-FINDERS: Systems Designer (via Producer) - O-5: the fallback check is `(Day / 3) % 3` in code, but the spec says `checks[(Day / 4 + god_index) % 3]`. Which one is right? The team decides.
+
+STATUS: built
+OUTPUTS: `work/T008/software_report_sw-gods-act-3.md`; `work/T008/sim/drop_roll_sw-gods-act-3.py`; `work/T008/sim/drop_roll_sw-gods-act-3.txt`; project `Source/DelveDeeperTest/` (DDGodsAct.cpp/.h, DDSceneLayout.cpp, DDWatchersAll.cpp/.h, DDWatchers.cpp/.h, DDGameStore.cpp); `Tests/t008_gods_act_3_test.py`; results at `Saved/Screenshots/T008/t008_gods_act_3_test_results.txt`
+ISSUES: D-5/D-6 numbering collision (Producer); O-5 Day/3 vs Day/4 (Systems Designer, via team); O-4 stale `Hero.Position` (team); O-3 non-active hero placed node not cleared at advance (team); byte equality of `gods_act.json` copies not confirmed (QA or Producer, when the sandbox allows); placed-kill path has no death record or deed (squad); drop only on kill (analyst). QA has not tested this build. No git commit was made.

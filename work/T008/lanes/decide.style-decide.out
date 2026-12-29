@@ -1,0 +1,17 @@
+[T008-style-decide] agent=development-style-guide exit=0 error=False turns=63 cost_usd=1.4293106 staged=False permission_denials=0
+the demo is played in the dungeon.
+- **Stop now:** no more hand-colour runs until every GDD element is in.
+- **Smallest fix, for later:** one job at most, with no change to the lights.
+  1. Check, by reading the files with no editor run, whether the skin colour actually feeds the hand's base colour.
+  2. If it doesn't, connect it. That is one material edit.
+  3. If it does, darken the lightest skin tone by about a third and warm it slightly.
+  4. Take one picture in town at midday and judge it by eye against Claw of the Dragon.
+
+I only looked at pictures and read reports; I ran nothing and changed no game files.
+
+STATUS: built
+OUTPUTS: work/T008/design/decisions-hand.md
+ISSUES:
+- The brief had no acceptance criteria or stop limit. I went ahead because the lead authorized the team to decide (Producer, for later briefs).
+- Not part of this question, but it may matter more: in the newest shots (test_t008_races_hero_test_20261227T051226Z) the character-creation preview is a flat purple box with the figure barely visible, for every race. Character creation is a GDD demo element, so it is worth checking (Producer / Software Engineer).
+- FACT-FINDERS: reader squad - read the parent material of MID_skin_3 (the hero's hand skin) and say whether BaseColorFactor is multiplied into Base Color or a texture or vertex colour overrides it; the answer is step 1 of the later hand fix in work/T008/design/decisions-hand.md, and it needs no editor run. Low priority: after the GDD elements are in.

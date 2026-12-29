@@ -1,0 +1,145 @@
+Run folder: C:/src/Rep-One/fact_finders/reader_squad/runs/2026-12-27_02-13-AM_ET_2
+6 readers assigned, 6 reader runs, $0.1210, 368 seconds
+Biggest step, in tokens: Manager 72421, reader run 1 30174, reader run 2 30978, reader run 3 16659, reader run 4 26717, reader run 5 8334, reader run 6 4808
+
+# Demo_Homestretch_review #1, mission 6: settlement of the seven rules
+
+**File key:** DD*.cpp means `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/`. monsters.json and faction_stages.json are in `.../Plugins/DelveDeeperContent/Content/Data/`. GDD means `/home/matth/ELVTR-AI-Dev-Course/crew/a8_freeform/08_Final_GDD_Extracted.txt`.
+
+## Summary
+
+| Rule | Verdict | Where in code | Main gap against GDD |
+|---|---|---|---|
+| 1 Flee | **no** (in all given files) | none | free attack, escape, and very low XP all missing |
+| 2 Fight | **yes** | DDCombat.cpp 455-458; DDSceneCreature.cpp 155-172; DDGameStore_Play.cpp 1050-1086 | loot pile is a random roll, so it is not guaranteed |
+| 3 Negotiation | **partial** | DDTalk.cpp 285-521; DDTalker.cpp 161-180, 428-552 | no per-monster words; monster talkers are created outside the given files |
+| 4 Boss | **partial** | DDDemoDirector.cpp 104-196, 787-825, 1219-1331; DDSceneCreature.cpp 584-593, 639-651 | bandit flip is not in the given code; the "Fought" route depends on an unverified key |
+| 5 Ambush | **partial** (in code, not shown wired) | DDAmbush.cpp 211-297 | no given file calls Begin; StartAmbush's body is not given |
+| 6 Combat | **partial** | DDCombat.cpp 323-337, 455-466, 517-602 | hero is not held in place; no "hit" word; no condition or demeanor display |
+| 7 Level-up | **partial** | DDGameStore_Play.cpp 689-753 | levels apply only through a rest (caller not given); skill-point choice UI not given |
+
+## 1. Flee: NO
+
+- No flee code in any given file. Checked: DDDemoDirector, DDTalk, DDCombat, DDSceneCreature, DDTalker, DDAmbush, DDDemoGameMode, DDGameStore_Play, monsters.json, faction_stages.json.
+- Nearest code, which is not flee: a creature's ordinary attack (DDGameStore_Play.cpp 971-1002, ResolveMonsterAttack; DDSceneCreature.cpp 294-314), and a creature giving up a chase after 4 s without sight (DDSceneCreature.cpp 33, 692-696).
+- GDD 267-269 requires: one free attack from each enemy, escape wherever the hero moved, failure only if unable to act, and very low XP. All four are missing.
+- Outside the given files: the Fight/Flee/Negotiate choice controller (not given; the combat component or encounter UI), and rules.json, if the flee XP is an award event (DDGameStore_Play.cpp 779 uses rules.json `xp_events`).
+
+## 2. Fight: YES
+
+- **Kill path (reached in play, since the test killed monsters):** player blow at DDCombat.cpp 455-458 → TakeBlow → StartDying (DDSceneCreature.cpp 130-133) → `Store->ResolveMonsterKill` at DDSceneCreature.cpp 172.
+- **XP:** DDGameStore_Play.cpp 1054-1057 looks up the monster and calls AddXp with `Monster->Xp`. Values in monsters.json: mon_1 40 (lines 9-12), mon_2 90 (15-18), mon_3 60 (21-24), bandit 25 (27-30), bandit_boss 200 (33-36). Line 1055 returns silently if the monster id is not found, so no XP and no loot.
+- **Loot:** DDGameStore_Play.cpp 1063-1072 skips the roll if the group gave up its loot to this hero. Otherwise `R.RollDrops` gives gold and one item (1071). A pile is made only if gold > 0 or an item came (1082-1086), through DropOnGround. Its return value is not checked.
+- **The empty pile test:** monsters.json line 6 states per-kill chances: gold 33% and item 10% for mon_1, mon_2, mon_3 and bandit. Chance of no pile per kill is 0.67 × 0.90 ≈ 0.60. For two kills it is about 0.36. An empty result after two kills is within the data's odds. The kill log at DDGameStore_Play.cpp 1107 shows whether the roll was empty. Talk-given-up loot would also drop nothing (1063-1072).
+- **Missing against GDD:**
+  - GDD 265-266 says *defeating a group* earns its full XP. The code awards XP per creature killed (1057).
+  - GDD 320-321 says drop tables are modified by divine favor. No favor input appears at the call site in the lines read (1071). Unverified against DDRules.
+  - GDD 398 asks only for loot indicators. The pile itself is not specified in the GDD.
+- **Outside files:** DDRules (RollDrops, drop formula); DDGameStore or DDGameStore_World (DropOnGround, MarkMonsterDead).
+
+## 3. Negotiation: PARTIAL
+
+Wiring: TalkCan (DDTalk.cpp 303-365) and TalkDo (368-521) are called from MonsterTalk (DDTalker.cpp 428-552, at 451 and 471). MonsterTalk is opened by Interact (213-223). The monster talker is built by ConfigureMonster (DDTalker.cpp 161-180), whose caller is in no given file.
+
+- **Improve favor: yes.** Peace success +10 (DDTalk.cpp 452). Gifts +15 if liked, +5 neutral, -5 disliked (432-433). A gift counts only above the stage's gold bar (GiftBar, line 27) or if liked (430). Daily cap at 490, set in OpenDay (162-169).
+  - GDD 271-273 says the formula is "to be developed". The code's chance uses level (BestHeldLevel, line 361: +2 per level above 1). GDD inputs Charisma, Wisdom, Intelligence and group preference are not in the given lines.
+- **Dungeon information: yes.** AskDungeon (DDTalk.cpp 455-474) picks an unseen hint from DDSeer::Pool, calls MakeHint, and makes no favor change. "Nothing new" line at 472. Lines in DDTalker.cpp 489, 519-521. DDSeer is not given.
+- **Sell loot at a price: yes.** Buy (DDTalk.cpp 285-300) offers the group's item chosen by day modulo list length. Price is max(haggled, sell price × stage factor), minimum 1. BuyPct {0,150,125,110,100} (line 28) makes friendlier stages cheaper, which matches GDD 278-279. Applied in TalkDo 400-415.
+  - No trade-in of the hero's own loot appears in the given lines. GDD 270-271 and 277-279 mention trading, so that part is missing.
+- **Give up loot: yes.** AskForLoot (DDTalk.cpp 479-515): blocked if the group was already killed (341-348) or already gave loot. Success pays 10 XP once (479), costs -10 favor (477), rolls gold and a weighted item from the monster's drop table (480-484), and adds the item or coin (507-515). Line text "They hand over their loot." (DDTalker.cpp 523-525).
+- **Stage XP once per group: yes.** PayOnce with keys `stage_%d` per hero per group (DDTalk.cpp 494-497). Values StageXp {0,10,20,30,40} for stages 1-4 (line 29).
+  - GDD 280-283 leaves values TBD. GDD 767-768 (revision record) says negotiation should give more XP than combat. A full ladder is 100 XP once per hero per group, and loot adds 10. Kill XP is 40/90/60/25. Whether that meets the target is for design to decide.
+- **Failure lowers favor: yes.** A failed roll costs -5 favor, or -10 for loot (DDTalk.cpp 438-446). The choice closes until the score recovers (IsClosed, 178-183). Amounts are fixed. GDD 275-276 says the loss depends on severity, and no severity scale was seen.
+- **Words the three monster types show: NO in the given code.**
+  - DDTalker.cpp 485-531 is one reply table shared by all monster types. monsters.json has no word field.
+  - Display names are in monsters.json: "Cave crawler" (mon_1), "Ore golem" (mon_2), "Mine wraith" (mon_3).
+  - Reply text is looked up through npc_dialogue.json (loaded by DDTalk::Load, DDTalker.cpp 27-115). That file was not given, so its monster entries are unverified.
+  - GDD 512-513 says the Narrative Designer writes lines for the three types. The GDD gives no words.
+- **Mapping cave_crawler, ore_golem, mine_wraith to mon_1, mon_2, mon_3: YES.**
+  - DDTalk.cpp 84-85 maps cave_crawler→mon_1, ore_golem→mon_2, mine_wraith→mon_3 (and bandit_faction→bandits). These keys feed likes and dislikes (90-91).
+  - Runtime ids are mon_N: monsters.json ids, DDSceneCreature.cpp 40 (WraithId "mon_3"), and 597 (talk group = MonsterIdName). The two sides match.
+  - Caveats: talk_rules.json (not given) holds the group names. If it fails to load, DDTalk uses built-in numbers where only bandit likes gold (57-63).
+- **Missing in data:** no favor start value per group (GDD 263). GDD 274 mentions an "opposed alignment" for favor gains, but monsters.json has no alignment field.
+
+## 4. The boss: PARTIAL
+
+- **Toll by standing: yes.** Numbers in faction_stages.json (lines 3-6, `toll_gold`): threatening 100, neutral 50, friendly 20, allied 0 (free passage). Hostile is null, meaning no toll. Read by LoadBanditData (DDDemoDirector.cpp 787-825). A missing or null value becomes -1, which the code treats as hostile (806-818, 936).
+  - TollNow 104-113. Prompts 927-947. Q pays: AddGold(-toll) at 1318, bTollPaid at 1321, and line 1322 says paying changes no favor.
+  - faction_stages.json tags these tiers EXPERIMENTAL. GDD 385-387 gives no numbers.
+  - Stale comment at DDDemoDirector.cpp 928 names talk_rules.json `boss_toll`. The code does not read that file.
+- **Allied passes: yes.** BossRoute returns Free when the bandit stage is 4 (DDDemoDirector.cpp 187-189). Descent wins (1219-1247). Prompt "allied: free passage" (927-947).
+- **Hostile attacks on sight: yes.** DDSceneCreature.cpp 585-593: if the boss sees the hero, the bandit crew stage is 0, and the group is not talk-stopped, the boss calls StartNotice at once with no roll. Stages 1 and up do not attack on sight (594-601). GDD 386-387 matches.
+- **Bandits present turn hostile when attacked: partial.**
+  - Trigger exists: TakeBlow sends an attacked:bandit deed to bandits (DDSceneCreature.cpp 114-118).
+  - Nothing flips at the moment of the blow: TalkStruck skips bandits (DDTalk.cpp 527-528).
+  - The flip is meant to happen at the next daily assessment (GDD 388-389). That logic is in DDWatchers, not given.
+- **Any way down the descent wins: partial.**
+  - Descent (DDDemoDirector.cpp 1219-1247) wins on any route that is not Barred (message at 1225). Routes: Paid (bTollPaid), Free (allied), Fought (IsMonsterDead("boss_room_bandit_boss"), lines 191-193). GDD 390 matches the three routes.
+  - Unverified link: the kill writes MarkMonsterDead(SpotId, MonsterId, …) (DDGameStore_Play.cpp 1061), with SpotId taken from the creature's SpotIdName (DDSceneCreature.cpp 172). Fought fires only if the boss creature's spot id is "boss_room_bandit_boss" and IsMonsterDead reads the spot id. The spot id is in layout data (not given), and IsMonsterDead is in DDGameStore (not given).
+- **Which way he faces: GDD silent (385-390).** Code: a creature that does not wander (the boss, toll bandit) turns to face a player within 2500 cm (25 m) (DDSceneCreature.cpp 639-648). The turn is not gated by state. It runs before the Ready return (649-651). The boss interactable spawns with zero rotation (DDDemoDirector.cpp 648).
+
+## 5. Dungeon ambush: PARTIAL (in code; not shown wired in normal play)
+
+- DDAmbush.cpp 211-297 (Begin): needs a director, layout, floor, pawn and map, or it returns (241-245).
+  - Source room: the hero's room if it has monster kinds, else the nearest such room, else the nearest room on the floor (120-143, 256).
+  - Count = HeroLevel clamped to 1-3 (265; HeroLevel 146-156), max 3 (21-27). Spawn ring 400-600 cm, marked PROPOSAL (22-23).
+  - Each creature is placed by SpawnAmbushCreature (278), then StartAmbush (287-290). Bandit encounters are skipped (83-84, 104).
+- If Begin runs, hostile monsters appear in the hero's room. Whether they hunt depends on StartAmbush's body, which is called from DDSceneCreature.cpp lines 732-1078 but defined in no given line.
+- **No given file calls DDAmbush::Begin.** The rest handler is not given. DDGameStore_Play.cpp 689 says a rest calls ApplyPendingLevels, so the rest code exists outside the given lines.
+- GDD 221-223: an interrupted rest gives none of the benefits. Not checkable from given code.
+- **Answer:** the given code does not show an ambushed rest starting a fight in normal play. The code that would is present, but nothing given reaches it.
+
+## 6. Combat: PARTIAL
+
+- **Hero held to a fixed position until combat ends: NO.**
+  - DDCombat.cpp 323-337 only halves walk speed while blocking (reset at 514).
+  - DDGameStore_Play.cpp 260 (MoveCharacter) and 867 (DropItem) check no fight state.
+  - Creatures hold still during talk (DDTalker.cpp 273-277), but that is the creature, not the hero.
+  - GDD 207-208 (demo) and 68-70 require fixed positions in combat.
+  - Outside file: the player movement or controller code (not given).
+- **Spells usable: PARTIAL.**
+  - CastSpell (DDCombat.cpp 517-568): checks known spell (530), cooldown (541-547), mana (549), and starts a cast timer.
+  - ReleaseSpell (570-602): calls DDSpell::Cast (not given) and refunds cooldown on failure (585-600).
+  - Comment at 548 says mana is spent on release ("see ISSUES", not given). Spend happens inside DDSpell::Cast.
+  - ResolveSpellBolt (DDGameStore_Play.cpp 1005-1028) checks spell kind and known status, but not mana. Its caller must spend mana, or bolts are free.
+  - CastSelfHeal (1031-1047) checks and spends mana.
+  - Missing: spell effects (DDSpell) and the input that calls CastSpell and ReleaseSpell (not given).
+- **"hit" and "miss" floating text: PARTIAL.**
+  - DDCombat.cpp 462: a hit shows the damage number. The word "hit" is not shown.
+  - DDCombat.cpp 466: a miss shows "miss".
+  - GDD 402-404 names both words. The missing piece is "hit". ShowText is not given.
+- **Enemy health hidden, with condition and demeanor shown: PARTIAL.**
+  - Health hidden: no given code displays a creature's HP. MaxHp is set at DDSceneCreature.cpp 87-88 and never shown.
+  - Condition and demeanor: not shown in any given file. GDD 396-397 requires names or portraits, general condition, and demeanor. monsters.json has `mood` values ("hostile", "threatening"), which are not displayed in the given code.
+  - Outside file: HUD or creature-label code (not given).
+
+## 7. Level-up: PARTIAL
+
+- **Spells: yes in code.** ApplyPendingLevels (DDGameStore_Play.cpp 706-728) learns each spell whose class Learn level is at or below the new level (R.SpellMap()), logs it, and calls Say("spell_learned"). Spell tables are in DDRules (not given).
+- **Skill points: yes.** Pending levels from R.PendingLevels (696), capped at Tuning().MaxLevel (698). Each level adds Tuning().SkillPointsPerLevel (701). GDD 763-764 gives a 1-10 demo range.
+- **HP and mana: partial.** Max HP and max mana rise with class level through MaxHpOf (622-632) and MaxManaOf (635-646). Level-up does not raise current HP or mana. Amounts are in DDRules (not given). GDD 246-253 gives no numbers.
+- **Where the skill point is spent: SpendSkillPoint (732-753).** Requires a skill point (735). Stat key from Tuning().StatKeys (738). Capped at race FinalMax (741). Clamps current HP and mana to the new maximum (746-747). GDD 312 matches. The choice screen is not in given files.
+- **Trigger:** levels apply only in ApplyPendingLevels, which the comment says a rest calls (689). AddXp (756-776) does not apply levels, so a fight alone never grants a level. GDD 185-191 says a successful rest applies pending levels, so this matches the design. The rest caller is not given.
+
+## Caveats (apply to every "yes" above)
+
+- Nothing was built or run. DDCombat.cpp line 3 says "STATIC (written, not built)". DDGameStore_Play.cpp line 1 says "PROPOSAL, not yet compiled".
+- Ambush spawn constants are PROPOSAL (DDAmbush.cpp 22-23). faction_stages.json tags the toll tiers EXPERIMENTAL.
+- The GDD leaves open: flee numbers, the negotiation formula, the boss's facing, monster words, and the loot pile.
+
+## Files outside the given set that the answers depend on
+
+- **DDRules.h / DDRules.cpp:** RollDrops and drop tables, XP and HP/mana formulas, SpellMap, class Learn levels.
+- **DDGameStore.h / DDGameStore.cpp / DDGameStore_World.cpp:** DropOnGround, MarkMonsterDead, IsMonsterDead, TalkLootTaken, AddDeed.
+- **DDWatchers:** bandit flip at the daily assessment, group score.
+- **DDSpell:** spell effects and mana spend.
+- **npc_dialogue.json:** monster reply lines.
+- **talk_rules.json:** group likes, read by DDTalk.
+- **DDSeer:** dungeon hint pool.
+- **rules.json:** `xp_events` (possible flee XP).
+- **Rest handler:** calls ApplyPendingLevels and DDAmbush::Begin.
+- **Fight/flee/negotiate controller and input:** calls Swing, CastSpell, ReleaseSpell, Interact.
+- **Monster spawn and layout code:** calls ConfigureMonster and SpawnAmbushCreature, and sets the boss creature's SpotIdName.
+- **StartAmbush body** (ADDSceneCreature).
+- **HUD:** ShowText floating text, creature condition and demeanor.
+- **Player movement controller:** fixed hero position.

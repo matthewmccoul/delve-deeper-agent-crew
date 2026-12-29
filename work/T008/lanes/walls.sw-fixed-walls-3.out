@@ -1,0 +1,18 @@
+[T008-sw-fixed-walls-3] agent=development-software-engineer exit=0 error=False turns=84 cost_usd=0.11695578 staged=False permission_denials=2
+ings from my file. This is compile and link evidence only.
+
+**Report.** `work/T008/software_report_sw-fixed-walls.md` has a Round 3 section. The two round-1 158-draw captures (185147, 185435) are marked NOT VALID in the table and the summary, and the "did not fall" conclusion is withdrawn.
+
+**Not verified:**
+- Whether the torch lights fall inside the room rectangle, and whether the picked room has torches above 0.
+- The picture's content, and whether the hero is in the chosen room.
+- The `pieces=` figure counts all mesh components, not walls, floor and ceiling separately.
+- The room pick is a proxy count, not a sightline test.
+
+Only the Producer can run the view (`-game -DDPerfView`), since I cannot start a game session. After that run, check the pick line for `torches` above 0, the `perf_view_csv` line, and the `perf_view_shot` line.
+
+Files: `Source/DelveDeeperTest/DDPerfView.cpp` (edited; `DDPerfView.h` unchanged), `work/T008/software_report_sw-fixed-walls.md`, `work/unreal_logs/build_20261228T010845Z.log`.
+
+STATUS: built
+OUTPUTS: /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/DDPerfView.cpp; work/T008/software_report_sw-fixed-walls.md; work/unreal_logs/build_20261228T010845Z.log
+ISSUES: Producer: run the view once with `-game -DDPerfView` and check the pick line (torches above 0), the CSV line, and the picture line; the picture is the check that the hero is in the chosen room. The view itself has not run, so the torch count and picture are unverified.

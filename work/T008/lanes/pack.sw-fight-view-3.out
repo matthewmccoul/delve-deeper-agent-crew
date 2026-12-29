@@ -1,0 +1,12 @@
+[T008-sw-fight-view-3] agent=development-software-engineer exit=0 error=False turns=44 cost_usd=0.06021869 staged=False permission_denials=2
+ top and bottom run off the picture. Passes by eye.
+- **Creature:** no frame and no focus prompt in the picture. Not verified. My hypotheses (SIMULATED): the creature sits below the free band, so its clamped box is empty, or it is not the focus target.
+- **Editor log:** no new warnings from my code.
+- **Report:** `work/T008/software_report_sw-fight-view-3.md`.
+
+Fixing the creature frame and re-running needs the Producer's OK, since the brief allows one run.
+
+STATUS: needs-revision
+OUTPUTS: `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/DDDemoHUD.cpp`, `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Tests/t008_fight_view3_test.py`, `work/T008/software_report_sw-fight-view-3.md`, `work/unreal_logs/build_20261227T143255Z.log`, `work/unreal_logs/test_t008_fight_view3_test_20261227T143547Z.log`, `work/unreal_logs/shots/test_t008_fight_view3_test_20261227T143547Z/`, and the three pictures in `DelveDeeperTest/Saved/Screenshots/T008/` (`t008_fight_view3_001_fv3_plate.png`, `_002_fv3_door.png`, `_003_fv3_creature.png`)
+ISSUES: (owner Producer) The creature frame is not shown in the picture. A fix and a re-run need the Producer's OK. The on-foot walks failed, and all three pictures used teleports, which the report states.
+FACT-FINDERS: Development Systems Analyst - Why does a creature at 110 cm show no frame in the fv3_creature picture? Is its screen box below the free band (so the clamp hides it), or is it not the focus target? The answer decides the next change.

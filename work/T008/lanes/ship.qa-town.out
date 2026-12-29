@@ -1,0 +1,12 @@
+[T008-qa-town] agent=development-qa-tester exit=0 error=False turns=81 cost_usd=3.428853599999999 staged=False permission_denials=1
+ur pictures in `DelveDeeperTest/Saved/Screenshots/T008/`. There are no popups, and the HUD, the day and the on-screen messages match the results. The editor log has one warning, a graphics-driver notice about NVIDIA, not a game problem.
+
+STATUS: built
+OUTPUTS: work/T008/qa_report_qa-town.md; /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Tests/t008_qa_town_test.py (QA's test script)
+ISSUES:
+- **D1 (Software Engineer; the design question goes to the Narrative Designer, through the Producer):** the game loads each hidden place's written line from `hidden.json` (`DDRules.cpp:1144`) but never uses it. Finding something shows the generic message instead. No placeholder shows, so item 17's check passes, but the writing is never seen. I checked again after the run, and the code still does not use it.
+- **Night judgment:** the shopkeeper's score was set by the stand-in judge, not a live AI call. A live check needs the runtime keys and the user.
+- **Not run:**
+  - Hobb's same-day line is held only while the game runs, so after saving and reloading on the same day he may say something new.
+  - Hobb was tested only at neutral, not friendly or allied.
+- **No rest message seen:** the test rested by calling the inn's rest action directly, and the on-screen message log shows no rest message between days. This may only be the test's shortcut. If resting through the menu also shows none, it goes to the UI/UX Designer or the Software Engineer, because the GDD says the message log records rests.

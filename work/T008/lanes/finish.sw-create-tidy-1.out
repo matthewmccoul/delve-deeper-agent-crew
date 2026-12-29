@@ -1,0 +1,16 @@
+[T008-sw-create-tidy-1] agent=development-software-engineer exit=0 error=False turns=234 cost_usd=0.38727039999999985 staged=False permission_denials=3
+roll` command. The first run was a sweep that hit its time limit. The run 2 test log is empty; its evidence is in the run folder.
+
+**Open items:**
+- **Owner: Software Engineer.** Add the spacer for item 3 (needs build 3).
+- **Owner: Producer and Software Engineer.** Check item 4 in a packaged build.
+- **Owner: QA.** Picture the item 7 notice and the no-saves Quit state.
+- **Owner: Systems Analyst.** Whether `RequestExit` saves or runs Deinitialize, and the Begin autosave-failure path (from sw-menu-tidy-1.1).
+- **Owner: Systems Analyst.** The palest-skin sRGB question from sw-preview-8 is still open.
+- **Owner: Producer.** `DDTestInput.cpp` has an on-disk change I did not make. I did not revert it.
+
+FACT-FINDERS: CTP - Packaged build: which material paints the blue tilted checker plane at the town starting door after `M_TintedGrid` is cooked, and does the packaged `DefaultGame.ini` change remove it? Needed to confirm item 4 before release.
+
+STATUS: needs-revision
+OUTPUTS: work/T008/software_report_sw-create-tidy-1.md (plus edits in `Source/DelveDeeperTest/` and `Config/DefaultGame.ini` of the project, and test files `Tests/t008_sw_create_tidy_test.py` and `Tests/t008_sw_create_tidy_test2.py`)
+ISSUES: Item 3 spacer (Software Engineer, needs build 3); item 4 packaged check (Producer and Software Engineer); item 7 and no-saves pictures (QA); RequestExit and Begin autosave questions (Systems Analyst); palest-skin sRGB (Systems Analyst); on-disk `DDTestInput.cpp` change (Producer).

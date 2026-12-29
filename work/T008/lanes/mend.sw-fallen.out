@@ -1,0 +1,13 @@
+[T008-sw-fallen] agent=development-software-engineer exit=0 error=False turns=92 cost_usd=0.156239 staged=False permission_denials=1
+Analyst - After a hero dies and Wait is chosen, the code keeps the hero dead in the dungeon until the body is brought to the healer and paid for (GDD: "the same healer revives a returned body for gold"). The brief asks that everything work for the hero after Wait. Which is right, and does the GDD settle where a Waited hero goes? Needed before the walk-on and chest steps can run.
+
+FACT-FINDERS: Critical Thinking Pipeline - Check the Wait path for a stuck player: a dead hero in the dungeon with no walking, and the death page's buttons missing from a picture taken at 2.6 s. Which questions have we not asked (for example, what happens to a hero who never reaches the healer)?
+
+STATUS: blocked
+OUTPUTS: work/T008/software_report.md; Saved/Screenshots/T008/death_page.png; Saved/Screenshots/T008/t008_fallen_test_results.txt; Tests/t008_fallen_test.py; Source/DelveDeeperTest/DDDemoCharacter.cpp and .h; DDGameStore.h and DDGameStore_Play.cpp (shared, small edits)
+ISSUES:
+- Lead (rule owner): after Wait, should the dead hero stay dead in the dungeon until the body is paid for at the healer (current code, which leaves the player stuck), be brought home and revived, or something else?
+- Death page buttons not visible in death_page.png; owner Software Engineer after the rule call.
+- Chest open flag Python name unknown; owner Software Engineer.
+- Content Browser cover on mouse clicks (from sw-switch); owner Software Engineer / lead.
+- Minimap footprint overlap warnings; owner World Designer.

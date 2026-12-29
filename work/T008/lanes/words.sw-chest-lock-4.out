@@ -1,0 +1,12 @@
+[T008-sw-chest-lock-4] agent=development-software-engineer exit=0 error=False turns=113 cost_usd=0.21423525000000007 staged=False permission_denials=3
+'s current height. A future test that sinks the hero will repeat the failure. QA should know.
+
+The three new editor warnings are two minimap footprint overlaps (foreman_office / puzzle_clue_site, smelter_hall / puzzle_controls_site) and a TSR driver note. None came from this change.
+
+Another launch for the thief run needs the Producer's approval.
+
+FACT-FINDERS: Development Systems Analyst - the chest focus and e13 break failures were caused by the test placing the hero at the chest's height (Z 0), which dropped him into the room slab; the game's focus height check (DDDemoCharacter.cpp:642, |dZ| >= 250) is correct and unchanged. Need: a review that the test-side fix is the right place (not the floor), and whether `Floors` never being filled (DDFloorMapActor.cpp:673, zero floor shells) should go to the World Designer.
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-chest-lock-4.md; Tests/t008_locks_test.py (edited, in the DelveDeeperTest project); Saved/Screenshots/T008/t008_locks_test_results.txt; Saved/Logs/DelveDeeperTest.log; work/unreal_logs/shots/test_t008_locks_test_20261227T061023Z/manual_t008_locks_chest_stuck_4_fix_01-11-24.png
+ISSUES: Producer - approval for the thief Part B launch, and a look at the chest's size in the row 1 picture. World Designer - stale `back_wall` in chests.json; minimap footprint overlaps. Software Engineer - `Floors` never filled, NodeRects corridor mismatch, floor origin unconfirmed. QA Tester - dd_moves stand helpers keep the current Z.

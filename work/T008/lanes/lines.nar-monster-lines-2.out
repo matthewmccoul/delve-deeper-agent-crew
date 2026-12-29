@@ -1,0 +1,15 @@
+[T008-nar-monster-lines-2] agent=development-narrative-designer exit=0 error=False turns=19 cost_usd=0.5727876 staged=False permission_denials=0
+o trade, not peace; wraith inclined to dungeon hints, not trade.
+- **Button:** `choice_labels.trade` is "Offer a trade".
+- **Blanks:** three new ones, `{given_item}`, `{gold_paid}` and `{gold_need}`.
+- **Wiring note:** a new entry in `how_to_wire`, `v2_negotiate_rules`, tells the engineer how to wire all of the above.
+
+The voices haven't changed, and I used small Edits only. Every line that was already in the file is still there and unchanged. The file's `version` field still says 1, because I didn't touch the header while the engineer is reading it.
+
+STATUS: built
+OUTPUTS: work/T008/design/monster_lines.json
+ISSUES:
+- **Refusal key names (Software Engineer, sw-monster-talk):** `nothing_to_trade` and `killed_by_you` are names I proposed. `DDTalk.cpp` has no trade code yet. If the code uses different names, rename the keys in `monster_lines.json`.
+- **Reading of the rules (Systems Designer):** I read `trade_short` as the refusal when the hero is short of gold, as the brief says. The rules file only lists the name `trade_short`, so please confirm that's what it means.
+- **Bandit lines (Producer):** the bandit and boss trade and bad-failure lines are not in this file, and the brief didn't ask for them. Bandits are inclined to trade, so if they get the Trade choice they will need these lines in `talk_lines.json` or `watcher_lines.json`. Producer, please decide whether to brief that.
+- **Review:** the file needs one review pass by Software Engineer, QA Tester and Systems Designer.

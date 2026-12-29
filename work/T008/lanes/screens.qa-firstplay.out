@@ -1,0 +1,19 @@
+[T008-qa-firstplay] agent=development-qa-tester exit=0 error=False turns=32 cost_usd=0.06264419 staged=False permission_denials=1
+each them.
+
+**Routing:**
+- Software Engineer: `DDGameStore` is an instance API from Python. Confirm the call shape for `has_game`, `new_game` and `new_character` so the next run starts.
+- Asset Curator or World Designer: `clerk` model missing for `hall_clerk` (log line above).
+- Me (QA): the script needs the step-01 fix, plus drivers for shop, combat, rest and the descent position before it can be called a whole-game run. I will not change it until the Producer says to re-run.
+
+**Writes:** `Tests/t008_whole_game.py` and `Tests/t008_whole_game_result.txt` in the DelveDeeperTest project. No row added to `unfinished.md` yet; I will add it with the next run, when there is something to report.
+
+FACT-FINDERS: none requested. The DDGameStore call shape is a question for the Software Engineer, not a research team.
+
+OUTPUTS: `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Tests/t008_whole_game.py`, `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Tests/t008_whole_game_result.txt`, `work/unreal_logs/test_t008_whole_game_20261225T115002Z.log`, `work/unreal_logs/shots/test_t008_whole_game_20261225T115002Z/`
+
+ISSUES:
+- Producer: decide whether to fix the step-01 call and re-run now, or hold the run until the drivers exist. The brief says do not re-run without a decision.
+- Software Engineer: confirm `DDGameStore` instance call shape.
+- Asset Curator or World Designer: `hall_clerk` has no model (`clerk`).
+- Development QA (me): shop, combat, rest and descent drivers are not in the script yet.

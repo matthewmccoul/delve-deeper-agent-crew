@@ -1,0 +1,19 @@
+piece: whole-game
+
+Seven small things a new player meets in the first minute of the packaged game. The Producer saw 2, 3 and 4 in the package at 8:13 AM Eastern, December 27: `C:\src\a8_package\shots\play_2_filled.png`, `play_3_after_begin.png` and `play_4_menu.png` (from here, `/mnt/c/src/a8_package/shots/`). Look at them first.
+
+1. **A way out of the creation page.** With no hero and no saves, Back is hidden and the only way out is to close the window. The team's decision: in that one state, show a button "Quit to desktop" where Back would be. It calls the quit that the menu's own Quit tab calls (`UDDMenu::PressQuit`, `DDMenu.cpp` 555). It asks nothing first, because there is nothing to lose. In every other state the page stays as sw-menu-tidy-1 left it. The Critical Thinking Pipeline's answer: `work/T008/fact_finding/sw-menu-tidy-1.1-ctp.md`.
+2. **Creation page, class notes.** Once a class is picked, "Needs: DEX 12  Not open to this character yet" is cut off at the column's edge. Let it wrap.
+3. **Character page.** The rows of stats run out below the panel, over the game (Constitution and what follows). The page should stay inside its panel and scroll to the last row.
+4. **Town, by the starting door.** At the top right of `play_3_after_begin.png` there is a blue shape with a checkered pattern. The Producer does not know whether it is cloth made that way or a missing material. Find which actor it is and which material it has. If the material is missing, or did not make it into the package, mend that. If it is meant to look so, say so and leave it. You do not make assets: if a new one is needed, say so in ISSUES.
+
+5. **The hero on the creation page is still dim.** The lead's words about this page: "The charachter creator is awfully dim, cloudy, and blue". The blue is gone. sw-preview-8 made 0.05 the default of `dd.preview.lightscale` and tried nothing above it (`work/T008/software_report_sw-preview-8.md`). The palest face is about (148,129,113) and its square is (242,210,182): in linear light that is about a third, so the Producer's sum says about three times the light, 0.15. In your one run, picture the palest human, the darkest human and the yeti at 0.1, 0.15 and 0.2 (`dd.skin` picks the skin), and make the default the brightest one that still shows the shading of the face and the fur. Also say what the small white specks on the shirt's chest and arm are, if you can see it from the code or the mesh; do not hunt for it.
+
+6. **More words cut off on the creation page**, seen at 8:51 AM in the QA Tester's pictures at the editor's window size (`Saved/Screenshots/T008/e4_creation_page.png`, `t_creation_refused.png`): the race buttons read "Hum" and "Dwa", the line "You cannot begin yet: ..." loses its end, and the page's title lies on top of the row of keys ("WASD move ..."). Let the words fit or wrap, and keep the HUD's key row from showing through the title.
+7. **Backup with no game loaded.** On Save & Load, "Backup (glitches only)" asks its question, and after Yes nothing is said on the page; only the log says "No Game is loaded; nothing to back up". Say it on the page, or grey the button out while no game is loaded, whichever is the smaller edit.
+
+sw-preview-8 has ended, so `DDMenuCreate.cpp` is yours. Check that both its `dd.skin` block and the edits of sw-menu-tidy-1 are still there.
+
+One build, one run, pictures of the creation page with a class picked and of the Character page scrolled to its end. The state with no saves need not be run: do not move or delete any save. Say NOT RUN for it; the Producer looks at it in the package. Report in ten lines: `work/T008/software_report_sw-create-tidy-1.md`.
+
+Game: `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/`. `unreal_test.sh` waits its own turn. When in doubt, lean on the fact-finders. Build it, have it looked at once by everyone who needs to look, and ask when you are unsure. Asking never means stopping. We are smarter together.

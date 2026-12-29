@@ -1,0 +1,14 @@
+[T008-sw-fatigue] agent=development-software-engineer exit=0 error=False turns=203 cost_usd=0.26832799999999996 staged=False permission_denials=3
+n 65 s; dungeon clock 0 to 2 in 65 s; fight end +3 (2 to 5); save and load keeps fatigue (5, later 6, load 5); HUD header reads "Ada Lv 1 Warrior Fatigue 2" (checked by eye). The editor log has no fatigue errors.
+
+Why the rest rows did not run: the hero was at the mine mouth, outside any room (the screenshot Location line reads "Mine mouth from town"). The rest test moves the hero into the entry hall first; my script did not. I have added that step to the script but have NOT run it again, because the brief says to run once. The dungeon-rest clear, the ambush keep and the inn-rest clear are NOT RUN.
+
+ISSUES:
+- The editor test needs one more run to cover the rest steps. Owner: Producer decides.
+- Fatigue buildup and its one effect are not in the GDD (TBD). The values in `fatigue-rules.md` v1 are a team PROPOSAL, not approved rules. Owner: Systems Designer, Producer.
+- Weary (60) is unreachable in a short test (no setter, C++ only). Its threshold, log line and x1.25 timing are STATIC only. Owner: QA or Systems Designer.
+- Revival clears fatigue: STATIC only.
+- Pausing: that the clock stops with a page open is SIMULATED only.
+- Arm swing speed with x1.25 needs a look on screen.
+
+FACT-FINDERS: systems-design - the GDD gives no fatigue buildup or effect (TBD); fatigue-rules.md v1 values (+1 per 30 s in dungeon, +3 per fight, Weary at 60 with x1.25 timers, cleared by inn rest, dungeon rest and revival) are a team PROPOSAL; need a ruling on whether these stay as written for the demo.

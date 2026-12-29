@@ -1,0 +1,14 @@
+[T008-sw-new-game-2] agent=development-software-engineer exit=0 error=False turns=87 cost_usd=0.15152485000000002 staged=False permission_denials=2
+step reloaded game 1 and found its e08 open, and reloaded game 3 and found its e08 as it was left. The editor log shows the reopen and "writes nothing" lines at both reloads.
+- **Not checked:** the test compares only e08 state. It does not check directly that the old game's puzzle and quest text is absent from a new game's store. The death path, including `HandleHurt`, was not tested.
+
+**ISSUES**
+- `HandleHurt` writes the hero's place on the death blow with no gate. It is outside this brief, so I left it alone. The Software Engineer should decide in a later brief.
+- The test file still has an old QA comment saying "run one phase per session". It is outdated; owner QA.
+- Editor warnings: minimap footprints overlap at 5,2 and 6,4 (World Designer); a DeprecationWarning at `t008_olddoor_e08_test.py:161` (QA).
+- `DDBodies.cpp` and `DDSearch.h` were saved while build 2 ran. They belong to other agents.
+- FACT-FINDERS: none needed.
+
+STATUS: built
+OUTPUTS: `work/T008/software_report_sw-new-game-2.md`; `Source/DelveDeeperTest/DDSceneCarry.cpp`; `Source/DelveDeeperTest/DDDemoGameMode.h`; `Source/DelveDeeperTest/DDDemoGameMode.cpp`; `Tests/t008_olddoor_e08_test.py` (in `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/`)
+ISSUES: see the list above. Build log `work/unreal_logs/build_20261227T124135Z.log`; test log `work/unreal_logs/test_t008_olddoor_e08_test_20261227T124547Z.log`; results `work/unreal_logs/shots/test_t008_olddoor_e08_test_20261227T124547Z/t008_olddoor_e08_test_results.txt`.

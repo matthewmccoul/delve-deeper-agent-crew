@@ -1,0 +1,3 @@
+# What stands in the entry hall (the Producer, December 27, 2026, 10:13 PM Eastern)
+
+It is a shelf. `Plugins/DelveDeeperContent/Content/Data/dungeon_layout.json`, piece 2: `entry_hall_shelf_2`, model `shelf`, at (5600, 1400), 100 cm wide, 35 deep, 180 high, solid. Its near face is at y 1382.5, which is where the QA Tester's traces hit (y 1382). The hero's half-width is 34 to 36 cm, so the hero stops at y 1348. It is furniture, 100 cm wide in a hall about 800 cm wide, and it does not cut the hall in half: the way round is open on both sides (from the numbers; not walked). The question of the stopped walks is closed.

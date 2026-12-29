@@ -1,0 +1,18 @@
+[T008-sys-hobb-look] agent=development-systems-designer exit=0 error=False turns=33 cost_usd=0.06422980000000002 staged=False permission_denials=1
+r them.
+
+**Also flagged:** the worked example in `day-rules.md` section 5 (+6) conflicts with `watchers.json` (+3). The Hobb day piece should not be marked seen-working until the +7 trace is closed.
+
+REVIEW: approve
+
+STATUS: built
+
+OUTPUTS: work/T008/reviews/systems-hobb.md
+
+ISSUES:
+- AI Integration Engineer / Software Engineer: trace the +7 per night against the +4 the rules give (stale or staged `watchers.json` with coin 6; double coin count from `DDTalker`; or the greet term on the talk day).
+- Systems Designer: correct the `day-rules.md` section 5 example (+6) to match `watchers.json` (+3), or change the JSON; decide the coin per-night cap (3 in JSON, 1 in code); tune the coin value and absence rate.
+- Narrative Designer and World Designer: useful rumours are missing at friendly and allied (no seer in the demo town); refusal, passing by and rumours are not in the play-test.
+- Producer: do not mark the Hobb day piece "seen working" until the +7 trace is closed.
+- FACT-FINDERS: Systems Analyst - explain why the T008 play-test gives +7 per talk-plus-coin night when `watchers.json` and the code give +4 (greet +1, coin +3), and which copy of `watchers.json` or which judge path (`DDWatchers.cpp` or `DDWatchersAll.cpp`) produced it. Needed before the Hobb day piece can be called working.
+- Lead's section 7 open questions in `day-rules.md` (CON meaning, fatigue, ambush group, suppression numbers, other watchers' profiles, all-five-models-fail) remain TBD and were not judged here.

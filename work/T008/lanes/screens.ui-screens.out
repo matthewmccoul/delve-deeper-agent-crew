@@ -1,0 +1,16 @@
+[T008-ui-screens] agent=development-ui-ux-designer exit=0 error=False turns=37 cost_usd=0.05252352000000002 staged=False permission_denials=2
+AL that Narrative fills in. The night's-change page lists the player's deeds, which is a PROPOSAL that conflicts with the GDD's rule against explicit displays; I left that for the user.
+
+FACT-FINDERS: research team - how do other first-person dungeon crawlers (Shining in the Darkness, Mordor: The Depths of Dejenol, Phantasy Star) show day-end consequences without numbers, and how do they connect an NPC's change in tone to a player's earlier act? It matters because the night's-change page must connect a change to a deed while the GDD hides the numbers.
+
+STATUS: built (draft; STATIC only)
+OUTPUTS: work/T008/design/screens.md
+ISSUES:
+- Producer (to the user): whether the night's-change page lists deeds (section 2.7); map key (N proposed, section 6.6); haggle key H (section 5.2).
+- Producer: confirm talk key E and "Something else" on Q (section 1.3).
+- Systems Designer: the 10 + CON heal (stat or modifier), ambush chance and group, fatigue, class requirement numbers, haggle rate (sections 3, 4, 5).
+- Narrative Designer: every string ID in section 9, mood word sets, deed line wording, the page name.
+- Software Engineer: build list in sections 1 to 6; palette fixes in section 7 (items 4 and 7).
+- FACT-FINDERS: how watchers learn of events (GDD NC-F3 open) decides what the night's-change page can say.
+- QA: section 10 criteria need an editor run; none is run yet.
+- Note: the file's second part is one long edit (about 260 lines), above the 250-line piece limit in the small-jobs note.

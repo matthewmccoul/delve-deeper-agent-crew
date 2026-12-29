@@ -1,0 +1,12 @@
+[T008-sw-hand-cold-3] agent=development-software-engineer exit=0 error=False turns=123 cost_usd=0.17205334000000005 staged=False permission_denials=3
+veDeeperTest/Saved/Screenshots/T008/beside_shopkeeper_light_hero.png; DelveDeeperTest/Saved/Screenshots/T008/mine_light_hero.png
+
+ISSUES:
+- Dark-skin hand (tone 4) is written correctly but renders light. Owner: Software Engineer with the developer, to check which material parameter the visible skin uses.
+- Light-skin hand is now pale, not blue-grey, but still reads as a pale glove. Owner: Producer, after the dark-skin question is settled.
+- `IsTownWorld` is private in `DDDemoGameMode.h`; making it public is cleaner. Owner: development team.
+- TintPart creates new material instances on every refresh (`MID_skin_N` keeps growing). Owner: Software Engineer.
+- Two mis-filed pictures in `work/unreal_logs/shots/test_t008_rest_test_20261225T185658Z/`. Owner: Producer.
+- FACT-FINDERS: Systems Analyst - Dara's hand (skin tone 4) is written correctly but renders light beige-grey in town. We need to know which material parameter the visible hand skin multiplies (BaseColorFactor, a texture times another parameter, or a specular term), since the .uasset can't be read from code. The next change depends on this.
+- FACT-FINDERS: Development Systems Analyst - should the hand match town daylight, or is the blue cast intended? Was the 0.45 dim meant to stop blown highlights? A developer answer is needed before any further change.
+- FACT-FINDERS: Critical Thinking Pipeline - a light-only town test would change the whole town's look. It needs Producer and developer agreement before anyone runs it.

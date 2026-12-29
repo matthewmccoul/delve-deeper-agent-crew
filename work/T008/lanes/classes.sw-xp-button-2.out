@@ -1,0 +1,17 @@
+[T008-sw-xp-button-2] agent=development-software-engineer exit=0 error=False turns=105 cost_usd=0.18174024 staged=False permission_denials=2
+test compiles and runs; 3 checks FAIL, from one game defect)
+OUTPUTS:
+- `DelveDeeperTest/Tests/dd_leveling_two_class.py`
+- `DelveDeeperTest/Saved/Screenshots/T008/dd_leveling_two_class_results.txt`
+- `DelveDeeperTest/Saved/Screenshots/T008/t008_leveling_page_open.png`
+- `DelveDeeperTest/Saved/Screenshots/T008/t008_leveling_two_class_final.png`
+- `work/T008/software_report_sw-xp-button-2.md`
+- `work/unreal_logs/build_20261227T091318Z.log`, `build_20261227T091523Z.log`, `test_dd_leveling_two_class_20261227T092225Z.log`
+ISSUES:
+- Inn rest heals before the level-up. Owner: development team (Software Engineer; Systems Designer for the heal rule). Needs a decision on "full" versus "10 + Con", then the order fix.
+- Final Character-page picture shows the start state. Owner: UI/test.
+- The test file is 331 lines, over the 250-line limit. Owner: me, in a later brief, if the Producer wants it split.
+- Double build call was my error. Disclosed.
+- Proficiency and spell-bonus max-vs-sum need a mage or a UFUNCTION for max HP, mana, bonuses and proficiency. Owner: Producer to decide the next test.
+
+FACT-FINDERS: Systems Analyst - The inn rest heals HP and mana to the maximum from before a level-up (InnRest in DDGameStore_World.cpp, lines 489–492, applies pending levels after the heal). The code comment says "full", the GDD says "10 + Constitution HP up to maximum HP". Which rule is intended decides the fix, and the test's expected values depend on it. Please advise on the rule and the order.

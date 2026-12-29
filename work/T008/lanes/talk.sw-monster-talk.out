@@ -1,0 +1,23 @@
+[T008-sw-monster-talk] agent=development-software-engineer exit=0 error=False turns=110 cost_usd=0.24647751999999998 staged=False permission_denials=3
+rified.
+
+**Not done:**
+- Severe failures (double cost, `_no_bad` lines) and the bandit "offended" rule.
+- `TalkTrade` in the store.
+- The talk box: six choices, a pick list for gifts and trades, the lines file wiring, readable hint names.
+- `negotiate-rules.md` is still v1.
+- The build, the DLL timestamp check and the editor log.
+
+**Files:**
+- Report: `work/T008/software_report_sw-monster-talk.md`
+- Game edits: `DDTalk.h`, `DDTalk.cpp`, `talk_rules.json`, `monster_lines.json` under `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/`
+
+OUTPUTS: `work/T008/software_report_sw-monster-talk.md`; the game files above.
+
+ISSUES:
+- Next sw-monster-talk agent: finish the not-done list in the report, then build once. Items 5 and 6 stay open until then.
+- Producer: the brief's working room ran out before the talk-box and trade work. Re-issue in smaller pieces or allow more room.
+- FACT-FINDERS: development-systems-analyst - Is the trade worth (sell price × stage pay × taste) too generous or too harsh against the shop's buy price? Needed before playtest.
+- FACT-FINDERS: research - Which choice each group leans toward, and its player-facing text. Narrative must write the text; the current picks are proposals in `talk_rules.json`.
+- FACT-FINDERS: development-systems-analyst - For a gold gift, is the amount GiftBar[stage] right, or should the hero choose it?
+- FACT-FINDERS: development-systems-analyst - Are the proposed readable hint names acceptable, or should the Narrative Designer write them?

@@ -1,0 +1,12 @@
+note: the check of the agent files found something, and the run went on with .claude/agents: cross-set duplicate name 'development-style-guide': .claude/agents/development-style-guide.md and agent_design/development_candidates/development-style-guide.md differ
+[T008-sw-dragon-in] agent=development-software-engineer exit=0 error=False turns=131 cost_usd=0.2132146 staged=False permission_denials=1
+ot a failure.
+- Not checked yet: the 35% opacity by eye, facing, collision, and the flame at rest.
+- The critic's two points are for the Narrative Designer: two punchlines end in "?", and the "supper" line suggests a dragon-cooking fact.
+
+The report is at `work/T008/software_report_sw-dragon-in.md`, with the log paths for each run. The status is `built`, not `seen-working`; only the Producer can mark that after review.
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-dragon-in.md; Plugins/DelveDeeperContent/Content/Data/npc_dialogue.json; Plugins/DelveDeeperContent/Content/Data/town_layout.json; Tests/t008_dragon_import.py and Tests/t008_dragon_test.py (in /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/); work/unreal_logs/shots/test_t008_dragon_test_20261228T120938Z/
+ISSUES: QA Tester: check the fire look by eye, and decide whether the dragon picture should be framed wider. World Designer: check the dragon's facing and whether the hero can walk through it. Narrative Designer: the two punctuation points and the supper line. Producer: the on-screen words are checked from the log, not from the screen; a feed read-back would let the test check the screen itself.
+FACT-FINDERS: research - Can the Dev Theatre HUD message feed (`ADDDemoDirector` messages, drawn by `ADDDemoHUD` with canvas DrawText) be read from a Python editor test, so the test can check the on-screen words instead of the log line? The page dump reports 0 text blocks for canvas text, and QA needs on-screen checks.

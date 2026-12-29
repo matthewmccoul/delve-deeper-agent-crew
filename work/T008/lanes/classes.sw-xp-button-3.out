@@ -1,0 +1,9 @@
+[T008-sw-xp-button-3] agent=development-software-engineer exit=0 error=False turns=162 cost_usd=0.25591684000000003 staged=False permission_denials=1
+ton-3.md`; code in `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/` (`DDGameStore_World.cpp`, `DDGameStore_Play.cpp`, `DDGameStore.h`, `DDMenu.h`, `DDMenu.cpp`, `DDMenuPack.cpp`); test `Tests/dd_second_hero_two_class.py`; results `Saved/Screenshots/T008/dd_leveling_two_class_results.txt` and `dd_second_hero_two_class_results.txt`; pictures `Saved/Screenshots/T008/t008_second_hero_page_open.png`, `t008_second_hero_two_class_final.png`, `t008_leveling_two_class_final.png`; logs `work/unreal_logs/build_20261227T100634Z.log`, `test_dd_leveling_two_class_20261227T095101Z.log`, `test_dd_second_hero_two_class_20261227T095208Z.log`.
+ISSUES:
+- `DDGameStore_Play.cpp:724` spell words key is missing the `spells.` prefix; the player sees "You have learned Name." Owner: Producer to route to the Software Engineer for a one-line fix.
+- Miss-chance reference target (fixed no-DEX, no-armour vs. the current monster): design question. Owner: Producer and team (`work/T008/design/`).
+- Pack and Spells pages do not refresh on store change (deliberate); keyboard focus after a rebuild goes to the nav tab. Owner: Producer to decide whether this becomes a job.
+- Red Diagnostics button on the Character page: not examined. Owner: Software Engineer, next pass.
+- No ledger row yet for `T008-sw-xp-button-3` in `agent_design/tests/run_ledger.csv`. Owner: wrapper; check after it writes.
+- Not run: the miss number on screen and the ambush-rest path after the rest-order change. Owner: QA.

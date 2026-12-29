@@ -1,0 +1,14 @@
+[T008-curator-races] agent=development-asset-curator exit=0 error=False turns=73 cost_usd=0.12353316000000002 staged=False permission_denials=1
+s the elf. The long hair (hair_3) on the yeti sits over the fur-covered head area. The beard is not used on the elf or yeti.
+
+Licence status: the hair licences were read in the file (CC0, CC BY 4.0, CC_by, and CC-0; none AGPL or GPL). The clothes and beard `.mhclo` files are not in this crew folder, so their licence lines were not re-read; they stay "no" in the verified column with the reason given. Body_f is not processed.
+
+Placeholders (register rows are in work/T008/register/T008-curator-races.md; I did not edit work/placeholders.csv per the temp note): the dwarf, elf and yeti sets and the four look previews are PLACEHOLDER. The human set is prepared.
+
+ISSUES:
+- Asset Curator (next run): read the licence lines for clothes_1..3 and beard_1 when the files are found, then set the verified column; process body_f for the four races (optional).
+- Asset Curator: the yeti fur does not yet read as a yeti; elf ears are rough. Improve or replace when a real asset is chosen.
+- Asset Curator: save a run log for build_races.py (EXECUTED evidence currently exists only in printed output).
+- Software Engineer: Unreal import of the four sets is untested; also the race choice (which races the hero may use) is for the user to decide, not me.
+- Producer: join work/T008/register/T008-curator-races.md into placeholders.csv and asset_sources.md; the placeholder rows are open.
+- Producer: a human look-review is needed on the four-race picture before others build on it. REVIEW is not claimed by me.

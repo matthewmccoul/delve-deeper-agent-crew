@@ -1,0 +1,24 @@
+[T008-narr-seer-hints] agent=development-narrative-designer exit=0 error=False turns=9 cost_usd=0.01437173 staged=False permission_denials=1
+ges, in nested objects keyed by stage. The stage names are keys only and do not appear in the text. No numbers, and nothing about who the Mysterious Figure serves.
+- No new blanks: only `{direction}` and `{distance}`, which her file already uses.
+- The bandit lines follow the temp note on Hobb Teague's name: they do not name him, and they stay in the seer's voice.
+
+**Checks run (STATIC)**
+- JSON parses with `python3 -I`.
+- No stage word appears in any line.
+- No mention of "figure".
+- Only the two blanks appear.
+
+**Not done**
+- Nothing was played in game. The evidence is STATIC.
+- I did not edit `seer_lines.json`. The brief asked for the separate file.
+
+**ISSUES**
+- Engineer: confirm the merge by key. The review's gap B1 is answered by `hints.body`, which the code reads.
+- Engineer and Systems Designer: the standing lines need the god and faction data from the AI pipeline before the game can pick a stage (review gap G1). This file does not decide which list is offered.
+- Systems Designer: please look at the standing lines once, since they are the only text here that touches a rule. Whether one reading per day and the half-price failed vision are approved is still open with the user (review P1 and P2). It is not decided here.
+- Producer: the review's placeholder found-lines for hid_17 to hid_20 are still open. They are not part of this brief.
+
+STATUS: built
+OUTPUTS: work/T008/design/seer_hints_more.json
+ISSUES: see the list above (owners: engineer, Systems Designer, Producer).

@@ -1,0 +1,16 @@
+[T008-sw-hid-lines] agent=development-software-engineer exit=0 error=False turns=287 cost_usd=0.44187591999999987 staged=False permission_denials=2
+a C2248 error from calling a private method, changed to the public `PostTalk`.
+
+The search question is open. The loader reads the search settings correctly, and every press runs the search, but none found the spot. That is unlikely to be chance at the 5% floor, and I have not found the cause. I did not start a fourth run, since the brief asked for one short run and I have no new reason yet.
+
+The report is at `work/T008/software_report_sw-hid-lines.md`, and I confirmed it exists. The pictures are in the project's `Saved/Screenshots/T008/`, not in `work/`.
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-hid-lines.md
+ISSUES:
+- Search anomaly (0 finds in 122 presses): Software Engineer and Systems Analyst; a next run needs a stated reason.
+- Miss-chance decision (PROPOSAL A): Systems Designer records it in `work/T008/design/decisions-rules.md`.
+- Footprint overlaps in the minimap (foreman_office / puzzle_clue_site at 5,2; smelter_hall / puzzle_controls_site at 6,4): World Designer.
+- `t008-giant-chests.md` was not read (truncated in the hook output): Producer.
+- Character page step D did not open in the dungeon; the next check should open it in town: Software Engineer.
+- FACT-FINDERS: Development Systems Analyst - 122 F presses found nothing for hid_01 at a 5-6% chance, though the hidden list loads, the reach check passes and each press runs the search. Is Hidden() populated at runtime, and should each miss be logged per spot for testing (diagnostic only, no balance change)?

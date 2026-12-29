@@ -1,0 +1,10 @@
+[T008-sw-night-resume] agent=development-software-engineer exit=0 error=False turns=4 cost_usd=0.23174529999999996 staged=False permission_denials=0
+o date" and ran no compile actions. This confirms the target is current, not that the changed files were freshly compiled. The compile evidence for the changed files is still `build_20261227T094106Z.log`.
+- **Report:** `work/T008/software_report_watchers.md` now records this build and closes the open item for my background build.
+- **Still open:** the failed build `093727Z` (`'MorningSnapshot' is not a member of 'DDWatchers'`) is unexplained. The later successful build may cover it. The Wait revival on resume, the mid-night autosave rotation and the Yes/No refusal display remain open for the team.
+
+FACT-FINDERS: Development Systems Analyst - please look at (a) morning lines kept in the save and restored on load, (b) a close mid-night after a Wait leaving the body at home with no revival on resume, and (c) an autosave_previous slot holding a mid-night state. Is each acceptable under the GDD's saving rules?
+
+STATUS: built
+OUTPUTS: work/T008/software_report_watchers.md; work/T007/packets/unfinished.md; Source/DelveDeeperTest/DDGameTypes.h, DDWatchers.h, DDWatchers.cpp, DDGameStore.h, DDGameStore.cpp, DDGameStore_World.cpp, DDMenu.cpp; evidence logs work/unreal_logs/build_20261227T095049Z.log and build_20261227T094106Z.log
+ISSUES: (1) 093727Z failure unexplained, owner Software Engineer next run; (2) Wait revival on resume, autosave_previous mid-night state and refusal display open for the team, owner Producer with the Systems Analyst; (3) FACT-FINDERS line above, owner Producer.

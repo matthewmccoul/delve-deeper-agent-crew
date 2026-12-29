@@ -1,0 +1,13 @@
+piece: negotiate
+
+In `Saved/Screenshots/T008/sw_fight_swing.png` the message box reads "mon_1: The mon_1 seizes the Healing potion and clicks fast and happy. Its legs relax." and then "Standing 10 to 25. XP 10. Item: con_potion." The player must never see the inside names. Say "Cave crawler", for the speaker and in every blank of `monster_lines.json`, `bandit_trade_lines.json` and the plain words; name items by their names; and tell the player what changed in plain words from the words file (the creature likes you better, you gained 10 XP, it took the healing potion), with no standing number, since standing is hidden (GDD: "hidden information is the point"). Look at the other lines the message box can write and mend the same kind of slip there. If `{gold_need}` is still not filled (see the report of sw-talk-box-3), fill it.
+
+Read `work/T008/software_report_sw-talk-box-3.md` too. `{gold_need}` is still not filled: fill it. "You do not have that much gold." and "You have nothing to give." go into the words file. And add a setter for tests only, like `DebugSetWatcherScore`, that sets a monster group's standing for one hero (decided by the Producer for the team: it changes no rule and never shows in play). With it, run the trade rows of `Tests/t008_trade_rules_test.py` at the standing each one needs: a swap of equal worth, a swap plus gold, and a purse too short.
+
+The words over a target ("miss", "hit") are so large up close that they run off the top of the screen: give them one steady size on the screen, over the target and inside the view. One build, one short run by a crawler, no walking: a gift and its words, a hit and a miss, each in a picture. Report in ten lines: `work/T008/software_report_sw-talk-names.md`.
+
+Game: `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/`. When in doubt, lean on the fact-finders. Build it, have it looked at once by everyone who needs to look, and ask when you are unsure. Asking never means stopping. We are smarter together.
+
+The Producer ran `Tests/t008_negotiate_box3_test.py` at 6:00 AM Eastern: it stopped at its third row, "no DDTalker with npc id containing cave_crawler". The gift and trade list has therefore not been seen. `t008_sw_fight_talk` did find and calm a cave crawler, so see how that test finds one, mend this test, and run it: the list opens, a gift of gold and a gift of an item each go through, Back works, too little gold says so.
+
+From the Producer, 6:03 AM Eastern: the crawler's talker has the npc id `mon_1`, not `cave_crawler`; that is why the list test stopped. The three trade rows (equal worth, a swap plus gold, a purse too short) already PASS in `t008_trade_rules_test_results.txt` of 6:00 AM, so do not run them again unless you change that code.

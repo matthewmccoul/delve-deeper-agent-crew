@@ -1,0 +1,400 @@
+[2026.12.28-02.30.01:747][955]LogCore: Display: Tracing Screenshot "t008_qa_fixed_walls_test_002_plain_wall_A_entry_hall_beside_e02" taken with size: 1280 x 720
+[2026.12.28-02.30.01:939][956]LogClient: High resolution screenshot saved as C:/src/a8_freeform_unreal/DelveDeeperTest/Saved/Screenshots/T008/t008_qa_fixed_walls_test_002_plain_wall_A_entry_hall_beside_e02.png
+[2026.12.28-02.30.03:414][ 36]LogPython: PIC-plain_wall_A_entry_hall_beside_e02 | PASS | C:/src/a8_freeform_unreal/DelveDeeperTest/Saved/Screenshots\T008\t008_qa_fixed_walls_test_002_plain_wall_A_entry_hall_beside_e02.png
+[2026.12.28-02.30.07:582][285]LogTemp: DDEVENT minimap fog floor=floor1_map_16.json known=23 hero=5,2
+[2026.12.28-02.30.07:582][285]LogTemp: DDEVENT hand_tint DDRightHand mesh=hand_wpn_knife names_before=[MID_skin_7,MID_sleeve_7,MID_leather_7,MID_wood_dark_7,MID_metal_7,MID_metal_edge_7] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.30.07:582][285]LogTemp: DDEVENT tint_read skin slot 0 base 0.740 0.520 0.380
+[2026.12.28-02.30.07:582][285]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.30.07:582][285]LogTemp: DDEVENT tint_read leather slot 2 base 0.280 0.170 0.090
+[2026.12.28-02.30.07:583][285]LogTemp: DDEVENT tint_read wood_dark slot 3 base 0.250 0.160 0.080
+[2026.12.28-02.30.07:583][285]LogTemp: DDEVENT tint_read metal slot 4 base 0.420 0.440 0.470
+[2026.12.28-02.30.07:583][285]LogTemp: DDEVENT tint_read metal_edge slot 5 base 0.650 0.670 0.700
+[2026.12.28-02.30.07:583][285]LogTemp: DDEVENT hand_tint DDLeftHand mesh=hand_shd_plank names_before=[MID_steel_14,MID_wood_a_14,MID_wood_b_14,MID_wood_c_14,MID_wood_dark_14,MID_leather_14,MID_sleeve_14,MID_skin_14] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.30.07:583][285]LogTemp: DDEVENT tint_read skin slot 7 base 0.740 0.520 0.380
+[2026.12.28-02.30.07:583][285]LogTemp: DDEVENT tint_read sleeve slot 6 base 0.330 0.310 0.270
+[2026.12.28-02.30.07:583][285]LogTemp: DDEVENT tint_read steel slot 0 base 0.400 0.420 0.450
+[2026.12.28-02.30.07:583][285]LogTemp: DDEVENT tint_read wood_a slot 1 base 0.460 0.300 0.160
+[2026.12.28-02.30.07:583][285]LogTemp: DDEVENT tint_read wood_b slot 2 base 0.360 0.220 0.110
+[2026.12.28-02.30.07:583][285]LogTemp: DDEVENT tint_read wood_c slot 3 base 0.280 0.170 0.080
+[2026.12.28-02.30.07:583][285]LogTemp: DDEVENT tint_read wood_dark slot 4 base 0.200 0.120 0.060
+[2026.12.28-02.30.07:583][285]LogTemp: DDEVENT tint_read leather slot 5 base 0.280 0.170 0.090
+[2026.12.28-02.30.07:583][285]LogTemp: DDEVENT hand_tint DDLeftHand mesh=hand_shd_plank names_before=[MID_steel_15,MID_wood_a_15,MID_wood_b_15,MID_wood_c_15,MID_wood_dark_15,MID_leather_15,MID_sleeve_15,MID_skin_15] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.30.07:583][285]LogTemp: DDEVENT tint_read skin slot 7 base 0.740 0.520 0.380
+[2026.12.28-02.30.07:583][285]LogTemp: DDEVENT tint_read sleeve slot 6 base 0.330 0.310 0.270
+[2026.12.28-02.30.07:583][285]LogTemp: DDEVENT tint_read steel slot 0 base 0.400 0.420 0.450
+[2026.12.28-02.30.07:583][285]LogTemp: DDEVENT tint_read wood_a slot 1 base 0.460 0.300 0.160
+[2026.12.28-02.30.07:583][285]LogTemp: DDEVENT tint_read wood_b slot 2 base 0.360 0.220 0.110
+[2026.12.28-02.30.07:583][285]LogTemp: DDEVENT tint_read wood_c slot 3 base 0.280 0.170 0.080
+[2026.12.28-02.30.07:583][285]LogTemp: DDEVENT tint_read wood_dark slot 4 base 0.200 0.120 0.060
+[2026.12.28-02.30.07:584][285]LogTemp: DDEVENT tint_read leather slot 5 base 0.280 0.170 0.090
+[2026.12.28-02.30.07:588][285]LogTemp: DDEVENT save autosave game=20261227-212938-D9462F async seq=10
+[2026.12.28-02.30.12:241][562]LogTemp: DDEVENT minimap fog floor=floor1_map_16.json known=25 hero=6,5
+[2026.12.28-02.30.12:241][562]LogTemp: DDEVENT hand_tint DDRightHand mesh=hand_wpn_knife names_before=[MID_skin_8,MID_sleeve_8,MID_leather_8,MID_wood_dark_8,MID_metal_8,MID_metal_edge_8] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.30.12:241][562]LogTemp: DDEVENT tint_read skin slot 0 base 0.740 0.520 0.380
+[2026.12.28-02.30.12:242][562]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.30.12:242][562]LogTemp: DDEVENT tint_read leather slot 2 base 0.280 0.170 0.090
+[2026.12.28-02.30.12:242][562]LogTemp: DDEVENT tint_read wood_dark slot 3 base 0.250 0.160 0.080
+[2026.12.28-02.30.12:242][562]LogTemp: DDEVENT tint_read metal slot 4 base 0.420 0.440 0.470
+[2026.12.28-02.30.12:242][562]LogTemp: DDEVENT tint_read metal_edge slot 5 base 0.650 0.670 0.700
+[2026.12.28-02.30.12:242][562]LogTemp: DDEVENT hand_tint DDLeftHand mesh=hand_shd_plank names_before=[MID_steel_16,MID_wood_a_16,MID_wood_b_16,MID_wood_c_16,MID_wood_dark_16,MID_leather_16,MID_sleeve_16,MID_skin_16] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.30.12:242][562]LogTemp: DDEVENT tint_read skin slot 7 base 0.740 0.520 0.380
+[2026.12.28-02.30.12:242][562]LogTemp: DDEVENT tint_read sleeve slot 6 base 0.330 0.310 0.270
+[2026.12.28-02.30.12:242][562]LogTemp: DDEVENT tint_read steel slot 0 base 0.400 0.420 0.450
+[2026.12.28-02.30.12:242][562]LogTemp: DDEVENT tint_read wood_a slot 1 base 0.460 0.300 0.160
+[2026.12.28-02.30.12:242][562]LogTemp: DDEVENT tint_read wood_b slot 2 base 0.360 0.220 0.110
+[2026.12.28-02.30.12:242][562]LogTemp: DDEVENT tint_read wood_c slot 3 base 0.280 0.170 0.080
+[2026.12.28-02.30.12:242][562]LogTemp: DDEVENT tint_read wood_dark slot 4 base 0.200 0.120 0.060
+[2026.12.28-02.30.12:242][562]LogTemp: DDEVENT tint_read leather slot 5 base 0.280 0.170 0.090
+[2026.12.28-02.30.12:242][562]LogTemp: DDEVENT hand_tint DDLeftHand mesh=hand_shd_plank names_before=[MID_steel_17,MID_wood_a_17,MID_wood_b_17,MID_wood_c_17,MID_wood_dark_17,MID_leather_17,MID_sleeve_17,MID_skin_17] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.30.12:242][562]LogTemp: DDEVENT tint_read skin slot 7 base 0.740 0.520 0.380
+[2026.12.28-02.30.12:242][562]LogTemp: DDEVENT tint_read sleeve slot 6 base 0.330 0.310 0.270
+[2026.12.28-02.30.12:242][562]LogTemp: DDEVENT tint_read steel slot 0 base 0.400 0.420 0.450
+[2026.12.28-02.30.12:243][562]LogTemp: DDEVENT tint_read wood_a slot 1 base 0.460 0.300 0.160
+[2026.12.28-02.30.12:243][562]LogTemp: DDEVENT tint_read wood_b slot 2 base 0.360 0.220 0.110
+[2026.12.28-02.30.12:243][562]LogTemp: DDEVENT tint_read wood_c slot 3 base 0.280 0.170 0.080
+[2026.12.28-02.30.12:243][562]LogTemp: DDEVENT tint_read wood_dark slot 4 base 0.200 0.120 0.060
+[2026.12.28-02.30.12:243][562]LogTemp: DDEVENT tint_read leather slot 5 base 0.280 0.170 0.090
+[2026.12.28-02.30.12:248][562]LogTemp: DDEVENT save autosave game=20261227-212938-D9462F async seq=11
+[2026.12.28-02.30.12:249][562]LogTemp: DDEVENT search hidden=hid_04 chance=0 roll=0 via=notice character=c1
+[2026.12.28-02.30.40:466][253]LogTemp: DDEVENT save new game=20261227-213040-E202C0 name=T008 thief
+[2026.12.28-02.30.40:467][253]LogTemp: DDEVENT hand_tint DDRightHand mesh=hand_wpn_knife names_before=[MID_skin_9,MID_sleeve_9,MID_leather_9,MID_wood_dark_9,MID_metal_9,MID_metal_edge_9] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.30.40:467][253]LogTemp: DDEVENT tint_read skin slot 0 base 0.740 0.520 0.380
+[2026.12.28-02.30.40:467][253]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.30.40:467][253]LogTemp: DDEVENT tint_read leather slot 2 base 0.280 0.170 0.090
+[2026.12.28-02.30.40:467][253]LogTemp: DDEVENT tint_read wood_dark slot 3 base 0.250 0.160 0.080
+[2026.12.28-02.30.40:467][253]LogTemp: DDEVENT tint_read metal slot 4 base 0.420 0.440 0.470
+[2026.12.28-02.30.40:467][253]LogTemp: DDEVENT tint_read metal_edge slot 5 base 0.650 0.670 0.700
+[2026.12.28-02.30.40:467][253]LogTemp: DDEVENT hand_tint DDLeftHand mesh=hand_shd_plank names_before=[MID_steel_18,MID_wood_a_18,MID_wood_b_18,MID_wood_c_18,MID_wood_dark_18,MID_leather_18,MID_sleeve_18,MID_skin_18] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.30.40:467][253]LogTemp: DDEVENT tint_read skin slot 7 base 0.740 0.520 0.380
+[2026.12.28-02.30.40:467][253]LogTemp: DDEVENT tint_read sleeve slot 6 base 0.330 0.310 0.270
+[2026.12.28-02.30.40:468][253]LogTemp: DDEVENT tint_read steel slot 0 base 0.400 0.420 0.450
+[2026.12.28-02.30.40:468][253]LogTemp: DDEVENT tint_read wood_a slot 1 base 0.460 0.300 0.160
+[2026.12.28-02.30.40:468][253]LogTemp: DDEVENT tint_read wood_b slot 2 base 0.360 0.220 0.110
+[2026.12.28-02.30.40:468][253]LogTemp: DDEVENT tint_read wood_c slot 3 base 0.280 0.170 0.080
+[2026.12.28-02.30.40:468][253]LogTemp: DDEVENT tint_read wood_dark slot 4 base 0.200 0.120 0.060
+[2026.12.28-02.30.40:468][253]LogTemp: DDEVENT tint_read leather slot 5 base 0.280 0.170 0.090
+[2026.12.28-02.30.40:468][253]LogTemp: DDEVENT hand_tint DDRightHand mesh=hand_wpn_knife names_before=[MID_skin_10,MID_sleeve_10,MID_leather_10,MID_wood_dark_10,MID_metal_10,MID_metal_edge_10] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.30.40:468][253]LogTemp: DDEVENT tint_read skin slot 0 base 0.740 0.520 0.380
+[2026.12.28-02.30.40:468][253]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.30.40:468][253]LogTemp: DDEVENT tint_read leather slot 2 base 0.280 0.170 0.090
+[2026.12.28-02.30.40:468][253]LogTemp: DDEVENT tint_read wood_dark slot 3 base 0.250 0.160 0.080
+[2026.12.28-02.30.40:468][253]LogTemp: DDEVENT tint_read metal slot 4 base 0.420 0.440 0.470
+[2026.12.28-02.30.40:468][253]LogTemp: DDEVENT tint_read metal_edge slot 5 base 0.650 0.670 0.700
+[2026.12.28-02.30.40:469][253]LogTemp: DDEVENT save autosave game=20261227-213040-E202C0 async seq=12
+[2026.12.28-02.30.40:469][253]LogTemp: DDEVENT hand_tint DDRightHand mesh=hand_wpn_knife names_before=[MID_skin_11,MID_sleeve_11,MID_leather_11,MID_wood_dark_11,MID_metal_11,MID_metal_edge_11] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.30.40:469][253]LogTemp: DDEVENT tint_read skin slot 0 base 0.740 0.520 0.380
+[2026.12.28-02.30.40:469][253]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.30.40:469][253]LogTemp: DDEVENT tint_read leather slot 2 base 0.280 0.170 0.090
+[2026.12.28-02.30.40:469][253]LogTemp: DDEVENT tint_read wood_dark slot 3 base 0.250 0.160 0.080
+[2026.12.28-02.30.40:469][253]LogTemp: DDEVENT tint_read metal slot 4 base 0.420 0.440 0.470
+[2026.12.28-02.30.40:469][253]LogTemp: DDEVENT tint_read metal_edge slot 5 base 0.650 0.670 0.700
+[2026.12.28-02.30.40:469][253]LogTemp: DDEVENT hand_tint DDLeftHand mesh=hand_shd_plank names_before=[MID_steel_19,MID_wood_a_19,MID_wood_b_19,MID_wood_c_19,MID_wood_dark_19,MID_leather_19,MID_sleeve_19,MID_skin_19] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.30.40:469][253]LogTemp: DDEVENT tint_read skin slot 7 base 0.740 0.520 0.380
+[2026.12.28-02.30.40:469][253]LogTemp: DDEVENT tint_read sleeve slot 6 base 0.330 0.310 0.270
+[2026.12.28-02.30.40:469][253]LogTemp: DDEVENT tint_read steel slot 0 base 0.400 0.420 0.450
+[2026.12.28-02.30.40:469][253]LogTemp: DDEVENT tint_read wood_a slot 1 base 0.460 0.300 0.160
+[2026.12.28-02.30.40:469][253]LogTemp: DDEVENT tint_read wood_b slot 2 base 0.360 0.220 0.110
+[2026.12.28-02.30.40:470][253]LogTemp: DDEVENT tint_read wood_c slot 3 base 0.280 0.170 0.080
+[2026.12.28-02.30.40:470][253]LogTemp: DDEVENT tint_read wood_dark slot 4 base 0.200 0.120 0.060
+[2026.12.28-02.30.40:470][253]LogTemp: DDEVENT tint_read leather slot 5 base 0.280 0.170 0.090
+[2026.12.28-02.30.40:479][254]LogTemp: DDEVENT save autosave game=20261227-213040-E202C0 async seq=13
+[2026.12.28-02.30.42:865][352]LogTemp: DDEVENT chests_listed_only 7
+[2026.12.28-02.30.43:013][352]LogTemp: DDEVENT hand_tip right=(0.350, -0.250, 0.903) left=(0.360, 0.099, 0.928)
+[2026.12.28-02.30.43:013][352]LogTemp: DDEVENT torch_flame hand=(40.0, -485.0, 201.0) stick_top=(49.5, -491.8, 225.4) flame=(54.2, -495.2, 237.7) size_scale=0.507
+[2026.12.28-02.30.43:013][352]LogTemp: DDEVENT torch_final hand=(40.0, -485.0, 201.0) flame=(49.5, -491.8, 225.4) flame_visible=1 flame_scale=(0.507, 0.507, 0.507)
+[2026.12.28-02.30.43:013][352]LogTemp: DDEVENT hand_tint DDRightHand no_mesh
+[2026.12.28-02.30.43:013][352]LogTemp: DDEVENT hand_tint DDLeftHand no_mesh
+[2026.12.28-02.30.43:014][352]LogTemp: DDEVENT hand_tint DDRightHand mesh=hand_wpn_knife names_before=[skin,sleeve,leather,wood_dark,metal,metal_edge] skin_write=(0.888 0.644 0.468) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=1.000 town=1
+[2026.12.28-02.30.43:014][352]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.30.43:014][352]LogTemp: DDEVENT tint_read leather slot 2 base 0.280 0.170 0.090
+[2026.12.28-02.30.43:014][352]LogTemp: DDEVENT tint_read wood_dark slot 3 base 0.250 0.160 0.080
+[2026.12.28-02.30.43:014][352]LogTemp: DDEVENT tint_read metal slot 4 base 0.420 0.440 0.470
+[2026.12.28-02.30.43:014][352]LogTemp: DDEVENT tint_read metal_edge slot 5 base 0.650 0.670 0.700
+[2026.12.28-02.30.43:078][353]LogTemp: DDEVENT hand_tint DDRightHand mesh=hand_wpn_knife names_before=[MID_skin_0,MID_sleeve_0,MID_leather_0,MID_wood_dark_0,MID_metal_0,MID_metal_edge_0] skin_write=(0.888 0.644 0.468) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=1.000 town=1
+[2026.12.28-02.30.43:078][353]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.30.43:078][353]LogTemp: DDEVENT tint_read leather slot 2 base 0.280 0.170 0.090
+[2026.12.28-02.30.43:078][353]LogTemp: DDEVENT tint_read wood_dark slot 3 base 0.250 0.160 0.080
+[2026.12.28-02.30.43:078][353]LogTemp: DDEVENT tint_read metal slot 4 base 0.420 0.440 0.470
+[2026.12.28-02.30.43:079][353]LogTemp: DDEVENT tint_read metal_edge slot 5 base 0.650 0.670 0.700
+[2026.12.28-02.30.43:079][353]LogTemp: DDEVENT hand_tint DDLeftHand no_mesh
+[2026.12.28-02.30.43:079][353]LogTemp: DDEVENT hand_tint DDRightHand mesh=hand_wpn_knife names_before=[MID_skin_1,MID_sleeve_1,MID_leather_1,MID_wood_dark_1,MID_metal_1,MID_metal_edge_1] skin_write=(0.888 0.644 0.468) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=1.000 town=1
+[2026.12.28-02.30.43:079][353]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.30.43:079][353]LogTemp: DDEVENT tint_read leather slot 2 base 0.280 0.170 0.090
+[2026.12.28-02.30.43:079][353]LogTemp: DDEVENT tint_read wood_dark slot 3 base 0.250 0.160 0.080
+[2026.12.28-02.30.43:079][353]LogTemp: DDEVENT tint_read metal slot 4 base 0.420 0.440 0.470
+[2026.12.28-02.30.43:079][353]LogTemp: DDEVENT tint_read metal_edge slot 5 base 0.650 0.670 0.700
+[2026.12.28-02.30.43:079][353]LogTemp: DDEVENT hand_tint DDLeftHand no_mesh
+[2026.12.28-02.30.43:084][353]LogTemp: DDEVENT save autosave game=20261227-213040-E202C0 day=1
+[2026.12.28-02.30.44:377][430]LogTemp: DDEVENT hand_tint DDRightHand mesh=hand_wpn_knife names_before=[MID_skin_2,MID_sleeve_2,MID_leather_2,MID_wood_dark_2,MID_metal_2,MID_metal_edge_2] skin_write=(0.888 0.644 0.468) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=1.000 town=1
+[2026.12.28-02.30.44:377][430]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.30.44:377][430]LogTemp: DDEVENT tint_read leather slot 2 base 0.280 0.170 0.090
+[2026.12.28-02.30.44:377][430]LogTemp: DDEVENT tint_read wood_dark slot 3 base 0.250 0.160 0.080
+[2026.12.28-02.30.44:377][430]LogTemp: DDEVENT tint_read metal slot 4 base 0.420 0.440 0.470
+[2026.12.28-02.30.44:377][430]LogTemp: DDEVENT tint_read metal_edge slot 5 base 0.650 0.670 0.700
+[2026.12.28-02.30.44:377][430]LogTemp: DDEVENT hand_tint DDLeftHand no_mesh
+[2026.12.28-02.30.44:377][430]LogTemp: DDEVENT hand_tint DDRightHand mesh=hand_wpn_knife names_before=[MID_skin_3,MID_sleeve_3,MID_leather_3,MID_wood_dark_3,MID_metal_3,MID_metal_edge_3] skin_write=(0.888 0.644 0.468) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=1.000 town=1
+[2026.12.28-02.30.44:378][430]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.30.44:378][430]LogTemp: DDEVENT tint_read leather slot 2 base 0.280 0.170 0.090
+[2026.12.28-02.30.44:378][430]LogTemp: DDEVENT tint_read wood_dark slot 3 base 0.250 0.160 0.080
+[2026.12.28-02.30.44:378][430]LogTemp: DDEVENT tint_read metal slot 4 base 0.420 0.440 0.470
+[2026.12.28-02.30.44:378][430]LogTemp: DDEVENT tint_read metal_edge slot 5 base 0.650 0.670 0.700
+[2026.12.28-02.30.44:378][430]LogTemp: DDEVENT hand_tint DDLeftHand no_mesh
+[2026.12.28-02.30.44:378][430]LogTemp: DDEVENT hand_tint DDRightHand mesh=hand_wpn_knife names_before=[MID_skin_4,MID_sleeve_4,MID_leather_4,MID_wood_dark_4,MID_metal_4,MID_metal_edge_4] skin_write=(0.888 0.644 0.468) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=1.000 town=1
+[2026.12.28-02.30.44:378][430]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.30.44:378][430]LogTemp: DDEVENT tint_read leather slot 2 base 0.280 0.170 0.090
+[2026.12.28-02.30.44:378][430]LogTemp: DDEVENT tint_read wood_dark slot 3 base 0.250 0.160 0.080
+[2026.12.28-02.30.44:378][430]LogTemp: DDEVENT tint_read metal slot 4 base 0.420 0.440 0.470
+[2026.12.28-02.30.44:378][430]LogTemp: DDEVENT tint_read metal_edge slot 5 base 0.650 0.670 0.700
+[2026.12.28-02.30.44:378][430]LogTemp: DDEVENT hand_tint DDLeftHand no_mesh
+[2026.12.28-02.30.44:383][430]LogTemp: DDEVENT save autosave game=20261227-213040-E202C0 day=1
+[2026.12.28-02.30.45:078][467]LogTemp: DDEVENT chests_spawned 7
+[2026.12.28-02.30.46:052][467]LogTemp: DDEVENT walls_fixed 1
+[2026.12.28-02.30.47:799][467]LogTemp: DDEVENT walls_shared 3701 134
+[2026.12.28-02.30.47:885][467]LogTemp: DDEVENT minimap built floor=floor1_map_16.json cells=15x16 nodes=161 doors=182 marks=2
+[2026.12.28-02.30.48:014][467]LogTemp: DDEVENT hand_tip right=(0.350, -0.250, 0.903) left=(0.360, 0.099, 0.928)
+[2026.12.28-02.30.48:014][467]LogTemp: DDEVENT torch_flame hand=(40.0, 15.0, 143.0) stick_top=(49.5, 8.2, 167.4) flame=(54.2, 4.8, 179.7) size_scale=0.507
+[2026.12.28-02.30.48:014][467]LogTemp: DDEVENT torch_final hand=(40.0, 15.0, 143.0) flame=(49.5, 8.2, 167.4) flame_visible=1 flame_scale=(0.507, 0.507, 0.507)
+[2026.12.28-02.30.48:014][467]LogTemp: DDEVENT hand_tint DDRightHand no_mesh
+[2026.12.28-02.30.48:014][467]LogTemp: DDEVENT hand_tint DDLeftHand no_mesh
+[2026.12.28-02.30.48:014][467]LogTemp: DDEVENT hand_tint DDRightHand mesh=hand_wpn_knife names_before=[skin,sleeve,leather,wood_dark,metal,metal_edge] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.30.48:014][467]LogTemp: DDEVENT tint_read skin slot 0 base 0.740 0.520 0.380
+[2026.12.28-02.30.48:014][467]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.30.48:014][467]LogTemp: DDEVENT tint_read leather slot 2 base 0.280 0.170 0.090
+[2026.12.28-02.30.48:014][467]LogTemp: DDEVENT tint_read wood_dark slot 3 base 0.250 0.160 0.080
+[2026.12.28-02.30.48:014][467]LogTemp: DDEVENT tint_read metal slot 4 base 0.420 0.440 0.470
+[2026.12.28-02.30.48:014][467]LogTemp: DDEVENT tint_read metal_edge slot 5 base 0.650 0.670 0.700
+[2026.12.28-02.30.49:351][468]LogTemp: DDEVENT hand_tint DDRightHand mesh=hand_wpn_knife names_before=[MID_skin_0,MID_sleeve_0,MID_leather_0,MID_wood_dark_0,MID_metal_0,MID_metal_edge_0] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.30.49:351][468]LogTemp: DDEVENT tint_read skin slot 0 base 0.740 0.520 0.380
+[2026.12.28-02.30.49:351][468]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.30.49:351][468]LogTemp: DDEVENT tint_read leather slot 2 base 0.280 0.170 0.090
+[2026.12.28-02.30.49:351][468]LogTemp: DDEVENT tint_read wood_dark slot 3 base 0.250 0.160 0.080
+[2026.12.28-02.30.49:351][468]LogTemp: DDEVENT tint_read metal slot 4 base 0.420 0.440 0.470
+[2026.12.28-02.30.49:352][468]LogTemp: DDEVENT tint_read metal_edge slot 5 base 0.650 0.670 0.700
+[2026.12.28-02.30.49:352][468]LogTemp: DDEVENT hand_tint DDLeftHand no_mesh
+[2026.12.28-02.30.49:352][468]LogTemp: DDEVENT hand_tint DDRightHand mesh=hand_wpn_knife names_before=[MID_skin_1,MID_sleeve_1,MID_leather_1,MID_wood_dark_1,MID_metal_1,MID_metal_edge_1] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.30.49:352][468]LogTemp: DDEVENT tint_read skin slot 0 base 0.740 0.520 0.380
+[2026.12.28-02.30.49:352][468]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.30.49:352][468]LogTemp: DDEVENT tint_read leather slot 2 base 0.280 0.170 0.090
+[2026.12.28-02.30.49:352][468]LogTemp: DDEVENT tint_read wood_dark slot 3 base 0.250 0.160 0.080
+[2026.12.28-02.30.49:352][468]LogTemp: DDEVENT tint_read metal slot 4 base 0.420 0.440 0.470
+[2026.12.28-02.30.49:352][468]LogTemp: DDEVENT tint_read metal_edge slot 5 base 0.650 0.670 0.700
+[2026.12.28-02.30.49:352][468]LogTemp: DDEVENT hand_tint DDLeftHand no_mesh
+[2026.12.28-02.30.49:357][468]LogTemp: DDEVENT save autosave game=20261227-213040-E202C0 day=1
+[2026.12.28-02.30.49:434][469]LogTemp: DDEVENT minimap fog floor=floor1_map_16.json known=9 hero=7,0
+[2026.12.28-02.30.49:434][469]LogTemp: DDEVENT hand_tint DDRightHand mesh=hand_wpn_knife names_before=[MID_skin_2,MID_sleeve_2,MID_leather_2,MID_wood_dark_2,MID_metal_2,MID_metal_edge_2] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.30.49:434][469]LogTemp: DDEVENT tint_read skin slot 0 base 0.740 0.520 0.380
+[2026.12.28-02.30.49:434][469]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.30.49:434][469]LogTemp: DDEVENT tint_read leather slot 2 base 0.280 0.170 0.090
+[2026.12.28-02.30.49:434][469]LogTemp: DDEVENT tint_read wood_dark slot 3 base 0.250 0.160 0.080
+[2026.12.28-02.30.49:434][469]LogTemp: DDEVENT tint_read metal slot 4 base 0.420 0.440 0.470
+[2026.12.28-02.30.49:434][469]LogTemp: DDEVENT tint_read metal_edge slot 5 base 0.650 0.670 0.700
+[2026.12.28-02.30.49:434][469]LogTemp: DDEVENT hand_tint DDLeftHand no_mesh
+[2026.12.28-02.30.49:439][469]LogTemp: DDEVENT save autosave game=20261227-213040-E202C0 async seq=17
+[2026.12.28-02.30.52:137][628]LogTemp: DDEVENT minimap fog floor=floor1_map_16.json known=18 hero=6,4
+[2026.12.28-02.30.52:137][628]LogTemp: DDEVENT hand_tint DDRightHand mesh=hand_wpn_knife names_before=[MID_skin_3,MID_sleeve_3,MID_leather_3,MID_wood_dark_3,MID_metal_3,MID_metal_edge_3] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.30.52:137][628]LogTemp: DDEVENT tint_read skin slot 0 base 0.740 0.520 0.380
+[2026.12.28-02.30.52:137][628]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.30.52:137][628]LogTemp: DDEVENT tint_read leather slot 2 base 0.280 0.170 0.090
+[2026.12.28-02.30.52:137][628]LogTemp: DDEVENT tint_read wood_dark slot 3 base 0.250 0.160 0.080
+[2026.12.28-02.30.52:137][628]LogTemp: DDEVENT tint_read metal slot 4 base 0.420 0.440 0.470
+[2026.12.28-02.30.52:137][628]LogTemp: DDEVENT tint_read metal_edge slot 5 base 0.650 0.670 0.700
+[2026.12.28-02.30.52:137][628]LogTemp: DDEVENT hand_tint DDLeftHand no_mesh
+[2026.12.28-02.30.52:142][628]LogTemp: DDEVENT save autosave game=20261227-213040-E202C0 async seq=18
+[2026.12.28-02.30.53:004][679]LogCore: Display: Tracing Screenshot "t008_qa_fixed_walls_test_003_e09_before_find" taken with size: 1280 x 720
+[2026.12.28-02.30.53:150][680]LogClient: High resolution screenshot saved as C:/src/a8_freeform_unreal/DelveDeeperTest/Saved/Screenshots/T008/t008_qa_fixed_walls_test_003_e09_before_find.png
+[2026.12.28-02.30.53:203][684]LogCore: Display: Tracing Screenshot "t008_qa_fixed_walls_test_003_e09_before_find" taken with size: 1280 x 720
+[2026.12.28-02.30.53:400][685]LogClient: High resolution screenshot saved as C:/src/a8_freeform_unreal/DelveDeeperTest/Saved/Screenshots/T008/t008_qa_fixed_walls_test_003_e09_before_find.png
+[2026.12.28-02.30.54:863][763]LogPython: PIC-e09_before_find | PASS | C:/src/a8_freeform_unreal/DelveDeeperTest/Saved/Screenshots\T008\t008_qa_fixed_walls_test_003_e09_before_find.png
+[2026.12.28-02.30.59:556][ 42]LogTemp: DDEVENT hand_tint DDLeftHand mesh=hand_cast names_before=[leather,sleeve,skin] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.30.59:556][ 42]LogTemp: DDEVENT tint_read skin slot 2 base 0.740 0.520 0.380
+[2026.12.28-02.30.59:556][ 42]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.30.59:556][ 42]LogTemp: DDEVENT tint_read leather slot 0 base 0.280 0.170 0.090
+[2026.12.28-02.31.00:360][ 89]LogTemp: DDEVENT hand_tint DDRightHand mesh=hand_wpn_knife names_before=[MID_skin_4,MID_sleeve_4,MID_leather_4,MID_wood_dark_4,MID_metal_4,MID_metal_edge_4] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.31.00:360][ 89]LogTemp: DDEVENT tint_read skin slot 0 base 0.740 0.520 0.380
+[2026.12.28-02.31.00:360][ 89]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.31.00:360][ 89]LogTemp: DDEVENT tint_read leather slot 2 base 0.280 0.170 0.090
+[2026.12.28-02.31.00:360][ 89]LogTemp: DDEVENT tint_read wood_dark slot 3 base 0.250 0.160 0.080
+[2026.12.28-02.31.00:360][ 89]LogTemp: DDEVENT tint_read metal slot 4 base 0.420 0.440 0.470
+[2026.12.28-02.31.00:360][ 89]LogTemp: DDEVENT tint_read metal_edge slot 5 base 0.650 0.670 0.700
+[2026.12.28-02.31.00:360][ 89]LogTemp: DDEVENT hand_tint DDLeftHand mesh=hand_cast names_before=[MID_leather_0,MID_sleeve_0,MID_skin_0] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.31.00:360][ 89]LogTemp: DDEVENT tint_read skin slot 2 base 0.740 0.520 0.380
+[2026.12.28-02.31.00:360][ 89]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.31.00:360][ 89]LogTemp: DDEVENT tint_read leather slot 0 base 0.280 0.170 0.090
+[2026.12.28-02.31.00:360][ 89]LogTemp: DDEVENT hand_tint DDRightHand mesh=hand_wpn_knife names_before=[MID_skin_5,MID_sleeve_5,MID_leather_5,MID_wood_dark_5,MID_metal_5,MID_metal_edge_5] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.31.00:361][ 89]LogTemp: DDEVENT tint_read skin slot 0 base 0.740 0.520 0.380
+[2026.12.28-02.31.00:361][ 89]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.31.00:361][ 89]LogTemp: DDEVENT tint_read leather slot 2 base 0.280 0.170 0.090
+[2026.12.28-02.31.00:361][ 89]LogTemp: DDEVENT tint_read wood_dark slot 3 base 0.250 0.160 0.080
+[2026.12.28-02.31.00:361][ 89]LogTemp: DDEVENT tint_read metal slot 4 base 0.420 0.440 0.470
+[2026.12.28-02.31.00:361][ 89]LogTemp: DDEVENT tint_read metal_edge slot 5 base 0.650 0.670 0.700
+[2026.12.28-02.31.00:361][ 89]LogTemp: DDEVENT hand_tint DDLeftHand mesh=hand_cast names_before=[MID_leather_1,MID_sleeve_1,MID_skin_1] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.31.00:361][ 89]LogTemp: DDEVENT tint_read skin slot 2 base 0.740 0.520 0.380
+[2026.12.28-02.31.00:361][ 89]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.31.00:361][ 89]LogTemp: DDEVENT tint_read leather slot 0 base 0.280 0.170 0.090
+[2026.12.28-02.31.03:896][290]LogTemp: DDEVENT hand_tint DDRightHand mesh=hand_wpn_knife names_before=[MID_skin_6,MID_sleeve_6,MID_leather_6,MID_wood_dark_6,MID_metal_6,MID_metal_edge_6] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.31.03:896][290]LogTemp: DDEVENT tint_read skin slot 0 base 0.740 0.520 0.380
+[2026.12.28-02.31.03:896][290]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.31.03:896][290]LogTemp: DDEVENT tint_read leather slot 2 base 0.280 0.170 0.090
+[2026.12.28-02.31.03:896][290]LogTemp: DDEVENT tint_read wood_dark slot 3 base 0.250 0.160 0.080
+[2026.12.28-02.31.03:896][290]LogTemp: DDEVENT tint_read metal slot 4 base 0.420 0.440 0.470
+[2026.12.28-02.31.03:896][290]LogTemp: DDEVENT tint_read metal_edge slot 5 base 0.650 0.670 0.700
+[2026.12.28-02.31.03:896][290]LogTemp: DDEVENT hand_tint DDLeftHand mesh=hand_cast names_before=[MID_leather_2,MID_sleeve_2,MID_skin_2] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.31.03:896][290]LogTemp: DDEVENT tint_read skin slot 2 base 0.740 0.520 0.380
+[2026.12.28-02.31.03:896][290]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.31.03:896][290]LogTemp: DDEVENT tint_read leather slot 0 base 0.280 0.170 0.090
+[2026.12.28-02.31.03:896][290]LogTemp: DDEVENT hand_tint DDRightHand mesh=hand_wpn_knife names_before=[MID_skin_7,MID_sleeve_7,MID_leather_7,MID_wood_dark_7,MID_metal_7,MID_metal_edge_7] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.31.03:896][290]LogTemp: DDEVENT tint_read skin slot 0 base 0.740 0.520 0.380
+[2026.12.28-02.31.03:896][290]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.31.03:896][290]LogTemp: DDEVENT tint_read leather slot 2 base 0.280 0.170 0.090
+[2026.12.28-02.31.03:896][290]LogTemp: DDEVENT tint_read wood_dark slot 3 base 0.250 0.160 0.080
+[2026.12.28-02.31.03:896][290]LogTemp: DDEVENT tint_read metal slot 4 base 0.420 0.440 0.470
+[2026.12.28-02.31.03:896][290]LogTemp: DDEVENT tint_read metal_edge slot 5 base 0.650 0.670 0.700
+[2026.12.28-02.31.03:896][290]LogTemp: DDEVENT hand_tint DDLeftHand mesh=hand_cast names_before=[MID_leather_3,MID_sleeve_3,MID_skin_3] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.31.03:896][290]LogTemp: DDEVENT tint_read skin slot 2 base 0.740 0.520 0.380
+[2026.12.28-02.31.03:896][290]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.31.03:896][290]LogTemp: DDEVENT tint_read leather slot 0 base 0.280 0.170 0.090
+[2026.12.28-02.31.04:123][304]LogTemp: DDEVENT hand_tint DDLeftHand mesh=hand_cast names_before=[MID_leather_4,MID_sleeve_4,MID_skin_4] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.31.04:123][304]LogTemp: DDEVENT tint_read skin slot 2 base 0.740 0.520 0.380
+[2026.12.28-02.31.04:123][304]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.31.04:123][304]LogTemp: DDEVENT tint_read leather slot 0 base 0.280 0.170 0.090
+[2026.12.28-02.31.04:928][352]LogTemp: DDEVENT hand_tint DDRightHand mesh=hand_wpn_knife names_before=[MID_skin_8,MID_sleeve_8,MID_leather_8,MID_wood_dark_8,MID_metal_8,MID_metal_edge_8] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.31.04:929][352]LogTemp: DDEVENT tint_read skin slot 0 base 0.740 0.520 0.380
+[2026.12.28-02.31.04:929][352]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.31.04:929][352]LogTemp: DDEVENT tint_read leather slot 2 base 0.280 0.170 0.090
+[2026.12.28-02.31.04:929][352]LogTemp: DDEVENT tint_read wood_dark slot 3 base 0.250 0.160 0.080
+[2026.12.28-02.31.04:929][352]LogTemp: DDEVENT tint_read metal slot 4 base 0.420 0.440 0.470
+[2026.12.28-02.31.04:929][352]LogTemp: DDEVENT tint_read metal_edge slot 5 base 0.650 0.670 0.700
+[2026.12.28-02.31.04:929][352]LogTemp: DDEVENT hand_tint DDLeftHand mesh=hand_cast names_before=[MID_leather_5,MID_sleeve_5,MID_skin_5] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.31.04:929][352]LogTemp: DDEVENT tint_read skin slot 2 base 0.740 0.520 0.380
+[2026.12.28-02.31.04:929][352]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.31.04:929][352]LogTemp: DDEVENT tint_read leather slot 0 base 0.280 0.170 0.090
+[2026.12.28-02.31.04:929][352]LogTemp: DDEVENT hand_tint DDRightHand mesh=hand_wpn_knife names_before=[MID_skin_9,MID_sleeve_9,MID_leather_9,MID_wood_dark_9,MID_metal_9,MID_metal_edge_9] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.31.04:929][352]LogTemp: DDEVENT tint_read skin slot 0 base 0.740 0.520 0.380
+[2026.12.28-02.31.04:929][352]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.31.04:929][352]LogTemp: DDEVENT tint_read leather slot 2 base 0.280 0.170 0.090
+[2026.12.28-02.31.04:929][352]LogTemp: DDEVENT tint_read wood_dark slot 3 base 0.250 0.160 0.080
+[2026.12.28-02.31.04:929][352]LogTemp: DDEVENT tint_read metal slot 4 base 0.420 0.440 0.470
+[2026.12.28-02.31.04:929][352]LogTemp: DDEVENT tint_read metal_edge slot 5 base 0.650 0.670 0.700
+[2026.12.28-02.31.04:930][352]LogTemp: DDEVENT hand_tint DDLeftHand mesh=hand_cast names_before=[MID_leather_6,MID_sleeve_6,MID_skin_6] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.31.04:930][352]LogTemp: DDEVENT tint_read skin slot 2 base 0.740 0.520 0.380
+[2026.12.28-02.31.04:930][352]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.31.04:930][352]LogTemp: DDEVENT tint_read leather slot 0 base 0.280 0.170 0.090
+[2026.12.28-02.31.08:482][555]LogTemp: DDEVENT hand_tint DDRightHand mesh=hand_wpn_knife names_before=[MID_skin_10,MID_sleeve_10,MID_leather_10,MID_wood_dark_10,MID_metal_10,MID_metal_edge_10] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.31.08:482][555]LogTemp: DDEVENT tint_read skin slot 0 base 0.740 0.520 0.380
+[2026.12.28-02.31.08:482][555]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.31.08:482][555]LogTemp: DDEVENT tint_read leather slot 2 base 0.280 0.170 0.090
+[2026.12.28-02.31.08:482][555]LogTemp: DDEVENT tint_read wood_dark slot 3 base 0.250 0.160 0.080
+[2026.12.28-02.31.08:482][555]LogTemp: DDEVENT tint_read metal slot 4 base 0.420 0.440 0.470
+[2026.12.28-02.31.08:482][555]LogTemp: DDEVENT tint_read metal_edge slot 5 base 0.650 0.670 0.700
+[2026.12.28-02.31.08:482][555]LogTemp: DDEVENT hand_tint DDLeftHand mesh=hand_cast names_before=[MID_leather_7,MID_sleeve_7,MID_skin_7] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.31.08:482][555]LogTemp: DDEVENT tint_read skin slot 2 base 0.740 0.520 0.380
+[2026.12.28-02.31.08:482][555]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.31.08:482][555]LogTemp: DDEVENT tint_read leather slot 0 base 0.280 0.170 0.090
+[2026.12.28-02.31.08:482][555]LogTemp: DDEVENT hand_tint DDRightHand mesh=hand_wpn_knife names_before=[MID_skin_11,MID_sleeve_11,MID_leather_11,MID_wood_dark_11,MID_metal_11,MID_metal_edge_11] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.31.08:482][555]LogTemp: DDEVENT tint_read skin slot 0 base 0.740 0.520 0.380
+[2026.12.28-02.31.08:482][555]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.31.08:482][555]LogTemp: DDEVENT tint_read leather slot 2 base 0.280 0.170 0.090
+[2026.12.28-02.31.08:482][555]LogTemp: DDEVENT tint_read wood_dark slot 3 base 0.250 0.160 0.080
+[2026.12.28-02.31.08:482][555]LogTemp: DDEVENT tint_read metal slot 4 base 0.420 0.440 0.470
+[2026.12.28-02.31.08:482][555]LogTemp: DDEVENT tint_read metal_edge slot 5 base 0.650 0.670 0.700
+[2026.12.28-02.31.08:482][555]LogTemp: DDEVENT hand_tint DDLeftHand mesh=hand_cast names_before=[MID_leather_8,MID_sleeve_8,MID_skin_8] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.31.08:482][555]LogTemp: DDEVENT tint_read skin slot 2 base 0.740 0.520 0.380
+[2026.12.28-02.31.08:482][555]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.31.08:482][555]LogTemp: DDEVENT tint_read leather slot 0 base 0.280 0.170 0.090
+[2026.12.28-02.31.08:705][569]LogTemp: DDEVENT hand_tint DDLeftHand mesh=hand_cast names_before=[MID_leather_9,MID_sleeve_9,MID_skin_9] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.31.08:706][569]LogTemp: DDEVENT tint_read skin slot 2 base 0.740 0.520 0.380
+[2026.12.28-02.31.08:706][569]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.31.08:706][569]LogTemp: DDEVENT tint_read leather slot 0 base 0.280 0.170 0.090
+[2026.12.28-02.31.09:167][596]LogTemp: DDEVENT save autosave game=20261227-213040-E202C0 async seq=19
+[2026.12.28-02.31.09:511][617]LogTemp: DDEVENT hand_tint DDRightHand mesh=hand_wpn_knife names_before=[MID_skin_12,MID_sleeve_12,MID_leather_12,MID_wood_dark_12,MID_metal_12,MID_metal_edge_12] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.31.09:511][617]LogTemp: DDEVENT tint_read skin slot 0 base 0.740 0.520 0.380
+[2026.12.28-02.31.09:511][617]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.31.09:511][617]LogTemp: DDEVENT tint_read leather slot 2 base 0.280 0.170 0.090
+[2026.12.28-02.31.09:512][617]LogTemp: DDEVENT tint_read wood_dark slot 3 base 0.250 0.160 0.080
+[2026.12.28-02.31.09:512][617]LogTemp: DDEVENT tint_read metal slot 4 base 0.420 0.440 0.470
+[2026.12.28-02.31.09:512][617]LogTemp: DDEVENT tint_read metal_edge slot 5 base 0.650 0.670 0.700
+[2026.12.28-02.31.09:512][617]LogTemp: DDEVENT hand_tint DDLeftHand mesh=hand_cast names_before=[MID_leather_10,MID_sleeve_10,MID_skin_10] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.31.09:512][617]LogTemp: DDEVENT tint_read skin slot 2 base 0.740 0.520 0.380
+[2026.12.28-02.31.09:512][617]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.31.09:512][617]LogTemp: DDEVENT tint_read leather slot 0 base 0.280 0.170 0.090
+[2026.12.28-02.31.09:512][617]LogTemp: DDEVENT hand_tint DDRightHand mesh=hand_wpn_knife names_before=[MID_skin_13,MID_sleeve_13,MID_leather_13,MID_wood_dark_13,MID_metal_13,MID_metal_edge_13] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.31.09:512][617]LogTemp: DDEVENT tint_read skin slot 0 base 0.740 0.520 0.380
+[2026.12.28-02.31.09:512][617]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.31.09:512][617]LogTemp: DDEVENT tint_read leather slot 2 base 0.280 0.170 0.090
+[2026.12.28-02.31.09:512][617]LogTemp: DDEVENT tint_read wood_dark slot 3 base 0.250 0.160 0.080
+[2026.12.28-02.31.09:512][617]LogTemp: DDEVENT tint_read metal slot 4 base 0.420 0.440 0.470
+[2026.12.28-02.31.09:512][617]LogTemp: DDEVENT tint_read metal_edge slot 5 base 0.650 0.670 0.700
+[2026.12.28-02.31.09:512][617]LogTemp: DDEVENT hand_tint DDLeftHand mesh=hand_cast names_before=[MID_leather_11,MID_sleeve_11,MID_skin_11] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.31.09:512][617]LogTemp: DDEVENT tint_read skin slot 2 base 0.740 0.520 0.380
+[2026.12.28-02.31.09:512][617]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.31.09:512][617]LogTemp: DDEVENT tint_read leather slot 0 base 0.280 0.170 0.090
+[2026.12.28-02.31.09:513][617]LogTemp: DDEVENT hand_tint DDRightHand mesh=hand_wpn_knife names_before=[MID_skin_14,MID_sleeve_14,MID_leather_14,MID_wood_dark_14,MID_metal_14,MID_metal_edge_14] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.31.09:513][617]LogTemp: DDEVENT tint_read skin slot 0 base 0.740 0.520 0.380
+[2026.12.28-02.31.09:513][617]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.31.09:513][617]LogTemp: DDEVENT tint_read leather slot 2 base 0.280 0.170 0.090
+[2026.12.28-02.31.09:513][617]LogTemp: DDEVENT tint_read wood_dark slot 3 base 0.250 0.160 0.080
+[2026.12.28-02.31.09:513][617]LogTemp: DDEVENT tint_read metal slot 4 base 0.420 0.440 0.470
+[2026.12.28-02.31.09:513][617]LogTemp: DDEVENT tint_read metal_edge slot 5 base 0.650 0.670 0.700
+[2026.12.28-02.31.09:513][617]LogTemp: DDEVENT hand_tint DDLeftHand mesh=hand_cast names_before=[MID_leather_12,MID_sleeve_12,MID_skin_12] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.31.09:513][617]LogTemp: DDEVENT tint_read skin slot 2 base 0.740 0.520 0.380
+[2026.12.28-02.31.09:513][617]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.31.09:513][617]LogTemp: DDEVENT tint_read leather slot 0 base 0.280 0.170 0.090
+[2026.12.28-02.31.09:514][617]LogTemp: DDEVENT hand_tint DDRightHand mesh=hand_wpn_knife names_before=[MID_skin_15,MID_sleeve_15,MID_leather_15,MID_wood_dark_15,MID_metal_15,MID_metal_edge_15] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.31.09:514][617]LogTemp: DDEVENT tint_read skin slot 0 base 0.740 0.520 0.380
+[2026.12.28-02.31.09:514][617]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.31.09:514][617]LogTemp: DDEVENT tint_read leather slot 2 base 0.280 0.170 0.090
+[2026.12.28-02.31.09:514][617]LogTemp: DDEVENT tint_read wood_dark slot 3 base 0.250 0.160 0.080
+[2026.12.28-02.31.09:514][617]LogTemp: DDEVENT tint_read metal slot 4 base 0.420 0.440 0.470
+[2026.12.28-02.31.09:514][617]LogTemp: DDEVENT tint_read metal_edge slot 5 base 0.650 0.670 0.700
+[2026.12.28-02.31.09:514][617]LogTemp: DDEVENT hand_tint DDLeftHand mesh=hand_cast names_before=[MID_leather_13,MID_sleeve_13,MID_skin_13] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.31.09:514][617]LogTemp: DDEVENT tint_read skin slot 2 base 0.740 0.520 0.380
+[2026.12.28-02.31.09:514][617]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.31.09:514][617]LogTemp: DDEVENT tint_read leather slot 0 base 0.280 0.170 0.090
+[2026.12.28-02.31.09:514][617]LogTemp: DDEVENT xp Pip thief +20
+[2026.12.28-02.31.09:514][617]LogTemp: DDEVENT hand_tint DDRightHand mesh=hand_wpn_knife names_before=[MID_skin_16,MID_sleeve_16,MID_leather_16,MID_wood_dark_16,MID_metal_16,MID_metal_edge_16] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.31.09:514][617]LogTemp: DDEVENT tint_read skin slot 0 base 0.740 0.520 0.380
+[2026.12.28-02.31.09:514][617]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.31.09:514][617]LogTemp: DDEVENT tint_read leather slot 2 base 0.280 0.170 0.090
+[2026.12.28-02.31.09:514][617]LogTemp: DDEVENT tint_read wood_dark slot 3 base 0.250 0.160 0.080
+[2026.12.28-02.31.09:514][617]LogTemp: DDEVENT tint_read metal slot 4 base 0.420 0.440 0.470
+[2026.12.28-02.31.09:514][617]LogTemp: DDEVENT tint_read metal_edge slot 5 base 0.650 0.670 0.700
+[2026.12.28-02.31.09:515][617]LogTemp: DDEVENT hand_tint DDLeftHand mesh=hand_cast names_before=[MID_leather_14,MID_sleeve_14,MID_skin_14] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.31.09:515][617]LogTemp: DDEVENT tint_read skin slot 2 base 0.740 0.520 0.380
+[2026.12.28-02.31.09:515][617]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.31.09:515][617]LogTemp: DDEVENT tint_read leather slot 0 base 0.280 0.170 0.090
+[2026.12.28-02.31.09:515][617]LogTemp: DDEVENT hand_tint DDRightHand mesh=hand_wpn_knife names_before=[MID_skin_17,MID_sleeve_17,MID_leather_17,MID_wood_dark_17,MID_metal_17,MID_metal_edge_17] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.31.09:515][617]LogTemp: DDEVENT tint_read skin slot 0 base 0.740 0.520 0.380
+[2026.12.28-02.31.09:515][617]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.31.09:515][617]LogTemp: DDEVENT tint_read leather slot 2 base 0.280 0.170 0.090
+[2026.12.28-02.31.09:515][617]LogTemp: DDEVENT tint_read wood_dark slot 3 base 0.250 0.160 0.080
+[2026.12.28-02.31.09:515][617]LogTemp: DDEVENT tint_read metal slot 4 base 0.420 0.440 0.470
+[2026.12.28-02.31.09:515][617]LogTemp: DDEVENT tint_read metal_edge slot 5 base 0.650 0.670 0.700
+[2026.12.28-02.31.09:515][617]LogTemp: DDEVENT hand_tint DDLeftHand mesh=hand_cast names_before=[MID_leather_15,MID_sleeve_15,MID_skin_15] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.31.09:515][617]LogTemp: DDEVENT tint_read skin slot 2 base 0.740 0.520 0.380
+[2026.12.28-02.31.09:515][617]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.31.09:515][617]LogTemp: DDEVENT tint_read leather slot 0 base 0.280 0.170 0.090
+[2026.12.28-02.31.09:517][617]LogTemp: DDEVENT save autosave game=20261227-213040-E202C0 async seq=20
+[2026.12.28-02.31.16:345][  9]LogCore: Display: Tracing Screenshot "t008_qa_fixed_walls_test_004_e09_found_open" taken with size: 1280 x 720
+[2026.12.28-02.31.16:497][ 10]LogClient: High resolution screenshot saved as C:/src/a8_freeform_unreal/DelveDeeperTest/Saved/Screenshots/T008/t008_qa_fixed_walls_test_004_e09_found_open.png
+[2026.12.28-02.31.16:547][ 14]LogCore: Display: Tracing Screenshot "t008_qa_fixed_walls_test_004_e09_found_open" taken with size: 1280 x 720
+[2026.12.28-02.31.16:743][ 15]LogClient: High resolution screenshot saved as C:/src/a8_freeform_unreal/DelveDeeperTest/Saved/Screenshots/T008/t008_qa_fixed_walls_test_004_e09_found_open.png
+[2026.12.28-02.31.18:217][ 92]LogPython: PIC-e09_found_open | PASS | C:/src/a8_freeform_unreal/DelveDeeperTest/Saved/Screenshots\T008\t008_qa_fixed_walls_test_004_e09_found_open.png
+[2026.12.28-02.31.19:049][142]LogTemp: DDEVENT search hidden=hid_04 chance=0 roll=0 via=notice character=c1
+[2026.12.28-02.31.19:078][144]LogTemp: DDEVENT minimap fog floor=floor1_map_16.json known=20 hero=6,5
+[2026.12.28-02.31.19:078][144]LogTemp: DDEVENT hand_tint DDRightHand mesh=hand_wpn_knife names_before=[MID_skin_18,MID_sleeve_18,MID_leather_18,MID_wood_dark_18,MID_metal_18,MID_metal_edge_18] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.31.19:078][144]LogTemp: DDEVENT tint_read skin slot 0 base 0.740 0.520 0.380
+[2026.12.28-02.31.19:079][144]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.31.19:079][144]LogTemp: DDEVENT tint_read leather slot 2 base 0.280 0.170 0.090
+[2026.12.28-02.31.19:079][144]LogTemp: DDEVENT tint_read wood_dark slot 3 base 0.250 0.160 0.080
+[2026.12.28-02.31.19:079][144]LogTemp: DDEVENT tint_read metal slot 4 base 0.420 0.440 0.470
+[2026.12.28-02.31.19:079][144]LogTemp: DDEVENT tint_read metal_edge slot 5 base 0.650 0.670 0.700
+[2026.12.28-02.31.19:079][144]LogTemp: DDEVENT hand_tint DDLeftHand mesh=hand_cast names_before=[MID_leather_16,MID_sleeve_16,MID_skin_16] skin_write=(0.564 0.694 0.803) cloth_write=(0.450 0.450 0.450) dim=0.450 skin_dim=0.450 town=0
+[2026.12.28-02.31.19:079][144]LogTemp: DDEVENT tint_read skin slot 2 base 0.740 0.520 0.380
+[2026.12.28-02.31.19:079][144]LogTemp: DDEVENT tint_read sleeve slot 1 base 0.330 0.310 0.270
+[2026.12.28-02.31.19:079][144]LogTemp: DDEVENT tint_read leather slot 0 base 0.280 0.170 0.090
+[2026.12.28-02.31.19:083][144]LogTemp: DDEVENT save autosave game=20261227-213040-E202C0 async seq=21
+[2026.12.28-02.31.22:414][342]LogCore: Display: Tracing Screenshot "t008_qa_fixed_walls_test_005_e09_after_walk" taken with size: 1280 x 720
+[2026.12.28-02.31.22:565][343]LogClient: High resolution screenshot saved as C:/src/a8_freeform_unreal/DelveDeeperTest/Saved/Screenshots/T008/t008_qa_fixed_walls_test_005_e09_after_walk.png
+[2026.12.28-02.31.22:614][347]LogCore: Display: Tracing Screenshot "t008_qa_fixed_walls_test_005_e09_after_walk" taken with size: 1280 x 720
+[2026.12.28-02.31.22:806][348]LogClient: High resolution screenshot saved as C:/src/a8_freeform_unreal/DelveDeeperTest/Saved/Screenshots/T008/t008_qa_fixed_walls_test_005_e09_after_walk.png
+[2026.12.28-02.31.24:304][423]LogPython: PIC-e09_after_walk | PASS | C:/src/a8_freeform_unreal/DelveDeeperTest/Saved/Screenshots\T008\t008_qa_fixed_walls_test_005_e09_after_walk.png

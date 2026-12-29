@@ -1,0 +1,9 @@
+[T008-critic-talk] agent=development-critic exit=0 error=False turns=85 cost_usd=0.2796566000000001 staged=False permission_denials=6
+ait as a day trigger, on how long a closed option stays closed, and on whether gifts feed the negotiation roll. The rules cannot be fixed until these are decided.
+- Owner: Systems Designer. Fix the closure duration, the Wait day trigger, the gift term, the buy-refusal trigger, the boss walk-away, the loot-refusal outcome and the cap wording, per the report's findings 1–8.
+- Owner: Narrative Designer. Fix the lines the report quotes (`talk_lines.json` at lines 64, 78, 102, 116, 140, 180, 202, 203, 206, 211), the unused blanks, and the repeated "Business is business".
+- Owner: user. Loot count is open (`talk-rules.md:48`); the refused gift's fate and the boss's name are undecided.
+- Lore gap: `work/lore.md` holds only Hobb Teague's entry. There is no monster, boss, faction or talk lore to check the lines against.
+- FACT-FINDERS: Systems Analyst - The talk rules disagree with the GDD on whether Wait advances a day, and on how long a closed option stays closed. The gift term was also removed from a roll the GDD names gifts in. The user must decide the GDD wording before the rules can be fixed. Please help the Producer work out the order of those decisions.
+
+REVIEW: reject - The talk rules close a failed peace or hint until the next day where the GDD says closure lasts until favor improves, they say a day passes only at rest though the GDD also passes a day on Wait, and the gift, buy, boss and loot-refusal paths are not settled the same way across the rules, the lines and the GDD.

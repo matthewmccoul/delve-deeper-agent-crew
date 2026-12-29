@@ -1,0 +1,854 @@
+{"t": 1798198024.9444385, "id": "consult-ai-integration-engineer.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798198027.9734585, "id": "consult-ai-integration-engineer.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798198031.0010958, "id": "consult-software-engineer.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798198034.0313418, "id": "consult-systems-designer.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798198037.056583, "id": "consult-systems-designer.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798198064.398466, "id": "consult-ai-integration-engineer.1", "event": "answered", "why": "The lead has settled which API, in their own words: 'build them without an API key, but give them space for me to integrate in an anthropic api when i'm ready'. So shape the stand-in for one Anthropic call per watcher: the day's deeds as text in, and a small fixed JSON answer out (score, mood word, chosen authored option). Other providers can wait.", "about": ""}
+{"t": 1798198064.6362903, "id": "consult-systems-designer.2", "event": "sent", "team": "research", "about": ""}
+{"t": 1798198064.6444516, "id": "consult-ai-integration-engineer.2", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798198064.64515, "id": "consult-software-engineer.1", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798198064.6456702, "id": "consult-systems-designer.1", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798198065.0206468, "id": "consult-systems-designer.1", "event": "failed", "why": "no report was written"}
+{"t": 1798198065.0228348, "id": "consult-software-engineer.1", "event": "failed", "why": "no report was written"}
+{"t": 1798198141.580871, "id": "consult-systems-designer.2", "event": "report", "file": "work/T008/fact_finding/consult-systems-designer.2-research.md"}
+{"t": 1798198205.2204576, "id": "consult-software-engineer.1", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798198205.2218258, "id": "consult-systems-designer.1", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798198476.756385, "id": "sw-chests.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798198539.7004306, "id": "sw-chests.1", "event": "answered", "why": "chest_03 faces -y (yaw 270 in chests.json); the test stood beside it, against the wall, not in front. The safety net should remember the last solid floor. Both are in the brief sw-chests-2.", "about": ""}
+{"t": 1798198856.827004, "id": "consult-systems-designer.1", "event": "report", "file": "work/T008/fact_finding/consult-systems-designer.1-ctp.md"}
+{"t": 1798198902.0439408, "id": "consult-software-engineer.1", "event": "report", "file": "work/T008/fact_finding/consult-software-engineer.1-ctp.md"}
+{"t": 1798198975.2384756, "id": "consult-ai-integration-engineer.2", "event": "report", "file": "work/T008/fact_finding/consult-ai-integration-engineer.2-ctp.md"}
+{"t": 1798199413.3764968, "id": "sys-day.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798199419.0309005, "id": "sys-day.1", "event": "answered", "why": "The last search found that these games publish no such numbers, so a second one would cost time for nothing. Your 25% ambush and 20% recovery stand as proposals, kept in day_rules.json, and the first real play tells us if they feel right.", "about": ""}
+{"t": 1798199431.4817674, "id": "narr-watchers.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798199441.4739964, "id": "narr-watchers.1", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798199524.9810054, "id": "collision-map.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798199551.812205, "id": "collision-map.1", "event": "answered", "why": "No clash has happened. I checked every engineer's edits: day, seer and map each add their own lines to the save files with small Edits, and none has lost any. A note now asks every engineer to work that way. If one is ever lost, one owner for the save files is the answer, as you say.", "about": ""}
+{"t": 1798199708.8682165, "id": "ui-screens.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798199711.9369416, "id": "ui-screens.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798199720.6259277, "id": "ui-screens.1", "event": "sent", "team": "research", "about": ""}
+{"t": 1798199728.543491, "id": "ui-screens.2", "event": "answered", "why": "This is already with the Critical Thinking Pipeline: the Narrative Designer asked the same thing (narr-watchers.1). When the answer comes it goes to whoever builds the page about the night.", "about": ""}
+{"t": 1798199745.1606514, "id": "ai-watchers.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798199792.8076694, "id": "ui-screens.1", "event": "report", "file": "work/T008/fact_finding/ui-screens.1-research.md"}
+{"t": 1798199798.2614932, "id": "ai-watchers.1", "event": "answered", "why": "The project already answers both. Eight of its files read and write JSON this way and compile, so the Software Engineer copies their pattern. The log category must not be defined twice under one name in our single module, so yours becomes LogDDJudge. Both are in the brief sw-watchers.", "about": ""}
+{"t": 1798199826.3276572, "id": "world-floor.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798199829.402172, "id": "world-floor.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798199861.651131, "id": "world-floor.1", "event": "answered", "why": "Settled by the Producer from the data: only the Thief has any bonus for picking, and the GDD says some characters cannot pick, so only the Thief picks. A failed try can be tried again. The Software Engineer puts a can_pick mark for each class into rules.json (sw-traps).", "about": ""}
+{"t": 1798199861.8341434, "id": "world-floor.2", "event": "answered", "why": "The QA Tester walks the main way on foot in the next whole play (qa-wholegame-2), which settles it better than another scan.", "about": ""}
+{"t": 1798200006.3370316, "id": "narr-watchers.1", "event": "report", "file": "work/T008/fact_finding/narr-watchers.1-ctp.md"}
+{"t": 1798200903.0435991, "id": "sys-talk.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798200929.7917113, "id": "sys-talk.1", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798201147.4525435, "id": "narr-mornings.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798201154.8361433, "id": "narr-mornings.1", "event": "answered", "why": "You are right, and it is settled as a rule: an up line names only a deed that raised the score, a down line only one that lowered it, the biggest one first, and with none on that side the line has no deed in it. It is in the brief of the engineer who builds the morning after (sw-night), and seen in play when they test it.", "about": ""}
+{"t": 1798201541.6593497, "id": "sys-talk.1", "event": "report", "file": "work/T008/fact_finding/sys-talk.1-ctp.md"}
+{"t": 1798201676.7602546, "id": "consult-ai-integration-engineer.2", "event": "unused", "via": "watch"}
+{"t": 1798203233.4589455, "id": "sys-talk-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798203248.7117379, "id": "sys-talk-2.1", "event": "answered", "why": "It is in the game project: FDDRules::TalkPassChancePct, DDRules.cpp around line 1584 and DDRules.h around line 261, with four settings read near DDRules.cpp line 423 and talk_pass_ entries in rules.json. Nothing calls it, so the engineer simply takes it out (sw-talk).", "about": ""}
+{"t": 1798203601.7060323, "id": "curator-races-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798203622.5139163, "id": "curator-races-2.1", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798203936.8549347, "id": "watchers", "event": "noes-1", "via": "watch"}
+{"t": 1798204250.4102159, "id": "curator-races-2.1", "event": "report", "file": "work/T008/fact_finding/curator-races-2.1-ctp.md"}
+{"t": 1798205391.831032, "id": "sw-hands.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798205436.6368325, "id": "sw-hands.1", "event": "answered", "why": "The dark tone does reach the hand. In the 7:59 AM run the game wrote 0.292 0.237 0.193 for Brin's skin, against 0.497 0.546 0.585 for the light tone, and in the two pictures the same spot on the hand measures 162 72 27 for Brin and 223 145 73 for the light hero. It looks lighter than expected because the torch is very close and tone 3 is only the second darkest of the five. Nothing in the tint needs mending.", "about": ""}
+{"t": 1798205862.8081915, "id": "curator-races-3.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798205877.640812, "id": "curator-races-3.1", "event": "answered", "why": "Good enough for a rough demo, and no more rounds on it now. It is read at once as a big, furred, blue-faced creature and not as a person, nothing pink shows, and the lead asked for a game that is recognizable, if rough. The tusks don't matter for that. The torn edges of the fur stay on the list of things to polish. The Style Guide Agent looks at it once next.", "about": ""}
+{"t": 1798206363.7659094, "id": "narr-mend.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798206387.1149163, "id": "narr-mend.1", "event": "answered", "why": "The same team looked at the sight rule at 7 AM (work/T008/fact_finding/narr-watchers.1-ctp.md) and proposed the very rule used here: what the record holds, what could be seen from where they stand, or what they were told. The Critic is reading the changed lines next. Lines that speak of how things stand, and not of how they changed, are fine. The gods now act by how they stand toward the hero that night, whether or not it has just moved.", "about": ""}
+{"t": 1798206623.2254343, "id": "sw-chests-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798206651.1800346, "id": "sw-chests-2.1", "event": "answered", "why": "Found in the editor log that was kept (Saved/Logs/DelveDeeperTest-backup-2026.12.25-13.10.14.log, times UTC, five hours ahead of Eastern). It is neither the chest nor a trap nor the fall-back: two creatures, fig_enc_new_06_1 and _2, walked up during the test and hit the thief for 6 and then 4 of 9 health. The hero was dead at 13:06:25.3 and opened the chest at 13:06:26.5, so the real fault is that a fallen hero can still act. The new job sw-fallen mends that. The chest itself did everything right, save and load too.", "about": ""}
+{"t": 1798206762.2165961, "id": "races", "event": "noes-1", "via": "watch"}
+{"t": 1798206825.6872454, "id": "sw-switch.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798206882.8545196, "id": "sw-switch.1", "event": "answered", "why": "A player's game has no editor windows, so nothing could ever lie over that button for a player. You found the cause. Since 8:58 AM Eastern the test script minimizes the floating Content Browser by itself in every run, so the click can be tried as a player would do it. The short job sw-switch-2 does that once.", "about": ""}
+{"t": 1798206964.7673528, "id": "curator-races-2.1", "event": "unused", "via": "watch"}
+{"t": 1798207135.6442127, "id": "inquiry-systems-sendback-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798207138.7388024, "id": "races", "event": "noes-2", "via": "watch"}
+{"t": 1798207190.4439425, "id": "inquiry-systems-sendback-2.1", "event": "answered", "why": "The line itself says none is needed.", "about": ""}
+{"t": 1798207202.213879, "id": "critic-talk.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798207205.3129582, "id": "negotiate", "event": "noes-1", "via": "watch"}
+{"t": 1798207253.7039812, "id": "critic-talk.1", "event": "pushed", "via": "watch", "since": 2}
+{"t": 1798208081.71278, "id": "critic-talk.1", "event": "answered", "why": "The Systems Analyst was asked at 9:01 AM (inquiry-systems-sendback-3). The GDD's own words settle Wait, closure and gifts, so those did not have to wait for the lead: they are in the brief of sys-talk-3.", "about": ""}
+{"t": 1798210482.2244494, "id": "style-hands.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798210500.436886, "id": "style-hands.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798210564.0150208, "id": "style-hands.1", "event": "pushed", "via": "watch", "since": 2}
+{"t": 1798210597.0581045, "id": "style-hands.1", "event": "answered", "why": "The Systems Analyst says yes, as a proposal, and the lead decides what goes into the style guide. Until then the note t008-town-daylight is enough: judge town by it. The town is sunny outside; the picture was taken in the shade, and sw-town-rooms will light the rooms and take a new one in the sun.", "about": ""}
+{"t": 1798213895.4843965, "id": "sw-fallen.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798213898.5933442, "id": "sw-fallen.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798213901.7023802, "id": "critic-talk-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798213904.81331, "id": "negotiate", "event": "noes-2", "via": "watch"}
+{"t": 1798213923.0376198, "id": "sw-day-play.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798213926.1446583, "id": "sw-day-play.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798213944.365797, "id": "critic-talk-2.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798214007.9337234, "id": "sw-hand-cold.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798214041.282258, "id": "critic-talk-2.1", "event": "pushed", "via": "watch", "since": 2}
+{"t": 1798214093.2774594, "id": "sw-fallen.1", "event": "answered", "why": "The design answers it (GDD 46-47 and 326): the body is found and returned, and the healer revives it for gold. sw-fallen-2 builds that.", "about": ""}
+{"t": 1798214093.491949, "id": "sw-fallen.2", "event": "answered", "why": "Answered by the design; no player is left stuck, because the healer revives for whatever gold there is. The missing buttons go to sw-fallen-2.", "about": ""}
+{"t": 1798214093.6991389, "id": "sw-day-play.1", "event": "answered", "why": "The game was not asked for the coin. Until 10:01 the test helper always chose the first subject, and this run was at 9:55. The Producer runs it again now.", "about": ""}
+{"t": 1798214093.9124677, "id": "sw-day-play.2", "event": "answered", "why": "Intended. Friendship takes several days: at most 15 a night and one coin a day. The Producer decided the caps; they are proposals and easy to change.", "about": ""}
+{"t": 1798214094.1350014, "id": "critic-talk-2.1", "event": "answered", "why": "Asked and answered in inquiry-systems-sendback-4. The turn-back comes out (sys-talk-4). The settlements brief exists at the path you named.", "about": ""}
+{"t": 1798214094.3514125, "id": "sw-hand-cold.1", "event": "answered", "why": "It can be measured, so sw-hand-cold-2 measures it, one change at a time. If that does not settle it, the pipeline gets the question.", "about": ""}
+{"t": 1798214210.7266545, "id": "sys-talk-4.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798214213.8471887, "id": "sys-talk-4.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798214215.4291894, "id": "sys-talk-4.1", "event": "answered", "why": "The Critic looks at exactly that next, in critic-talk-3, as soon as the lines are in step.", "about": ""}
+{"t": 1798214474.0885818, "id": "curator-races-4.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798214493.9191637, "id": "curator-races-4.1", "event": "answered", "why": "The specks are the colour of skin, and the same pull-in that cured the chest is quick to try on the arms. curator-races-5 does that and says whether it helped.", "about": ""}
+{"t": 1798214992.7362714, "id": "sys-seer-look.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798215000.206424, "id": "sys-seer-look.1", "event": "answered", "why": "Decided by the Producer as a stand-in, easy to change: a failed vision costs half and that day's chance, one reading a day. The lead is told.", "about": ""}
+{"t": 1798216142.557685, "id": "sw-haggle.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798216155.407477, "id": "sw-haggle.1", "event": "answered", "why": "No picture is needed: a picture is for looking once and is never a gate. The test's own rows show the win, the loss and the new try. The QA Tester looks at the shop page once when it plays.", "about": ""}
+{"t": 1798216206.1466124, "id": "curator-races-5.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798216209.272926, "id": "curator-races-5.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798216233.3880558, "id": "curator-races-5.1", "event": "answered", "why": "The Producer looked at the sheet and the close-ups. The belt, the shirt and the hem pass. Skin at the hips and specks at the seams get one more short job, curator-races-6: the skin under the clothes is taken away. The Style Guide Agent judges the figures once they are in the game.", "about": ""}
+{"t": 1798216233.6048439, "id": "curator-races-5.2", "event": "answered", "why": "The Producer looked at the sheet and the close-ups. The belt, the shirt and the hem pass. Skin at the hips and specks at the seams get one more short job, curator-races-6: the skin under the clothes is taken away. The Style Guide Agent judges the figures once they are in the game.", "about": ""}
+{"t": 1798216953.696672, "id": "sw-rest.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798216956.8140762, "id": "sw-rest.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798216982.0065928, "id": "sw-rest.1", "event": "answered", "why": "Settled by the Producer, easy to change: hunted means a living creature is chasing or fighting the hero right now. Built in sw-rest-2.", "about": ""}
+{"t": 1798216982.2358003, "id": "sw-rest.2", "event": "answered", "why": "The two calls are fine as they are; no shared helper is needed for a demo.", "about": ""}
+{"t": 1798217413.6949697, "id": "sw-town-rooms.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798217416.830854, "id": "sw-town-rooms.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798217429.227845, "id": "sw-town-rooms.1", "event": "answered", "why": "The picture is from December 24, with an older set of arms, and no picture from today shows the discs. Dropped unless they turn up again. The Producer is running the room pictures.", "about": ""}
+{"t": 1798217525.8781316, "id": "sw-rest-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798217560.0523014, "id": "sw-rest-2.1", "event": "answered", "why": "Both were settled in the brief: hunted is a living creature that has noticed, chases or strikes; the repeated lines are fine. The work goes on in sw-rest-key and sw-rest-ambush, from this engineer's own plan.", "about": ""}
+{"t": 1798217710.6608596, "id": "style-chests.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798217713.798994, "id": "chests", "event": "noes-1", "via": "watch"}
+{"t": 1798217777.495308, "id": "sw-talk.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798217795.755071, "id": "style-chests.1", "event": "pushed", "via": "watch", "since": 2}
+{"t": 1798217869.957352, "id": "sw-talk.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798217870.303442, "id": "style-chests.1", "event": "answered", "why": "By the guide as it is written, no to both: red is for danger, and amber only for what is selected. The lining goes dark and the lock becomes iron (curator-chests-2); the outline is built once for everything (sw-outline).", "about": ""}
+{"t": 1798217870.5394435, "id": "sw-talk.1", "event": "answered", "why": "The GDD settles it: the bandits begin threatening, which is 20 to 39. The watchers file now starts them at 30.", "about": ""}
+{"t": 1798217933.6528397, "id": "sys-hobb-look.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798217951.9225712, "id": "sw-watchers.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798217970.2031317, "id": "sw-rest-key.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798217973.3536067, "id": "sw-rest-key.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798218037.0721817, "id": "sys-haggle-look.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798218151.5045924, "id": "sys-hobb-look.1", "event": "answered", "why": "Answered from the records: the play-test ran at 11:04 AM with the old watchers.json, where the one coin a day was worth 6 (6 + 1 for the greeting = 7). The new file, worth 3, went in at about 11:50. It is +4 a night from now on. No coin is counted twice.", "about": ""}
+{"t": 1798218151.7440784, "id": "sw-watchers.1", "event": "answered", "why": "Not to wait. The Producer built it: a god's point is saved with the watcher (check_bonus, check_name, action_id), lasts one night, and counts as one point of the ability modifier. DDWatchers::CheckBonusFor(hero, check) gives the sum. Haggling and searching read it now; talking will.", "about": ""}
+{"t": 1798218151.9893458, "id": "sw-rest-key.1", "event": "answered", "why": "The code did compile. Another build, started seconds before yours, picked up the same files (build_20261225T165523Z and 165850Z both compiled DDAmbush, DDDemoCharacter and DDMenuShop, Succeeded). 'Up to date' means somebody already built it. No forcing is needed.", "about": ""}
+{"t": 1798218152.2331777, "id": "sys-haggle-look.1", "event": "answered", "why": "No. A picture is never a gate here. The price before and after a win will be tested in sw-haggle-2, and the picture is taken in that same run.", "about": ""}
+{"t": 1798218176.5039127, "id": "curator-races-6.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798218188.5594287, "id": "curator-races-6.1", "event": "sent", "team": "research", "about": ""}
+{"t": 1798218260.6212661, "id": "curator-races-6.1", "event": "report", "file": "work/T008/fact_finding/curator-races-6.1-research.md"}
+{"t": 1798219816.1119087, "id": "curator-traps.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798219835.9477947, "id": "curator-traps.1", "event": "answered", "why": "None of the three blocks it. Metres are right: the pipeline scales by 100. Two pits are right: the game needs the shut one and the broken one. The wall piece's pivot at its face centre is what 'about 120 cm up' means. How they look is the Style Guide Agent's to judge, once they stand in the game.", "about": ""}
+{"t": 1798221015.5155644, "id": "sw-traps.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798221039.883158, "id": "sw-traps.1", "event": "answered", "why": "The pit keeps one roll to resist, like the gust. A hero who resists catches the edge and is not hurt. One who does not is hurt, and the view drops 60 cm and comes back up, because the floor under it is solid. It is in the brief for the trap looks. It is a proposal.", "about": ""}
+{"t": 1798221045.5925846, "id": "sw-sound.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798221071.250114, "id": "sw-sound.1", "event": "answered", "why": "You are right: a chest with gold, or with a potion that joins the others in the pack, is not a broken chest. The move now also counts gold and the game's own chest line.", "about": ""}
+{"t": 1798221124.5383468, "id": "sw-moves.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798221132.7743354, "id": "sw-moves.1", "event": "answered", "why": "The test changed between those games, not the door. Until about 11:20 AM the move asked the store whether the door was open, and the store writes down only doors that were unlocked or broken, never plain ones. So the 11:03 test would have said shut whatever the door did, and since E opens and shuts, three presses proved nothing. The move now looks at the door itself, and plain doors have opened on the first press each time since. A plain door writes no DDEVENT line; that is how it is built.", "about": ""}
+{"t": 1798221248.8901243, "id": "sw-fallen-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798221252.0390296, "id": "sw-fallen-2.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798221361.1681256, "id": "sw-outline.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798221425.1161354, "id": "sw-fallen-2.1", "event": "answered", "why": "Found by the Producer in the code. The page's button has a setting, greyed, that had no starting value, so a button could come up switched off by chance. A switched-off button is cut out of the path under the pointer, which is just what the log showed. It starts as false now.", "about": ""}
+{"t": 1798221425.3542287, "id": "sw-fallen-2.2", "event": "answered", "why": "Escape does nothing on that page, by design, so it can't be closed by accident. The real gap was next to it: a hero who couldn't pay was left with a closed page and a dead hero. Now the page stays and shows who can go on. The lead's ruling of December 24 stands: the body waits until the fee is paid. The Producer's own rule, that the healer takes what there is, is withdrawn; the engineer was right to keep the lead's.", "about": ""}
+{"t": 1798221425.591022, "id": "sw-outline.1", "event": "answered", "why": "The line marks what the E key would act on, because that is what it is for: a person, a chest, a door, a found trap. Monsters are not used with E and get none. It must not show through a wall, and neither must the prompt: one check that nothing solid stands between the eye and the target.", "about": ""}
+{"t": 1798221621.9765217, "id": "curator-races-7.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798221680.0621293, "id": "curator-races-7.1", "event": "answered", "why": "Neither. The Producer measured the shirt: it is split along its seams by 1 to 4 mm, and lit skin shows through. The way to tell without Unreal is to count the open edges; the script is measure_cracks.py beside the models. The next brief has it.", "about": ""}
+{"t": 1798224329.9015915, "id": "curator-races-2.1", "event": "answered", "why": "Not used. The Producer had told the Asset Curator what to change before the team's report came in, and the Yeti's fur has been fixed since.", "about": ""}
+{"t": 1798224621.1977332, "id": "sw-hand-cold-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798224625.184926, "id": "sw-hand-cold-2.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798224729.5122755, "id": "sw-hand-cold-2.1", "event": "report", "file": "work/T008/fact_finding/sw-hand-cold-2.1-analyst.md"}
+{"t": 1798224742.8983173, "id": "day", "event": "noes-1", "via": "watch"}
+{"t": 1798224979.1633935, "id": "sw-outline-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798224995.0406146, "id": "sw-outline-2.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798225176.1607902, "id": "sw-outline-2.1", "event": "report", "file": "work/T008/fact_finding/sw-outline-2.1-analyst.md"}
+{"t": 1798225316.1878643, "id": "curator-races-8.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798225376.1004581, "id": "curator-races-8.1", "event": "sent", "team": "research", "about": ""}
+{"t": 1798225440.789521, "id": "curator-races-8.1", "event": "report", "file": "work/T008/fact_finding/curator-races-8.1-research.md"}
+{"t": 1798231972.7733338, "id": "analyst-failure-02.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798231986.4150357, "id": "analyst-failure-02.1", "event": "answered", "why": "It is already written down. orchestration/token_pace.py lines 319-335: run() stops a job when time since its start, minus the time it spent crawling, reaches the limit, so 4500 s means 75 minutes of work at full pace. sw-map-play ran 8:50 AM to 3:50 PM Eastern, and most of that was slow time (up to 10:50 AM, and 1:10 PM to 3:50 PM), so it was stopped at its real limit and not by a fault. Other jobs of the same age have limits of 5400 s. orchestration/invoke_agent.sh line 134 makes the time in the live file name after the wait at the pace gate (line 71), so it is the time the agent really began, and a job can be launched much earlier than that.", "about": ""}
+{"t": 1798232036.6079507, "id": "sw-hand-cold-3.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798232039.7760174, "id": "sw-hand-cold-3.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798232042.9446156, "id": "sw-hand-cold-3.3", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798232057.1481085, "id": "sw-hand-cold-3.2", "event": "answered", "why": "It went to the Development Systems Analyst together with sw-hand-cold-3.1, on one sheet. The look is already decided: the hand matches the townspeople's skin in the same light.", "about": ""}
+{"t": 1798232057.4134574, "id": "sw-hand-cold-3.3", "event": "answered", "why": "Already decided on December 25: the town's light stays as it is and the hand is matched to the townspeople, so no such test is needed and none will be run.", "about": ""}
+{"t": 1798232062.1840684, "id": "sw-hand-cold-3.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798232076.4361281, "id": "sw-races.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798232139.7729027, "id": "sw-races.1", "event": "sent", "team": "research", "about": ""}
+{"t": 1798232167.600884, "id": "sw-hand-cold-3.1", "event": "report", "file": "work/T008/fact_finding/sw-hand-cold-3.1-analyst.md"}
+{"t": 1798232181.994208, "id": "sw-rest-ambush.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798232197.3910806, "id": "sw-races.1", "event": "report", "file": "work/T008/fact_finding/sw-races.1-research.md"}
+{"t": 1798232225.286325, "id": "sw-rest-ambush.1", "event": "sent", "team": "research", "about": ""}
+{"t": 1798232302.0170655, "id": "sw-rest-ambush.1", "event": "report", "file": "work/T008/fact_finding/sw-rest-ambush.1-research.md"}
+{"t": 1798232519.500264, "id": "curator-races-9.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798232543.4654157, "id": "curator-races-9.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798232626.1255343, "id": "curator-races-9.1", "event": "report", "file": "work/T008/fact_finding/curator-races-9.1-analyst.md"}
+{"t": 1798232629.1727629, "id": "inquiry-systems-curator-races-9-1.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798232646.4174042, "id": "inquiry-systems-curator-races-9-1.1", "event": "answered", "why": "Not needed now. On December 25 at 4:03 PM Eastern the Producer decided that the Elf goes without the coat for the rough demo (work/T008/briefs/T008-curator-races-10.md), as your own answer described. If the coat comes back later, this count is a good first step, and it is kept in the records.", "about": ""}
+{"t": 1798234804.893332, "id": "sw-chest-looks.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798234816.0019004, "id": "sw-chest-looks.1", "event": "answered", "why": "This is a check and not a question for a team. The next job on the chests, sw-chest-new-tops, does it: it brings in the newest models, looks at when the heap of gold shows, and checks the flash and the sound in the log. The Style Guide Agent looks at the pictures after that.", "about": ""}
+{"t": 1798234868.8201497, "id": "sw-hand-cold-3.1", "event": "unused", "via": "watch"}
+{"t": 1798235008.8433893, "id": "sw-rest-ambush.1", "event": "unused", "via": "watch"}
+{"t": 1798235528.8419538, "id": "qa-wholegame-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798235550.418633, "id": "qa-wholegame-2.1", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798236000.207771, "id": "curator-races-11.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798236035.9319112, "id": "curator-races-11.1", "event": "sent", "team": "research", "about": ""}
+{"t": 1798236121.1350832, "id": "curator-races-11.1", "event": "report", "file": "work/T008/fact_finding/curator-races-11.1-research.md"}
+{"t": 1798236270.7052522, "id": "qa-wholegame-2.1", "event": "report", "file": "work/T008/fact_finding/qa-wholegame-2.1-ctp.md"}
+{"t": 1798237696.5316238, "id": "sw-map-marks.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798237714.008421, "id": "sw-map-marks.1", "event": "answered", "why": "The UI/UX Designer is one of the crew and looks at the new map right now (ux-map-look-2). The question is in its brief and in the engineer's report, which it reads.", "about": ""}
+{"t": 1798238201.4353025, "id": "sw-seer-more.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798238215.7419596, "id": "sw-seer-more.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798238265.4263492, "id": "sw-outline-3.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798238268.6156125, "id": "sw-outline-3.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798238283.7243128, "id": "sw-outline-3.2", "event": "answered", "why": "The same request as sw-outline-3.1, word for word. That one is on its way to the Development Systems Analyst.", "about": ""}
+{"t": 1798238284.0274117, "id": "sw-outline-3.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798239017.034552, "id": "hands", "event": "noes-2", "via": "watch"}
+{"t": 1798239065.8284295, "id": "sw-puzzle.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798239107.489239, "id": "sw-outline-3.1", "event": "report", "file": "work/T008/fact_finding/sw-outline-3.1-analyst.md"}
+{"t": 1798239112.7540913, "id": "sw-seer-more.1", "event": "report", "file": "work/T008/fact_finding/sw-seer-more.1-analyst.md"}
+{"t": 1798239114.686716, "id": "sw-races-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798239117.8750725, "id": "inquiry-systems-sw-seer-more-1.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798239121.0708175, "id": "sw-races-2.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798239174.6395488, "id": "sw-races-2.1", "event": "answered", "why": "This is decided and written down. The Producer dropped the Elf's coat at 4:03 PM on December 25: shirt, trousers and boots, in the Elf's own colours. It is in the briefs of curator-races-10 and sw-races-4. The missing clothes_2 is that coat, so no comparison is needed. sw-races-4 brings in the newest bodies and takes the coat off the Elf's list in looks.json.", "about": ""}
+{"t": 1798239175.020635, "id": "inquiry-systems-sw-seer-more-1.1", "event": "answered", "why": "It is in our own files. DDMinimap.cpp, lines 661 and 684: the map is drawn north up. dungeon_layout.json and floor1_map_16.json give the axes: from the mine mouth to the storeroom is -1400 in X and +3200 in Y, and on the map 2 cells left and 4 cells down. So on the map east is +X and south is +Y. The seer counts +X as north and +Y as east (DDSeer.cpp, line 315), which does not agree. The job sw-seer-north mends it.", "about": ""}
+{"t": 1798239182.6025045, "id": "sw-puzzle.1", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798239337.7312357, "id": "sw-chest-new-tops.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798239340.9431531, "id": "inquiry-systems-sendback-9.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798239362.901537, "id": "sw-chest-new-tops.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798239363.114741, "id": "inquiry-systems-sendback-9.1", "event": "sent", "team": "research", "about": ""}
+{"t": 1798239440.2847202, "id": "inquiry-systems-sendback-9.1", "event": "report", "file": "work/T008/fact_finding/inquiry-systems-sendback-9.1-research.md"}
+{"t": 1798239461.6960757, "id": "sw-chest-new-tops.1", "event": "report", "file": "work/T008/fact_finding/sw-chest-new-tops.1-analyst.md"}
+{"t": 1798239985.7018874, "id": "sw-puzzle.1", "event": "report", "file": "work/T008/fact_finding/sw-puzzle.1-ctp.md"}
+{"t": 1798240137.7638364, "id": "inquiry-systems-sw-puzzle-1.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798240158.5198648, "id": "inquiry-systems-sw-puzzle-1.1", "event": "answered", "why": "It is written down in our own tests. Tests/t006_qa_dungeon_test.py, lines 155 to 182, reads a HitResult with h.to_tuple(), or with unreal.GameplayStatics.break_hit_result(h) if that is missing. t006_scan_test.py and t006_scan_houses_test.py do the same. The job sw-carving is pointed to it.", "about": ""}
+{"t": 1798240217.1569276, "id": "sw-night.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798240224.1792061, "id": "sw-night.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798240555.5660236, "id": "sw-night.1", "event": "report", "file": "work/T008/fact_finding/sw-night.1-analyst.md"}
+{"t": 1798241819.3124862, "id": "sw-outline-3.1", "event": "unused", "via": "watch"}
+{"t": 1798242583.3779783, "id": "sw-fights.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798242586.5887032, "id": "sw-fights.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798242589.7945154, "id": "sw-fights.3", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798242599.9851458, "id": "sw-fights.1", "event": "answered", "why": "This is work for one of our own, the Systems Designer, and not for a fact-finding team. It is written as the job sys-fights-look, in the lane fights, and waits until the week's tokens start over on Wednesday at 6 PM Eastern.", "about": ""}
+{"t": 1798242600.327413, "id": "sw-fights.3", "event": "answered", "why": "This is work for the QA Tester. It is in the brief of qa-wholegame-3, which waits until the week's tokens start over on Wednesday at 6 PM Eastern.", "about": ""}
+{"t": 1798242606.160462, "id": "sw-fights.2", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798242669.2079885, "id": "sw-fetch-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798242672.4386256, "id": "sw-fetch-2.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798242696.1520677, "id": "sw-fetch-2.1", "event": "answered", "why": "It is written down. work/T007/design/rules.md, line 99: \"A new character starts with 20 gold, one healing potion and class gear\". DDRules.h, line 114, has the same 20. The 10 in the brief was the healer's fee (rules.md, line 77), put in the wrong place by the Producer. The test should want 20 before the fee and 10 after it.", "about": ""}
+{"t": 1798242703.3538947, "id": "sw-fights.2", "event": "report", "file": "work/T008/fact_finding/sw-fights.2-analyst.md"}
+{"t": 1798242704.1408129, "id": "sw-fetch-2.2", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798242827.3216503, "id": "sw-fetch-2.2", "event": "report", "file": "work/T008/fact_finding/sw-fetch-2.2-analyst.md"}
+{"t": 1798286119.408125, "id": "analyst-failure-03.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798286887.248818, "id": "analyst-failure-03.1", "event": "sent", "team": "research", "about": ""}
+{"t": 1798286940.6115353, "id": "analyst-failure-03.1", "event": "failed", "why": "no report was written"}
+{"t": 1798287157.3626997, "id": "sw-after-death.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798287221.4178627, "id": "sw-carving.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798287235.3148668, "id": "sw-carving.1", "event": "sent", "team": "research", "about": ""}
+{"t": 1798287239.8235824, "id": "sw-races-3.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798287243.0401273, "id": "sw-races-3.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798287305.7598803, "id": "sw-carving.1", "event": "report", "file": "work/T008/fact_finding/sw-carving.1-research.md"}
+{"t": 1798287306.6276054, "id": "sw-after-death.1", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798291063.1285958, "id": "sw-races-3.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798291066.3335137, "id": "sw-races-3.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798291069.5345454, "id": "analyst-failure-03.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798291072.7338934, "id": "sw-after-death.1", "event": "late", "via": "watch"}
+{"t": 1798291075.9337993, "id": "sw-carving.1", "event": "unused", "via": "watch"}
+{"t": 1798291111.4616623, "id": "sw-races-3.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798291124.7514832, "id": "sw-races-3.2", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798291229.0664423, "id": "sw-races-3.1", "event": "report", "file": "work/T008/fact_finding/sw-races-3.1-analyst.md"}
+{"t": 1798291229.9159486, "id": "sw-races-3.2", "event": "sent", "team": "research", "about": ""}
+{"t": 1798291293.7883759, "id": "sw-races-3.2", "event": "report", "file": "work/T008/fact_finding/sw-races-3.2-research.md"}
+{"t": 1798291294.2511992, "id": "analyst-failure-03.1", "event": "sent", "team": "research", "about": ""}
+{"t": 1798291364.3183117, "id": "analyst-failure-03.1", "event": "report", "file": "work/T008/fact_finding/analyst-failure-03.1-research.md"}
+{"t": 1798322644.198667, "id": "sw-races-3.1", "event": "unused", "via": "watch"}
+{"t": 1798322647.4046934, "id": "sw-races-3.2", "event": "unused", "via": "watch"}
+{"t": 1798322650.605994, "id": "analyst-failure-03.1", "event": "unused", "via": "watch"}
+{"t": 1798330396.2613678, "id": "sw-outline-4.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798330404.5834768, "id": "sw-outline-4.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798330620.1053593, "id": "sw-outline-4.1", "event": "report", "file": "work/T008/fact_finding/sw-outline-4.1-analyst.md"}
+{"t": 1798330643.410427, "id": "sw-trap-looks.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798330646.6437025, "id": "sw-hobb-rumor.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798330646.9325085, "id": "sw-trap-looks.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798330653.6841533, "id": "sw-hobb-rumor.1", "event": "sent", "team": "research", "about": ""}
+{"t": 1798330727.9105275, "id": "sw-hobb-rumor.1", "event": "report", "file": "work/T008/fact_finding/sw-hobb-rumor.1-research.md"}
+{"t": 1798331714.69067, "id": "sw-seer-north.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798331719.3705044, "id": "sw-seer-north.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798331961.3182905, "id": "sw-trap-looks.1", "event": "report", "file": "work/T008/fact_finding/sw-trap-looks.1-analyst.md"}
+{"t": 1798333523.9804804, "id": "sw-seer-north.1", "event": "report", "file": "work/T008/fact_finding/sw-seer-north.1-analyst.md"}
+{"t": 1798333647.3770359, "id": "analyst-failure-04.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798334841.7503994, "id": "sw-back-after-death.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798334846.4212306, "id": "sw-back-after-death.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798335045.882947, "id": "sw-back-after-death.1", "event": "report", "file": "work/T008/fact_finding/sw-back-after-death.1-analyst.md"}
+{"t": 1798335058.9507954, "id": "inquiry-systems-sw-back-after-death-1.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798335063.0277143, "id": "inquiry-systems-sw-back-after-death-1.1", "event": "sent", "team": "research", "about": ""}
+{"t": 1798335145.1411247, "id": "inquiry-systems-sw-back-after-death-1.1", "event": "report", "file": "work/T008/fact_finding/inquiry-systems-sw-back-after-death-1.1-research.md"}
+{"t": 1798335450.261516, "id": "analyst-failure-04.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798335728.718095, "id": "sw-map-marks-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798335734.9846737, "id": "sw-map-marks-2.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798336144.7681582, "id": "qa-wholegame-3.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798336148.0163796, "id": "qa-wholegame-3.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798336148.430465, "id": "qa-wholegame-3.1", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798336157.8939943, "id": "qa-wholegame-3.2", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798336227.9422386, "id": "sw-seer-north.1", "event": "unused", "via": "watch"}
+{"t": 1798336892.3272731, "id": "qa-wholegame-3.2", "event": "report", "file": "work/T008/fact_finding/qa-wholegame-3.2-ctp.md"}
+{"t": 1798336898.2191918, "id": "qa-wholegame-3.1", "event": "report", "file": "work/T008/fact_finding/qa-wholegame-3.1-ctp.md"}
+{"t": 1798337060.2597468, "id": "sw-god-gift.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798337070.0627012, "id": "sw-god-gift.1", "event": "answered", "why": "A design review, not a fact-finding question: the Producer queued the Systems Designer and Narrative Designer to look.", "about": ""}
+{"t": 1798337155.2054114, "id": "sw-hand-5.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798337158.4789135, "id": "sw-locks.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798337159.3763556, "id": "sw-hand-5.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798337161.785953, "id": "sw-locks.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798337167.0516062, "id": "sw-locks.1", "event": "answered", "why": "This needs a runtime readout, which is an engineer's job: the Producer queued sw-locks-2 to do it.", "about": ""}
+{"t": 1798337204.9586823, "id": "sw-map-marks-2.1", "event": "report", "file": "work/T008/fact_finding/sw-map-marks-2.1-analyst.md"}
+{"t": 1798337295.0520947, "id": "sw-hand-5.1", "event": "report", "file": "work/T008/fact_finding/sw-hand-5.1-analyst.md"}
+{"t": 1798337470.8843517, "id": "sw-walk-faults.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798337475.404465, "id": "sw-walk-faults.1", "event": "sent", "team": "research", "about": ""}
+{"t": 1798337538.5959103, "id": "sw-walk-faults.1", "event": "report", "file": "work/T008/fact_finding/sw-walk-faults.1-research.md"}
+{"t": 1798337749.316597, "id": "sw-back-after-death.1", "event": "unused", "via": "watch"}
+{"t": 1798339014.964464, "id": "sw-map-marks-3.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798339022.2692747, "id": "sw-map-marks-3.1", "event": "answered", "why": "The sw-map-marks-2 Analyst answer is on disk at work/T008/fact_finding/sw-map-marks-2.1-analyst.md. The Producer chose to draw known chests over the arrow and restore the arrow size, and queued sw-map-marks-4 with a UI/UX look after it.", "about": ""}
+{"t": 1798339400.204878, "id": "sw-hobb-rumor-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798339403.4789703, "id": "sw-hobb-rumor-2.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798339407.411122, "id": "sw-hobb-rumor-2.1", "event": "answered", "why": "A wording job, not a fact-finding question: the Producer queued the Narrative Designer (narr-rumour).", "about": ""}
+{"t": 1798339410.3369064, "id": "sw-hobb-rumor-2.2", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798339437.3241074, "id": "sw-outline-5.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798339440.3472407, "id": "sw-outline-5.1", "event": "sent", "team": "research", "about": ""}
+{"t": 1798339522.5955253, "id": "sw-outline-5.1", "event": "report", "file": "work/T008/fact_finding/sw-outline-5.1-research.md"}
+{"t": 1798339624.1458278, "id": "sw-night-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798339626.5696855, "id": "sw-night-2.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798339833.0300605, "id": "sw-hobb-rumor-2.2", "event": "report", "file": "work/T008/fact_finding/sw-hobb-rumor-2.2-ctp.md"}
+{"t": 1798339933.0971289, "id": "sw-hand-6.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798339937.3251455, "id": "sw-hand-6.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798339966.9361274, "id": "sw-trap-thief.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798339969.494278, "id": "sw-trap-thief.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798339970.2122939, "id": "sw-trap-thief.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798339975.2422745, "id": "sw-trap-thief.2", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798340248.6673448, "id": "sw-walk-faults.1", "event": "unused", "via": "watch"}
+{"t": 1798340414.3236074, "id": "sw-trap-thief.2", "event": "report", "file": "work/T008/fact_finding/sw-trap-thief.2-ctp.md"}
+{"t": 1798340725.76677, "id": "inquiry-systems-outline.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798340730.9947662, "id": "inquiry-systems-outline.1", "event": "sent", "team": "research", "about": ""}
+{"t": 1798340752.6708872, "id": "sw-night-2.1", "event": "report", "file": "work/T008/fact_finding/sw-night-2.1-analyst.md"}
+{"t": 1798340769.9612641, "id": "sw-trap-thief.1", "event": "report", "file": "work/T008/fact_finding/sw-trap-thief.1-analyst.md"}
+{"t": 1798340803.7094817, "id": "inquiry-systems-outline.1", "event": "report", "file": "work/T008/fact_finding/inquiry-systems-outline.1-research.md"}
+{"t": 1798340836.4040217, "id": "analyst-failure-04.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798340850.0330179, "id": "sw-hand-6.1", "event": "report", "file": "work/T008/fact_finding/sw-hand-6.1-analyst.md"}
+{"t": 1798340885.6214812, "id": "sys-disarm.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798340892.5248785, "id": "sys-disarm.1", "event": "sent", "team": "research", "about": ""}
+{"t": 1798340977.3784368, "id": "sys-disarm.1", "event": "report", "file": "work/T008/fact_finding/sys-disarm.1-research.md"}
+{"t": 1798343402.5797586, "id": "sw-hand-7.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798343405.1539218, "id": "sw-hand-7.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798343405.8829525, "id": "sw-hand-7.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798343409.700295, "id": "sw-hand-7.2", "event": "sent", "team": "research", "about": ""}
+{"t": 1798343455.121684, "id": "sw-night-2.1", "event": "unused", "via": "watch"}
+{"t": 1798343498.3181522, "id": "sw-hand-7.2", "event": "report", "file": "work/T008/fact_finding/sw-hand-7.2-research.md"}
+{"t": 1798343504.3579097, "id": "inquiry-systems-outline.1", "event": "unused", "via": "watch"}
+{"t": 1798343584.238907, "id": "sw-seer-seed.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798343588.257437, "id": "sw-seer-seed.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798343679.450554, "id": "sys-disarm.1", "event": "unused", "via": "watch"}
+{"t": 1798344238.3203154, "id": "sw-rumour-words.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798344241.5733285, "id": "sw-rumour-words.1", "event": "answered", "why": "A wording review, not a fact-finding question: the Producer queued the Narrative Designer (narr-rumour-2).", "about": ""}
+{"t": 1798344312.5770724, "id": "sw-seer-seed.1", "event": "report", "file": "work/T008/fact_finding/sw-seer-seed.1-analyst.md"}
+{"t": 1798344438.658264, "id": "sw-hand-7.1", "event": "report", "file": "work/T008/fact_finding/sw-hand-7.1-analyst.md"}
+{"t": 1798344440.7748487, "id": "inquiry-systems-sw-hand-7-1.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798344444.2580962, "id": "inquiry-systems-sw-hand-7-1.1", "event": "sent", "team": "squad", "about": ""}
+{"t": 1798344444.2586346, "id": "inquiry-systems-sw-hand-7-1.1", "event": "failed", "why": "add the files to read to the sheet, one a line, as '- text: <path>'"}
+{"t": 1798344460.0708601, "id": "inquiry-systems-sw-hand-7-1.1", "event": "sent", "team": "squad", "about": ""}
+{"t": 1798344585.7129078, "id": "inquiry-systems-sw-hand-7-1.1", "event": "report", "file": "work/T008/fact_finding/inquiry-systems-sw-hand-7-1.1-squad.md"}
+{"t": 1798345119.0405767, "id": "qa-road-purse.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798345122.3528154, "id": "qa-road-purse.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798345123.012683, "id": "qa-road-purse.1", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798345233.492612, "id": "sw-back-after-death-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798345236.779258, "id": "sw-back-after-death-2.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798345236.845649, "id": "sw-back-after-death-2.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798345246.771199, "id": "sw-back-after-death-2.2", "event": "answered", "why": "A design review, not a fact-finding question: the Producer queued the UI/UX Designer (ux-creation-look).", "about": ""}
+{"t": 1798345301.6531978, "id": "sw-seer-seed-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798345304.682913, "id": "sw-seer-seed-2.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798345328.276269, "id": "sw-back-after-death-2.1", "event": "report", "file": "work/T008/fact_finding/sw-back-after-death-2.1-analyst.md"}
+{"t": 1798345776.0487876, "id": "qa-road-purse.1", "event": "report", "file": "work/T008/fact_finding/qa-road-purse.1-ctp.md"}
+{"t": 1798346123.2716613, "id": "sw-seer-seed-2.1", "event": "report", "file": "work/T008/fact_finding/sw-seer-seed-2.1-analyst.md"}
+{"t": 1798346178.6681278, "id": "sw-locks-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798346181.3099697, "id": "sw-locks-2.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798346212.6689453, "id": "sw-hand-7.2", "event": "unused", "via": "watch"}
+{"t": 1798347152.7099497, "id": "sw-hand-7.1", "event": "unused", "via": "watch"}
+{"t": 1798347294.1231058, "id": "inquiry-systems-sw-hand-7-1.1", "event": "unused", "via": "watch"}
+{"t": 1798347816.26042, "id": "sw-puzzle-in.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798347824.5370698, "id": "sw-puzzle-in.1", "event": "sent", "team": "research", "about": ""}
+{"t": 1798347893.8719332, "id": "sw-puzzle-in.1", "event": "report", "file": "work/T008/fact_finding/sw-puzzle-in.1-research.md"}
+{"t": 1798347903.2956336, "id": "sw-locks-2.1", "event": "report", "file": "work/T008/fact_finding/sw-locks-2.1-analyst.md"}
+{"t": 1798348034.8745272, "id": "sw-back-after-death-2.1", "event": "unused", "via": "watch"}
+{"t": 1798348453.366397, "id": "sw-trap-thief-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798348459.6533225, "id": "sw-trap-thief-2.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798348551.2363868, "id": "sw-trap-thief-2.1", "event": "report", "file": "work/T008/fact_finding/sw-trap-thief-2.1-analyst.md"}
+{"t": 1798349149.1720304, "id": "sw-chest-lock.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798349151.8333838, "id": "sw-chest-lock.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798349290.9362571, "id": "sw-talk-in.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798349306.3054247, "id": "sw-talk-in.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798349342.1763623, "id": "sw-chest-lock.1", "event": "report", "file": "work/T008/fact_finding/sw-chest-lock.1-analyst.md"}
+{"t": 1798349374.4978676, "id": "sw-talk-in.1", "event": "report", "file": "work/T008/fact_finding/sw-talk-in.1-analyst.md"}
+{"t": 1798349756.7075558, "id": "sw-chest-lock-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798349760.0620346, "id": "sw-puzzle-in-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798349782.26419, "id": "sw-chest-lock-2.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798349782.7955496, "id": "sw-puzzle-in-2.1", "event": "sent", "team": "research", "about": ""}
+{"t": 1798349809.522437, "id": "sw-walk-faults-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798349812.893256, "id": "sw-walk-faults-2.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798349813.4002168, "id": "sw-walk-faults-2.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798349851.2639372, "id": "sw-puzzle-in-2.1", "event": "report", "file": "work/T008/fact_finding/sw-puzzle-in-2.1-research.md"}
+{"t": 1798349902.0518785, "id": "sw-walk-faults-2.1", "event": "report", "file": "work/T008/fact_finding/sw-walk-faults-2.1-analyst.md"}
+{"t": 1798350016.325861, "id": "sw-talk-in-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798350026.4611151, "id": "sw-talk-in-2.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798350064.6736221, "id": "sw-chest-lock-2.1", "event": "report", "file": "work/T008/fact_finding/sw-chest-lock-2.1-analyst.md"}
+{"t": 1798350112.0028024, "id": "analyst-failure-05.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798350115.810989, "id": "analyst-failure-05.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798350124.268812, "id": "sw-talk-in-2.1", "event": "report", "file": "work/T008/fact_finding/sw-talk-in-2.1-analyst.md"}
+{"t": 1798350266.6883612, "id": "analyst-failure-05.1", "event": "report", "file": "work/T008/fact_finding/analyst-failure-05.1-analyst.md"}
+{"t": 1798350269.2960634, "id": "inquiry-systems-analyst-failure-05-1.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798350275.4537244, "id": "inquiry-systems-analyst-failure-05-1.1", "event": "sent", "team": "squad", "about": ""}
+{"t": 1798350420.5058773, "id": "inquiry-systems-analyst-failure-05-1.1", "event": "report", "file": "work/T008/fact_finding/inquiry-systems-analyst-failure-05-1.1-squad.md"}
+{"t": 1798350596.336, "id": "sw-puzzle-in.1", "event": "unused", "via": "watch"}
+{"t": 1798350615.15332, "id": "sw-locks-2.1", "event": "unused", "via": "watch"}
+{"t": 1798350896.1117346, "id": "sw-purse-taken.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798350899.5166233, "id": "sw-talk-in-3.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798350926.3634634, "id": "sw-purse-taken.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798350926.6071346, "id": "sw-talk-in-3.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798350933.7427382, "id": "sw-chest-lock-3.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798350943.6244767, "id": "sw-chest-lock-3.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798351022.1778374, "id": "sw-purse-taken.1", "event": "report", "file": "work/T008/fact_finding/sw-purse-taken.1-analyst.md"}
+{"t": 1798351045.469658, "id": "sw-talk-in-3.1", "event": "report", "file": "work/T008/fact_finding/sw-talk-in-3.1-analyst.md"}
+{"t": 1798351277.621918, "id": "sw-chest-lock-3.1", "event": "report", "file": "work/T008/fact_finding/sw-chest-lock-3.1-analyst.md"}
+{"t": 1798351292.0331676, "id": "inquiry-systems-sw-chest-lock-3-1.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798351295.4371514, "id": "inquiry-systems-sw-chest-lock-3-1.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798351302.839501, "id": "inquiry-systems-sw-chest-lock-3-1.1", "event": "sent", "team": "squad", "about": ""}
+{"t": 1798351302.8398654, "id": "inquiry-systems-sw-chest-lock-3-1.1", "event": "failed", "why": "add the files to read to the sheet, one a line, as '- text: <path>'"}
+{"t": 1798351302.839888, "id": "inquiry-systems-sw-chest-lock-3-1.2", "event": "sent", "team": "research", "about": ""}
+{"t": 1798351376.463444, "id": "inquiry-systems-sw-chest-lock-3-1.2", "event": "report", "file": "work/T008/fact_finding/inquiry-systems-sw-chest-lock-3-1.2-research.md"}
+{"t": 1798351410.598547, "id": "inquiry-systems-sw-chest-lock-3-1.1", "event": "answered", "why": "Producer read the editor logs: no script or game call ends PIE before 05:20:17 or 05:48:55 UTC. The editor was in front both times; a key press such as Escape in the editor is the likeliest cause, not confirmed.", "about": ""}
+{"t": 1798351977.7313976, "id": "sw-chest-lock-4.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798351986.7039926, "id": "sw-chest-lock-4.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798352109.950213, "id": "sw-chest-lock-4.1", "event": "report", "file": "work/T008/fact_finding/sw-chest-lock-4.1-analyst.md"}
+{"t": 1798352412.8635285, "id": "sw-chest-lock-5.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798352417.1972907, "id": "sw-chest-lock-5.1", "event": "answered", "why": "Normal end: the teardown comes after the script's END row, and the script's finish() calls editor_request_end_play (dd_moves.py:350). The pick happened before it.", "about": ""}
+{"t": 1798352616.7739859, "id": "sw-walk-faults-2.1", "event": "unused", "via": "watch"}
+{"t": 1798353129.3680997, "id": "inquiry-systems-analyst-failure-05-1.1", "event": "unused", "via": "watch"}
+{"t": 1798353723.9880385, "id": "sw-purse-taken.1", "event": "unused", "via": "watch"}
+{"t": 1798353758.3424318, "id": "sw-talk-in-3.1", "event": "unused", "via": "watch"}
+{"t": 1798353826.8412206, "id": "analyst-failure-04.1", "event": "sent", "team": "research", "about": ""}
+{"t": 1798353897.90881, "id": "analyst-failure-04.1", "event": "report", "file": "work/T008/fact_finding/analyst-failure-04.1-research.md"}
+{"t": 1798353978.0016418, "id": "sw-chest-lock-3.1", "event": "unused", "via": "watch"}
+{"t": 1798354089.6211255, "id": "inquiry-systems-sw-chest-lock-3-1.2", "event": "unused", "via": "watch"}
+{"t": 1798354139.3997638, "id": "sw-look.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798354144.0961003, "id": "sw-look.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798354265.7445757, "id": "sw-look.1", "event": "report", "file": "work/T008/fact_finding/sw-look.1-analyst.md"}
+{"t": 1798354281.9912775, "id": "style-decide.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798354300.8931353, "id": "style-decide.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798354366.151225, "id": "style-decide.1", "event": "pushed", "via": "watch", "since": 2}
+{"t": 1798354817.639647, "id": "sw-chest-lock-4.1", "event": "unused", "via": "watch"}
+{"t": 1798355513.8971963, "id": "sw-second-class-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798355518.356513, "id": "sw-second-class-2.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798355579.2069287, "id": "qa-look.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798355582.684227, "id": "qa-look.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798355599.275279, "id": "qa-look.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798355599.738355, "id": "sw-second-class-2.1", "event": "report", "file": "work/T008/fact_finding/sw-second-class-2.1-analyst.md"}
+{"t": 1798355808.0898457, "id": "qa-look.1", "event": "report", "file": "work/T008/fact_finding/qa-look.1-analyst.md"}
+{"t": 1798355849.403906, "id": "sw-healer.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798355854.0978425, "id": "sw-healer.1", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798356085.5322127, "id": "style-decide.1", "event": "pushed", "via": "watch", "since": 2}
+{"t": 1798356179.4100497, "id": "sw-healer.1", "event": "report", "file": "work/T008/fact_finding/sw-healer.1-ctp.md"}
+{"t": 1798356898.3532891, "id": "inquiry-systems-homestretch-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798356901.8916266, "id": "inquiry-systems-homestretch-2.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798356905.4291427, "id": "inquiry-systems-homestretch-2.3", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798356939.94659, "id": "sw-backups.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798356983.5776968, "id": "sw-backups.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798356992.5017633, "id": "inquiry-systems-homestretch-2.1", "event": "sent", "team": "squad", "about": ""}
+{"t": 1798356992.5024362, "id": "inquiry-systems-homestretch-2.1", "event": "failed", "why": "add the files to read to the sheet, one a line, as '- text: <path>'"}
+{"t": 1798356992.752563, "id": "inquiry-systems-homestretch-2.2", "event": "sent", "team": "squad", "about": ""}
+{"t": 1798356992.75296, "id": "inquiry-systems-homestretch-2.2", "event": "failed", "why": "add the files to read to the sheet, one a line, as '- text: <path>'"}
+{"t": 1798356993.096904, "id": "inquiry-systems-homestretch-2.3", "event": "sent", "team": "research", "about": ""}
+{"t": 1798357049.2829044, "id": "inquiry-systems-homestretch-2.1", "event": "sent", "team": "squad", "about": ""}
+{"t": 1798357049.5861232, "id": "inquiry-systems-homestretch-2.2", "event": "sent", "team": "squad", "about": ""}
+{"t": 1798357082.3837867, "id": "inquiry-systems-homestretch-2.3", "event": "report", "file": "work/T008/fact_finding/inquiry-systems-homestretch-2.3-research.md"}
+{"t": 1798357110.9502072, "id": "sw-backups.1", "event": "report", "file": "work/T008/fact_finding/sw-backups.1-analyst.md"}
+{"t": 1798357164.8123698, "id": "inquiry-systems-homestretch-2.2", "event": "report", "file": "work/T008/fact_finding/inquiry-systems-homestretch-2.2-squad.md"}
+{"t": 1798357270.5946863, "id": "inquiry-systems-homestretch-2.1", "event": "report", "file": "work/T008/fact_finding/inquiry-systems-homestretch-2.1-squad.md"}
+{"t": 1798357598.1254935, "id": "sw-hobb-rumor.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798357601.6772528, "id": "sw-hold.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798357605.2161396, "id": "sw-hold.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798357621.5540261, "id": "sw-hold.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798357622.0890393, "id": "sw-hold.2", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798357622.5439184, "id": "sw-hobb-rumor.2", "event": "sent", "team": "research", "about": ""}
+{"t": 1798357655.7614098, "id": "sw-package-data.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798357667.4816673, "id": "sw-package-data.1", "event": "sent", "team": "research", "about": ""}
+{"t": 1798357687.489387, "id": "sw-hobb-rumor.2", "event": "report", "file": "work/T008/fact_finding/sw-hobb-rumor.2-research.md"}
+{"t": 1798357690.624351, "id": "sw-ship-code.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798357705.7743187, "id": "sw-ship-code.1", "event": "answered", "why": "Yes, keep it. Item 18 is no developer buttons on the player's screens, and a debug save button and count are that. They are out of the shipping build only.", "about": ""}
+{"t": 1798357745.347043, "id": "sw-package-data.1", "event": "report", "file": "work/T008/fact_finding/sw-package-data.1-research.md"}
+{"t": 1798357759.8361955, "id": "sw-hold.1", "event": "report", "file": "work/T008/fact_finding/sw-hold.1-analyst.md"}
+{"t": 1798357759.8484166, "id": "sw-hold.2", "event": "report", "file": "work/T008/fact_finding/sw-hold.2-analyst.md"}
+{"t": 1798358006.0973835, "id": "sw-errands.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798358012.279302, "id": "sw-errands.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798358025.2592075, "id": "sw-monster-talk.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798358028.844014, "id": "sw-monster-talk.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798358032.4286828, "id": "sw-monster-talk.3", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798358036.0409405, "id": "sw-monster-talk.4", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798358065.1145663, "id": "sw-monster-talk.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798358082.7092605, "id": "sw-monster-talk.2", "event": "sent", "team": "research", "about": ""}
+{"t": 1798358083.370107, "id": "sw-monster-talk.3", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798358083.7303627, "id": "sw-monster-talk.4", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798358135.490263, "id": "sw-errands.1", "event": "report", "file": "work/T008/fact_finding/sw-errands.1-analyst.md"}
+{"t": 1798358143.9445236, "id": "sw-monster-talk.2", "event": "failed", "why": "no report was written"}
+{"t": 1798358149.2940743, "id": "sw-monster-talk.2", "event": "pushed", "via": "watch", "since": 3}
+{"t": 1798358164.0429316, "id": "sw-monster-talk.3", "event": "report", "file": "work/T008/fact_finding/sw-monster-talk.3-analyst.md"}
+{"t": 1798358168.568872, "id": "sw-monster-talk.2", "event": "pushed", "via": "watch", "since": 4}
+{"t": 1798358169.5173345, "id": "sw-monster-talk.4", "event": "report", "file": "work/T008/fact_finding/sw-monster-talk.4-analyst.md"}
+{"t": 1798358172.1772096, "id": "sw-monster-talk.2", "event": "pushed", "via": "watch", "since": 5}
+{"t": 1798358196.9762344, "id": "sw-monster-talk.2", "event": "answered", "why": "The research team was sent and wrote no report. The answer is in our own files: the leanings are in work/T008/design/negotiate-rules.md section 2, and the players' text is inclined_text in monster_lines.json and bandit_trade_lines.json.", "about": ""}
+{"t": 1798358246.8128989, "id": "sw-monster-talk.1", "event": "report", "file": "work/T008/fact_finding/sw-monster-talk.1-analyst.md"}
+{"t": 1798358300.7271552, "id": "sw-second-class-2.1", "event": "unused", "via": "watch"}
+{"t": 1798358923.7246861, "id": "sw-flee.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798358927.4116735, "id": "sw-flee.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798358946.7138946, "id": "sw-gods-act.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798358965.9951844, "id": "sw-gods-act.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798358969.3365111, "id": "sw-flee.1", "event": "answered", "why": "Any distance. The GDD says each enemy gets one free attack and names no reach; it is recorded in work/T008/packets/crew-decisions.md.", "about": ""}
+{"t": 1798358970.2231724, "id": "sw-flee.2", "event": "answered", "why": "The Systems Analyst answered this tonight: work/T008/fact_finding/sw-hold.1-analyst.md and sw-hold.2-analyst.md. Yes to talking in a fight, and a calmed creature goes home. sw-fight-talk is building it.", "about": ""}
+{"t": 1798358971.1120577, "id": "sw-gods-act.1", "event": "answered", "why": "It is in work/T008/design/gods-act-rules.md, section 2: saved, so a reload keeps one; gone when killed or at the next day advance; six named nodes. Leaving it out is not acceptable, the GDD names it: sw-gods-act-2 builds it.", "about": ""}
+{"t": 1798359814.335817, "id": "sw-backups.1", "event": "unused", "via": "watch"}
+{"t": 1798359880.3906267, "id": "inquiry-systems-homestretch-2.2", "event": "unused", "via": "watch"}
+{"t": 1798359962.2434976, "id": "sw-flee-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798359996.5547934, "id": "sw-flee-2.1", "event": "answered", "why": "Any distance, one from each enemy in the fight. It is now written at the end of work/T008/design/flee-rules.md.", "about": ""}
+{"t": 1798360343.0744672, "id": "sw-errands-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798360346.7030196, "id": "sw-errands-2.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798360350.3529925, "id": "sw-errands-2.1", "event": "answered", "why": "Yes: the bring errand was passed over only until sw-errands-3, which builds it now and puts the turn back to report, slay, bring, round again. The 1 in 10 and the three items are decided, in work/T008/design/errand-rules.md section 3.", "about": ""}
+{"t": 1798360366.0437007, "id": "sw-fatigue.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798360369.6810825, "id": "sw-fatigue.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798360371.9804192, "id": "sw-fatigue.1", "event": "answered", "why": "They stay as written for the demo. It is the team's decision, already recorded in work/T008/packets/crew-decisions.md under the lead's authorization.", "about": ""}
+{"t": 1798360389.2997591, "id": "sw-hobb-rumor.2", "event": "unused", "via": "watch"}
+{"t": 1798360455.7768452, "id": "sw-package-data.1", "event": "unused", "via": "watch"}
+{"t": 1798360464.3365889, "id": "sw-hold.1", "event": "unused", "via": "watch"}
+{"t": 1798360467.962135, "id": "sw-hold.2", "event": "unused", "via": "watch"}
+{"t": 1798360597.3375957, "id": "sw-look-3.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798360601.0496387, "id": "sw-look-3.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798360604.7394755, "id": "sw-look-3.2", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798360615.429542, "id": "sw-look-3.1", "event": "answered", "why": "This is a test for the QA Tester, not a fact-finding question. qa-look-2 is running it now.", "about": ""}
+{"t": 1798360616.3369424, "id": "sw-look-3.2", "event": "answered", "why": "This is a test for the QA Tester, not a fact-finding question. qa-look-2 is running it now.", "about": ""}
+{"t": 1798360874.3868551, "id": "sw-monster-talk.4", "event": "unused", "via": "watch"}
+{"t": 1798360956.2710354, "id": "sw-monster-talk.1", "event": "unused", "via": "watch"}
+{"t": 1798361135.0278828, "id": "sw-after-death.1", "event": "answered", "why": "The CTP was sent on December 26 at 7:15 AM and never reported. Part (b) was built and passed that night (sw-back-after-death-2: Back, Begin and a second death). Part (a), pressing Load and restore from the menu itself, is in qa-run-b.", "about": ""}
+{"t": 1798361491.6421318, "id": "style-decide.1", "event": "pushed", "via": "watch", "since": 2}
+{"t": 1798361761.1132684, "id": "sw-errands-3.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798361780.471225, "id": "sw-errands-3.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798361784.1503575, "id": "sw-xp-button.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798361787.8021922, "id": "sw-xp-button.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798361832.5321717, "id": "sw-errands-3.1", "event": "answered", "why": "A later day only, as you built it: errand-rules.md section 1, \"Next offer\". The deeds, points and nightly caps are the table in section 4; sw-errands-4 sends them.", "about": ""}
+{"t": 1798361833.4199314, "id": "sw-xp-button.1", "event": "answered", "why": "The best held level, as you have it. The Systems Analyst looked at it (work/T008/fact_finding/sw-second-class-2.1-analyst.md) and the team decided it; it is in work/T008/packets/crew-decisions.md.", "about": ""}
+{"t": 1798361834.3897364, "id": "sw-xp-button.2", "event": "answered", "why": "They stay as they are in rules.json for the demo. The GDD leaves the exact numbers to testing, and the leveling test does not depend on them.", "about": ""}
+{"t": 1798361917.173456, "id": "analyst-failure-06.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798361924.141853, "id": "analyst-failure-06.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798362027.1722662, "id": "analyst-failure-06.1", "event": "report", "file": "work/T008/fact_finding/analyst-failure-06.1-analyst.md"}
+{"t": 1798363036.0173361, "id": "sw-wait-floor.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798363039.6714146, "id": "sw-wait-floor.1", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798363372.5069416, "id": "sw-flee-3.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798363380.886542, "id": "sw-flee-3.1", "event": "answered", "why": "Yes: a creature standing at its own spot is home. Whether one that wandered walks back is the door question, and sw-fight-talk-2's run can show it, since a calmed creature uses the same SendHome().", "about": ""}
+{"t": 1798363391.9363596, "id": "sw-gods-act-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798363395.6423886, "id": "sw-gods-act-2.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798363399.346548, "id": "sw-monster-talk-2.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798363403.053231, "id": "sw-monster-talk-2.2", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798363561.4878745, "id": "sw-monster-talk-2.1", "event": "answered", "why": "They stay as written for the demo (the team decides; packets/crew-decisions.md). Numbers are tuned after the lead has played.", "about": ""}
+{"t": 1798363563.9453526, "id": "sw-monster-talk-2.2", "event": "pushed", "via": "watch", "since": 2}
+{"t": 1798363564.2314916, "id": "sw-gods-act-2.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798363564.592404, "id": "sw-monster-talk-2.2", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798363567.67878, "id": "sw-monster-talk-3.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798363575.3043337, "id": "sw-gods-act-2.2", "event": "sent", "team": "squad", "about": ""}
+{"t": 1798363575.304983, "id": "sw-gods-act-2.2", "event": "failed", "why": "add the files to read to the sheet, one a line, as '- text: <path>'"}
+{"t": 1798363587.0693593, "id": "sw-gods-act-2.2", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798363590.832756, "id": "sw-monster-talk-3.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798363618.8974476, "id": "sw-monster-talk-3.1", "event": "answered", "why": "Decided (packets/crew-decisions.md): hints are a room, a monster area or a secret door; a killed monster group does not trade with that hero; the bandits trade again once their standing is threatening or better.", "about": ""}
+{"t": 1798363636.7810876, "id": "sw-gods-act-2.2", "event": "sent", "team": "squad", "about": ""}
+{"t": 1798363678.412944, "id": "sw-gods-act-2.1", "event": "report", "file": "work/T008/fact_finding/sw-gods-act-2.1-analyst.md"}
+{"t": 1798363708.4257548, "id": "sw-monster-talk-2.2", "event": "report", "file": "work/T008/fact_finding/sw-monster-talk-2.2-analyst.md"}
+{"t": 1798363768.9734523, "id": "sw-wait-floor.1", "event": "report", "file": "work/T008/fact_finding/sw-wait-floor.1-ctp.md"}
+{"t": 1798363846.3251607, "id": "sw-xp-button-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798363853.0538995, "id": "sw-xp-button-2.1", "event": "answered", "why": "The lead settled this in producer_talk.md: \"a simple working inn mechanic that restores you fully.\" So the inn restores fully, to the new maximum: levels first, then the heal. The 10 + Constitution rule is for a rest in the dungeon, in the same order. sw-xp-button-3 mends both.", "about": ""}
+{"t": 1798363864.714953, "id": "sw-gods-act-2.2", "event": "report", "file": "work/T008/fact_finding/sw-gods-act-2.2-squad.md"}
+{"t": 1798363865.8865736, "id": "sw-errands-4.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798363869.6533756, "id": "sw-errands-4.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798363873.4452353, "id": "sw-errands-4.2", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798363875.5251577, "id": "sw-errands-4.1", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798363877.2689934, "id": "sw-errands-4.3", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798363888.5264223, "id": "sw-errands-4.2", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798363888.7745886, "id": "sw-errands-4.3", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798364001.3585265, "id": "sw-errands-4.3", "event": "report", "file": "work/T008/fact_finding/sw-errands-4.3-analyst.md"}
+{"t": 1798364007.7492924, "id": "sw-package-look.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798364016.621675, "id": "sw-package-look.1", "event": "sent", "team": "research", "about": ""}
+{"t": 1798364081.2507424, "id": "sw-package-look.1", "event": "report", "file": "work/T008/fact_finding/sw-package-look.1-research.md"}
+{"t": 1798364102.2976847, "id": "analyst-failure-07.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798364106.1654654, "id": "analyst-failure-07.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798364245.7159019, "id": "analyst-failure-07.1", "event": "report", "file": "work/T008/fact_finding/analyst-failure-07.1-analyst.md"}
+{"t": 1798364352.1396174, "id": "sw-errands-4.1", "event": "report", "file": "work/T008/fact_finding/sw-errands-4.1-ctp.md"}
+{"t": 1798364553.87089, "id": "sw-errands-4.2", "event": "report", "file": "work/T008/fact_finding/sw-errands-4.2-ctp.md"}
+{"t": 1798364735.1622906, "id": "analyst-failure-06.1", "event": "unused", "via": "watch"}
+{"t": 1798365068.8252017, "id": "sw-night-resume.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798365073.4152198, "id": "sw-night-resume.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798365167.438049, "id": "sw-night-resume.1", "event": "report", "file": "work/T008/fact_finding/sw-night-resume.1-analyst.md"}
+{"t": 1798365246.626306, "id": "sw-talk-box-1.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798365260.308626, "id": "sw-talk-box-1.1", "event": "answered", "why": "Yes for the demo: a chest marks its room; a loose stone, a rubble heap and a floor gap are \"something hidden\", not a secret door. The trade words come from monster_lines.json in sw-talk-box-2.", "about": ""}
+{"t": 1798365534.343749, "id": "sw-wait-floor-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798365541.2236233, "id": "sw-wait-floor-2.1", "event": "answered", "why": "Yes, for the demo. The team settled it after the CTP and the Analyst (packets/crew-decisions.md): a wait costs at most 3 points, and a deed on the day of the death still counts its own points. Numbers are tuned after the lead has played.", "about": ""}
+{"t": 1798366112.1450636, "id": "sw-xp-button-3.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798366117.8674192, "id": "sw-xp-button-3.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798366193.6419039, "id": "sw-xp-button-3.1", "event": "report", "file": "work/T008/fact_finding/sw-xp-button-3.1-analyst.md"}
+{"t": 1798366258.6653278, "id": "sw-talk-box-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798366278.2074037, "id": "sw-talk-box-2.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798366279.65536, "id": "sw-talk-box-2.1", "event": "answered", "why": "The Narrative Designer wrote both files and defines {gold_need} in them: the gold a trade still needs on top of the item. The lines stand. The plain words are fine until the code fills it, which sw-talk-box-3 does.", "about": ""}
+{"t": 1798366423.859563, "id": "sw-monster-talk-2.2", "event": "unused", "via": "watch"}
+{"t": 1798366459.263264, "id": "sw-errands-5.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798366490.4029624, "id": "sw-errands-5.1", "event": "answered", "why": "Dead days do not count: settled after the Critical Thinking Pipeline (packets/crew-decisions.md). No migration: the old saves are test saves. The Figure path in DDDemoDirector.cpp: its own comment at about 451 says the Figure lives in town now and no press-E spot stays at the grate, so the town gate is the one in use.", "about": ""}
+{"t": 1798366793.9590502, "id": "sw-package-look.1", "event": "unused", "via": "watch"}
+{"t": 1798366955.300893, "id": "analyst-failure-07.1", "event": "unused", "via": "watch"}
+{"t": 1798367464.1924427, "id": "sw-gods-act-3.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798367467.9411893, "id": "sw-gods-act-3.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798367471.6956062, "id": "sw-gods-act-3.3", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798367475.4519463, "id": "sw-gods-act-3.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798367479.22442, "id": "sw-gods-act-3.2", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798367482.9668164, "id": "sw-gods-act-3.3", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798367486.7891376, "id": "sw-gods-act-3.4", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798367490.5413435, "id": "sw-preview.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798367494.3122563, "id": "sw-preview.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798367506.4201744, "id": "sw-gods-act-3.1", "event": "answered", "why": "Both match the brief: D-5 is the hero-node rule and D-9 the take-next; the numbering stands as you wrote it. The cap holds by construction, as the Analyst found in sw-gods-act-2.1, and D-6 already says when an explicit one is added.", "about": ""}
+{"t": 1798367507.5773768, "id": "sw-gods-act-3.3", "event": "answered", "why": "The simulation is enough. One kill in the game dropped gold where it should; the odds come from the tables and are tuned after the lead has played.", "about": ""}
+{"t": 1798367516.7666435, "id": "sw-gods-act-3.2", "event": "sent", "team": "squad", "about": ""}
+{"t": 1798367518.8509705, "id": "sw-gods-act-3.4", "event": "answered", "why": "The rules are right: (Day / 4 + god_index) % 3. Settled by the Producer for the team; sw-gods-act-4 puts it in.", "about": ""}
+{"t": 1798367519.9802425, "id": "sw-preview.2", "event": "answered", "why": "The pictures of 5:27 AM show the figure facing the player, so FacingYaw is right. sw-preview-2 finds where the green is lost; if a light of the level turns out to be part of it, it is mended there.", "about": ""}
+{"t": 1798367529.6931002, "id": "qa-menu-1.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798367533.5511632, "id": "sw-preview.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798367537.3754776, "id": "qa-menu-1.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798367566.360656, "id": "sw-preview.1", "event": "sent", "team": "research", "about": ""}
+{"t": 1798367566.633663, "id": "sw-gods-act-3.2", "event": "sent", "team": "squad", "about": ""}
+{"t": 1798367567.133297, "id": "qa-menu-1.1", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798367638.983843, "id": "sw-preview.1", "event": "report", "file": "work/T008/fact_finding/sw-preview.1-research.md"}
+{"t": 1798367738.758705, "id": "sw-gods-act-3.2", "event": "report", "file": "work/T008/fact_finding/sw-gods-act-3.2-squad.md"}
+{"t": 1798367740.963529, "id": "sw-fight-talk-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798367744.713074, "id": "sw-fight-talk-2.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798367748.4921975, "id": "sw-fight-talk-2.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798367752.2547808, "id": "sw-fight-talk-2.2", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798367756.1350768, "id": "sw-fight-talk-2.1", "event": "sent", "team": "research", "about": ""}
+{"t": 1798367808.0967512, "id": "sw-fight-talk-2.2", "event": "answered", "why": "Two causes, both from sharing one tree. Often a neighbour's build had already compiled the edit. But a file saved while another build runs can be compiled in its old form and then look up to date (inferred from the build times). unreal_build.sh now finds files saved during a build, sets their time forward so that the next build compiles them, and names them on a line that starts SAVED WHILE THIS BUILD RAN.", "about": ""}
+{"t": 1798367830.698023, "id": "sw-fight-talk-2.1", "event": "failed", "why": "no report was written"}
+{"t": 1798367856.862969, "id": "sw-fight-talk-2.1", "event": "answered", "why": "Yes. The research team found nothing in the GDD or the design notes against it (fact_finding/sw-fight-talk-2.1-research.md). The team keeps it as built: the talk aims at the middle of the creature, and only its own body is ignored; walls and other bodies still block.", "about": ""}
+{"t": 1798367858.3152475, "id": "sw-preview.1", "event": "sent", "team": "research", "about": ""}
+{"t": 1798367929.9868612, "id": "sw-preview.1", "event": "report", "file": "work/T008/fact_finding/sw-preview.1-research.md"}
+{"t": 1798367992.8578799, "id": "qa-menu-1.1", "event": "report", "file": "work/T008/fact_finding/qa-menu-1.1-ctp.md"}
+{"t": 1798368009.26505, "id": "qa-menu-1.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798368126.8650012, "id": "qa-menu-1.1", "event": "report", "file": "work/T008/fact_finding/qa-menu-1.1-analyst.md"}
+{"t": 1798368813.976678, "id": "sw-talk-box-3.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798368831.842921, "id": "sw-talk-box-3.1", "event": "answered", "why": "Yes: a setter for tests only, like DebugSetWatcherScore, so that each choice is tried at the standing it needs. sw-talk-names adds it. The Producer runs your two tests now. unreal_test.sh does wait its own turn with a lock; the top of the script says so now.", "about": ""}
+{"t": 1798369197.0254993, "id": "qa-menu-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798369216.6920881, "id": "qa-menu-2.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798369255.5808299, "id": "qa-menu-2.1", "event": "answered", "why": "It is the first one, read in the code: NewCharacter returns false when no game exists (DDGameStore_Play.cpp 150), the start opens the creation page without one, and Begin never makes one. The cloth part was mended earlier. sw-first-start mends it; the load, rest and Character page cases are run again after that.", "about": ""}
+{"t": 1798369410.6423523, "id": "sw-hid-lines.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798369476.0958922, "id": "sw-hid-lines.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798369586.2981076, "id": "sw-hid-lines.1", "event": "report", "file": "work/T008/fact_finding/sw-hid-lines.1-analyst.md"}
+{"t": 1798370417.3596447, "id": "sw-night-resume-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798370421.1719468, "id": "sw-night-resume-2.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798370424.8764246, "id": "sw-night-resume-2.1", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798370432.6682274, "id": "sw-night-resume-2.2", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798370536.320605, "id": "qa-hid-1.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798370565.3041577, "id": "qa-hid-1.1", "event": "sent", "team": "squad", "about": ""}
+{"t": 1798370593.4710743, "id": "sw-night-resume-2.2", "event": "report", "file": "work/T008/fact_finding/sw-night-resume-2.2-analyst.md"}
+{"t": 1798370840.4680395, "id": "qa-hid-1.1", "event": "report", "file": "work/T008/fact_finding/qa-hid-1.1-squad.md"}
+{"t": 1798370920.931983, "id": "qa-run-a2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798370969.7078302, "id": "qa-run-a2.1", "event": "answered", "why": "The line you read at DDSceneLayout.cpp 426 is the fix itself: sw-talk-names wrote it at 6:12 AM and its build finished after your run at 6:22, so your run still had the old line that passed the id. The name it asks for is registered (DDRules.cpp 924, words.json monsters.mon_1). sw-plaque looks at the talk box again with the new build.", "about": ""}
+{"t": 1798371016.2573047, "id": "sw-night-resume-2.1", "event": "report", "file": "work/T008/fact_finding/sw-night-resume-2.1-ctp.md"}
+{"t": 1798371130.7555165, "id": "sw-gods-act-4.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798371149.3470764, "id": "sw-gods-act-4.1", "event": "answered", "why": "The Systems Designer has written it: gods-act-rules.md sections 2, 3 and 5. At a low score the acts take turns by the night: loot down, a check down, a stat down, an enemy. Four rests at each end show them all, and a negative bonus does show in the log. sw-gods-act-5 does that.", "about": ""}
+{"t": 1798372300.1748815, "id": "sw-preview-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798372304.0624077, "id": "sw-preview-2.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798372307.8933952, "id": "sw-preview-2.3", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798372345.513469, "id": "sw-preview-2.3", "event": "answered", "why": "Sent to the research team together with sw-preview-2.1, as the second question on the same sheet, so that one run answers both.", "about": ""}
+{"t": 1798372374.974498, "id": "sw-preview-2.1", "event": "sent", "team": "research", "about": ""}
+{"t": 1798372375.7373784, "id": "sw-preview-2.2", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798372476.9731367, "id": "sw-preview-2.1", "event": "report", "file": "work/T008/fact_finding/sw-preview-2.1-research.md"}
+{"t": 1798372502.1410108, "id": "sw-old-door.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798372505.9674459, "id": "sw-plaque.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798372517.0512855, "id": "sw-preview-2.2", "event": "report", "file": "work/T008/fact_finding/sw-preview-2.2-analyst.md"}
+{"t": 1798372555.389136, "id": "sw-old-door.1", "event": "answered", "why": "No, nothing was in focus. The pictures show no door prompt: the hero stands beside the frame, looking along it. The same spot failed the same way at 2:44 AM with the sight blocked. At 5:11 AM t008_look_qa3_test.py stood in front of the door, had the prompt, and the magic key opened it. So the test stood in the wrong place. qa-old-door-1 runs it again from the right one.", "about": ""}
+{"t": 1798372561.9861062, "id": "sw-plaque.1", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798373136.5322618, "id": "sw-plaque.1", "event": "report", "file": "work/T008/fact_finding/sw-plaque.1-ctp.md"}
+{"t": 1798373202.0328274, "id": "sw-talk-names.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798373205.926823, "id": "sw-talk-names.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798373209.8324237, "id": "sw-talk-names.3", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798373231.3189898, "id": "sw-talk-names.1", "event": "answered", "why": "The Critical Thinking Pipeline answered this at 7:06 AM (fact_finding/sw-plaque.1-ctp.md): the pictures came too late, about two seconds after a word that lives 1.2, so they say nothing against the word. sw-float-1 slows the game while it takes the picture, keeps the crawler in view, and joins the two into \"hit 3\".", "about": ""}
+{"t": 1798373232.469134, "id": "sw-talk-names.3", "event": "answered", "why": "It is behind the guard already: sw-old-door put the inside of DebugSetTalkScore in #if !UE_BUILD_SHIPPING, after the Critical Thinking Pipeline looked at the test switches (fact_finding/sw-night-resume-2.1-ctp.md). It does nothing in the finished game. A calm crawler that turns on a hero who strikes it is intended.", "about": ""}
+{"t": 1798373239.6584747, "id": "sw-talk-names.2", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798373293.8948941, "id": "sw-gods-act-5.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798373306.0636768, "id": "sw-gods-act-5.1", "event": "answered", "why": "The team has decided this already (packets/crew-decisions.md): the gods' searching bonus counts for hidden places and secret doors too. sw-search-mend puts it in SearchHidden and RollSecretDoor.", "about": ""}
+{"t": 1798373551.664496, "id": "qa-hid-1.1", "event": "unused", "via": "watch"}
+{"t": 1798373650.80908, "id": "qa-old-door-1.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798373670.7067115, "id": "qa-old-door-1.1", "event": "answered", "why": "It is work and not only a question, so it went into a job: sw-new-game-1 clears the puzzle state, reads the other subsystems for the same fault, and mends what it finds in one build. Your test with three games in one session is its proof.", "about": ""}
+{"t": 1798373806.3700557, "id": "sw-talk-names.2", "event": "report", "file": "work/T008/fact_finding/sw-talk-names.2-ctp.md"}
+{"t": 1798374051.6516092, "id": "sw-float-1.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798374055.4853623, "id": "sw-float-1.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798374059.3130002, "id": "sw-float-1.3", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798374063.1836085, "id": "sw-float-1.4", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798374072.7860174, "id": "sw-float-1.1", "event": "answered", "why": "Slow motion slows the float as well, going by its position across the test pictures, and that is fine. One wide band at the top of the HUD is acceptable. Both are in the brief of sw-fight-view-1.", "about": ""}
+{"t": 1798374082.1287858, "id": "sw-float-1.2", "event": "answered", "why": "Decided, and in the brief of sw-fight-view-1: the creature takes its fixed place farther off, so that it is seen whole. If reach in the data forbids that, the view tilts down to it once when the fight begins.", "about": ""}
+{"t": 1798374083.2750273, "id": "sw-float-1.4", "event": "answered", "why": "mon_1 stays in developer log lines. Only what the player reads needs the name.", "about": ""}
+{"t": 1798374085.0065858, "id": "sw-float-1.3", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798374178.4746702, "id": "sw-first-start.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798374184.1231925, "id": "sw-first-start.1", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798374468.9768002, "id": "sw-preview-5.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798374488.686544, "id": "sw-preview-5.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798374488.8695447, "id": "sw-preview-5.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798374587.5171518, "id": "sw-preview-5.1", "event": "report", "file": "work/T008/fact_finding/sw-preview-5.1-analyst.md"}
+{"t": 1798374622.099868, "id": "sw-float-1.3", "event": "report", "file": "work/T008/fact_finding/sw-float-1.3-ctp.md"}
+{"t": 1798374635.5610962, "id": "sw-new-game-1.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798374646.5107133, "id": "sw-new-game-1.1", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798374726.05817, "id": "sw-first-start.1", "event": "report", "file": "work/T008/fact_finding/sw-first-start.1-ctp.md"}
+{"t": 1798374862.667969, "id": "analyst-failure-08.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798374867.3901143, "id": "analyst-failure-08.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798374962.8624842, "id": "analyst-failure-08.1", "event": "report", "file": "work/T008/fact_finding/analyst-failure-08.1-analyst.md"}
+{"t": 1798375132.5501986, "id": "sw-new-game-1.1", "event": "report", "file": "work/T008/fact_finding/sw-new-game-1.1-ctp.md"}
+{"t": 1798375228.4311526, "id": "sw-fight-view-1.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798375238.5265062, "id": "sw-fight-view-1.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798375402.758681, "id": "sw-fight-view-1.1", "event": "report", "file": "work/T008/fact_finding/sw-fight-view-1.1-analyst.md"}
+{"t": 1798375726.515799, "id": "sw-preview-7.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798375758.86318, "id": "sw-preview-7.1", "event": "sent", "team": "research", "about": ""}
+{"t": 1798375823.8304496, "id": "sw-preview-7.1", "event": "report", "file": "work/T008/fact_finding/sw-preview-7.1-research.md"}
+{"t": 1798375841.959178, "id": "sw-plaque.1", "event": "unused", "via": "watch"}
+{"t": 1798376513.8309238, "id": "sw-talk-names.2", "event": "unused", "via": "watch"}
+{"t": 1798376628.9720654, "id": "sw-menu-tidy-1.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798377019.824674, "id": "sw-menu-tidy-1.1", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798377323.782169, "id": "sw-float-1.3", "event": "unused", "via": "watch"}
+{"t": 1798377360.3711772, "id": "sw-menu-tidy-1.1", "event": "report", "file": "work/T008/fact_finding/sw-menu-tidy-1.1-ctp.md"}
+{"t": 1798377438.8718212, "id": "sw-first-start.1", "event": "unused", "via": "watch"}
+{"t": 1798377665.2155247, "id": "analyst-failure-08.1", "event": "unused", "via": "watch"}
+{"t": 1798377844.1232553, "id": "sw-new-game-1.1", "event": "unused", "via": "watch"}
+{"t": 1798378245.6612515, "id": "sw-preview-8.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798378268.8103528, "id": "sw-preview-8.1", "event": "sent", "team": "research", "about": ""}
+{"t": 1798378396.0896251, "id": "sw-preview-8.1", "event": "report", "file": "work/T008/fact_finding/sw-preview-8.1-research.md"}
+{"t": 1798378536.077829, "id": "sw-preview-7.1", "event": "unused", "via": "watch"}
+{"t": 1798381103.1832392, "id": "sw-preview-8.1", "event": "unused", "via": "watch"}
+{"t": 1798381601.661528, "id": "sw-fight-view-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798381638.2962513, "id": "sw-fight-view-2.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798381807.47841, "id": "sw-fight-view-2.1", "event": "report", "file": "work/T008/fact_finding/sw-fight-view-2.1-analyst.md"}
+{"t": 1798381908.5810385, "id": "sw-test-tools-1.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798381925.7622557, "id": "sw-test-tools-1.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798382053.7259521, "id": "sw-test-tools-1.1", "event": "report", "file": "work/T008/fact_finding/sw-test-tools-1.1-analyst.md"}
+{"t": 1798382103.7352583, "id": "sw-create-tidy-1.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798382156.850123, "id": "sw-create-tidy-1.1", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798382492.8742332, "id": "sw-fight-view-3.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798382515.3722935, "id": "sw-fight-view-3.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798382642.0462735, "id": "sw-fight-view-3.1", "event": "report", "file": "work/T008/fact_finding/sw-fight-view-3.1-analyst.md"}
+{"t": 1798382776.7138107, "id": "sw-create-tidy-1.1", "event": "report", "file": "work/T008/fact_finding/sw-create-tidy-1.1-ctp.md"}
+{"t": 1798383120.1291232, "id": "sw-fight-view-4.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798383133.8811274, "id": "sw-fight-view-4.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798383347.2893724, "id": "sw-fight-view-4.1", "event": "report", "file": "work/T008/fact_finding/sw-fight-view-4.1-analyst.md"}
+{"t": 1798384456.8381324, "id": "sw-fight-view-5.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798384488.7601619, "id": "sw-fight-view-5.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798384618.258301, "id": "sw-fight-view-5.1", "event": "report", "file": "work/T008/fact_finding/sw-fight-view-5.1-analyst.md"}
+{"t": 1798384668.2778614, "id": "sw-package-assets-1.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798384768.4391987, "id": "sw-test-tools-1.1", "event": "unused", "via": "watch"}
+{"t": 1798385492.8839908, "id": "sw-create-tidy-1.1", "event": "unused", "via": "watch"}
+{"t": 1798385769.2382808, "id": "sw-fight-view-6.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798385792.10947, "id": "sw-fight-view-6.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798385847.6214423, "id": "sw-package-assets-1.1", "event": "answered", "why": "The new package (10:24 AM) no longer shows the checkered slab: play_3_after_begin, play_3b and play_3c in C:/src/a8_package/shots. The two discs are round decorations on the wall of the hall, in the editor too. Which change took the slab away was not traced; it was most likely the hall's blue banner without its material. If it comes back, it goes to the CTP.", "about": ""}
+{"t": 1798385988.841317, "id": "sw-fight-view-6.1", "event": "report", "file": "work/T008/fact_finding/sw-fight-view-6.1-analyst.md"}
+{"t": 1798388697.922417, "id": "sw-fight-view-6.1", "event": "unused", "via": "watch"}
+{"t": 1798389359.7034168, "id": "sw-small-gaps.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798389363.719759, "id": "sw-small-gaps.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798389390.1579204, "id": "sw-small-gaps.1", "event": "answered", "why": "Sent to the Systems Designer, who owns the rule: T008-inquiry-systems-chest-favour.", "about": ""}
+{"t": 1798389702.578993, "id": "sw-drop-feet.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798389720.4033744, "id": "sw-drop-feet.1", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798389851.651323, "id": "sw-secret-magic.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798389877.3107715, "id": "sw-secret-magic.1", "event": "answered", "why": "Sent to the QA Tester, as asked: T008-qa-secret-magic.", "about": ""}
+{"t": 1798390402.3388498, "id": "sw-drop-feet.1", "event": "report", "file": "work/T008/fact_finding/sw-drop-feet.1-ctp.md"}
+{"t": 1798390420.043297, "id": "sw-drop-feet.1", "event": "answered", "why": "The pit moves nobody: SpringTrap writes no position (the CTP, 11:53 AM, fact_finding/sw-drop-feet.1-ctp.md). The test moved the hero to 0,0 by holding a loot pile that had been redrawn; the editor log shows it 120 cm from 0,0. Mended and passed in qa-take-back.", "about": ""}
+{"t": 1798391473.7007556, "id": "sw-afflictions.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798391477.7573862, "id": "sw-afflictions.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798391514.6448069, "id": "sw-afflictions.1", "event": "answered", "why": "The price comes from talk_rules.json (healer: base 5, per_level 3); DDGameStore_World.cpp 727-750 reads it. Level 1 pays 8 gold. In the brief T008-sw-afflictions-2.", "about": ""}
+{"t": 1798391516.0861723, "id": "sw-afflictions.2", "event": "answered", "why": "Use the set-up of a flee test that passed, with cave crawlers. In the brief T008-sw-afflictions-2.", "about": ""}
+{"t": 1798391713.9867887, "id": "style-decide.1", "event": "answered", "why": "The same question was answered on December 26 at 11:09 PM: work/T008/fact_finding/inquiry-systems-sw-hand-7-1.1-squad.md. The hand fix itself is polish and waits until after the demo list.", "about": ""}
+{"t": 1798394755.7151828, "id": "sw-load-place.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798394759.755935, "id": "sw-load-place.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798394766.6928282, "id": "sw-load-place.1", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798394781.5669913, "id": "sw-load-place.2", "event": "answered", "why": "The load is proven in the packaged game instead, where the real buttons are pressed. The same click worked at 7:14 AM (t008_sw_first_start_2_reload_test.py), when the other saves had been set aside and one save was on the page; the later test had hundreds. A test that needs that button should set the saves aside first.", "about": ""}
+{"t": 1798395499.188797, "id": "sw-load-place.1", "event": "report", "file": "work/T008/fact_finding/sw-load-place.1-ctp.md"}
+{"t": 1798396191.8222198, "id": "sw-afflictions-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798396221.7683187, "id": "sw-afflictions-2.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798396311.3068206, "id": "sw-afflictions-2.1", "event": "report", "file": "work/T008/fact_finding/sw-afflictions-2.1-analyst.md"}
+{"t": 1798396421.0650136, "id": "sw-dungeon-in-package.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798396445.1206641, "id": "sw-dungeon-in-package.1", "event": "answered", "why": "The 1:17 PM package answers both parts: its file list holds all six BasicShapes files, Cube and BasicShapeMaterial among them, and all the data files lie loose in Plugins/DelveDeeperContent/Content/Data. The general question went to the research team at 1:37 PM without project names; the answer will be filed as work/T008/fact_finding/sw-dungeon-in-package.1-research.md.", "about": ""}
+{"t": 1798412038.1322572, "id": "sw-afflictions-2.1", "event": "unused", "via": "watch"}
+{"t": 1798412080.9531915, "id": "sw-afflictions-2.1", "event": "answered", "why": "Already used: the hitch is the town load, not the save; left as it is for the demo (crew-decisions, 1:32 PM December 27).", "about": ""}
+{"t": 1798413457.656493, "id": "sw-settings.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798413489.422297, "id": "sw-settings.1", "event": "answered", "why": "The QA Tester is not a fact-finding team. The Producer does these checks on the next packaged build: VSync, quality kept after a restart, old Epic settings replaced; and takes the Medium and Epic pictures from the fixed viewpoint that sw-fixed-walls is building. The Medium question was the Producer own question, not the lead words.", "about": ""}
+{"t": 1798415493.1145108, "id": "sw-settings-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798415498.6589124, "id": "sw-settings-2.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798415573.6293685, "id": "sw-settings-2.1", "event": "report", "file": "work/T008/fact_finding/sw-settings-2.1-analyst.md"}
+{"t": 1798415990.8647428, "id": "sw-fixed-walls.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798415994.9644015, "id": "sw-fixed-walls.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798416015.2415287, "id": "sw-fixed-walls.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798416019.3462188, "id": "sw-fixed-walls.2", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798416025.8610866, "id": "sw-fixed-walls.1", "event": "sent", "team": "research", "about": ""}
+{"t": 1798416026.23524, "id": "sw-fixed-walls.2", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798416103.374642, "id": "sw-fixed-walls.1", "event": "report", "file": "work/T008/fact_finding/sw-fixed-walls.1-research.md"}
+{"t": 1798416157.6061957, "id": "sw-fixed-walls.2", "event": "report", "file": "work/T008/fact_finding/sw-fixed-walls.2-analyst.md"}
+{"t": 1798418806.0417411, "id": "sw-fixed-walls.1", "event": "unused", "via": "watch"}
+{"t": 1798419847.6114066, "id": "sw-fixed-walls-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798419851.7065237, "id": "sw-fixed-walls-2.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798419871.918772, "id": "sw-fixed-walls-2.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798419872.7224991, "id": "sw-fixed-walls-2.2", "event": "answered", "why": "The Development Systems Analyst already answered this exact question: work/T008/fact_finding/sw-fixed-walls.2-analyst.md. Yes, the capture method was the problem: the 158 captures drew only the editor window. The perf view is the right place, read by pass, and the Producer is running it now.", "about": ""}
+{"t": 1798419999.2385767, "id": "sw-fixed-walls-2.1", "event": "answered", "why": "Measured by the Producer, because the research team had already looked at this question and found that only measuring could settle it: work/T008/fact_finding/sw-fixed-walls-2.1-producer.md. The visible surfaces did not merge in that view; the occlusion tests fell from 1,347 to 540.", "about": ""}
+{"t": 1798421800.610237, "id": "analyst-systems-10.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798421824.3851151, "id": "analyst-systems-10.1", "event": "sent", "team": "research", "about": ""}
+{"t": 1798421903.8374321, "id": "analyst-systems-10.1", "event": "report", "file": "work/T008/fact_finding/analyst-systems-10.1-research.md"}
+{"t": 1798423253.3591971, "id": "sw-settings-4.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798423263.2095435, "id": "sw-settings-4.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798423362.2522235, "id": "sw-settings-4.1", "event": "report", "file": "work/T008/fact_finding/sw-settings-4.1-analyst.md"}
+{"t": 1798424275.8311977, "id": "sw-hidden-door-look.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798424294.2520633, "id": "sw-hidden-door-look.1", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798424619.639046, "id": "analyst-systems-10.1", "event": "unused", "via": "watch"}
+{"t": 1798424624.1133482, "id": "analyst-systems-10.1", "event": "answered", "why": "The Development Systems Analyst read it at 8:55 PM (work/T008/analysis/systems_11.md). The walls piece is approved, so no next brief needs it. If the graphics load on the menu pages is taken up again, start from it and from work/T008/fact_finding/speed-tests-8.md.", "about": ""}
+{"t": 1798424884.4958808, "id": "sw-hidden-door-look.1", "event": "report", "file": "work/T008/fact_finding/sw-hidden-door-look.1-ctp.md"}
+{"t": 1798425332.054128, "id": "sw-hidden-door-look-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798425336.1783638, "id": "sw-hidden-door-look-2.2", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798425347.4750507, "id": "sw-hidden-door-look-2.1", "event": "answered", "why": "The Critical Thinking Pipeline answered this at 9:28 PM: work/T008/fact_finding/sw-hidden-door-look.1-ctp.md. e09 joins two rooms, so the edge loop serves it; the other five have a corridor at one end or both, so the bridge code is needed too, as round 2 built it. How those five look and open is being tried in the game by the QA Tester.", "about": ""}
+{"t": 1798425349.163807, "id": "sw-hidden-door-look-2.2", "event": "sent", "team": "squad", "about": ""}
+{"t": 1798425349.1641622, "id": "sw-hidden-door-look-2.2", "event": "failed", "why": "add the files to read to the sheet, one a line, as '- text: <path>'"}
+{"t": 1798425370.651037, "id": "sw-hidden-door-look-2.2", "event": "sent", "team": "squad", "about": ""}
+{"t": 1798426066.9515777, "id": "sw-settings-4.1", "event": "unused", "via": "watch"}
+{"t": 1798426208.2663507, "id": "sw-hidden-door-look-2.2", "event": "report", "file": "work/T008/fact_finding/sw-hidden-door-look-2.2-squad.md"}
+{"t": 1798426572.8687646, "id": "hidden-door", "event": "noes-1", "via": "watch"}
+{"t": 1798426763.1745846, "id": "inquiry-systems-hidden-doors.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798426774.222215, "id": "inquiry-systems-hidden-doors.1", "event": "sent", "team": "squad", "about": ""}
+{"t": 1798427010.3849113, "id": "inquiry-systems-hidden-doors.1", "event": "report", "file": "work/T008/fact_finding/inquiry-systems-hidden-doors.1-squad.md"}
+{"t": 1798427464.188486, "id": "qa-hidden-doors-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798427504.041138, "id": "qa-hidden-doors-2.1", "event": "sent", "team": "squad", "about": ""}
+{"t": 1798427597.6436834, "id": "sw-hidden-door-look.1", "event": "unused", "via": "watch"}
+{"t": 1798427603.2778206, "id": "sw-hidden-door-look.1", "event": "answered", "why": "Used. Round 2 covered both kinds of door, and the QA Tester approved all six at 10:10 PM (work/T008/reviews/qa-hidden-doors.md). The piece is seen working.", "about": ""}
+{"t": 1798427604.971329, "id": "sw-hidden-door-look-2.2", "event": "answered", "why": "Answered: the hero walked into a shelf. See work/T008/fact_finding/entry-hall-shelf-producer.md.", "about": ""}
+{"t": 1798427606.5376067, "id": "sw-settings-4.1", "event": "answered", "why": "Used. The settings starts were tried in the finished game: work/T008/fact_finding/sw-settings-5-producer.md.", "about": ""}
+{"t": 1798427690.7239168, "id": "qa-hidden-doors-2.1", "event": "report", "file": "work/T008/fact_finding/qa-hidden-doors-2.1-squad.md"}
+{"t": 1798427696.617958, "id": "qa-hidden-doors-2.1", "event": "answered", "why": "It is a shelf: work/T008/fact_finding/entry-hall-shelf-producer.md and the squad report beside it.", "about": ""}
+{"t": 1798429714.2053664, "id": "inquiry-systems-hidden-doors.1", "event": "unused", "via": "watch"}
+{"t": 1798429718.9610696, "id": "inquiry-systems-hidden-doors.1", "event": "answered", "why": "Used. It showed the first test measured along the wall; the second QA run was fixed from it and approved all six doors at 10:10 PM.", "about": ""}
+{"t": 1798430467.0169146, "id": "sw-holder-aim.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798430534.0107296, "id": "sw-holder-aim.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798430681.595594, "id": "sw-holder-aim.1", "event": "report", "file": "work/T008/fact_finding/sw-holder-aim.1-analyst.md"}
+{"t": 1798431280.8954713, "id": "sw-holder-aim-2.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798431297.0682247, "id": "sw-holder-aim-2.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798431523.319089, "id": "sw-holder-aim-2.1", "event": "report", "file": "work/T008/fact_finding/sw-holder-aim-2.1-analyst.md"}
+{"t": 1798431549.284312, "id": "sw-holder-aim.1", "event": "answered", "why": "Used in sw-holder-aim-2: work/T008/fact_finding/sw-holder-aim.1-analyst.md", "about": ""}
+{"t": 1798431550.92401, "id": "sw-holder-aim-2.1", "event": "answered", "why": "The test put the hero behind the wall: work/T008/fact_finding/sw-holder-aim-2.1-analyst.md", "about": ""}
+{"t": 1798437886.7279906, "id": "qa-door-sleep.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798437922.4762313, "id": "qa-door-sleep.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798438052.2072067, "id": "qa-door-sleep.1", "event": "report", "file": "work/T008/fact_finding/qa-door-sleep.1-analyst.md"}
+{"t": 1798453961.906489, "id": "analyst-failure-09.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798453966.1609209, "id": "qa-door-sleep.1", "event": "unused", "via": "watch"}
+{"t": 1798454505.84879, "id": "sw-shop-line.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798454512.478031, "id": "sw-shop-line.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798454598.3270195, "id": "sw-shop-line.1", "event": "report", "file": "work/T008/fact_finding/sw-shop-line.1-analyst.md"}
+{"t": 1798457899.5910022, "id": "sw-shop-line.1", "event": "unused", "via": "watch"}
+{"t": 1798458769.0632143, "id": "curator-dragon.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798458776.1849105, "id": "curator-dragon.1", "event": "sent", "team": "research", "about": ""}
+{"t": 1798458854.0367799, "id": "curator-dragon.1", "event": "report", "file": "work/T008/fact_finding/curator-dragon.1-research.md"}
+{"t": 1798460067.8125868, "id": "sw-dragon-in.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798460073.97934, "id": "sw-dragon-in.1", "event": "sent", "team": "research", "about": ""}
+{"t": 1798460156.2033033, "id": "sw-dragon-in.1", "event": "report", "file": "work/T008/fact_finding/sw-dragon-in.1-research.md"}
+{"t": 1798460464.2265985, "id": "qa-dragon.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798460468.5699394, "id": "dragon", "event": "noes-1", "via": "watch"}
+{"t": 1798460478.07261, "id": "qa-dragon.1", "event": "sent", "team": "research", "about": ""}
+{"t": 1798460543.6083012, "id": "qa-dragon.1", "event": "report", "file": "work/T008/fact_finding/qa-dragon.1-research.md"}
+{"t": 1798462858.114447, "id": "sw-dragon-in.1", "event": "unused", "via": "watch"}
+{"t": 1798463254.6523125, "id": "qa-dragon.1", "event": "unused", "via": "watch"}
+{"t": 1798468863.6877503, "id": "analyst-failure-09.1", "event": "sent", "team": "analyst", "about": ""}
+{"t": 1798469072.3344975, "id": "analyst-failure-09.1", "event": "report", "file": "work/T008/fact_finding/analyst-failure-09.1-analyst.md"}
+{"t": 1798477868.5665104, "id": "qa-dragon.no", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798478511.8694727, "id": "qa-dragon.no", "event": "report", "file": "work/T008/fact_finding/qa-dragon.no-ctp.md"}

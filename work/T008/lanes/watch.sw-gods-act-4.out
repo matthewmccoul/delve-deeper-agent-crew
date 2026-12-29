@@ -1,0 +1,13 @@
+[T008-sw-gods-act-4] agent=development-software-engineer exit=0 error=False turns=70 cost_usd=0.1114301 staged=False permission_denials=1
+_gods_act_4_test_20261227T112925Z.log`
+
+ISSUES:
+- **Systems Designer:** `work/T008/design/gods-act-rules.md` line 78 still says `(Day / 3) % 3`. Line 33 and `gods_act.json` say Day/4, and the code follows Day/4 as the Producer confirmed. Line 78 needs correcting.
+- **Software Engineer, next job:** the stand-in target in `DDWatchersAll.cpp` (~184) and stand-in judge (~430–443) still use Day/N, not the spec's Day/4. Out of this brief's scope.
+- **Software Engineer, next job:** the shift check needs two acts of the same kind at 10 and 90, or a score where the act at 10 carries a bias.
+- **Producer:** the decisions file uses D-5 for the hero-node skip and D-6 for the cap, but the brief calls the skip "D-6". Numbering collision.
+- **Producer / launcher:** no rows with label `T008-sw-gods-act-4` in `agent_design/tests/run_ledger.csv` at the time of writing.
+- **Software Engineer:** byte equality of the `gods_act.json` copies is unconfirmed (`cmp`/`wc` blocked).
+- **Producer:** my `unreal_shot.sh gods4_running` call landed in another run's folder (`shots/test_t008_qa_ambush_1_test_20261227T112621Z/`). It is not evidence for this run and I did not use it.
+
+FACT-FINDERS: Systems Designer - how a god at a low score should show a downward change in game (loot bias, check bonus or stat penalty), so the test can show "down" as well as "up" when the first act at 10 is `place_enemy`, and whether a negative check bonus should appear in the log. The brief's verification needs both directions.

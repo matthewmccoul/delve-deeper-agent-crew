@@ -1,0 +1,12 @@
+[T008-sys-decide] agent=development-systems-designer exit=0 error=False turns=27 cost_usd=0.9360691999999999 staged=False permission_denials=0
+ing the road.
+5. **Monster thinning:** in the demo, kills thin out only the same monster type in the same area. The GDD says "types and/or alignments", so type alone meets it, and the demo's monsters have no alignment in the data. The code already works this way, so nothing needs building.
+
+STATUS: built
+OUTPUTS: work/T008/design/decisions-rules.md
+ISSUES:
+- Software Engineer: make Hobb give one rumor a day (decision 2), in `HobbStep` for the rumor step, by keeping that day's text for each hero.
+- Software Engineer: the barracks purse comes back every time the dungeon loads, so its 100 gold can be collected again and again (BUG-1 in the road-purse QA report). Whether it has been taken must be saved.
+- QA Tester: walk the long way with a new mage and a new thief, fighting back and drinking potions below half HP. The warrior only reached the purse with 3 HP left because the test script didn't fight back against the cave crawler in room_9_5. If a mage can't get through with real play, move or weaken that crawler in the data; the road itself stays.
+- Narrative Designer and Software Engineer, later and optional: the GDD lists the hero's standing with the gods as a rumor Hobb can give, but the game can't make one yet, because the rumor filler only handles things that have a place on the map.
+- I couldn't find where flee is coded; the work order says "Fight and flee work". Decision 4 counts on flee as a way past the wraiths, so the QA Tester should confirm a hero can flee past them.

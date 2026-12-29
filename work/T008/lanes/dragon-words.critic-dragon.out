@@ -1,0 +1,18 @@
+note: the check of the agent files found something, and the run went on with .claude/agents: cross-set duplicate name 'development-style-guide': .claude/agents/development-style-guide.md and agent_design/development_candidates/development-style-guide.md differ
+[T008-critic-dragon] agent=development-critic exit=0 error=False turns=23 cost_usd=0.7661344000000001 staged=False permission_denials=2
+rk/T008/design/dragon_place.json`):
+- My own measurements agree with the World Designer's notes. The dragon stands 400 cm east of the arch, which is next to the entrance and out of its way, as the lead asked.
+- It doesn't overlap the arch, the doorway or the spot where heroes arrive from the dungeon. It's inside the corridor wall, well away from Hobb, and has open sky above for the fire.
+- I measured against the T007 copy of `town_layout.json`, the same one the placement notes used. If the live game's layout has moved the arch since then, the measurements need redoing.
+
+**Two small notes, neither a reason to reject:**
+1. Two punchlines end in "?" where the lead's template says "[punchline!]": the "Orange" and "Water" jokes. Both only work as questions, so I read the "!" as tone, not a rule.
+2. The "Ember" joke says the dragon warmed the adventurer's supper last night. That contradicts nothing, but if this content is accepted into the lore, it becomes a town fact.
+
+The E-key steps, the 2-second wait and the 35% fire are code and aren't in these files, so I didn't review them.
+
+STATUS: built
+OUTPUTS: work/T008/reviews/critic-dragon.md
+ISSUES: I measured the placement against `work/T007/code-before/Data/town_layout.json`. Whoever builds the dragon (World Designer or Software Engineer) should check that the live arch is still at (0, 12000) with a width of 1800. The "!" versus "?" punchline point is the lead's call if it matters (Producer). No fact-finders needed.
+
+REVIEW: approve

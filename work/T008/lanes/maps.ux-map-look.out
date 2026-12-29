@@ -1,0 +1,21 @@
+[T008-ux-map-look] agent=development-ui-ux-designer exit=0 error=False turns=12 cost_usd=0.02090411 staged=False permission_denials=0
+s.
+4. **Add "N map"** to the control hint line and the manual. Nothing on screen tells the player the big map exists.
+5. **Fix the "Location: -"** line while the map is open. It shows "Mine mouth from town" in normal view.
+
+Can wait: panel and fog colour against the palette, text contrast, chest markers on the map, open/locked/stuck door states, and zoom. The hidden-room rule and trap markers were not tested by these two pictures.
+
+The debug box and the "Demo: Floor 1" banner were not judged, per the T008 debug note.
+
+STATUS: needs-revision
+OUTPUTS: work/T008/reviews/ux-map.md
+ISSUES:
+- Lead / Software Engineer: add the big-map key, make the facing arrow solid and visible, add a facing mark to the small map, fix the "Location: -" line while the map is open.
+- Narrative Designer: key wording for the yellow, blue, brown marks and the pale bars (not written here).
+- Systems Designer / World Designer: say what the pale bars are (openings, torches or a seen-wall marker), so the key can be written.
+- UI/UX Designer (next pass): palette check of the panel, fog and exit colours once the values are set, using pixel sampling (NOT RUN this time: no image tool in this run).
+- Producer: add N to the control hint line and to the manual.
+
+FACT-FINDERS: none requested.
+
+REVIEW: reject - the map's yellow, blue and pale-bar marks have no key, the white facing arrow is nearly invisible on the cream tiles, and the exit and doors rely on colour alone; the fixes are small, so this can return fast.

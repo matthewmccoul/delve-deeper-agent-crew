@@ -1,0 +1,14 @@
+[T008-sw-chest-lock-2] agent=development-software-engineer exit=0 error=False turns=70 cost_usd=0.07710337 staged=False permission_denials=2
+ilt walls for room_1_7 are. `ddsq::RoomRect`, which sets each room's world rectangle, is not defined anywhere I searched in the Source folder. Until that mapping is known, I cannot say whether the chest is in rock. I did not move it.
+
+**Warrior and thief rolls and stuck door e13:** Not changed. The break, key and pick rolls are unverified. The e13 fix from the last run did not work, and its focus problem has a different cause from the chest's.
+
+**Test:** Not run. The mapping question has to be settled first, or the run would repeat the last result.
+
+**Next steps:** These are in section 6 of the report. Find the room rectangle, then move chest_03 (and any similar chest) into the room if needed, add the focus readout, rebuild, and run one test.
+
+FACT-FINDERS: Development Systems Analyst - Please confirm where `ddsq::RoomRect` is defined and how the Floor origin maps floor cells (pitch 800) to world cm for room_1_7 and c_1_6. Chest_03 at (950,5165) is 50 cm past the passage's east edge in the test comment, and its data back wall (y 5200) disagrees with the test's south wall (y 5250). Without this we cannot say whether the chest is in rock; this decides the move.
+
+STATUS: blocked
+OUTPUTS: work/T008/software_report_sw-chest-lock-2.md
+ISSUES: The next Software Engineer on sw-chest-lock owns the chest mapping, the rolls, e13 and the DDFloorDoor null-instance error. The Producer owns agreeing the chest move in brief section 6.2. The Systems Analyst owns the RoomRect mapping question.

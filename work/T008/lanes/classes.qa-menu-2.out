@@ -1,0 +1,14 @@
+[T008-qa-menu-2] agent=development-qa-tester exit=0 error=False turns=129 cost_usd=7.300882 staged=False permission_denials=1
+ editor warning was a graphics driver notice. I saw no popups in the pictures I checked.
+
+STATUS: needs-revision
+OUTPUTS: work/T008/qa_report_qa-menu-2.md (the test script, which the brief gave no path for: /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Tests/t008_qa_menu_2_test.py)
+ISSUES:
+- Software Engineer: Begin on a new game makes no hero, so a first-time player can't start, and it blocks (b)-(d).
+- Software Engineer: the pause menu doesn't open over the creation page.
+- Software Engineer: `dd.click` can't reach the DEX/INT "+", and `dd.type` adds to the name field instead of replacing it.
+- QA (my error): fix the `get_map_name` line in my script. Running (b)-(d) needs a new brief and a new launch, after the Begin fix.
+- UI/UX Designer, for the record: there is no title screen, and the Save & Load tab serves as the start menu.
+- Next run: check whether the rest page's "[now]" XP mark updates without a rebuild. In town, the rest page's Yes is refused (it is the dungeon rest), so town rest goes through the inn page. Both come from reading the code and are untested.
+- Process: the brief named no path for the test script.
+- FACT-FINDERS: Development Systems Analyst - confirm why the creation page's Begin is refused on a new game: either the store refuses to make a hero while no game exists and Begin never creates one, or one of the looks parts ("cloth") is not in the build that ran. The fix, and the rerun of the load, rest and Character page cases, depend on which one it is.

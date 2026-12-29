@@ -1,0 +1,6 @@
+[T008-sw-menu-tidy-2] agent=development-software-engineer exit=0 error=False turns=1 cost_usd=0.37234477000000027 staged=False permission_denials=0
+The background wait I started earlier has finished. It doesn't change anything: the run-4 test had already completed, and the report is written. Nothing more is needed from me on T008, so I'm stopping here.
+
+STATUS: built
+OUTPUTS: `work/T008/software_report_sw-menu-tidy-2.md`
+ISSUES: QA to verify. Open items are in the report: world designer (DDEVENT minimap overlaps at 5,2 and 6,4), UI/UX (hit word over hotbar slot 1), sw-test-tools-2 (shared `DDGameStore_Play.cpp`), and the environmental TSR driver warning.

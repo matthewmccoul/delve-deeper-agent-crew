@@ -1,0 +1,14 @@
+[T008-critic-shop-line] agent=development-critic exit=0 error=False turns=19 cost_usd=0.5652240000000001 staged=False permission_denials=2
+says the shopkeeper likes the adventurer more when they sell him new, rare or valuable items. The line hints at that without giving any numbers away.
+- **It settles nothing that is still open.** Shop prices and haggling rates are both still TBD in the GDD. "Pay you fair" names no price, rate or bonus, so it leaves them open.
+- **It reveals nothing it shouldn't.** The only accepted profile in the lore is Hobb Teague's. There is no shopkeeper profile whose limits the line could break.
+- **The voice fits.** He is called "shopkeeper", as in the GDD and the game data. The line is short, plain and about money, like his five existing talk lines, and it suits "loosely Neutral". Like those lines, it is said whatever the player's standing.
+- **It doesn't claim to be approved.** The file calls itself a proposal and says it is not in the game.
+
+I only read the files; nothing was run against the game. The quote checker verified all 13 quotes in the review. One quote from the game's dialogue file failed because the checker can't open files outside the crew folder, so I describe that line in the review instead of quoting it.
+
+STATUS: built
+OUTPUTS: work/T008/reviews/critic-shop-line.md
+ISSUES: I couldn't read the narrative designer's brief (`work/T008/briefs/T008-narr-shop-line.md`) because my permissions blocked it. I didn't need it for this review, but the Producer may want to check why critics can't open a file in the briefs folder. I made no changes to the game project.
+
+REVIEW: approve

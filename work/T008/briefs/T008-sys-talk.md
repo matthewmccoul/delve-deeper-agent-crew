@@ -1,0 +1,12 @@
+piece: negotiate
+**You asked, and here is the receipt.** The Critical Thinking Pipeline's answer: the numbers the GDD leaves to testing may have labelled stand-ins, and the formulas it leaves unwritten (searching, talking, the gods' reach, the chance of dying at a revival) must be written before anyone builds them. That is this job. See "Conclusion" in `work/T008/fact_finding/consult-software-engineer.1-ctp.md`; read only that part. The research you asked for is in `work/T008/fact_finding/consult-systems-designer.2-research.md`: other games publish almost nothing we can use, but it read our own data.
+
+**Already in the game, so do not write them again:** the search formula, the XP table and its cap, and the length of a Wait, all in `rules.json`. **To change:** the boss's toll is worked out from Charisma today; the GDD says it follows his standing toward the hero.
+
+The project is `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/`, code in `Source/DelveDeeperTest/`, tests in `Tests/`. The game's data tables are the `.json` files the code reads with `UDDMapLibrary::ReadDataFile`; find where they live before you write. The GDD leaves many numbers to be found in testing. Choose sensible ones, mark them PROPOSAL, and keep them in data so they are easy to change. Read what the code and data already have before you add a rule, so nothing is made twice. 
+
+Write `work/T008/design/talk-rules.md` and `work/T008/design/talk_rules.json`: talking instead of fighting. Cover the five stages of standing for each monster group and the bandits, the choices a player has when they talk (ask for peace, give a gift, ask about the dungeon, buy, ask for loot), one simple success formula with level, Charisma, Wisdom, Intelligence, gifts and what the group likes, what a failure costs, the XP, and the boss: his toll at each standing, letting an ally through, attacking when hostile. Then haggling once a day with the shopkeeper, and the healer's price for healing. Give each rule in one plain sentence, its numbers, and one worked example. Two pages at most.
+
+Then, in the same two files if there is room, the rules others are waiting on: breaking a stuck or locked door by Strength, and the stat ranges, classes and one resistance for Elf, Dwarf and Yeti.
+
+Build it, have it looked at once by everyone who needs to look, and ask when you are unsure. Asking never means stopping. We are smarter together.

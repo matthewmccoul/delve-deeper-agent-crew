@@ -1,0 +1,19 @@
+[T008-narr-hobb-coin] agent=development-narrative-designer exit=0 error=False turns=15 cost_usd=0.01718599 staged=False permission_denials=1
+f Hobb's real answers for every band. I dropped "Gladly" and "I can't take it yet", since "Gladly" is too warm for the hostile band and the second is no longer true. The game plays Hobb's band line (`coin_given`) after this lead-in.
+
+- When the hero has no gold: "Nothing in your purse, friend? No matter. Keep your ears open and your coin for another day."
+- When he already had his coin today: "You've been generous enough for one day, friend. The cup can wait for tomorrow."
+
+**Traps** (`work/T008/design/trap_lines.json`): the four names as asked. Each pit or dart line matches the mechanics in `traps.json`, and the dart lines say either dart may miss.
+
+Both files are PROPOSAL and STATUS-free; the Producer puts them into the game.
+
+OUTPUTS: work/T008/design/hobb_coin_line.json, work/T008/design/trap_lines.json
+
+STATUS: built
+
+ISSUES:
+- Producer: the pit and dart lines assume a failed disarm springs the trap, as the gust does. The GDD's Traps rule does not say this outright; Systems Designer should confirm it.
+- Producer: the lead-in's "Let's see it" can sit oddly before a refusal line if the hero already gave coin today. It reads fine with the lines I wrote, but a QA player should check it in game.
+- Narrative critic or QA: nobody has reviewed these lines yet. Needs an in-game look once they are in the build; the lines have not been heard in game.
+- Evidence: STATIC (inspected the source JSON, parsed both files with python3, confirmed the files exist with ls). Not run in Unreal.

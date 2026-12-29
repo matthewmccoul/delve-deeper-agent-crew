@@ -1,0 +1,21 @@
+# Lane: things to see and hear
+
+- [x] development-development-systems-analyst collision-map -> 6:51 AM, built
+- [x] asset-curator curator-sounds -> 6:50 AM, built
+- [x] asset-curator curator-races | timeout: 5400 -> 7:51 AM, built
+- [x] asset-curator curator-races-2 | timeout: 5400 -> 7:59 AM, needs-revision
+- [x] asset-curator curator-races-3 | timeout: 5400 -> 8:37 AM, built
+- [x] style-guide style-races | after: curator-races-3 -> 8:52 AM, rejected: blocked: the brief names no output report path, so no review was written and no approval can be given.
+- [x] style-guide style-races-2 -> 8:58 AM, rejected: the four race figures score below the 80 needed to accept (Human, Dwarf and Elf 75, Yeti 58): they read as clean, moulded and modern rather than worn dwarven-mine people, and the Yeti's blue mask face
+- [x] style-guide style-hands -> 9:54 AM, rejected: the town hand reads as a cold pale glove, the town is dim against the user's daylight direction, and P1 (HARD) is not yet measured; the rough dungeon hands are otherwise recognisable and fine.
+- [x] asset-curator curator-races-4 | timeout: 5400 -> 11:01 AM, built
+- [x] asset-curator curator-races-5 | timeout: 4500 -> 11:30 AM, built
+- [x] asset-curator curator-races-6 | timeout: 4500 -> 12:02 PM, needs-revision
+- [x] asset-curator curator-traps | timeout: 4500 -> 12:30 PM, built
+- [x] asset-curator curator-chests-2 | timeout: 4500 -> 12:54 PM, built
+- [x] style-guide style-chests-2 | timeout: 1800 -> 1:06 PM, approved: chests score 82.8 with no HARD fail, on rules judged from the still; the U2 outline check in an engine shot is the condition, and the pale lid top, gold knob highlight and blue gem should be fixed in 
+- [x] systems-designer sys-day-look | timeout: 2400 -> 1:52 PM, rejected: the Switch path leaves the dead body in Retrieving with no return path, so a Switch can never revive it (GDD Win and Loss Conditions, Death and Persistent World State); fix and add a test row.
+- [x] software-engineer sw-fetch | timeout: 5400 -> 3:50 PM, blocked
+- [x] software-engineer sw-fetch-2 | timeout: 4500 -> 6:51 PM, needs-revision
+- [-] systems-designer sys-day-look-2 | after: sw-fetch-2 | timeout: 2400 -> put off at 8:18 AM: it needs sw-fetch-2, which ended needs-revision
+- [x] software-engineer sw-fetch-3 | timeout: 3000 -> 8:18 AM, stopped with no closing reply

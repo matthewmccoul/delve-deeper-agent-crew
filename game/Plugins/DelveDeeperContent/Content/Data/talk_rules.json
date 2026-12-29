@@ -1,0 +1,273 @@
+{
+  "file": "talk_rules.json",
+  "version": 5,
+  "version_5": "T008 talk-xp: only xp.stage_change_once_per_hero_per_group and the xp.reference sums changed (were 10/20/30/40). See work/T008/design/decisions-talk-xp.md.",
+  "supersedes": "version 3 (same piece, same task); version 3 kept as work/T008/design/talk_rules_v3.json",
+  "status": "PROPOSAL",
+  "task": "T008",
+  "piece": "negotiate",
+  "author_role": "development-systems-designer",
+  "evidence": "STATIC (inspection of the brief, the Critic report and the GDD) and SIMULATED (worked examples recomputed in python3 -I). NOT RUN in Unreal.",
+  "note": "Nothing here is an approved rule. Every number is a PROPOSAL stand-in for playtest. Must say the same as talk-rules.md version 4. Items already in rules.json (search, XP table and cap, Wait, flee XP, door base chances, shop) are not repeated.",
+  "negotiate_v2": "Added for negotiate-rules.md v2 (T008 negotiate piece). inclined/disinclined shift the talk roll by incline_term and shift trade or buy prices by 10 points. A failed roll that misses by more than bad_margin is a bad failure and costs bad_mult times the usual change. Trade uses trade_stage_pay and trade_taste; trade_xp is paid once per hero per group.",
+  "inclined": {"cave_crawler": ["peace"], "ore_golem": ["trade", "buy"], "mine_wraith": ["dungeon"], "bandit_faction": ["trade", "buy"]},
+  "disinclined": {"cave_crawler": ["loot"], "ore_golem": ["peace"], "mine_wraith": ["trade", "buy"], "bandit_faction": ["dungeon"]},
+  "incline_term": 10,
+  "bad_margin": 25,
+  "bad_mult": 2,
+  "trade_stage_pay": [0, 60, 80, 90, 100],
+  "trade_taste": {"liked": 150, "disliked": 50, "other": 100},
+  "trade_xp": 5,
+
+  "standing": {
+    "score_min": 0,
+    "score_max": 100,
+    "band_width": 20,
+    "stages": [
+      { "name": "hostile",     "min": 0,  "max": 19,  "favor": -2 },
+      { "name": "threatening", "min": 20, "max": 39,  "favor": -1 },
+      { "name": "neutral",     "min": 40, "max": 59,  "favor": 0 },
+      { "name": "friendly",    "min": 60, "max": 79,  "favor": 1 },
+      { "name": "allied",      "min": 80, "max": 100, "favor": 2 }
+    ],
+    "start_score_by_mood": { "hostile": 10, "threatening": 30 },
+    "scope": "One score per group per character (cave crawler, ore golem, mine wraith, bandit faction). Kept per character."
+  },
+
+  "day": {
+    "a_day_passes": "At every rest attempt (town or dungeon; successful or ambushed) and at a Wait after a death. A Wait is one daily update for the whole wait, however long it was (GDD 339, 608).",
+    "stage_cap_rule": "Talk and gifts can raise a group's score only up to the top of the next stage up from the stage the group was at when the day began. Excess gain is lost. Falls and the nightly judging are not capped by this rule. Allied's cap is 100, the top of the scale.",
+    "stage_cap_by_start_stage": { "hostile": 39, "threatening": 59, "neutral": 79, "friendly": 99, "allied": 100 },
+    "stage_cap_formula": "min(100, 20 x (band + 2) - 1), band 0 = hostile to 4 = allied",
+    "gifts_per_group_per_day": 1,
+    "reset": "The gift limit and the cap reset at each new day; a Wait resets them once."
+  },
+
+  "closed_options": {
+    "applies_to": ["ask_for_peace", "ask_about_dungeon", "ask_for_loot"],
+    "on_failure": "The option closes for that hero and that group. The game records the group's score as it was just before the failure: the closing score.",
+    "reopens_when": "The group's score is back at the closing score or above it. A rise comes from a gift, a deed (any other authored action that raises the score; none in the demo for these groups yet), or the nightly judging.",
+    "new_day_alone": "Does NOT open it.",
+    "source": "GDD 275-276: a failure can close off options until favor improves.",
+    "closed_state_line": "Narrative Designer writes one closed-state line per standing type (ISSUES)."
+  },
+
+  "groups": {
+    "cave_crawler":   { "start_mood": "hostile",     "likes": ["potion"], "dislikes": ["weapon"] },
+    "ore_golem":      { "start_mood": "hostile",     "likes": ["gold"],   "dislikes": ["magic"] },
+    "mine_wraith":    { "start_mood": "hostile",     "likes": ["magic"],  "dislikes": ["potion"] },
+    "bandit_faction": { "start_mood": "threatening", "likes": ["gold"],   "dislikes": ["weapon"] },
+    "bandit_boss_standing_source": "bandit_faction"
+  },
+
+  "gift_categories": ["gold", "potion", "weapon", "armor", "magic", "key"],
+  "gift_value": {
+    "gold": "the gold amount",
+    "item": "the item's shop buy price (PROPOSAL; Software Engineer confirms the item data field)",
+    "category_mapping": "Software Engineer maps each item to one category."
+  },
+
+  "gift_bar_gold_by_stage": { "hostile": 5, "threatening": 15, "neutral": 30, "friendly": 45, "allied": 60 },
+  "gift_rule": {
+    "liked_item": "A liked item always counts, whatever it costs (Producer, December 25). Gold must reach the bar.",
+    "below_bar": "A trifle: the gift is lost and does nothing to the score or the roll.",
+    "at_or_above_bar": "Score change by fit: liked +15, neutral +5, disliked -5. Subject to the day cap when it raises the score.",
+    "roll_term_for_rest_of_day": "Adds to every talk roll for that group for the rest of the same day: liked +10, neutral +5, disliked -5. A trifle adds 0. A roll made before the gift is not changed.",
+    "consumed": "A gift is always gone: liked, neutral, disliked, trifle, or refused. The group may break it, drop it down a crack, or keep it with a sneer. No gift comes back to the hero.",
+    "xp": 0
+  },
+
+  "talk_roll": {
+    "formula": "clamp(base + 5 x CHA mod + 3 x WIS mod + 2 x INT mod + 2 x (level - 1) + stage_term - difficulty + gift_term_today, min, max)",
+    "base_pct": 35,
+    "cha_per_mod": 5,
+    "wis_per_mod": 3,
+    "int_per_mod": 2,
+    "per_level_above_1": 2,
+    "level_source": "The same level value the search formula uses (SearchChancePct's Level argument, rule 10). Systems Designer and Software Engineer confirm which level value the caller passes (ISSUES).",
+    "stage_term": { "hostile": null, "threatening": -10, "neutral": 0, "friendly": 10, "allied": 20 },
+    "stage_term_basis": "The group's stage at the moment of the roll.",
+    "gift_term_today": { "liked": 10, "neither": 5, "disliked": -5, "trifle_or_none": 0 },
+    "gift_term_note": "Restored from the Producer's settled choice 3 (GDD 271-272 names gifts). It is in addition to the gift's score change, and lasts for that day only.",
+    "min_pct": 5,
+    "max_pct": 85,
+    "max_note": "No roll is better than 85 in 100 (Producer rule 5). The min of 5 is kept as a PROPOSAL floor.",
+    "difficulty": { "ask_for_peace": 0, "ask_about_dungeon": 0, "ask_for_loot": 15 },
+    "mods": "floor((stat - 10) / 2), as in the existing rules"
+  },
+
+  "talk_past_roll": {
+    "status": "REMOVE",
+    "what": "The older chance to talk past a creature, from Charisma alone.",
+    "function_name": "TalkPassChancePct (per the CTP and the brief; NOT found in the code copies searched. Software Engineer confirms the exact name in code and removes it.)",
+    "replaced_by": "ask_for_peace (section choices), which uses the talk_roll above."
+  },
+
+  "choices": {
+    "ask_for_peace": {
+      "available_from": "threatening",
+      "roll": true,
+      "success": { "score_delta": 10, "fight_avoided": true, "xp": "5, once per group per stage" },
+      "failure": { "score_delta": -5, "closes_option": true, "into_hostile": "attacks on sight, if the score falls into hostile (0-19) (PROPOSAL; GDD 264 defines hostile as attacks on sight; GDD 275 says a failure lowers favor; ISSUES)" }
+    },
+    "give_gift": {
+      "available_from": "hostile",
+      "roll": false,
+      "limit": "one gift per group per day (gifts_per_group_per_day)",
+      "effect": "see gift_rule and gift_bar_gold_by_stage",
+      "xp": 0
+    },
+    "ask_about_dungeon": {
+      "available_from": "neutral",
+      "roll": true,
+      "success": { "result": "one authored hint: a room, a monster area, or a secret door", "xp": "10, once per group, stage and hint" },
+      "failure": { "score_delta": -5, "closes_option": true, "fight": "No fight starts." }
+    },
+    "buy": {
+      "available_from": "threatening",
+      "roll": false,
+      "price": "max(stage factor x item's shop sell value, the shop's current sell price for that item incl. any haggle bonus that day)",
+      "stage_factor_pct": { "threatening": 150, "neutral": 125, "friendly": 110, "allied": 100 },
+      "floor_rule": "A group never sells below the shop's current sell price (Producer rule 6). At allied the factor is 100%, so the floor binds exactly.",
+      "refused_when": "The hero has less gold than the price. Nothing else refuses a buy.",
+      "when_completed": "Gold goes to the group, the item to the hero.",
+      "shop_adjustment": "The charisma shop adjustment does not apply to groups.",
+      "score_delta": 0,
+      "xp": 0
+    },
+    "ask_for_loot": {
+      "available_from": "friendly",
+      "roll": true,
+      "success": { "result": "the group's drop table, the same loot a fight would give, once per hero per group (PROPOSAL, loot_once_rule)", "score_delta": -10, "xp": 10 },
+      "failure": { "score_delta": -10, "closes_option": true, "fight": "No fight starts." }
+    }
+  },
+
+  "loot_once_rule": {
+    "status": "PROPOSAL. The GDD gives no count of how often a group's loot can be taken; the user decides.",
+    "rule": "One time for each hero and each group: a hero can get a group's loot once, by talk or by kill, whichever comes first. Nobody gets both.",
+    "after_talk_loot": "Later kills by that hero give no loot from that group. Kill XP still counts (ISSUES: confirm)."
+  },
+
+  "judgment": {
+    "when": "Every day advance: rest attempt (town or dungeon) and Wait after a death. A Wait is one judging for the whole wait.",
+    "method": "The judge returns a target T. move = clamp(T - last_judged_score, -20, +20). score = score + move. last_judged_score = last_judged_score + move.",
+    "stacking": "Talk and gifts change the score first. Judgment moves it from where it is. Neither wipes out the other.",
+    "no_new_deeds": "If the judge has no new deeds to judge, T = last_judged_score and the move is 0.",
+    "reopens_closed": "A judged rise that lifts the score back to a closing score or above it reopens that closed option."
+  },
+
+  "xp": {
+    "stage_change_once_per_hero_per_group": {
+      "hostile_to_threatening": 120,
+      "threatening_to_neutral": 240,
+      "neutral_to_friendly": 360,
+      "friendly_to_allied": 480
+    },
+    "stage_xp_v5_note": "T008 talk-xp PROPOSAL (work/T008/design/decisions-talk-xp.md). Was 10/20/30/40. Talk to allied ~1255 per group vs 280-945 for fighting that group over 5 days; no one award crosses two level thresholds.",
+    "peace_xp": { "amount": 5, "once_per": "hero, group and stage" },
+    "hint_xp": { "amount": 10, "once_per": "hero, group, stage and hint" },
+    "loot_xp": { "amount": 10, "once_per": "hero and group (with the loot_once_rule)" },
+    "reference": {
+      "full_path_threatening_to_allied_bandits_by_talk": 1085,
+      "bandit_fight_xp": 25,
+      "cave_crawler_fight_xp": 40,
+      "boss_fight_xp": 200,
+      "flee_xp": 5,
+      "note": "Version 5: full good-talker path to allied (peace 5 + threatening to neutral 240 + neutral to friendly 360 + friendly to allied 480) = 1085 XP plus hints, with no fight, against 200 for killing all 8 bandits once. GDD: negotiation should exceed combat. PROPOSAL."
+    }
+  },
+
+  "boss_toll": {
+    "source_standing": "bandit_faction score. The boss's own favor also factors into the faction assessment (open, ISSUES).",
+    "by_stage": {
+      "hostile":     { "action": "attacks on sight; no toll offered" },
+      "threatening": { "toll_gold": 100 },
+      "neutral":     { "toll_gold": 50 },
+      "friendly":    { "toll_gold": 20 },
+      "allied":      { "toll_gold": 0, "action": "lets the adventurer through" }
+    },
+    "routes_offered": ["pay the toll", "talk (the choices in this file, from threatening up)", "fight (attacking the boss; bandits present become hostile)", "pass free (allied only)"],
+    "walk_away": "REMOVED in version 4. The demo has no authored answer to a hero who walks away from the gate without paying. The boss stays where he is.",
+    "cha_adjustment": "REMOVED. The stage alone decides the toll (the Systems Designer's recommendation). Charisma still shapes the talk roll.",
+    "bandits_attacked": "Bandits present when the adventurer attacks become hostile; the faction decides its response at the next daily assessment.",
+    "win": "Going down the descent wins the demo, however the toll was met (GDD 390)."
+  },
+
+  "hostile_gift": {
+    "when": "Only before the first blow of the encounter.",
+    "effect": "The hero throws the gift down. If it is at or above the bar and liked, the creature stops attacking for this encounter. Score changes by fit as in gift_rule, subject to the day cap. A trifle does nothing. The gift is gone in every case.",
+    "after_first_blow": "No gifts. The option is closed for that encounter."
+  },
+
+  "haggle": {
+    "status": "UNCHANGED from version 2 (numbers compared with version 2 on December 25, 9:23 AM Eastern: the same)",
+    "limit": "once per in-game day, with the shopkeeper",
+    "roll_pct": { "base": 50, "cha_per_mod": 5, "shopkeeper_stage_per_step": 5, "min": 5, "max": 95 },
+    "success": { "buy_price_pct": -10, "sell_price_pct": 10, "lasts": "rest of the day" },
+    "failure": { "effect": "no change; no second try today" }
+  },
+
+  "healer": {
+    "status": "UNCHANGED from version 2 (numbers compared with version 2 on December 25, 9:23 AM Eastern: the same)",
+    "heal_all_afflictions_gold": { "base": 5, "per_level": 3 },
+    "note": "Flat from level. Charisma and standing do not change it. Revival keeps death.revive_fee_gold 10 from rules.json."
+  },
+
+  "doors_strength": {
+    "status": "ALREADY IN rules.json, no change proposed (numbers compared with version 2 on December 25, 9:23 AM Eastern: the same)",
+    "break_chance_pct": "clamp(30 + 10 x STR mod, 5, 95)"
+  },
+
+  "races": {
+    "status": "UNCHANGED from version 2 (PROPOSAL) (numbers compared with version 2 on December 25, 9:23 AM Eastern: the same). Stat ranges are one min and one max for all six stats.",
+    "human":  { "start_min": 6, "start_max": 15, "final_max": 18, "classes": ["warrior", "thief", "mage"], "resistance": "none" },
+    "elf":    { "start_min": 5, "start_max": 14, "final_max": 18, "classes": ["thief", "mage"], "resistance": "PROPOSAL: +25% resist to sleep and charm. Inert until such effects exist." },
+    "dwarf":  { "start_min": 7, "start_max": 15, "final_max": 18, "classes": ["warrior", "thief"], "resistance": "PROPOSAL: trap damage taken -25%." },
+    "yeti":   { "start_min": 8, "start_max": 16, "final_max": 18, "classes": ["warrior", "thief"], "resistance": "PROPOSAL: cold damage taken -25%. The Software Engineer checks the damage type." }
+  },
+
+  "worked_examples": {
+    "evidence": "SIMULATED (recomputed in python3 -I). Judgment is 0 in both, so talk and gifts alone show the numbers.",
+    "assumed_start": "Both meet the bandits at threatening (score 30). The good talker has 150 gold found in the dungeon (floor gold values are not set here).",
+    "poor_talker": {
+      "stats": "CHA 8 (-1), WIS 8 (-1), INT 9 (-1), level 1, 20 gold",
+      "peace_roll_pct": 15,
+      "day_1": "Ask for peace fails (15%): score 30 -> 25. Peace closes at closing score 30. The bandits stay threatening and do not attack.",
+      "day_2": "Rest. Score 25, cap 59. Gift 15 gold (threatening bar 15, bandits like gold): liked +15 -> 40 (neutral). Stage XP 20. Gold 20 -> 5. Score 40 is above 30 (the closing score), so peace reopens.",
+      "day_2_roll_if_asked": "Peace at neutral with the liked gift today: 25 + 0 + 10 = 35%. Not rolled in the example.",
+      "boss": "Neutral toll is 50. The poor talker has 5 gold: cannot pay. May fight, or find gold and return."
+    },
+    "good_talker": {
+      "stats": "CHA 16 (+3), WIS 12 (+1), INT 13 (+1), level 3, 150 gold",
+      "peace_roll_pct": 49,
+      "day_1": "Ask for peace succeeds (49%): score 30 -> 40 (neutral). XP 5 + 20 = 25. No fight.",
+      "day_2": "Rest. Score 40, cap 79. Gift 30 gold (neutral bar 30, liked): +15 -> 55. Gold 150 -> 120. Gift roll term +10 for the rest of day 2.",
+      "day_3": "Rest. Score 55, cap 79. Gift 30 gold (neutral bar 30, liked): +15 -> 70 (friendly). Stage XP 30. Gold 120 -> 90.",
+      "day_3_loot_branch": "Loot roll at friendly after the liked gift today: 35 + 15 + 3 + 2 + 4 + 10 - 15 + 10 = 64% (54% without the gift). Success (64%): bandit drop table once, score -10 (to 60, still friendly), +10 XP. Failure (36%): score -10 (to 60); loot closes at closing score 70. No fight.",
+      "day_4": "Rest. Score 70, cap 99. Gift 45 gold (friendly bar 45, liked): +15 -> 85 (allied). Stage XP 40. Gold 90 -> 45.",
+      "boss": "Allied: toll 0. Lets the adventurer through. Total gold spent 105 (the threatening toll is 100). Total XP from talk 95.",
+      "alternative": "Day 2 gift 30 -> 55, then pay the neutral toll of 50 at the boss: total 80 gold, but the path stays neutral-to-friendly and the boss is reached with less standing. Trade-off for playtest."
+    }
+  },
+
+  "changes_version_3": [
+    "closed_options: a failed peace, dungeon or loot ask closes until the score is back at the closing score, the score just before the failure (gift, deed or judging); a new day alone does not reopen.",
+    "day: a rest attempt and a Wait after death both pass a day; a Wait is one judging. 'as in the GDD' removed.",
+    "gift_term_today restored in the roll: liked +10, neither +5, disliked -5, trifle 0, for the rest of the day. The gift's score change is unchanged.",
+    "gift_rule.consumed: a gift is always gone, whatever it does.",
+    "buy.refused_when: less gold than the price only.",
+    "boss_toll: a walk-away route was listed in version 3 and is withdrawn in version 4 (see changes_version_4).",
+    "ask_for_loot.failure: no fight unless the score falls into hostile.",
+    "stage_cap_rule: wording 'top of the next stage up'; numbers unchanged.",
+    "worked_examples: poor talker day-2 roll 35% if asked; good talker day-3 loot roll 64% with the gift (was 54%)."
+  ],
+  "changes_version_4": [
+    "boss_toll: the walk-away route is removed from routes_offered, by_stage and the worked examples; the GDD does not decide it. Open question, no authored answer.",
+    "ask_for_peace.failure: hostile-on-failure kept (attacks on sight; GDD 264, 275).",
+    "ask_about_dungeon.failure: hostile-on-failure removed; no fight starts (the stated deltas cannot reach hostile).",
+    "ask_for_loot.failure: hostile-on-failure removed; no fight starts (the stated deltas cannot reach hostile).",
+    "loot_once_rule: one time per hero and group, marked PROPOSAL (the GDD gives no count).",
+    "robbery and repeated offence (GDD 285) are not in this file; they are judged at night in day-rules.md."
+  ]
+}

@@ -1,0 +1,16 @@
+[T008-sw-fewer] agent=development-software-engineer exit=0 error=False turns=144 cost_usd=0.25101148000000006 staged=False permission_denials=1
+brief says it has no part, and the GDD says "types and/or alignments". The code keys by kind and area only until this is decided.
+- **Respawn rolls differ after a load:** the same day gave one respawn before the load and none after, though the cut was identical. Whether the random state should be saved is not in the GDD. Producer to decide.
+- **Not run:** old-save loading, ambush rests, dungeon-level respawn visuals.
+- **Kill drops in the town:** kills in TownLevel drop at the origin. The screenshot shows a "Take what is here" pile in front of Ada; I have not judged it.
+- **Latent issue:** `SnapshotCountOf` reads only the first deed record. No rule counts `kill:` ids yet, so nothing is affected.
+
+The report is at `work/T008/software_report_sw-fewer.md`.
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-fewer.md; /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Tests/t008_fewer_test.py; work/unreal_logs/shots/test_t008_fewer_test_20261227T001709Z/t008_fewer_test_results.txt; work/unreal_logs/shots/test_t008_fewer_test_20261227T001709Z/editor.log
+ISSUES:
+- Producer and Systems Designer: alignment conflict (day-rules.md section 4 vs brief vs GDD). Code is by (Kind, Area) only until decided.
+- Producer: should the random state be saved so a replay after load gives the same respawn rolls? Not in the GDD.
+- QA Tester: test the numbers and the old-save load (not run here); check the town-drop pile at the origin.
+- Producer: dungeon-level respawn visuals and ambush rests are NOT RUN.

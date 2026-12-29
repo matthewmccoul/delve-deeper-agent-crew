@@ -1,0 +1,13 @@
+[T008-sw-hobb-rumor-2] agent=development-software-engineer exit=0 error=False turns=108 cost_usd=0.14414609999999997 staged=False permission_denials=2
+ The GDD leaves the split open.
+- A useful rumour costs nothing and leaves no journal entry.
+- The `what_nouns` wording and the sentence "Word is {what} lies to the {direction}, {distance}" need a Narrative Designer read. The neutral version of that sentence is never reached in play, but it reads awkwardly.
+
+Report: `work/T008/software_report_sw-hobb-rumor-2.md`. The prior run's report is unchanged.
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-hobb-rumor-2.md; work/unreal_logs/build_20261227T021054Z.log; work/unreal_logs/shots/test_t008_day_play_test_20261227T022419Z/t008_day_play_test_results.txt
+ISSUES: Systems Designer to confirm the friendly/allied blur split and whether a rumour is free. Narrative Designer to review `what_nouns` and the rumour sentence. Producer to route the two minimap footprint overlap warnings to the minimap owner. Allied useful path is not yet run in the editor, and QA has not tested the behaviour.
+
+FACT-FINDERS: Narrative Designer and Systems Analyst - the runtime-built sentence "Word is {what} lies to the {direction}, {distance}" reads awkwardly, and the noun and distance phrases were borrowed from the seer rather than written for rumours. A wording check is needed before the next content pass.
+FACT-FINDERS: CTP - whether the friendly 25% blur and allied exact split matches "more accurate and more helpful the more the beggar likes the adventurer"; the GDD leaves the blur open, so this stays a PROPOSAL until the Systems Designer confirms it.

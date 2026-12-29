@@ -1,0 +1,12 @@
+[T008-sw-fight-talk-2] agent=development-software-engineer exit=0 error=False turns=222 cost_usd=0.3508504800000001 staged=False permission_denials=3
+s: PASS in the log; "miss" is on screen, "hit" is in the log only.
+- Flees with X and takes one free attack: PASS (hp 13 to 10, "1 free attack").
+
+ISSUES:
+- FACT-FINDERS: research team. Is aiming a monster talker at its creature's body centre, and letting the talker's own creature body not block its talk sight, consistent with the GDD's selection and targeting rules and the flee and talk design notes? This is a PROPOSAL; the team decides under `lead-team-decides.md` and records it as the team's decision.
+- FACT-FINDERS: build team. UBT reports "Target is up to date" with 0 actions after a source edit (builds 094151Z, 095057Z, 101216Z), so edited C++ is not compiled until a comment is reworded. Cause unconfirmed.
+- Producer: minimap footprint overlaps at 5,2 (foreman_office, puzzle_clue_site) and 6,4 (smelter_hall, puzzle_controls_site). Route to the World Designer. Not from this piece.
+- Producer: build 093727Z failed at `DDGameStore.cpp(951,29)`, `MorningSnapshot` not a member of `DDWatchers`. Not from this piece; not seen in later builds. Route to the owner of DDWatchers/DDGameStore.
+- QA: capture the "hit" float on screen; the swing screenshot shows only "miss". Not run on any game check beyond this script.
+- Not verified: whether a calmed creature re-hunts on its way home while the hero is in sight. Run 5 shows no re-hunt in a 2 s walk, which is not proof.
+- Ledger rows for label prefix T008-sw-fight-talk-2 in `agent_design/tests/run_ledger.csv` were not read in this run.

@@ -1,0 +1,7 @@
+{"t": 1798526200.2814977, "id": "curator-dragon.1", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798526203.3066895, "id": "curator-dragon.1", "event": "pushed", "via": "watch", "since": 1}
+{"t": 1798526222.1544595, "id": "curator-dragon.1", "event": "sent", "team": "research", "about": ""}
+{"t": 1798526315.2510943, "id": "curator-dragon.1", "event": "report", "file": "work/T009/fact_finding/curator-dragon.1-research.md"}
+{"t": 1798527423.9007154, "id": "qa-dragon.no", "event": "pushed", "via": "watch", "since": 0}
+{"t": 1798527445.8007815, "id": "qa-dragon.no", "event": "sent", "team": "ctp", "about": ""}
+{"t": 1798527738.3977857, "id": "qa-dragon.no", "event": "report", "file": "work/T009/fact_finding/qa-dragon.no-ctp.md"}

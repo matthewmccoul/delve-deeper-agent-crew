@@ -1,0 +1,15 @@
+[T008-sw-map-join] agent=development-software-engineer exit=0 error=False turns=109 cost_usd=0.12169814 staged=False permission_denials=0
+ not 8×Scale. At 8 it collides with the day and gold panel.
+3. The town message goes through `UDDChestSubsystem::Say` with the words key. The JOIN left it unposted.
+4. The Mine map labels (title, place names, marks) are English constants in DDMinimap.cpp, not words.json keys. Only `minimap.town_no_map` is in words.json.
+5. The fog is written through `SetMapFog`, not `Store.Game.MapFog` directly, because `Game` is private.
+
+**ISSUES**
+- Owner: UI/UX Designer, via Producer. The map key is N (M is taken). The small map position is 48×Scale. Both need a decision.
+- Owner: Software Engineer. The hero's yaw axis and sign (`MapHeroDeg` uses controller yaw) are unconfirmed against grid north. Check on screen during QA.
+- Owner: World Designer. The chest cell conversion depends on chests.json, which is still PROPOSAL.
+- Owner: Software Engineer. The fog loads only at floor build. If a different save is loaded after that, the fog will not reload. The fix is a reload hook on save load.
+- Owner: Software Engineer. The per-frame `Reveal` cost is unmeasured (SIMULATED only). Measure it in the editor.
+- Owner: QA Tester. Nothing in this join has been played: the map toggle, fog reveal and save round-trip are all NOT RUN.
+- Owner: Producer. DDDemoCharacter.cpp hit a transient EACCES on one Edit; the retry succeeded. Nothing was lost.
+- Not mine, noted: `DDGameStore_Haggle.cpp` was added by another engineer during this build and fixed the link errors. The project sources now compile together.

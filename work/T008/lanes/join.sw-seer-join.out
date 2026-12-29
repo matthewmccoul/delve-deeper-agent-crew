@@ -1,0 +1,20 @@
+[T008-sw-seer-join] agent=development-software-engineer exit=0 error=False turns=96 cost_usd=0.10377155 staged=False permission_denials=4
+. QA tests this in the next job.
+
+**Files:**
+- `Source/DelveDeeperTest/DDSeer.h`, `DDSeer.cpp` (present in the project; checked by line count only)
+- `DDGameTypes.h`, `DDGameStore.cpp`, `DDGameStore.h`, `DDGameStore_Play.cpp`, `DDRules.h`, `DDRules.cpp`, `DDTalker.cpp` (project `Source/DelveDeeperTest/`)
+- `Plugins/DelveDeeperContent/Content/Data/rules.json`, `npc_dialogue.json`
+- `work/T008/software_report_seer.md` (report)
+- `work/T007/packets/unfinished.md` (row at line 148; the older seer PROPOSAL row at 125 is left in place)
+- `work/unreal_logs/build_20261225T131017Z.log` (build log)
+
+STATUS: built
+OUTPUTS: work/T008/software_report_seer.md; work/T007/packets/unfinished.md; work/unreal_logs/build_20261225T131017Z.log; project Source/DelveDeeperTest/DDSeer.h, DDSeer.cpp, DDGameTypes.h, DDGameStore.cpp, DDGameStore.h, DDGameStore_Play.cpp, DDRules.h, DDRules.cpp, DDTalker.cpp; project Plugins/DelveDeeperContent/Content/Data/rules.json, npc_dialogue.json
+ISSUES:
+- Narrative Designer (via Producer): the seer's "Not today, the purse isn't open." line contradicts the reading that follows.
+- Software Engineer (next job): wire `DDSeer::Offer` to a confirm step.
+- Systems Designer and UI/UX: confirm the hero journal (last three hints kept on the character).
+- Software Engineer: run a byte-exact check of `DDSeer.h`/`DDSeer.cpp` against `work/T007/parts_in/` (only line counts done).
+- QA Tester: play the reading in the editor; nothing here is tested.
+- FACT-FINDERS: none requested.

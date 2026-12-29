@@ -1,0 +1,19 @@
+[T008-des-gods] agent=development-systems-designer exit=0 error=False turns=37 cost_usd=1.7089752000000002 staged=False permission_denials=0
+n of drop weights. The neutral column is exactly today's weights, so nothing changes until a god's opinion moves. Disfavour pushes drops toward junk. Friendly or allied adds one better item (key, round shield, sword) at about 1.7% to 3.3% of kills, and about 5% with a loot bonus active. That is deliberately small; it can be raised if playtests find drops too thin.
+
+The spec also has eight test criteria for QA. All values are team proposals under the lead-team-decides note, not approved rules.
+
+STATUS: built
+OUTPUTS: work/T008/design/gods-act-rules.md, work/T008/design/gods_act.json
+ISSUES:
+- **Software Engineer (sw-gods-act):**
+  - fix the pick so actions and checks rotate as above;
+  - turn on loot_bias_up/down and place_enemy in the game's `watchers.json`, and add stat_bonus_up/down to each god's lists;
+  - add loot bias to `RollDrops` and the drop weights by favour from `gods_act.json`;
+  - add the stat bonus in `StatModOf`;
+  - build the place-enemy spawn, saved and removed at the next day advance;
+  - add a debug log line `god_act <god> <action> <detail>`.
+- **Narrative / UI:** hint at a god's act (morning page or message log) without naming the god (done-list row 14).
+- **QA:** the test criteria are in section 5 of the spec.
+- **Balance:** up to three placed enemies per night could be too much for a level-1 hero. Cap it at one per night if playtests say so.
+- **Producer:** I did not add a row to `work/T007/packets/unfinished.md` because the brief did not name that path.

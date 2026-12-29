@@ -1,0 +1,16 @@
+[T008-sys-day] agent=development-systems-designer exit=0 error=False turns=24 cost_usd=0.050800429999999994 staged=False permission_denials=1
+esigner and the user need to confirm this.
+- The GDD gives no numbers for ambush, fatigue or suppression. I proposed them (25% ambush, 10% per kill, 20% daily recovery of the remaining gap), and they are kept in data.
+
+Review is still needed. I cannot launch agents, so the Producer should send the design to the Software Engineer, the AI Integration Engineer and the Narrative Designer.
+
+FACT-FINDERS: research - Does comparable dungeon-crawler rest or ambush practice (for example Phantasy Star, Shining in the Darkness, Mordor: The Depths of Dejenol) suggest a typical ambush chance and a fair suppression or respawn-recovery rate? Needed to check the 25% ambush and the 20% recovery proposals before the Software Engineer builds them.
+
+STATUS: built
+OUTPUTS: work/T008/design/day-rules.md, work/T008/design/day_rules.json
+ISSUES:
+- Systems Designer / user: is "10 + Constitution" the stat value or the modifier? (open)
+- Systems Designer / user: fatigue value and effect; ambush monster group and whether it strikes first; suppression amounts and whether recovery is a percent of the gap (all TBD, PROPOSAL in data).
+- Narrative Designer: profiles and deed rules for the two other NPCs, three gods and the faction. Only Hobb exists in watchers.json.
+- Producer: send the design to Software Engineer, AI Integration Engineer and Narrative Designer for review. REVIEW line not yet given.
+- Producer: no dungeon-rest ambush code was found in the project source, so the Software Engineer must add it.

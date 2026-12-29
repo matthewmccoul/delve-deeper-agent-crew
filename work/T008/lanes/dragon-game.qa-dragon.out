@@ -1,0 +1,22 @@
+note: the check of the agent files found something, and the run went on with .claude/agents: cross-set duplicate name 'development-style-guide': .claude/agents/development-style-guide.md and agent_design/development_candidates/development-style-guide.md differ
+[T008-qa-dragon] agent=development-qa-tester exit=0 error=False turns=43 cost_usd=0.04992899 staged=False permission_denials=4
+tor start picture. The editor log's only warning is an NVIDIA driver notice, not related to the dragon.
+
+**Routing:**
+- Software Engineer: time the breath from the punchline without the walk; add an idle picture with the head in frame; a picture from the entrance; read or report the opacity.
+- Curator and AI Integration Engineer: the 35% route in Unreal 5.8.
+- World Designer: confirm the entrance clearance in engine.
+- Narrative Designer: the punchline mark.
+
+STATUS: built
+OUTPUTS: work/T008/reviews/qa-dragon.md
+ISSUES:
+- Software Engineer: test timing from the punchline, idle picture, entrance picture, opacity read (re-run needed).
+- Curator / AI Integration Engineer: how the 35% fade reaches Unreal 5.8.
+- World Designer: entrance clearance in engine.
+- Narrative Designer: punchline mark ("?" versus the template "!"). Team decision.
+- Escalate to the Producer: the joke round is working; the remaining items are test evidence, not code faults so far.
+
+FACT-FINDERS: research - How does a glTF flame's opacity, exported as a sidecar JSON with no Unreal import path, get driven at 35% in UE 5.8 (a material scalar parameter fed by a float curve, or a sequence float track), and is there a canary that proves it? Needed because the 35% see-through fire cannot be verified without it.
+
+REVIEW: reject - the five joke lines and speakers pass in the editor, but the 2-second fire timing, the 35% see-through fire, the no-fire-at-idle check and the arch clearance are not yet shown by this run.

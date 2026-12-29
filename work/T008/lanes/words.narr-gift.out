@@ -1,0 +1,20 @@
+[T008-narr-gift] agent=development-narrative-designer exit=0 error=False turns=21 cost_usd=0.8895746000000001 staged=False permission_denials=0
+the place; finding the place is the Seer's job.
+- One message-log line in the god's voice when the gift drops.
+
+I wrote six PROPOSAL lines for this (placed and found, for each god) as CSV rows in the review. They are not in any game file yet.
+
+**Problems in what exists now:**
+- The code never reads the gods' intervention lines, so a gift night shows the player nothing.
+- When the gift drops, the log line is raw ids, e.g. "mon_1 found by X: con_potion …". I didn't check whether the player sees that log.
+- The existing `loot_for` lines don't fit gifts. Brannoc's puts the gift "on the road", Quill's is about coin, and Vauthe's uses a place blank that a gift doesn't have. I suggest new keys rather than reusing `loot_for`.
+
+STATUS: built
+OUTPUTS: work/T008/reviews/narrative-designer-gift.md (confirmed with ls)
+ISSUES:
+1. Systems Designer: a gift drops only on a kill, which pulls players toward fighting, while the GDD wants talking to pay better. Should loot given up or traded through talk include the gift? Also: sword or key for Vauthe.
+2. Software Engineer / AI Integration Engineer: add a morning hook for `gift_placed`, and replace the raw-id drop line with `gift_found` if the player sees it. The `loot_for` key currently covers two different god actions.
+3. Producer, for the user: whether gifts should show at all, and approval of the lists and lines. All stay PROPOSAL until then.
+4. Not run in Unreal: only the Producer, Software Engineer and QA Tester can run it.
+
+REVIEW: approve

@@ -1,0 +1,8 @@
+[T008-sw-errands-4] agent=development-software-engineer exit=0 error=False turns=28 cost_usd=0.4678168599999999 staged=False permission_denials=1
+e floor-map node name is used. Owner: World Designer, if a field is wanted.
+- Editor-log items outside my code: minimap footprint overlaps (foreman_office/puzzle_clue_site, smelter_hall/puzzle_controls_site) go to the World Designer and Producer; the ambush "no free spot" warning goes to the ambush piece's engineer; the movement "Max iterations 8 hit" warning goes to the movement engineer.
+- sw-errands-3 blockers (DDGodsAct.cpp, DDSceneLayout.cpp): not my files. The latest build shows Succeeded, so they look resolved. The Producer should confirm with the owners.
+- Ledger: the launcher writes the T008-sw-errands-4 row. I did not write one.
+- FACT-FINDERS: CTP - Is the ore-lift gate for round 1 and later (no next-day wait) a good design, given the errand rules say the next offer comes on a later calendar day? It decides whether the second ore lift can come the same day as the first slay, and the team has left it OPEN (decisions-errands OPEN 3).
+- FACT-FINDERS: CTP - When a bring is withdrawn after ten idle days, should the turn move on to the next ore lift, or stay on the same bring? The demo must keep a next errand after a withdrawal (decisions-errands OPEN 4).
+- FACT-FINDERS: Development Systems Analyst - The core quest record "hero" is shared across characters, and migration and round keys depend on it. Is it safe to keep it shared for the demo, or should the key carry the character id? A second character may see another character's ore-lift state (decisions-errands OPEN 8).

@@ -1,0 +1,14 @@
+T008-sw-seer-more is waiting its turn. This hour (11:50 AM to 12:50 PM Eastern): 54.8 of 65.9 million tokens (83% of the hour's budget). 5-hour window: 125.1 of about 329 million (38%), resets 3:50 PM. CRAWLING until 12:50 PM, 2 minutes between steps.
+[T008-sw-seer-more] agent=development-software-engineer exit=0 error=False turns=400 cost_usd=0.8091281650000001 staged=False permission_denials=9
+al/DelveDeeperTest/Tests/`)
+- Evidence: `work/unreal_logs/build_20261225T215002Z.log`; `work/unreal_logs/shots/test_t008_seer_test_20261225T220223Z/`
+
+ISSUES:
+- Producer: approve or deny P1 (one reading per day) and P2 (failed vision costs half price). Both are PROPOSAL, and the code already implements them. Only the user can approve.
+- Producer: confirm decisions D1 (walk origin `town_entrance`, else `from_town`), D2 (bodies in Lying, Waiting or Retrieving, any hero), D3 (standing: one random god plus the bandits, default score 45), D4 to D6.
+- Producer: one run is needed to verify the chest truth fix and reach rows 9, 11, 47, 48 and 49. Check no other editor run is active first, because of the duplicate run.
+- Producer: wording "far, very far" (B4) is a PROPOSAL to confirm.
+- Producer: `ps` and `orchestration/turns.sh` were denied; a decision is needed on whether to allow them.
+- Systems Designer: pool weighting (W1). Monsters dominate the pool, so standing and body rarely come up. The AddSeerHint cap of 3 also limits what the player can re-hear.
+
+FACT-FINDERS: Development Systems Analyst - review D1 (the walk origin: `town_entrance` is a graph node with no layout object, so I used layout `from_town` at the mine mouth; every distance word depends on it) and W1 (monsters dominate the seer's pool; standing and body rarely come up; is a per-kind weight or cap needed?). Why it matters: both change what the player hears from the seer, and neither is a rule I should decide alone.

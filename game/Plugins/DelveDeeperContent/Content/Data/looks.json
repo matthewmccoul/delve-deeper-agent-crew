@@ -1,0 +1,208 @@
+{
+  "version": "T007 curator-bodies-2 v0.2",
+  "status": "Built parts on the shared 21-joint body. Not yet tested in Unreal (NOT RUN - Unreal not used). Visual review by viewer renders only. Open items in work/T007/packets/unfinished.md.",
+  "evidence": "EXECUTED (builds and skeleton check, see work/T007/register/T007-curator-bodies-2.md); visual judgement STATIC (viewer renders in work/T007/assets/_renders/)",
+  "bodies": [
+    {
+      "id": "body_m",
+      "file": "body_m/body.glb",
+      "name_shown": "Man",
+      "gender": "male"
+    },
+    {
+      "id": "body_f",
+      "file": "body_f/body.glb",
+      "name_shown": "Woman",
+      "gender": "female"
+    },
+    {
+      "id": "body_dwarf",
+      "file": "dwarf/body.glb",
+      "name_shown": "Dwarf",
+      "folder": "/Game/T008/dwarf"
+    },
+    {
+      "id": "body_elf",
+      "file": "elf/body.glb",
+      "name_shown": "Elf",
+      "folder": "/Game/T008/elf"
+    },
+    {
+      "id": "body_yeti",
+      "file": "yeti/body.glb",
+      "name_shown": "Yeti",
+      "folder": "/Game/T008/yeti"
+    }
+  ],
+  "faces": [
+    {
+      "id": "face_1",
+      "name_shown": "Weathered face, scar on the left cheek",
+      "files": {
+        "body_m": "body_m/face_1.glb",
+        "body_f": "body_f/face_1.glb",
+        "body_dwarf": "dwarf/face_1.glb",
+        "body_elf": "elf/face_1.glb",
+        "body_yeti": "yeti/face_1.glb"
+      }
+    },
+    {
+      "id": "face_2",
+      "name_shown": "Square face, scar on the right brow",
+      "files": {
+        "body_m": "body_m/face_2.glb",
+        "body_f": "body_f/face_2.glb",
+        "body_dwarf": "dwarf/face_2.glb",
+        "body_elf": "elf/face_2.glb",
+        "body_yeti": "yeti/face_2.glb"
+      }
+    },
+    {
+      "id": "face_3",
+      "name_shown": "Oval face, scar on the chin",
+      "files": {
+        "body_m": "body_m/face_3.glb",
+        "body_f": "body_f/face_3.glb",
+        "body_dwarf": "dwarf/face_3.glb",
+        "body_elf": "elf/face_3.glb",
+        "body_yeti": "yeti/face_3.glb"
+      }
+    }
+  ],
+  "hair": [
+    {
+      "id": "hair_1",
+      "name_shown": "Short cut",
+      "files": {
+        "body_m": "body_m/hair_1.glb",
+        "body_f": "body_f/hair_1.glb",
+        "body_dwarf": "dwarf/hair_1.glb",
+        "body_elf": "elf/hair_1.glb",
+        "body_yeti": "yeti/hair_1.glb"
+      }
+    },
+    {
+      "id": "hair_2",
+      "name_shown": "Long, tied back",
+      "files": {
+        "body_m": "body_m/hair_2.glb",
+        "body_f": "body_f/hair_2.glb",
+        "body_dwarf": "dwarf/hair_2.glb",
+        "body_elf": "elf/hair_2.glb",
+        "body_yeti": "yeti/hair_2.glb"
+      }
+    },
+    {
+      "id": "hair_3",
+      "name_shown": "Wild",
+      "files": {
+        "body_m": "body_m/hair_3.glb",
+        "body_f": "body_f/hair_3.glb",
+        "body_dwarf": "dwarf/hair_3.glb",
+        "body_elf": "elf/hair_3.glb",
+        "body_yeti": "yeti/hair_3.glb"
+      }
+    },
+    {
+      "id": "hair_4",
+      "name_shown": "Short, close to the head (no stubble or bald cut built yet)",
+      "files": {
+        "body_m": "body_m/hair_4.glb",
+        "body_f": "body_f/hair_4.glb",
+        "body_dwarf": "dwarf/hair_4.glb",
+        "body_elf": "elf/hair_4.glb",
+        "body_yeti": "yeti/hair_4.glb"
+      }
+    }
+  ],
+  "beards": [
+    {
+      "id": "beard_1",
+      "name_shown": "Scruffy beard",
+      "files": {
+        "body_m": "body_m/beard_1.glb",
+        "body_f": "body_f/beard_1.glb",
+        "body_dwarf": "dwarf/beard_1.glb"
+      }
+    }
+  ],
+  "clothes": [
+    {
+      "id": "clothes_1",
+      "name_shown": "Miner's shirt and trousers",
+      "files": {
+        "body_m": "body_m/clothes_1.glb",
+        "body_f": "body_f/clothes_1.glb",
+        "body_dwarf": "dwarf/clothes_1.glb",
+        "body_elf": "elf/clothes_1.glb",
+        "body_yeti": "yeti/clothes_1.glb"
+      }
+    },
+    {
+      "id": "clothes_2",
+      "name_shown": "Traveller's coat (women: cardigan and long skirt)",
+      "files": {
+        "body_m": "body_m/clothes_2.glb",
+        "body_f": "body_f/clothes_2.glb",
+        "body_dwarf": "dwarf/clothes_2.glb",
+        "body_yeti": "yeti/clothes_2.glb"
+      }
+    },
+    {
+      "id": "clothes_3",
+      "name_shown": "Town clothes",
+      "files": {
+        "body_m": "body_m/clothes_3.glb",
+        "body_f": "body_f/clothes_3.glb",
+        "body_dwarf": "dwarf/clothes_3.glb",
+        "body_elf": "elf/clothes_3.glb",
+        "body_yeti": "yeti/clothes_3.glb"
+      }
+    }
+  ],
+  "skin_tones": {
+    "base_hex": "#DBAD8C",
+    "note": "baked texture is base_hex; the game multiplies the skin material by tone/base_hex per channel",
+    "tones": [
+      "#F2D2B6",
+      "#E1B38E",
+      "#C48C60",
+      "#8E5B3C",
+      "#573822"
+    ]
+  },
+  "hair_colours": {
+    "base_hex": "#CCCCC7",
+    "note": "mesh is light grey base_hex; the game multiplies by colour/base_hex per channel. hair_2 and hair_4 textures are desaturated at build time.",
+    "colours": [
+      "#1E1A17",
+      "#4A3222",
+      "#7A5230",
+      "#B07A3A",
+      "#C9B27A",
+      "#8E9196"
+    ]
+  },
+  "cloth_colours": {
+    "note": "multiplied over the baked cloth colours; #FFFFFF leaves them unchanged",
+    "colours": [
+      "#FFFFFF",
+      "#C8D4DE",
+      "#D9C7A8",
+      "#8A7560"
+    ]
+  },
+  "npcs": [
+    {
+      "id": "hobb_teague",
+      "name_shown": "Hobb Teague",
+      "body": "body_m",
+      "face": "face_3",
+      "hair": "hair_2",
+      "beard": "beard_1",
+      "clothes": "clothes_1",
+      "status": "PROPOSAL (temp note t007-hobb): the beggar NPC, from the parts above"
+    }
+  ],
+  "parts_report": "none written as a file; rebuild with work/T007/assets/_build2/build_bodies2.py (run output is in the chat log; a log file is an open item)"
+}

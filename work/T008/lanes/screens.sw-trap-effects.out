@@ -1,0 +1,9 @@
+[T008-sw-trap-effects] agent=development-software-engineer exit=0 error=False turns=48 cost_usd=0.08099688000000003 staged=False permission_denials=1
+The test's own picture after a resisted pit reads "You shrug it off" and then "The floor drops out from under you." The log for that trigger says no fall and no harm. The text is in words.json, which is Narrative's to write, so I left it alone. Narrative needs to write a resisted-pit line.
+2. **Torch on a resisted gust** is still a Producer decision. The code keeps the torch lit when the gust is resisted, which is the current behaviour.
+3. **Level-change fade and the same-level gap** from the analyst report are still open rule questions for the developer.
+4. **Editor log warnings** (minimap footprint overlaps, the SceneCarry message, movement iteration warnings) are not from this change. The Producer should name an owner.
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-trap-effects.md; Source/DelveDeeperTest/DDGameStore_World.cpp; Source/DelveDeeperTest/DDTraps.cpp; work/unreal_logs/build_20261227T052127Z.log; work/unreal_logs/test_t008_disarm_test_20261227T052342Z.log; work/unreal_logs/shots/test_t008_disarm_test_20261227T052342Z/t008_disarm_test_results.txt
+ISSUES: Narrative Designer (via Producer): resisted-pit on-screen line says the floor drops out, which contradicts the no-fall mechanic. QA Tester: gust (trap_02) not run; broken-pit cover and dip not seen. Producer: torch-on-resisted-gust decision still open. Developer (via Producer): traps during level-change fade and the same-level gap. Producer: name an owner for the editor log's minimap and SceneCarry warnings.

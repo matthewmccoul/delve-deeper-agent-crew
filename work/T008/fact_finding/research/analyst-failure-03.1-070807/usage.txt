@@ -1,0 +1,9 @@
+n2.md web ok 1 turns 5469 tokens $0.0014
+n3.md web ok 2 turns 12635 tokens $0.0139
+n1.md web ok 4 turns 32945 tokens $0.0148
+n4.md data ok 13 turns 91499 tokens $0.0067
+report.md data FAILED Report not written to file: I reached the 12-tool-call cap before the write. The text is below so it can be saved by hand.
+
+**Report: state of the `new_character` / `ArmsTintsFor` / `dd_moves.py` break, Dec 26 restarted runs**
+
+**Answer first:** The question cannot be answered from the files I could 13 turns 51358 tokens $0.0052

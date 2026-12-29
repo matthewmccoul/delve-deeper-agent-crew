@@ -1,0 +1,13 @@
+[T008-sw-hand-7] agent=development-software-engineer exit=0 error=False turns=46 cost_usd=0.08782011 staged=False permission_denials=1
+l_logs/shots/test_t008_sw6_sun_trace_20261227T032331Z/editor.log and t008_sw6_sun_trace_results.txt (run 2)
+- Saved/Screenshots/T008/sw5_1_shade_light_hero.png and sw5_1_open_sun_light_hero.png (exist; run 2 pictures)
+
+ISSUES:
+- Shed west wall control failed in both modes. Next step needs a run that prints the hit tuple and the shed's bounds. Owner: Producer, to approve another editor run. My budget is used up.
+- Hit details are not read (`res[1]` is None). Owner: the same next Software Engineer piece.
+- Item (d), a test-only sun/SkyLight toggle, needs the lead's ruling on the town's light. Owner: Producer, to ask the lead.
+- Whether the town building meshes have trace collision is unknown. Owner: the next Software Engineer piece, after the run above.
+
+FACT-FINDERS: Development Systems Analyst - sw-hand-7 results are in work/T008/software_report_sw-hand-7.md. Please say whether the failed shed-wall control (complex off and on both clear) means the shed's walls lack trace collision or the shed is not where the script expects, and whether the pale hand (warm base colour in the MID, white on screen in both pictures) points to a material override or to the mesh texture.
+
+FACT-FINDERS: research - check in our own files (the ore_shed mesh asset and its collision settings, and the town building generator in DelveDeeperTest's Source and Content) whether town building meshes have simple collision for visibility traces, and what the ore_shed's pivot is. This decides the shade question.

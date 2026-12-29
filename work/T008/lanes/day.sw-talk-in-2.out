@@ -1,0 +1,9 @@
+[T008-sw-talk-in-2] agent=development-software-engineer exit=0 error=False turns=51 cost_usd=0.08368328 staged=False permission_denials=1
+ no greyed state. Its refusal was not tested.
+
+The report is at `work/T008/software_report_sw-talk-in-2.md`; I confirmed it exists with `ls`. Status is needs-revision.
+
+STATUS: needs-revision
+OUTPUTS: work/T008/software_report_sw-talk-in-2.md; Source/DelveDeeperTest/DDTalker.cpp; Tests/t008_sw_talk_in_test.py; work/unreal_logs/build_20261227T053015Z.log; work/unreal_logs/test_t008_sw_talk_in_test_20261227T053619Z.log; work/unreal_logs/shots/test_t008_sw_talk_in_test_20261227T053619Z/; Saved/Screenshots/T008/t008_sw_talk_in_results.txt; Saved/Screenshots/T008/t008_sw_talk_in.png
+ISSUES: (1) Liked-gift stop rule not built (talk-rules sec 3 line 43): Software Engineer, new brief after Producer approval. (2) screens.md 84–85 conflicts with the crew decision: Systems Designer / UI/UX. (3) Build said "Target is up to date" after a source edit; compile unconfirmed: Producer. (4) Hostile monsters attack on sight; rule decision: Systems Designer. (5) Picture does not show the creature: QA or Producer. (6) Refused hostile choices not greyed: UI/UX. (7) Carried-over items from the prior report (stand-in gift source, hint source, key mapping, etc.): see the report's section 6. (8) Minimap footprint overlap warnings: World Designer.
+FACT-FINDERS: Systems Analyst - Does the written hostile talk rule need the stop-for-encounter in this build, and should hostile creatures still attack on sight once the box is open? The screen spec says no box at hostile, while the crew decision says open it.

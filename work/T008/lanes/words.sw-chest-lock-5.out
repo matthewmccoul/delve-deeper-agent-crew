@@ -1,0 +1,10 @@
+[T008-sw-chest-lock-5] agent=development-software-engineer exit=0 error=False turns=88 cost_usd=0.13395895000000005 staged=False permission_denials=3
+t closing the editor session, not a mid-test drop, but that is inference. The Systems Analyst has been asked to confirm, since the same kind of teardown had an unknown cause in earlier runs.
+
+The report is at `work/T008/software_report_sw-chest-lock-5.md`. The ledger row for this run was not yet written when I checked, so it needs a look once the launcher closes the run.
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-chest-lock-5.md; /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Tests/t008_thief_pick_test.py; work/unreal_logs/shots/test_t008_thief_pick_test_20261227T061701Z/t008_thief_pick_results.txt; work/unreal_logs/shots/test_t008_thief_pick_test_20261227T061701Z/editor.log; work/unreal_logs/test_t008_thief_pick_test_20261227T061701Z.log; /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Saved/Logs/DelveDeeperTest.log (lines 6322, 6427, 6458-6459)
+ISSUES: Producer/lead: the failed-pick, job-stopped and loot branches are NOT RUN and need a new brief; the one-launch limit is now spent. Development-software-engineer: the shell process check was denied and is NOT RUN; the T008-sw-chest-lock-5 ledger row is pending.
+
+FACT-FINDERS: Systems Analyst - Is the 06:17:43 PIE teardown in the T008 thief pick run (DelveDeeperTest.log lines 6458-6459; results file END PASS) the script closing PIE after its last row, or a mid-session drop like the unknown cause in runs 051558Z and 054823Z? It matters because the thief pick result is only trustworthy if the session held through the pick.

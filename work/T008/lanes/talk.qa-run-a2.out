@@ -1,0 +1,15 @@
+[T008-qa-run-a2] agent=development-qa-tester exit=0 error=False turns=169 cost_usd=9.808806000000002 staged=False permission_denials=1
+ot. The "miss" word is drawn too big and too high, cut off at the top of the screen at fighting range. Done-list row 15 stays part done. Owner: Software Engineer; I will screenshot it again after the fix.
+3. **Target box:** it kept showing "Cave crawler Bruised" while the hero talked and traded with the golem and fled the wraiths, so the selected creature is not identified. Owner: Software Engineer or UI/UX Designer.
+
+The editor log showed only the three warnings we already knew about, and no popups appeared in the screenshots.
+
+STATUS: built
+OUTPUTS: work/T008/qa_report_qa-run-a2.md (my test script, kept for re-runs: /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Tests/t008_qa_run_a2_test.py)
+ISSUES:
+- D-A2-1, internal codes shown in place of creature names: Software Engineer.
+- D-A2-2, the hit word not seen on screen and the miss word cut off at the top: Software Engineer. QA screenshots it again after the fix.
+- D-A2-3, the target box keeps the old creature: Software Engineer / UI/UX Designer.
+- The trade-refusal line leaves its gold amount blank (`{gold_need}`), an older note I did not re-test: Software Engineer.
+- How long a creature takes to notice the hero is random (12 seconds this run). It works, so this is a design note only: Systems Designer.
+- FACT-FINDERS: reader squad - find where a monster's talk name turns into the code "mon_1" even though DDSceneLayout.cpp:426 passes the proper name, so the Software Engineer's fix for D-A2-1 hits the real cause the first time.

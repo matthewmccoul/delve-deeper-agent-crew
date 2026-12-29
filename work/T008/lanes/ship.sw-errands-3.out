@@ -1,0 +1,12 @@
+[T008-sw-errands-3] agent=development-software-engineer exit=0 error=False turns=9 cost_usd=0.27378354 staged=False permission_denials=0
+logs only because that file was not recompiled. It will fail the next time it compiles.
+- **My files** were not recompiled in the newest runs, so nothing new is confirmed for them. The header-tool pass for the new UFUNCTION macros still stands (log `084057Z`).
+
+I did not start another build, because another lane was building and the brief says build once. Once both errors are cleared by their owners, rebuild once, confirm `Result: Succeeded` in the newest log, then run `orchestration/unreal_test.sh t008_sw_errands3_test.py` visibly and read the results file.
+
+The report `work/T008/software_report_sw-errands-3.md` now has an update section with these findings.
+
+STATUS: blocked
+OUTPUTS: work/T008/software_report_sw-errands-3.md; work/unreal_logs/build_20261227T085532Z.log; work/unreal_logs/build_20261227T085207Z.log
+ISSUES: (1) DDSceneLayout.cpp:707 private NodeLocation access fails the build (owner: lane that edited DDSceneLayout / DDDemoDirector; not me). (2) DDGodsAct.cpp:58 `Pair.Key.StartsWith` still in source (gods-act lane; suggested fix `Pair.Key.ToString().StartsWith(TEXT("_"))`). (3) Acceptance test NOT RUN until both are fixed and the build succeeds. (4) The wrapper's exit code disagreed with the log; trust the log.
+FACT-FINDERS: Systems Designer - whether a bring errand is offered on the same day as a slay finish, or only on a later day (current code: later day only), and how the deed weights and per-night caps (errand-rules §4) should count, since neither is built.

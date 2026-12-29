@@ -1,0 +1,22 @@
+T008-sw-races is waiting its turn. This hour (1:50 PM to 2:50 PM Eastern): 36.2 of 57.1 million tokens (63% of the hour's budget). 5-hour window: 257.4 of about 285 million (90%), resets 3:50 PM. PAST 90%: 4.0 minutes between steps and 15 between checks, worked out again all the time to end at 99% at 3:50 PM. Since 90%: the chat 0.3 million, the crew 0.3.
+[T008-sw-races] agent=development-software-engineer exit=0 error=False turns=72 cost_usd=0.12392097999999997 staged=False permission_denials=2
+sses by race, and remove the "Not finished yet" lock.
+- Carry the race through creation, save and load.
+- Set the per-race stat maximum.
+- Add race arms and eye height in game.
+- Build with `unreal_build.sh`, then take the pictures.
+- Check the race licences.
+
+**Issues for the Producer**
+- The brief's pointer to "section 9 of `talk-rules.md`" is wrong. Section 9 is "Function to remove". The race rules are in `work/T008/design/talk_rules.json` lines 211-217.
+- No source exists for race eye heights. The in-game eye height needs a PROPOSAL value or a source.
+- The race resistances and good-at lines are PROPOSAL, not approved rules.
+- The clothes meshes have 2,598 open edges each, and the Elf rework is still pending. Both belong to the Curator and the T007 owner. The importer must be re-run after the Elf rework.
+
+FACT-FINDERS: research - Is there an approved eye height or body height per race (human, elf, dwarf, yeti) in the GDD, the Systems Designer's files, or the Curator's register, so the first-person camera can be set per race? Needed for brief item 4; without it the value is a PROPOSAL guess.
+
+The report is at `work/T008/software_report_sw-races.md`, with the next steps in order.
+
+STATUS: needs-revision
+OUTPUTS: work/T008/software_report_sw-races.md; Tests/t008_races_import.py (project); Plugins/DelveDeeperContent/Content/Data/rules.json (project, `stats.races` added)
+ISSUES: see the report, section 6. The next Software Engineer run on piece `races` picks up from section 3.

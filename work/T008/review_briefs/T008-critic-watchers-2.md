@@ -1,0 +1,2 @@
+piece: watchers
+The words of the watchers came back changed. Look once more, only at what you sent back and what was changed since: your own report is `work/T008/critic/critic_report.md`, and the Narrative Designer's list of changes is in `meta` in `work/T008/design/watcher_lines.json`. The gods' names being proposals is known and is no reason to reject. End with one line, `REVIEW: approve` or `REVIEW: reject - why`.

@@ -1,0 +1,24 @@
+[T008-narr-talk-3] agent=development-narrative-designer exit=0 error=False turns=22 cost_usd=0.017624450000000003 staged=False permission_denials=0
+ lines still state no count.
+- The source references point to talk-rules version 4 and talk_rules.json version 4.
+
+**`work/T008/design/talk_lines.md`** is rewritten as v2 in a few sentences. It points to the JSON and lists the open items.
+
+**Checks**
+- EXECUTED: `python3 -I` parses the JSON and shows version v3 (Python parse only, not a game run).
+- STATIC: the text was read against talk-rules v4, section 13.1. No turn-back or walk-away wording remains in the lines.
+- NOT RUN: no Unreal run, so no line has been seen in game.
+
+I cannot start the review. The Systems Designer should check the gate and gift lines, and the Critic should check tone and voice. The Producer needs to start both.
+
+Files confirmed with `ls`: `work/T008/design/talk_lines.json` and `work/T008/design/talk_lines.md`.
+
+STATUS: built
+OUTPUTS: work/T008/design/talk_lines.json, work/T008/design/talk_lines.md
+ISSUES:
+- Review: Systems Designer (gate and gift lines) and Critic (tone, beast and bandit voice). Owner: Producer. FACT-FINDERS: none requested.
+- Boss name `{boss_name}` is still unnamed in lore and data. Owner: Producer with the user.
+- Boss walk-away has no authored answer; the demo's rule is silent. Owner: user or Systems Designer, if they want it opened.
+- Gift price floor, gifts during combat, and the loot count are Systems Designer items.
+- JSON to CSV string-table conversion before wiring. Owner: Software Engineer.
+- Approval: these lines remain PROPOSAL until the user approves. Not recorded here.

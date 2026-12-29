@@ -1,0 +1,237 @@
+{
+  "version": "v3",
+  "task_id": "T008",
+  "piece": "negotiate",
+  "author_role": "development-narrative-designer",
+  "status": "PROPOSAL",
+  "evidence": "STATIC",
+  "inputs_read": [
+    "work/T008/briefs/T008-narr-talk-2.md",
+    "work/T008/briefs/T008-narr-talk-3.md",
+    "work/T008/design/talk-rules.md (version 4, section 13)",
+    "work/T008/design/talk_rules.json (version 4)",
+    "work/T008/design/talk_lines.json v2",
+    "work/T008/critic/talk_round1.md (findings 4 to 14 applied)",
+    "work/lore.md",
+    "08_Final_GDD_Extracted.txt (negotiation, Wait, judging, boss, faction)"
+  ],
+  "scope_note": "Words only. No number, price, threshold, item, place, name or amount is written here; each is a {blank} the game fills from current game state. Stage gates are REFERENCE copied from talk-rules.md version 4 (PROPOSAL); the Systems Designer confirms them. Beasts answer in sound and demeanor, not full speech. Gifts are always gone: no line returns a gift or leaves it on the floor. At the boss gate there is no walk-away line: the boss asks for coin, talks, fights, or lets an allied hero pass.",
+  "stages": ["hostile", "threatening", "neutral", "friendly", "allied"],
+  "blanks": {
+    "{adventurer_name}": "Name of the active adventurer (game state).",
+    "{creature}": "Creature display name from monsters.json (game state).",
+    "{item}": "Item name offered for sale by the group or crew (game state).",
+    "{price}": "Gold price of {item} at the current stage (game state; computed by game rules).",
+    "{gift_item}": "Item the adventurer offers as a gift (game state).",
+    "{loot_item}": "Loot item from the group's drop table that is handed over on success (game state).",
+    "{hint_place}": "One authored hint target: a room, a monster area or a secret door (game state).",
+    "{toll_amount}": "Boss toll in gold for the current faction stage (game state; faction_stages.json).",
+    "{boss_name}": "Name of the bandit boss. NOT YET NAMED in lore or data; placeholder only (see ISSUES).",
+    "{deed}": "Recorded action the crew remembers, as used in watcher_lines.json (game state)."
+  },
+  "gate_reference": {
+    "source": "work/T008/design/talk-rules.md version 4 and talk_rules.json version 4 (Systems Designer, PROPOSAL). Copied for line gating only.",
+    "ask_for_peace": "threatening and up",
+    "ask_about_dungeon": "neutral and up",
+    "buy": "threatening and up; refused only when the adventurer has less gold than the price",
+    "ask_for_loot": "friendly and up; a refused ask closes the option, and no fight starts",
+    "give_gift": "hostile and up, before the first blow; a gift is always gone",
+    "closed": "a peace, dungeon or loot ask that failed stays closed until the group's score is back at the closing score",
+    "gift_already_given_today": "a second gift to the same group on the same day",
+    "loot_already_taken": "the group's loot was already taken by talk or by kill",
+    "boss_gate": "boss only: pay the toll, talk (from threatening up), fight, or pass free when allied. No walk-away line exists (talk-rules.md version 4, section 13.1)."
+  },
+  "groups": {
+    "mon_1": {
+      "name_blank": "{creature}",
+      "data_name": "Cave crawler",
+      "speech_style": "beast: clicks, feelers and posture; no words",
+      "likes": "potion",
+      "dislikes": "weapon",
+      "greeting": {
+        "hostile": "*A click of mandibles. The {creature} rears up, every leg tensed to strike.*",
+        "threatening": "*The {creature} blocks the passage, mandibles clicking slow. Its feelers taste the air, then your belt.*",
+        "neutral": "*The {creature} lowers its head and watches you pass, feelers twitching, unbothered.*",
+        "friendly": "*The {creature} chitters once and nudges the dust toward you, as if to say you may linger.*",
+        "allied": "*The {creature} settles against the wall beside you and rests one feeler on your boot.*"
+      },
+      "choices": {
+        "ask_for_peace": {
+          "yes": "*The {creature} folds its legs, lowers its mandibles and shuffles aside to let you by.*",
+          "no": "*Its mandibles snap shut. It holds the passage and does not move.*"
+        },
+        "give_gift": {
+          "yes": "*The {creature} takes the {gift_item} in its jaws, and its clicking turns quick.*",
+          "no": "*The {creature} sniffs the {gift_item}, finds it small, and swallows it whole. It does not back off; its jaws stay open.*",
+          "liked_reaction": "*The {creature} drags the {gift_item} into a crevice and goes very still, pleased.*",
+          "disliked_reaction": "*The {creature} recoils from the {gift_item} and knocks it into a crack in the stone with a leg. It vanishes down the crack.*"
+        },
+        "ask_about_dungeon": {
+          "yes": "*The {creature} draws one feeler through the dust, tracing a path toward {hint_place}.*",
+          "no": "*It turns its head away, back to the dark, and gives nothing.*"
+        },
+        "buy": {
+          "yes": "*The {creature} drags {item} out from under a rock and pushes it toward you. The {price} changes hands.*",
+          "no": "*The {creature} drags {item} back under the rock and backs off a step. Your purse does not hold {price}.*"
+        },
+        "ask_for_loot": {
+          "yes": "*The {creature} lets go of {loot_item} and backs away from it, a slow clicking surrender.*",
+          "no": "*The {loot_item} stays where it lies. The {creature} turns its feelers away from you, and that is the end of it.*"
+        },
+        "closed": "*The {creature} turns its head from you. Its feelers stay in the dust, and the passage stays shut to your talk.*",
+        "gift_already_given_today": "*The {creature} is still busy with the last gift. It does not look at the {gift_item}, and turns its feelers to the wall.*",
+        "loot_already_taken": "*The {creature}'s pile lies picked over. Whatever it held has already gone to you, and the dust is bare.*"
+      }
+    },
+    "mon_2": {
+      "name_blank": "{creature}",
+      "data_name": "Ore golem",
+      "speech_style": "slow, grinding, very few words; short phrases only",
+      "likes": "gold",
+      "dislikes": "magic",
+      "greeting": {
+        "hostile": "*Stone grinds on stone. The {creature} turns its head toward you, slow as a landslide.*",
+        "threatening": "*The {creature} stands in the way. A rumble that might be words: 'Stop. Show hands.'*",
+        "neutral": "*The {creature} grinds its feet and makes room. 'Pass. Quiet.'*",
+        "friendly": "*The {creature} knocks two fists together, a slow clap. 'Friend. Good stone.'*",
+        "allied": "*A heavy hand settles on your shoulder and sends dust down your collar. 'Ours now. Walk with us.'*"
+      },
+      "choices": {
+        "ask_for_peace": {
+          "yes": "*The {creature} grinds long and slow, then stands aside. 'Peace. For now.'*",
+          "no": "*The stone face does not move. 'No peace. Not yet.'*"
+        },
+        "give_gift": {
+          "yes": "*The {creature} takes the {gift_item} in both hands and holds it up to the light, rumbling.*",
+          "no": "*'Too small. Little pebbles are not payment.' It grinds the {gift_item} into the floor, unimpressed.*",
+          "liked_reaction": "*'Gold. Good.' It tucks the {gift_item} into a fold of its chest and rumbles warmly.*",
+          "disliked_reaction": "*It throws the {gift_item} down a crack in the rock as though it burned. 'Magic. Bad.'*"
+        },
+        "ask_about_dungeon": {
+          "yes": "*'{hint_place}. Hear it? Deep stone sings there.' It taps the floor twice, pointing.*",
+          "no": "*'Stone does not talk to you.' It turns back to the wall.*"
+        },
+        "buy": {
+          "yes": "*'{item}. {price}. Fair.' A fist opens and {item} is set in your palm.*",
+          "no": "*'{price} is more than you carry. Bring more.' The fist stays shut on {item}.*"
+        },
+        "ask_for_loot": {
+          "yes": "*'Take {loot_item}.' It steps back from the pile, grinding, and lets you reach it.*",
+          "no": "*'Mine. Leave it.' The stone face goes cold, and it turns back to the pile.*"
+        },
+        "closed": "*'Talk done. Stone has long ears.' It turns back to the wall and does not stir.*",
+        "gift_already_given_today": "*'Already paid. Enough today.' The stone face turns away, and the {gift_item} is not looked at.*",
+        "loot_already_taken": "*'Took already. Not twice.' It taps the empty stone where the pile was.*"
+      }
+    },
+    "mon_3": {
+      "name_blank": "{creature}",
+      "data_name": "Mine wraith",
+      "speech_style": "whispers and fragments; cold; faces in the dark",
+      "likes": "magic",
+      "dislikes": "potion",
+      "greeting": {
+        "hostile": "*A cold that bites the lungs. Faces in the dark turn toward you, mouths open on nothing.*",
+        "threatening": "*The {creature} drifts closer, whispering your name, {adventurer_name}, over and over, as if testing it.*",
+        "neutral": "*The {creature} hangs in the air and hums, neither near nor far. Its eyes follow what you carry.*",
+        "friendly": "*A whisper, warm as a candle: 'You carry a little light. Good. Keep it close.'*",
+        "allied": "*It passes through your arm like cold water. A whisper: 'Walk with us in the dark, {adventurer_name}.'*"
+      },
+      "choices": {
+        "ask_for_peace": {
+          "yes": "*The whispering stops. The {creature} sinks back into the wall and leaves you the passage.*",
+          "no": "*The whispers rise to a shriek and do not fade.*"
+        },
+        "give_gift": {
+          "yes": "*The {creature} takes the {gift_item} in with a long, satisfied sigh.*",
+          "no": "*A thin whisper: 'Not enough. Not enough.' The {gift_item} is swallowed by the dark.*",
+          "liked_reaction": "*The {gift_item} brightens in the dark, and the {creature} goes quiet, drinking it in.*",
+          "disliked_reaction": "*It recoils from the {gift_item}, and the whisper turns to a hiss.*"
+        },
+        "ask_about_dungeon": {
+          "yes": "*A whisper lays out a route: {hint_place}. Every word is cold.*",
+          "no": "*Only a laugh that is not a laugh.*"
+        },
+        "buy": {
+          "yes": "*It shows {item} in a hand of mist. 'Pay {price} and it is yours.' The mist folds it away.*",
+          "no": "*The mist closes over {item}. 'Not for {price}. Your purse is thin, and the dark can count it.'*"
+        },
+        "ask_for_loot": {
+          "yes": "*It lets {loot_item} fall. Before it lands, the {creature} has faded from the air.*",
+          "no": "*The whispers go thin and cold. Nothing is given.*"
+        },
+        "closed": "*The whispers stop mid-word and do not start again. The passage stays closed to your talk.*",
+        "gift_already_given_today": "*The cold is quiet. It has taken its gift for the day and does not want another. The whisper says nothing.*",
+        "loot_already_taken": "*The mist is empty where the loot fell. A whisper: 'Taken. Gone.'*"
+      }
+    },
+    "bandit": {
+      "name_blank": "the crew",
+      "data_name": "Bandit (faction)",
+      "speech_style": "in character, crew talk; the faction speaks through its members",
+      "likes": "gold",
+      "dislikes": "weapon",
+      "greeting": {
+        "hostile": "Ye're the one who bloodied the crew, {adventurer_name}. We're past talking.",
+        "threatening": "Well now, {adventurer_name}. The crew keeps this road. Nobody passes free.",
+        "neutral": "{adventurer_name}. You're standing on the crew's road. Got coin, or got nothing?",
+        "friendly": "Friend of the crew, {adventurer_name}. Keep your head down and your purse open.",
+        "allied": "{adventurer_name}, the crew speaks well of you. Tell the boss we said so."
+      },
+      "choices": {
+        "ask_for_peace": {
+          "yes": "Fine. Put the steel away, {adventurer_name}, and we'll let the {deed} go.",
+          "no": "No peace while you've got that look, {adventurer_name}. Come back with a better face."
+        },
+        "give_gift": {
+          "yes": "The crew thanks you, {adventurer_name}. Gold's gold.",
+          "no": "That's pocket change. The crew isn't impressed, and the crew doesn't step aside.",
+          "liked_reaction": "Now that's a purse worth remembering. The crew won't forget it.",
+          "disliked_reaction": "Steel? The crew has plenty of steel. It goes in the sack with the rest, and you're not getting it back."
+        },
+        "ask_about_dungeon": {
+          "yes": "Word is {hint_place} hides more than rocks. Cost you nothing, this once.",
+          "no": "The mine's secrets aren't for strangers, {adventurer_name}. Mind your business."
+        },
+        "buy": {
+          "yes": "{item} for {price}. Sold, and no haggling from you.",
+          "no": "{price} for {item}? You're not carrying that much, {adventurer_name}. Dream on."
+        },
+        "ask_for_loot": {
+          "yes": "Fine. {loot_item} is yours, and we're square.",
+          "no": "Our loot? Not for sweet talk, {adventurer_name}."
+        },
+        "closed": "No more talk from you, {adventurer_name}. The crew remembers the last word you spent wrongly.",
+        "gift_already_given_today": "Come back another day, {adventurer_name}. The crew's had its fill of your coin today.",
+        "loot_already_taken": "Ye've had the crew's loot once already, {adventurer_name}. Not twice."
+      }
+    }
+  },
+  "boss": {
+    "id": "bandit_boss",
+    "belongs_to": "bandit faction (not an eighth assessor)",
+    "speaker_blank": "{boss_name}",
+    "toll_speech": {
+      "threatening": "Well now, {adventurer_name}. The way down costs {toll_amount} gold. Pay it, or talk your way past me.",
+      "neutral": "Ah, {adventurer_name}. Business is business. {toll_amount} gold, and the descent is yours. Or talk to me first.",
+      "friendly": "Friend of the crew! Mind, even friends pay. {toll_amount} gold, and I'll see you're treated fair."
+    },
+    "allied_passage": "{adventurer_name}, you've earned the crew's good word. Go on through. The descent is yours, and no toll.",
+    "hostile_pre_attack": "No toll for you, {adventurer_name}. We're past talking. Draw, if you mean to live.",
+    "notes": [
+      "No toll is offered at hostile (faction_stages.json toll_gold null); the hostile line is the warning before the attack.",
+      "Allied passage line is used when the toll is 0.",
+      "No turn-back line exists (version 4 removed the walk-away route). A hero who leaves the gate unpaid gets no authored answer; the boss stays where he is.",
+      "Going down the descent wins the demo; no line here says so."
+    ]
+  },
+  "open_items": [
+    "Boss name is not in lore or data; {boss_name} stays a blank until the user or Producer names him.",
+    "Gift value bars and the flat gift bonus are Systems Designer numbers still under review; these lines do not depend on the numbers.",
+    "Loot once: PROPOSAL, once for each hero and each group (talk-rules.md version 4, section 13.3). The already-taken lines say that the loot is gone.",
+    "Boss walk-away: removed in version 4 (talk-rules.md section 13.1). The demo has no authored answer to a hero who leaves the gate unpaid; the GDD does not decide it. User or Systems Designer may open it later.",
+    "Beast gift reactions assume a gift can reach a monster during combat only before the first blow; the Systems Designer must confirm.",
+    "Closed, gift_already_given_today and loot_already_taken lines follow talk-rules.md version 4 (sections 2d, 3 and 6). They are PROPOSAL until the Systems Designer and the user settle the rules.",
+    "The gift 'no' lines are shown at any stage, so each is written to stay true for a trifle and for a hostile refusal (the hostile creature keeps coming; the gift is gone)."
+  ]
+}

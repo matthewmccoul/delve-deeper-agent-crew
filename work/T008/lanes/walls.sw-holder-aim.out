@@ -1,0 +1,16 @@
+[T008-sw-holder-aim] agent=development-software-engineer exit=0 error=False turns=30 cost_usd=0.05399487000000001 staged=False permission_denials=1
+as in town, does not apply: the sound test's map check passed in DemoLevel.
+
+**Decision:** I did not change the shared look rule. Mending it means choosing between lowering the aim to the plate, widening the window for wall-mounted items, or both. That is for the team, so I've raised it in ISSUES.
+
+**Done:**
+- Added `hero_in_dungeon(cls, name)` to `Tests/dd_moves.py`. It places the hero on the dungeon place before `apply_active`, and setup trouble is NOT RUN, never FAIL. Syntax-checked only.
+- Report written to `work/T008/software_report_sw-holder-aim.md`.
+
+**Not run:** the build, the editor test, and the E in/out check. The stop limit was reached, and a level-pitch run would only reproduce "none". The next piece should pitch up to the aim point and run the check once the team decides.
+
+FACT-FINDERS: Systems Analyst (and design team) - Wall torch holders are mounted about 172 cm up with the flame aim at about 225 cm. A standing eye is about 152 cm, the look window is 11°, and reach is 170 cm, so a player cannot focus a holder from a level view. Which fix: lower the aim to the plate, widen the window for wall-mounted items, or both? It changes the shared look rule.
+
+STATUS: blocked
+OUTPUTS: work/T008/software_report_sw-holder-aim.md; Tests/dd_moves.py (hero_in_dungeon added)
+ISSUES: Producer to route the look-rule decision above to the team. Eye height (152 cm) and holder mount height are from code, not measured; the next engineer piece or QA should confirm them in the editor.

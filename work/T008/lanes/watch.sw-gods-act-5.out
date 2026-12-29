@@ -1,0 +1,15 @@
+[T008-sw-gods-act-5] agent=development-software-engineer exit=0 error=False turns=246 cost_usd=0.5354639900000001 staged=False permission_denials=3
+
+- The Table 2 header is fixed.
+
+Still open (in ISSUES in the report):
+- **Peace chance:** the readout does not log the reason, so the number cannot be confirmed. The Producer should decide whether to rerun with the reason logged.
+- **Searching bonus:** the gods' searching bonus applies to trap search only. The design team needs to say whether doors and secret doors should get it too.
+- **Stale line:** `gods-act-rules.md` line 82 still says place_enemy is disabled, but watchers.json has it enabled. That file belongs to the design team.
+- **Deviation:** the held gods were set before each rest, not once per phase.
+
+FACT-FINDERS: research team - Should the gods' searching bonus also apply to fixed door and secret-door searches, as the GDD's "searching" check suggests, or only to trap search? It matters because the current code applies it to traps only (see ISSUES b).
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-gods-act-5.md; Tests/t008_gods_act_5_test.py (in /mnt/c/src/a8_freeform_unreal/DelveDeeperTest); Source changes listed in the report; work/T008/design/gods-act-rules.md (lines 77–78)
+ISSUES: (a) peace readout not verified, Producer decides on a rerun; (b) searching bonus scope, design team; (c) gods-act-rules.md line 82 stale, design team; (f) stand-in judge keeps the neutral god at 10 rising by 1 on LOW rests, design team to say whether intended; (i) environmental editor-log warnings, none from our code; (k) mon_2 gold amount high in one run, watch in later runs.

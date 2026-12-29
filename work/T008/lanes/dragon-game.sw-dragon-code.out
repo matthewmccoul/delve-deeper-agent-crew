@@ -1,0 +1,17 @@
+note: the check of the agent files found something, and the run went on with .claude/agents: cross-set duplicate name 'development-style-guide': .claude/agents/development-style-guide.md and agent_design/development_candidates/development-style-guide.md differ
+[T008-sw-dragon-code] agent=development-software-engineer exit=0 error=False turns=111 cost_usd=0.20365008999999998 staged=False permission_denials=3
+ the rebuild was clean.
+
+**Not run / open**
+- `work/T008/assets/dragon/dragon.glb` is absent, so the import test has not run.
+- The joke round, the 2-second wait, the fire clip, and the return to idle are untested in the editor.
+- The 35% fire opacity uses a material instance, not the sidecar JSON, because Unreal is not known to read that file. Whether it looks right is untested.
+- "Knock knock." and "Who's there?" are capitalised from the lead's lowercase wording.
+
+**Joke format for sw-dragon-in:** an NPC `dragon` with one subject, `speaker: "dragon"`, and a `jokes` array of `{setup, punchline}` pairs.
+
+Report: `work/T008/software_report_sw-dragon-code.md`. Outputs exist: `Tests/t008_dragon_import.py`, `Source/DelveDeeperTest/DDTalker.h`, `DDTalker.cpp`, `DDSceneLayout.cpp`.
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-dragon-code.md; /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Tests/t008_dragon_import.py; /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/DDTalker.h; /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/DDTalker.cpp; /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/DDSceneLayout.cpp; work/unreal_logs/build_20261228T114834Z.log
+ISSUES: Curator/sw-dragon-in: `dragon.glb` must land at `work/T008/assets/dragon/dragon.glb` before the import test can run. QA (qa-dragon): run the import test, then check the joke round, the 2-second wait and the fire clip in the editor. Producer: nothing here is tested.

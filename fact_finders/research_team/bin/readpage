@@ -1,0 +1,67 @@
+#!/usr/bin/python3 -I
+"""readpage "URL" [part]          the page's own text, in parts
+readpage links "URL" [part]    the links on the page"""
+import sys,re,socket,ipaddress,urllib.request,urllib.error
+from urllib.parse import urlsplit,urljoin,quote
+from html.parser import HTMLParser
+SIZE=40000; MAX=8_000_000   # letters in a part (about 15,000 tokens; run.sh lets Bash show this much); biggest download
+def check(u):   # public web pages only, never this computer or the home network
+    p=urlsplit(u)
+    if p.scheme not in('http','https') or not p.hostname: sys.exit('Only http and https addresses work.')
+    for a in socket.getaddrinfo(p.hostname,p.port or 443,type=socket.SOCK_STREAM):
+        if not ipaddress.ip_address(a[4][0].split('%')[0]).is_global: sys.exit('That address is not on the public web.')
+class R(urllib.request.HTTPRedirectHandler):
+    def redirect_request(s,q,f,c,m,h,n): check(n); return super().redirect_request(q,f,c,m,h,n)
+class T(HTMLParser):
+    HIDE={'script','style','svg','template','noscript','nav','footer','iframe'}
+    def __init__(s,base): super().__init__(); s.o=[]; s.hide=[]; s.links={}; s.base=base; s.a=None; s.title=''; s.t=0; s.pre=0
+    def handle_starttag(s,t,a):
+        a=dict(a)
+        if t=='title' and not s.title: s.t=1
+        if t=='a' and a.get('href'): s.a=[urljoin(s.base,a['href']).split('#')[0],'']
+        if t in s.HIDE: s.hide.append(t)
+        if s.hide: return
+        if t=='pre': s.pre+=1; s.o.append('\n')
+        elif t in('td','th'): s.o.append(' | ')
+        elif re.fullmatch('h[1-6]',t): s.o.append('\n'+'#'*int(t[1])+' ')
+        elif t=='li': s.o.append('\n- ')
+        elif t in('p','div','section','article','tr','br','table','dt','dd','blockquote','header','main','ul','ol'): s.o.append('\n')
+        elif t=='img' and a.get('alt'): s.o.append(' [picture: '+a['alt']+'] ')
+    def handle_endtag(s,t):
+        if t=='title': s.t=0
+        if t=='a' and s.a:
+            if s.a[0].startswith('http') and s.a[0]!=s.base: s.links.setdefault(s.a[0],' '.join(s.a[1].split()))
+            s.a=None
+        if t in s.hide:
+            while s.hide.pop()!=t: pass
+        elif not s.hide:
+            if t=='pre' and s.pre: s.pre-=1
+            if re.fullmatch('h[1-6]|p|div|tr|li|pre',t): s.o.append('\n')
+    def handle_data(s,d):
+        if s.t: s.title+=d
+        elif s.a: s.a[1]+=d
+        if not s.hide and not s.t: s.o.append(d if s.pre else re.sub(r'\s+',' ',d))
+def main():
+    a=sys.argv[1:]; links=bool(a) and a[0]=='links'; a=a[links:]
+    if not a or len(a)>2 or (len(a)==2 and not a[1].isdigit()): sys.exit(__doc__)
+    u=quote(a[0].split('#')[0],safe="%/:?=&+$,;@!~*'()[]"); k=int(a[1]) if len(a)>1 else 1
+    try:
+        check(u)
+        r=urllib.request.build_opener(R).open(urllib.request.Request(u,headers={'User-Agent':'readpage/1.0','Accept':'text/html,text/plain,*/*;q=0.5'}),timeout=30)
+        kind=r.headers.get_content_type(); d=r.read(MAX+1)
+    except urllib.error.HTTPError as e: sys.exit(f'The site answered {e.code} {e.reason}. The page was not read.')
+    except (OSError,ValueError) as e: sys.exit(f'The page could not be opened: {e}')
+    if not re.search('text|html|xml|json',kind): sys.exit(f'This is a {kind} file, not a page of text. Try WebFetch.')
+    cut=len(d)>MAX; d=d[:MAX]
+    try: d=d.decode(r.headers.get_content_charset() or 'utf-8','replace')
+    except LookupError: d=d.decode('utf-8','replace')
+    title=''
+    if 'html' in kind:
+        t=T(r.url); t.feed(d); t.close(); title=' '.join(t.title.split())
+        d='\n'.join(f'- {n or "(no words)"}: {l}' for l,n in t.links.items()) if links else re.sub(r'\n[ \t]*(\n[ \t]*)+','\n',re.sub(r'[ \t]+\n','\n',''.join(t.o))).strip()
+        if not links and len(d)<300: d+='\n(Almost no text came back. The page may need a real browser or a sign-in, so do not take this as "nothing there".)'
+    elif links: sys.exit('That is a plain text file. Its addresses are in its text.')
+    n=max(1,-(-len(d)//SIZE))
+    if not 1<=k<=n: sys.exit(f'There are only {n} parts.')
+    print(f'{title}\n{r.url}\npart {k} of {n}'+(' (the page was too big and its end is missing)' if cut else '')+'\n\n'+d[(k-1)*SIZE:k*SIZE])
+main()

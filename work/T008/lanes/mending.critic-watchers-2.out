@@ -1,0 +1,18 @@
+T008-critic-watchers-2 is waiting its turn. This hour (7:50 AM to 8:50 AM Eastern): 58.6 of 52.7 million tokens (111% of the hour's budget). 5-hour window: 163.7 of about 263 million (62%), resets 10:50 AM. CRAWLING until 8:50 AM, 4 minutes between steps.
+[T008-critic-watchers-2] agent=development-critic exit=0 error=False turns=46 cost_usd=0.08464458 staged=False permission_denials=1
+re MINOR word mends:
+- Seven morning-after lines still compare standing, which breaks the file's own rule at `watcher_lines.json:59`.
+- The `{deed}` note at line 60 is false: five lines open a sentence with it.
+- The Vauthe nature line at `watcher_lines.json:586` hints at a link between the Figure and Vauthe. The GDD leaves that open, so the Narrative Designer and Producer should confirm it is wanted.
+
+Evidence is STATIC only. Nothing was executed except the quote checker.
+
+STATUS: built
+OUTPUTS: work/T008/critic/critic_report.md
+ISSUES:
+- Narrative Designer (`work/T008/design/watcher_lines.json`): fix the residual MINORs. Comparison lines at 182, 358, 395, 399, 436, 473 and 602; the false `{deed}` note at line 60 and sentence-initial `{deed}` at 546, 572, 577, 603 and 607; the mend's "line 58" should read line 59.
+- Narrative Designer with the Producer: confirm whether the Figure-Vauthe hint at `watcher_lines.json:586` is wanted. It is not stated, but it draws a link the GDD leaves open.
+- Systems Designer: confirm each authored option exists in the data (`work/T008/design/watchers.json:268-303`). This review checked the wording only.
+- The gods' names and action limits remain proposals for the user; not judged here.
+
+REVIEW: approve - no BLOCKING or MAJOR finding remains: the gods' intervention lines now name only authored options, the Figure's patron is no longer stated, and the Hobb exclamation marks are gone; the residual MINORs are word mends for the Narrative Designer.

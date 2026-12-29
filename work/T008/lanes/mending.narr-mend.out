@@ -1,0 +1,18 @@
+[T008-narr-mend] agent=development-narrative-designer exit=0 error=False turns=30 cost_usd=0.10805661500000001 staged=False permission_denials=0
+he first does not yet mention `hostile_no_offer`.
+
+OUTPUTS:
+- work/T008/design/watcher_lines.json
+- work/T008/design/watchers.json
+
+ISSUES:
+- Producer / Systems Designer: `watchers.md:72` and `watchers.json:199` word the trigger differently. The Critic suggests "state, not movement". Outside this brief's scope; needs a direction.
+- Producer: `watchers.json:272` (loot_bias_up key "a gift is found, or a coin turns up") is outside scope and now loose; it should follow the new give_item / loot_bias_up split.
+- Narrative Designer (follow-up): `watcher_lines.md` needs a line about `hostile_no_offer`.
+- User approval: gods' identities and the six action limits remain PROPOSAL (`watchers.md:102`; `watcher_lines.json` meta.approval). Only the user can approve them.
+- Systems Designer: confirm each intervention option exists and is authored (`watcher_lines.md:22`).
+- Systems Designer: Hobb's band keys come from T007, and band reach is still open.
+- Open design question (GDD NC-F3): how each watcher learns of events is unsettled. Not invented here.
+- Critic: review the judgement mends listed above.
+- QA Tester: an in-game check is needed; no CSV string table is written yet.
+- FACT-FINDERS: CTP - Critical Thinking Pipeline - review the sight rule (a watcher knows only what happens where it stands, what the hero tells it, or what the town says) and the "comparison of standing" rule in the morning-after lines. Why: these choices were my judgement and set how the watchers speak about deeds.

@@ -1,0 +1,17 @@
+[T008-sw-talk-box-3] agent=development-software-engineer exit=0 error=False turns=194 cost_usd=0.2638855499999999 staged=False permission_denials=3
+n shapes and prints an "offer raw" row. Its rows have not run.
+
+The report is at `work/T008/software_report_sw-talk-box-3.md`. It has the two commands for the Producer to run, one at a time, when the editor is free:
+
+1. `orchestration/unreal_test.sh t008_negotiate_box3_test.py`
+2. `orchestration/unreal_test.sh t008_trade_rules_test.py`
+
+OUTPUTS: work/T008/software_report_sw-talk-box-3.md; Source/DelveDeeperTest/DDGameStore.h; Source/DelveDeeperTest/DDTalk.cpp; Source/DelveDeeperTest/DDTalker.h; Source/DelveDeeperTest/DDTalker.cpp; Tests/t008_negotiate_box3_test.py; Tests/t008_trade_rules_test.py (game project)
+
+ISSUES:
+- Producer: schedule both NOT RUN tests and the editor log check after each. Nothing stops two runs from colliding, since there is no lock.
+- Producer / Systems Designer: there is no hook to set a monster group's standing, so the crawler test runs at its starting stage. Decide whether to add one; I did not.
+- Narrative: "You do not have that much gold." and "You have nothing to give." are literal strings in the code. Confirm the wording.
+- Systems Designer: Trade reopening after a crew kill is still open.
+- Owner sw-hobb-rumor: the DDGameStore.cpp build break from build 101540 is not mine and is not fixed. Producer to route.
+- FACT-FINDERS: Development Systems Analyst - Is a monster-group standing setter in scope for T008, or should the crawler test run only at its starting stage? That decides whether the pick-list and trade rows can be tested at each standing.

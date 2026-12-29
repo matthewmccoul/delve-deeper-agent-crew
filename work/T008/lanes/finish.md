@@ -1,0 +1,27 @@
+# Lane: finish
+
+- [x] software-engineer sw-second-class | timeout: 5400 -> 1:50 AM, built
+- [x] systems-designer sys-healer | timeout: 1800 -> 1:52 AM, built
+- [x] software-engineer sw-second-class-2 | timeout: 3600 -> 2:11 AM, built
+- [x] software-engineer sw-healer | timeout: 3600 -> 2:17 AM, needs-revision
+- [x] software-engineer sw-backups | timeout: 3600 -> 2:35 AM, built
+- [x] software-engineer sw-healer-2 | timeout: 3000 -> 2:41 AM, built
+- [x] software-engineer sw-ship-code | timeout: 1800 -> 2:48 AM, built
+- [x] systems-designer des-fatigue | timeout: 1500 -> 2:50 AM, built
+- [x] software-engineer sw-fatigue | timeout: 3600 -> 3:32 AM, built
+- [x] software-engineer sw-wait-floor | timeout: 3000 -> 4:17 AM, needs-revision
+- [x] qa-tester qa-fatigue | timeout: 2400 -> 4:31 AM, built
+- [-] qa-tester qa-long-way | timeout: 3600
+- [x] software-engineer sw-wait-floor-2 | timeout: 6000 -> 4:58 AM, built
+- [x] qa-tester qa-look-3 | timeout: 6000 -> 5:20 AM, built
+- [x] qa-tester qa-morning | timeout: 6000 -> 5:35 AM, approved
+- [x] software-engineer sw-first-start | timeout: 6000 -> 7:22 AM, built
+- [x] software-engineer sw-search-mend | timeout: 6000 -> 7:42 AM, built
+- [x] software-engineer sw-menu-tidy-1 | timeout: 6000 -> 8:03 AM, built
+- [x] qa-tester qa-menu-4 | timeout: 6000 -> 9:00 AM, built
+- [x] software-engineer sw-create-tidy-1 | timeout: 6000 -> 9:34 AM, needs-revision
+- [x] software-engineer sw-package-assets-1 | timeout: 6000 -> 10:17 AM, built
+- [x] software-engineer sw-test-tools-2 | timeout: 6000 -> 10:37 AM, built
+- [x] software-engineer sw-small-gaps | timeout: 6000 -> 11:35 AM, built
+- [x] software-engineer sw-afflictions | timeout: 6000 -> 12:11 PM, needs-revision
+- [x] software-engineer sw-afflictions-2 | timeout: 6000 -> 1:29 PM, built

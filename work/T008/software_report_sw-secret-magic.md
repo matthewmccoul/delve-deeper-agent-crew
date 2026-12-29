@@ -1,0 +1,8 @@
+T008 sw-secret-magic (development-software-engineer). Built: DDSpell.cpp/.h (door branch, CastOnSecretDoor, KnownDoorSpell), DDSearch.cpp/.h (NearestSecretDoorInReach, RevealSecretDoor), DDDemoCharacter.cpp (include; M with no focus casts the known door spell). DDGameStore_World.cpp NOT edited; XP paid once via MarkSecretDoorFound (run row xp_once: +20).
+Build EXECUTED: work/unreal_logs/build_20261227T162748Z.log, Succeeded, EXIT=0 (DDDemoCharacter.cpp, DDSpell.cpp compiled).
+Run EXECUTED: Thief "Pip", M at the e09 wall 150 cm away. Log work/unreal_logs/test_t008_sw_secret_magic_test_20261227T163742Z.log. Casts 1-2: "Nothing answers." (mana spent each time). Cast 3: found. e09 is_revealed False -> True; class XP 0 -> 20; store is_secret_door_found True; no prompt before the find (GetPromptText='').
+Picture: Saved/Screenshots/T008/t008_sw_secret_magic_test_002_e09_found.png (run folder work/unreal_logs/shots/test_t008_sw_secret_magic_test_20261227T163742Z/ holds only the automatic saves shot_11-38-08.png and shot_11-38-39.png). Shows "Log: Nothing answers." x2, "Log: You find a hidden door.", XP 20/150, Mana 2/5.
+TEST SETTING, not a game rule: store restore_mana before casts 2 and 3 (Thief pool 5, Unlock costs 3). Earlier run 163358Z used one cast only and found nothing.
+NOT RUN: hotbar-slot route; magic-key path (AttemptDoor untouched); non-e09 secret doors; "marker present" is nearest interactable within 300 cm, not proven to be the e09 marker.
+Behaviour change: non-e09 search finds now log "You find a hidden door." (previously silent). "Nothing answers." needs a words.json entry (not my file).
+Editor log: only the known D3D12 TSR warning; no new errors.

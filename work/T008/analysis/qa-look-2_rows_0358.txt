@@ -1,0 +1,35 @@
+start_hero | PASS | hero Pip (thief) id=c1 game=20261227-035722-71A7C7; placed by ApplyActiveCharacter
+two heroes | PASS | pip=c1 cole=c2 active=c1
+go_down | PASS | start place <DDPLACE.TOWN: 0>; doorway DDSceneDoorway_0 at <Struct 'Vector' (0x000001FAB8711CD0) {x: 0.000000, y: 11850.000000, z: 150.000000}>; place now <DDPlace.DUNGEON: 1> (wanted Dungeon)
+measure | INFO | eye 64 cm above pawn origin, origin 90 above floor
+holder count | INFO | 95 empty holders, bag carried 0, placed 0
+holder setup | INFO | hero carried no torch; bag.take_one() -> carried 1
+holder stand | INFO | stand_spots 120 cm; eye-to-aim 135 cm; aim (5775, 460, 225)
+1 holder focus | PASS | aim at DDTorchHolder[h_5775_450]'E  Put a torch here': focus DDTorchHolder[h_5775_450]'E  Put a torch here'
+PIC-UI-qa2_holder_focus | PASS | C:/src/a8_freeform_unreal/DelveDeeperTest/Saved/Screenshots\T008\qa2_holder_focus.png
+1 holder takes a torch | PASS | E: placed 0->1, carried 1->0, prompt 'E  Put a torch here' -> 'E  Take the torch (60 min left)'
+PIC-UI-qa2_holder_lit | PASS | C:/src/a8_freeform_unreal/DelveDeeperTest/Saved/Screenshots\T008\qa2_holder_lit.png
+1 holder gives it back | PASS | focus before E DDTorchHolder[h_5775_450]'E  Put a torch here'; E again: placed 1->0, carried 0->1, prompt 'E  Put a torch here'
+2 e08 marker place | INFO | marker 0 cm from door e08, dz 110
+e08 stand | INFO | stand_spots 150 cm; eye-to-aim 154 cm; aim (4400, 3200, 130)
+2 e08 focus | PASS | aim at e08: focus DDDemoInteractable[e08]'Locked      E  Pick the lock      R  Other ways (1 of 2)'
+2 e08 prompt | PASS | prompt 'Locked      E  Pick the lock      R  Other ways (1 of 2)'
+PIC-UI-qa2_e08_focus | PASS | C:/src/a8_freeform_unreal/DelveDeeperTest/Saved/Screenshots\T008\qa2_e08_focus.png
+3 plate trap_pit_01 noticed | INFO | thief noticed it after 2 searches
+3 plate trap_pit_01 focus | INFO | aim at the noticed plate (aim 6500,1400,25): focus none (plates are not a focus kind in look-rules; E with no focus disarms a noticed plate near)
+PIC-UI-qa2_plate_trap_pit_01 | PASS | C:/src/a8_freeform_unreal/DelveDeeperTest/Saved/Screenshots\T008\qa2_plate_trap_pit_01.png
+3 plate trap_pit_01 E | PASS | E acted on the plate: the disarm roll failed and it sprang
+PIC-UI-qa2_plate_after_trap_pit_01 | PASS | C:/src/a8_freeform_unreal/DelveDeeperTest/Saved/Screenshots\T008\qa2_plate_after_trap_pit_01.png
+legacy stand | INFO | stand_spots 150 cm; eye-to-aim 205 cm; aim (5300, 635, 25)
+4 legacy 0 turned away | PASS | new rule, back to the chest: focus none
+4 legacy 1 chest aim | PASS | old rule, dot on chest: DDChest[chest_01]'Entry hall chest, by the gallery door      E  Open the chest'
+4 legacy 1 pitch ignored | PASS | old rule looks at yaw only: down -> DDChest[chest_01]'Entry hall chest, by the gallery door      E  Open the chest', up -> DDChest[chest_01]'Entry hall chest, by the gallery door      E  Open the chest'
+4 legacy 1 turned away | PASS | old rule falls back to the nearest in reach: DDChest[chest_01]'Entry hall chest, by the gallery door      E  Open the chest'
+PIC-UI-qa2_legacy1_away | PASS | C:/src/a8_freeform_unreal/DelveDeeperTest/Saved/Screenshots\T008\qa2_legacy1_away.png
+4 legacy back to 0 | PASS | switch off, still turned away: focus none
+5 death | INFO | Pip hp now 0
+5 Cole active | INFO | active c2 (Cole c2)
+go_down | PASS | start place <DDPLACE.TOWN: 0>; doorway DDSceneDoorway_0 at <Struct 'Vector' (0x000001FAB8711CD0) {x: 0.000000, y: 11850.000000, z: 150.000000}>; place now <DDPlace.DUNGEON: 1> (wanted Dungeon)
+body | ERROR | DDBodyInteractable: Internal Error - ObjectInstance is null!
+SUMMARY | INFO | ERROR 1, INFO 11, PASS 12
+END | PASS | script finished, 34 rows

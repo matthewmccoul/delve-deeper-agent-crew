@@ -1,0 +1,17 @@
+T008-sw-puzzle-in is waiting its turn. This hour (11:03 PM to 12:03 AM Eastern): $12.94 of $15.00. 5-hour window: $28.47 of $75.00 (38%), resets 3:03 AM. CRAWLING until 12:03 AM, 2 minutes between steps.
+[T008-sw-puzzle-in] agent=development-software-engineer exit=0 error=False turns=21 cost_usd=0.03444435 staged=False permission_denials=1
+ 0, which is not yet checked. The next step, and what needs agreeing, is in the report.
+
+Evidence is STATIC only. The earlier puzzle job's EXECUTED results (controls, wrong-order reset, door e08 opening, save and load) still stand; I did not re-run them.
+
+Report: `work/T008/software_report_sw-puzzle-in.md`
+
+FACT-FINDERS: research - Is the layout slab `foreman_office_carving_3` meant to block sight at all, or is it solid only for collision? The CTP and the probe disagree, and the answer decides between the proposed sight-gate change and a layout change. Needed before the shared-gate edit.
+
+STATUS: blocked
+OUTPUTS: work/T008/software_report_sw-puzzle-in.md
+ISSUES:
+- Producer: agree option A (a sight-piece tag on the carving's slab, with a small change to the shared `DDTargetInSight` gate in DDDemoInteractable.h/.cpp, DDSceneLayout.cpp and one line in DDDemoDirector.cpp), or name another route.
+- Producer: the brief names `work/T008/software_report_sw-puzzle.md`, which does not exist; the puzzle report on disk is `work/T008/software_report_puzzle.md`.
+- Producer: the DDDemoDirector.cpp pick/furnace swap from the earlier puzzle job is still unreviewed, and the ledger row for T008-sw-puzzle was not checked.
+- development-software-engineer, next piece: once agreed, make the change, log the focus candidates within 280 cm and the 35° cone to check whether the carving wins at bearing 0 and 180, build once, run `storeroom_puzzle_test.py` once, and check `carving_read.png` at full size.

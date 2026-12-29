@@ -1,0 +1,29 @@
+task  streams  dollars  not-in-ledger  dollars   ledger
+T003    147     12.26      8      1.05     10.96
+T004    249     13.50     10      0.51     12.66
+T005      9      0.45      0      0.00      0.33
+T006    128     18.75      1      0.08     18.44
+T007    181     21.47     11      1.09     19.55
+T008    512    368.73     44     20.34    321.12
+T009     23     16.62      0      0.00     16.62
+T010     12      6.60      1      1.58      5.02
+T011     15      4.97      1      0.98      3.99
+T012     13      8.75      1      1.01      7.75
+T013      2      0.49      0      0.00      0.49
+Status Checker rows (CHK) in the ledger 18.05
+unpriced models {'<synthetic>': 4}
+  no ledger row: 4.42 T008-analyst-systems-14 20261228T114249Z
+  no ledger row: 2.73 T008-qa-wholegame-3 20261226T220427Z
+  no ledger row: 1.78 T008-qa-door-sleep-3 20261228T061947Z
+  no ledger row: 1.58 T010-sw-orb 20261228T164023Z
+  no ledger row: 1.4 T008-qa-wholegame-3 20261226T121224Z
+  no ledger row: 1.01 T012-analyst-systems-01 20261228T200335Z
+  no ledger row: 0.98 T011-analyst-systems-01 20261228T190645Z
+  no ledger row: 0.96 T008-qa-holder-aim 20261228T040235Z
+  no ledger row: 0.92 T008-style-chests-3 20261226T131801Z
+  no ledger row: 0.83 T008-analyst-systems-03 20261226T121321Z
+  no ledger row: 0.82 T008-analyst-systems-02 20261226T115308Z
+  no ledger row: 0.78 T008-analyst-systems-05 20261226T221109Z
+  no ledger row: 0.65 T008-sys-fights-look 20261226T131925Z
+  no ledger row: 0.6 T008-sw-toll 20261225T205536Z
+  no ledger row: 0.55 T008-analyst-systems-01 20261225T112730Z

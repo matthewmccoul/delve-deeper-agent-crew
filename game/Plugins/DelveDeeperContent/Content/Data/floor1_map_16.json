@@ -1,0 +1,2709 @@
+{
+ "version": "Version 4 (T006 16 by 16 draft)",
+ "task": "T006-world-dungeon",
+ "layout": "squares",
+ "status": "Version 4 draft, PROPOSAL (not approved by the user); built by make_dungeon.py seed 11, present rooms offset (5, 0)",
+ "legal_door_types": [
+  "plain",
+  "secret",
+  "locked",
+  "stuck"
+ ],
+ "grid_note": "coords are minimap grid cells x (right), y (down), 0..15; town_entrance is on the top (outside) edge",
+ "areas": {
+  "area_upper": "encounter-rate area (PROPOSAL grouping; rates TBD)",
+  "area_lift": "encounter-rate area (PROPOSAL grouping; rates TBD)",
+  "area_bandit": "encounter-rate area (PROPOSAL grouping; rates TBD)"
+ },
+ "monster_types": [
+  "mon_type_1",
+  "mon_type_2",
+  "mon_type_3"
+ ],
+ "nodes": [
+  {
+   "id": "town_entrance",
+   "type": "entrance",
+   "name": "Mine mouth from town",
+   "area": "area_upper",
+   "x": 7,
+   "y": 0
+  },
+  {
+   "id": "sewer_grate",
+   "type": "npc_site",
+   "name": "Old drain",
+   "area": "area_upper",
+   "x": 6,
+   "y": 0,
+   "npc": "mysterious_figure",
+   "note": "PROPOSAL placement: GDD lists the Figure among town characters but does not say where the drain is"
+  },
+  {
+   "id": "entry_hall",
+   "type": "room",
+   "name": "Entry hall",
+   "area": "area_upper",
+   "x": 7,
+   "y": 1,
+   "span_y": 2
+  },
+  {
+   "id": "mess_hall",
+   "type": "room",
+   "name": "Miners' mess hall",
+   "area": "area_upper",
+   "x": 6,
+   "y": 2,
+   "encounters": [
+    {
+     "slot": "enc_mess_1",
+     "kind": "monster",
+     "monster_type": "mon_type_1"
+    }
+   ]
+  },
+  {
+   "id": "foreman_office",
+   "type": "room",
+   "name": "Foreman's office",
+   "area": "area_upper",
+   "x": 5,
+   "y": 2
+  },
+  {
+   "id": "puzzle_clue_site",
+   "type": "puzzle_clue",
+   "name": "Carved wall panel in the foreman's office, text TBD, Narrative/Systems",
+   "area": "area_upper",
+   "x": 5,
+   "y": 2,
+   "inside_room": "foreman_office"
+  },
+  {
+   "id": "slag_passage",
+   "type": "corridor",
+   "name": "Slag passage",
+   "area": "area_upper",
+   "x": 6,
+   "y": 3,
+   "traps": [
+    {
+     "slot": "trap_dart",
+     "trap_kind": "dart_volley",
+     "note": "PROPOSAL kind; effects Systems"
+    }
+   ]
+  },
+  {
+   "id": "smelter_hall",
+   "type": "room",
+   "name": "Smelter hall",
+   "area": "area_upper",
+   "x": 6,
+   "y": 4
+  },
+  {
+   "id": "puzzle_controls_site",
+   "type": "puzzle_controls",
+   "name": "Pick rack, ore cart, furnace, three controls",
+   "area": "area_upper",
+   "x": 6,
+   "y": 4,
+   "controls": [
+    "ctl_pick",
+    "ctl_cart",
+    "ctl_furnace"
+   ],
+   "inside_room": "smelter_hall"
+  },
+  {
+   "id": "storeroom",
+   "type": "room",
+   "name": "Mine storeroom",
+   "area": "area_upper",
+   "x": 5,
+   "y": 4,
+   "traps": [
+    {
+     "slot": "trap_store",
+     "trap_kind": "needle_lock",
+     "note": "PROPOSAL kind; trapped chest inside storeroom"
+    }
+   ],
+   "loot_slots": [
+    "loot_store_1",
+    "loot_store_2"
+   ]
+  },
+  {
+   "id": "hidden_cache",
+   "type": "room",
+   "name": "Hidden cache",
+   "area": "area_lift",
+   "x": 7,
+   "y": 5,
+   "encounters": [
+    {
+     "slot": "enc_hidden_cache",
+     "kind": "monster",
+     "monster_type": "mon_type_1"
+    }
+   ],
+   "loot_slots": [
+    "loot_cache_1"
+   ],
+   "hidden": true
+  },
+  {
+   "id": "new_room",
+   "type": "room",
+   "name": "Bandit camp",
+   "area": "area_upper",
+   "x": 6,
+   "y": 5,
+   "encounters": [],
+   "traps": [],
+   "loot_slots": []
+  },
+  {
+   "id": "collapsed_gallery",
+   "type": "room",
+   "name": "Collapsed gallery",
+   "area": "area_upper",
+   "x": 8,
+   "y": 2,
+   "encounters": [],
+   "traps": [
+    {
+     "slot": "trap_pit",
+     "trap_kind": "pit",
+     "note": "PROPOSAL kind; effects Systems"
+    }
+   ]
+  },
+  {
+   "id": "ore_lift",
+   "type": "landmark",
+   "name": "Old ore lift, chain and drum",
+   "area": "area_lift",
+   "x": 8,
+   "y": 3,
+   "encounters": [
+    {
+     "slot": "enc_lift_1",
+     "kind": "monster",
+     "monster_type": "mon_type_3"
+    }
+   ]
+  },
+  {
+   "id": "barracks",
+   "type": "room",
+   "name": "Bandit barracks",
+   "area": "area_bandit",
+   "x": 8,
+   "y": 4,
+   "encounters": [
+    {
+     "slot": "enc_bandit_patrol",
+     "kind": "bandits"
+    }
+   ]
+  },
+  {
+   "id": "toll_hall",
+   "type": "room",
+   "name": "Toll hall",
+   "area": "area_bandit",
+   "x": 8,
+   "y": 5,
+   "encounters": [
+    {
+     "slot": "enc_bandit_toll",
+     "kind": "bandits",
+     "note": "PROPOSAL: bandits here are crew (fight, negotiate or befriend; befriending individuals can influence the faction's daily assessment). The boss demands the toll at boss_room (slot enc_boss), not here."
+    }
+   ]
+  },
+  {
+   "id": "boss_room",
+   "type": "boss_room",
+   "name": "Bandit leader's room",
+   "area": "area_bandit",
+   "x": 8,
+   "y": 6,
+   "encounters": [
+    {
+     "slot": "enc_boss",
+     "kind": "boss",
+     "faction": "bandits"
+    }
+   ]
+  },
+  {
+   "id": "descent",
+   "type": "descent",
+   "name": "The descent",
+   "area": "area_bandit",
+   "x": 8,
+   "y": 7
+  },
+  {
+   "id": "c_0_0",
+   "type": "corridor",
+   "name": "Passage 0,0",
+   "area": "area_upper",
+   "x": 0,
+   "y": 0
+  },
+  {
+   "id": "c_1_0",
+   "type": "corridor",
+   "name": "Passage 1,0",
+   "area": "area_upper",
+   "x": 1,
+   "y": 0
+  },
+  {
+   "id": "c_2_0",
+   "type": "corridor",
+   "name": "Passage 2,0",
+   "area": "area_upper",
+   "x": 2,
+   "y": 0
+  },
+  {
+   "id": "c_3_0",
+   "type": "corridor",
+   "name": "Passage 3,0",
+   "area": "area_upper",
+   "x": 3,
+   "y": 0
+  },
+  {
+   "id": "room_4_0",
+   "type": "room",
+   "name": "Chamber 4,0",
+   "area": "area_upper",
+   "x": 4,
+   "y": 0,
+   "span_x": 2,
+   "encounters": [
+    {
+     "slot": "enc_new_03",
+     "kind": "monster",
+     "monster_type": "mon_type_3"
+    }
+   ]
+  },
+  {
+   "id": "c_8_0",
+   "type": "corridor",
+   "name": "Passage 8,0",
+   "area": "area_upper",
+   "x": 8,
+   "y": 0
+  },
+  {
+   "id": "c_9_0",
+   "type": "corridor",
+   "name": "Passage 9,0",
+   "area": "area_upper",
+   "x": 9,
+   "y": 0
+  },
+  {
+   "id": "c_10_0",
+   "type": "corridor",
+   "name": "Passage 10,0",
+   "area": "area_upper",
+   "x": 10,
+   "y": 0
+  },
+  {
+   "id": "c_11_0",
+   "type": "corridor",
+   "name": "Passage 11,0",
+   "area": "area_upper",
+   "x": 11,
+   "y": 0
+  },
+  {
+   "id": "c_12_0",
+   "type": "corridor",
+   "name": "Passage 12,0",
+   "area": "area_upper",
+   "x": 12,
+   "y": 0
+  },
+  {
+   "id": "c_0_1",
+   "type": "corridor",
+   "name": "Passage 0,1",
+   "area": "area_upper",
+   "x": 0,
+   "y": 1
+  },
+  {
+   "id": "c_1_1",
+   "type": "corridor",
+   "name": "Passage 1,1",
+   "area": "area_upper",
+   "x": 1,
+   "y": 1
+  },
+  {
+   "id": "c_2_1",
+   "type": "corridor",
+   "name": "Passage 2,1",
+   "area": "area_upper",
+   "x": 2,
+   "y": 1
+  },
+  {
+   "id": "c_3_1",
+   "type": "corridor",
+   "name": "Passage 3,1",
+   "area": "area_upper",
+   "x": 3,
+   "y": 1
+  },
+  {
+   "id": "c_4_1",
+   "type": "corridor",
+   "name": "Passage 4,1",
+   "area": "area_upper",
+   "x": 4,
+   "y": 1
+  },
+  {
+   "id": "c_5_1",
+   "type": "corridor",
+   "name": "Passage 5,1",
+   "area": "area_upper",
+   "x": 5,
+   "y": 1
+  },
+  {
+   "id": "c_6_1",
+   "type": "corridor",
+   "name": "Passage 6,1",
+   "area": "area_upper",
+   "x": 6,
+   "y": 1
+  },
+  {
+   "id": "c_8_1",
+   "type": "corridor",
+   "name": "Passage 8,1",
+   "area": "area_upper",
+   "x": 8,
+   "y": 1
+  },
+  {
+   "id": "c_9_1",
+   "type": "corridor",
+   "name": "Passage 9,1",
+   "area": "area_upper",
+   "x": 9,
+   "y": 1
+  },
+  {
+   "id": "c_10_1",
+   "type": "corridor",
+   "name": "Passage 10,1",
+   "area": "area_upper",
+   "x": 10,
+   "y": 1
+  },
+  {
+   "id": "c_11_1",
+   "type": "corridor",
+   "name": "Passage 11,1",
+   "area": "area_upper",
+   "x": 11,
+   "y": 1
+  },
+  {
+   "id": "c_1_2",
+   "type": "corridor",
+   "name": "Passage 1,2",
+   "area": "area_upper",
+   "x": 1,
+   "y": 2
+  },
+  {
+   "id": "c_2_2",
+   "type": "corridor",
+   "name": "Passage 2,2",
+   "area": "area_upper",
+   "x": 2,
+   "y": 2
+  },
+  {
+   "id": "room_3_2",
+   "type": "room",
+   "name": "Chamber 3,2",
+   "area": "area_upper",
+   "x": 3,
+   "y": 2,
+   "span_x": 2,
+   "encounters": [
+    {
+     "slot": "enc_room_3_2",
+     "kind": "monster",
+     "monster_type": "mon_type_2"
+    }
+   ],
+   "loot_slots": [
+    "loot_new_03"
+   ]
+  },
+  {
+   "id": "c_9_2",
+   "type": "corridor",
+   "name": "Passage 9,2",
+   "area": "area_upper",
+   "x": 9,
+   "y": 2
+  },
+  {
+   "id": "c_10_2",
+   "type": "corridor",
+   "name": "Passage 10,2",
+   "area": "area_upper",
+   "x": 10,
+   "y": 2
+  },
+  {
+   "id": "c_0_3",
+   "type": "corridor",
+   "name": "Passage 0,3",
+   "area": "area_upper",
+   "x": 0,
+   "y": 3
+  },
+  {
+   "id": "c_1_3",
+   "type": "corridor",
+   "name": "Passage 1,3",
+   "area": "area_upper",
+   "x": 1,
+   "y": 3
+  },
+  {
+   "id": "c_2_3",
+   "type": "corridor",
+   "name": "Passage 2,3",
+   "area": "area_upper",
+   "x": 2,
+   "y": 3
+  },
+  {
+   "id": "c_3_3",
+   "type": "corridor",
+   "name": "Passage 3,3",
+   "area": "area_upper",
+   "x": 3,
+   "y": 3
+  },
+  {
+   "id": "room_4_3",
+   "type": "room",
+   "name": "Chamber 4,3",
+   "area": "area_upper",
+   "x": 4,
+   "y": 3,
+   "encounters": [
+    {
+     "slot": "enc_room_4_3",
+     "kind": "monster",
+     "monster_type": "mon_type_2"
+    }
+   ]
+  },
+  {
+   "id": "c_5_3",
+   "type": "corridor",
+   "name": "Passage 5,3",
+   "area": "area_upper",
+   "x": 5,
+   "y": 3
+  },
+  {
+   "id": "c_7_3",
+   "type": "corridor",
+   "name": "Passage 7,3",
+   "area": "area_upper",
+   "x": 7,
+   "y": 3
+  },
+  {
+   "id": "c_9_3",
+   "type": "corridor",
+   "name": "Passage 9,3",
+   "area": "area_lift",
+   "x": 9,
+   "y": 3
+  },
+  {
+   "id": "c_10_3",
+   "type": "corridor",
+   "name": "Passage 10,3",
+   "area": "area_lift",
+   "x": 10,
+   "y": 3
+  },
+  {
+   "id": "c_0_4",
+   "type": "corridor",
+   "name": "Passage 0,4",
+   "area": "area_upper",
+   "x": 0,
+   "y": 4
+  },
+  {
+   "id": "c_1_4",
+   "type": "corridor",
+   "name": "Passage 1,4",
+   "area": "area_upper",
+   "x": 1,
+   "y": 4
+  },
+  {
+   "id": "c_2_4",
+   "type": "corridor",
+   "name": "Passage 2,4",
+   "area": "area_upper",
+   "x": 2,
+   "y": 4
+  },
+  {
+   "id": "c_3_4",
+   "type": "corridor",
+   "name": "Passage 3,4",
+   "area": "area_upper",
+   "x": 3,
+   "y": 4
+  },
+  {
+   "id": "c_4_4",
+   "type": "corridor",
+   "name": "Passage 4,4",
+   "area": "area_upper",
+   "x": 4,
+   "y": 4
+  },
+  {
+   "id": "c_7_4",
+   "type": "corridor",
+   "name": "Passage 7,4",
+   "area": "area_upper",
+   "x": 7,
+   "y": 4
+  },
+  {
+   "id": "c_9_4",
+   "type": "corridor",
+   "name": "Passage 9,4",
+   "area": "area_bandit",
+   "x": 9,
+   "y": 4,
+   "encounters": [
+    {
+     "slot": "enc_new_bandit_01",
+     "kind": "bandits"
+    }
+   ]
+  },
+  {
+   "id": "c_10_4",
+   "type": "corridor",
+   "name": "Passage 10,4",
+   "area": "area_bandit",
+   "x": 10,
+   "y": 4
+  },
+  {
+   "id": "c_11_4",
+   "type": "corridor",
+   "name": "Passage 11,4",
+   "area": "area_bandit",
+   "x": 11,
+   "y": 4
+  },
+  {
+   "id": "c_12_4",
+   "type": "corridor",
+   "name": "Passage 12,4",
+   "area": "area_bandit",
+   "x": 12,
+   "y": 4
+  },
+  {
+   "id": "c_13_4",
+   "type": "corridor",
+   "name": "Passage 13,4",
+   "area": "area_bandit",
+   "x": 13,
+   "y": 4
+  },
+  {
+   "id": "c_0_5",
+   "type": "corridor",
+   "name": "Passage 0,5",
+   "area": "area_upper",
+   "x": 0,
+   "y": 5
+  },
+  {
+   "id": "c_1_5",
+   "type": "corridor",
+   "name": "Passage 1,5",
+   "area": "area_upper",
+   "x": 1,
+   "y": 5
+  },
+  {
+   "id": "room_2_5",
+   "type": "room",
+   "name": "Chamber 2,5",
+   "area": "area_upper",
+   "x": 2,
+   "y": 5,
+   "span_x": 2
+  },
+  {
+   "id": "c_4_5",
+   "type": "corridor",
+   "name": "Passage 4,5",
+   "area": "area_upper",
+   "x": 4,
+   "y": 5
+  },
+  {
+   "id": "c_5_5",
+   "type": "corridor",
+   "name": "Passage 5,5",
+   "area": "area_upper",
+   "x": 5,
+   "y": 5
+  },
+  {
+   "id": "room_9_5",
+   "type": "room",
+   "name": "Chamber 9,5",
+   "area": "area_bandit",
+   "x": 9,
+   "y": 5,
+   "encounters": [
+    {
+     "slot": "enc_new_04",
+     "kind": "monster",
+     "monster_type": "mon_type_1"
+    }
+   ]
+  },
+  {
+   "id": "c_10_5",
+   "type": "corridor",
+   "name": "Passage 10,5",
+   "area": "area_bandit",
+   "x": 10,
+   "y": 5
+  },
+  {
+   "id": "c_11_5",
+   "type": "corridor",
+   "name": "Passage 11,5",
+   "area": "area_bandit",
+   "x": 11,
+   "y": 5
+  },
+  {
+   "id": "c_12_5",
+   "type": "corridor",
+   "name": "Passage 12,5",
+   "area": "area_bandit",
+   "x": 12,
+   "y": 5
+  },
+  {
+   "id": "c_13_5",
+   "type": "corridor",
+   "name": "Passage 13,5",
+   "area": "area_bandit",
+   "x": 13,
+   "y": 5
+  },
+  {
+   "id": "c_0_6",
+   "type": "corridor",
+   "name": "Passage 0,6",
+   "area": "area_upper",
+   "x": 0,
+   "y": 6
+  },
+  {
+   "id": "c_1_6",
+   "type": "corridor",
+   "name": "Passage 1,6",
+   "area": "area_upper",
+   "x": 1,
+   "y": 6
+  },
+  {
+   "id": "c_2_6",
+   "type": "corridor",
+   "name": "Passage 2,6",
+   "area": "area_upper",
+   "x": 2,
+   "y": 6
+  },
+  {
+   "id": "c_3_6",
+   "type": "corridor",
+   "name": "Passage 3,6",
+   "area": "area_upper",
+   "x": 3,
+   "y": 6
+  },
+  {
+   "id": "c_4_6",
+   "type": "corridor",
+   "name": "Passage 4,6",
+   "area": "area_upper",
+   "x": 4,
+   "y": 6
+  },
+  {
+   "id": "c_5_6",
+   "type": "corridor",
+   "name": "Passage 5,6",
+   "area": "area_upper",
+   "x": 5,
+   "y": 6
+  },
+  {
+   "id": "room_6_6",
+   "type": "room",
+   "name": "Chamber 6,6",
+   "area": "area_upper",
+   "x": 6,
+   "y": 6,
+   "loot_slots": [
+    "loot_new_01"
+   ]
+  },
+  {
+   "id": "c_7_6",
+   "type": "corridor",
+   "name": "Passage 7,6",
+   "area": "area_lift",
+   "x": 7,
+   "y": 6
+  },
+  {
+   "id": "c_9_6",
+   "type": "corridor",
+   "name": "Passage 9,6",
+   "area": "area_bandit",
+   "x": 9,
+   "y": 6,
+   "encounters": [
+    {
+     "slot": "enc_new_bandit_02",
+     "kind": "bandits"
+    }
+   ]
+  },
+  {
+   "id": "c_10_6",
+   "type": "corridor",
+   "name": "Passage 10,6",
+   "area": "area_bandit",
+   "x": 10,
+   "y": 6
+  },
+  {
+   "id": "room_11_6",
+   "type": "room",
+   "name": "Chamber 11,6",
+   "area": "area_bandit",
+   "x": 11,
+   "y": 6,
+   "encounters": [
+    {
+     "slot": "enc_new_08",
+     "kind": "monster",
+     "monster_type": "mon_type_2"
+    }
+   ]
+  },
+  {
+   "id": "c_12_6",
+   "type": "corridor",
+   "name": "Passage 12,6",
+   "area": "area_bandit",
+   "x": 12,
+   "y": 6
+  },
+  {
+   "id": "c_13_6",
+   "type": "corridor",
+   "name": "Passage 13,6",
+   "area": "area_bandit",
+   "x": 13,
+   "y": 6
+  },
+  {
+   "id": "c_0_7",
+   "type": "corridor",
+   "name": "Passage 0,7",
+   "area": "area_upper",
+   "x": 0,
+   "y": 7
+  },
+  {
+   "id": "room_1_7",
+   "type": "room",
+   "name": "Chamber 1,7",
+   "area": "area_upper",
+   "x": 1,
+   "y": 7,
+   "encounters": [
+    {
+     "slot": "enc_new_06",
+     "kind": "monster",
+     "monster_type": "mon_type_3"
+    }
+   ]
+  },
+  {
+   "id": "c_2_7",
+   "type": "corridor",
+   "name": "Passage 2,7",
+   "area": "area_upper",
+   "x": 2,
+   "y": 7
+  },
+  {
+   "id": "c_3_7",
+   "type": "corridor",
+   "name": "Passage 3,7",
+   "area": "area_upper",
+   "x": 3,
+   "y": 7
+  },
+  {
+   "id": "room_4_7",
+   "type": "room",
+   "name": "Chamber 4,7",
+   "area": "area_upper",
+   "x": 4,
+   "y": 7,
+   "encounters": [
+    {
+     "slot": "enc_new_02",
+     "kind": "monster",
+     "monster_type": "mon_type_2"
+    }
+   ]
+  },
+  {
+   "id": "c_5_7",
+   "type": "corridor",
+   "name": "Passage 5,7",
+   "area": "area_upper",
+   "x": 5,
+   "y": 7
+  },
+  {
+   "id": "c_6_7",
+   "type": "corridor",
+   "name": "Passage 6,7",
+   "area": "area_upper",
+   "x": 6,
+   "y": 7
+  },
+  {
+   "id": "c_7_7",
+   "type": "corridor",
+   "name": "Passage 7,7",
+   "area": "area_bandit",
+   "x": 7,
+   "y": 7
+  },
+  {
+   "id": "c_9_7",
+   "type": "corridor",
+   "name": "Passage 9,7",
+   "area": "area_bandit",
+   "x": 9,
+   "y": 7
+  },
+  {
+   "id": "c_10_7",
+   "type": "corridor",
+   "name": "Passage 10,7",
+   "area": "area_bandit",
+   "x": 10,
+   "y": 7
+  },
+  {
+   "id": "c_11_7",
+   "type": "corridor",
+   "name": "Passage 11,7",
+   "area": "area_bandit",
+   "x": 11,
+   "y": 7
+  },
+  {
+   "id": "c_12_7",
+   "type": "corridor",
+   "name": "Passage 12,7",
+   "area": "area_bandit",
+   "x": 12,
+   "y": 7
+  },
+  {
+   "id": "c_13_7",
+   "type": "corridor",
+   "name": "Passage 13,7",
+   "area": "area_bandit",
+   "x": 13,
+   "y": 7
+  },
+  {
+   "id": "c_0_8",
+   "type": "corridor",
+   "name": "Passage 0,8",
+   "area": "area_upper",
+   "x": 0,
+   "y": 8
+  },
+  {
+   "id": "c_1_8",
+   "type": "corridor",
+   "name": "Passage 1,8",
+   "area": "area_upper",
+   "x": 1,
+   "y": 8
+  },
+  {
+   "id": "c_2_8",
+   "type": "corridor",
+   "name": "Passage 2,8",
+   "area": "area_upper",
+   "x": 2,
+   "y": 8
+  },
+  {
+   "id": "c_3_8",
+   "type": "corridor",
+   "name": "Passage 3,8",
+   "area": "area_upper",
+   "x": 3,
+   "y": 8
+  },
+  {
+   "id": "room_4_8",
+   "type": "room",
+   "name": "Chamber 4,8",
+   "area": "area_upper",
+   "x": 4,
+   "y": 8,
+   "encounters": [
+    {
+     "slot": "enc_new_09",
+     "kind": "monster",
+     "monster_type": "mon_type_3"
+    }
+   ]
+  },
+  {
+   "id": "c_5_8",
+   "type": "corridor",
+   "name": "Passage 5,8",
+   "area": "area_upper",
+   "x": 5,
+   "y": 8
+  },
+  {
+   "id": "c_6_8",
+   "type": "corridor",
+   "name": "Passage 6,8",
+   "area": "area_bandit",
+   "x": 6,
+   "y": 8
+  },
+  {
+   "id": "c_7_8",
+   "type": "corridor",
+   "name": "Passage 7,8",
+   "area": "area_bandit",
+   "x": 7,
+   "y": 8
+  },
+  {
+   "id": "c_8_8",
+   "type": "corridor",
+   "name": "Passage 8,8",
+   "area": "area_bandit",
+   "x": 8,
+   "y": 8
+  },
+  {
+   "id": "c_9_8",
+   "type": "corridor",
+   "name": "Passage 9,8",
+   "area": "area_bandit",
+   "x": 9,
+   "y": 8
+  },
+  {
+   "id": "room_10_8",
+   "type": "room",
+   "name": "Chamber 10,8",
+   "area": "area_bandit",
+   "x": 10,
+   "y": 8,
+   "span_x": 2,
+   "encounters": [
+    {
+     "slot": "enc_new_05",
+     "kind": "monster",
+     "monster_type": "mon_type_2"
+    }
+   ]
+  },
+  {
+   "id": "c_12_8",
+   "type": "corridor",
+   "name": "Passage 12,8",
+   "area": "area_bandit",
+   "x": 12,
+   "y": 8
+  },
+  {
+   "id": "c_13_8",
+   "type": "corridor",
+   "name": "Passage 13,8",
+   "area": "area_bandit",
+   "x": 13,
+   "y": 8
+  },
+  {
+   "id": "c_14_8",
+   "type": "corridor",
+   "name": "Passage 14,8",
+   "area": "area_bandit",
+   "x": 14,
+   "y": 8
+  },
+  {
+   "id": "c_0_9",
+   "type": "corridor",
+   "name": "Passage 0,9",
+   "area": "area_upper",
+   "x": 0,
+   "y": 9
+  },
+  {
+   "id": "c_1_9",
+   "type": "corridor",
+   "name": "Passage 1,9",
+   "area": "area_upper",
+   "x": 1,
+   "y": 9
+  },
+  {
+   "id": "c_2_9",
+   "type": "corridor",
+   "name": "Passage 2,9",
+   "area": "area_upper",
+   "x": 2,
+   "y": 9
+  },
+  {
+   "id": "c_3_9",
+   "type": "corridor",
+   "name": "Passage 3,9",
+   "area": "area_upper",
+   "x": 3,
+   "y": 9
+  },
+  {
+   "id": "c_4_9",
+   "type": "corridor",
+   "name": "Passage 4,9",
+   "area": "area_upper",
+   "x": 4,
+   "y": 9
+  },
+  {
+   "id": "c_5_9",
+   "type": "corridor",
+   "name": "Passage 5,9",
+   "area": "area_bandit",
+   "x": 5,
+   "y": 9
+  },
+  {
+   "id": "c_6_9",
+   "type": "corridor",
+   "name": "Passage 6,9",
+   "area": "area_bandit",
+   "x": 6,
+   "y": 9
+  },
+  {
+   "id": "c_7_9",
+   "type": "corridor",
+   "name": "Passage 7,9",
+   "area": "area_bandit",
+   "x": 7,
+   "y": 9
+  },
+  {
+   "id": "room_8_9",
+   "type": "room",
+   "name": "Chamber 8,9",
+   "area": "area_bandit",
+   "x": 8,
+   "y": 9,
+   "span_x": 2,
+   "encounters": [
+    {
+     "slot": "enc_new_07",
+     "kind": "monster",
+     "monster_type": "mon_type_1"
+    }
+   ]
+  },
+  {
+   "id": "c_10_9",
+   "type": "corridor",
+   "name": "Passage 10,9",
+   "area": "area_bandit",
+   "x": 10,
+   "y": 9
+  },
+  {
+   "id": "c_11_9",
+   "type": "corridor",
+   "name": "Passage 11,9",
+   "area": "area_bandit",
+   "x": 11,
+   "y": 9
+  },
+  {
+   "id": "room_12_9",
+   "type": "room",
+   "name": "Chamber 12,9",
+   "area": "area_bandit",
+   "x": 12,
+   "y": 9,
+   "encounters": [
+    {
+     "slot": "enc_new_01",
+     "kind": "monster",
+     "monster_type": "mon_type_1"
+    }
+   ]
+  },
+  {
+   "id": "c_0_10",
+   "type": "corridor",
+   "name": "Passage 0,10",
+   "area": "area_upper",
+   "x": 0,
+   "y": 10
+  },
+  {
+   "id": "c_1_10",
+   "type": "corridor",
+   "name": "Passage 1,10",
+   "area": "area_upper",
+   "x": 1,
+   "y": 10
+  },
+  {
+   "id": "room_2_10",
+   "type": "room",
+   "name": "Chamber 2,10",
+   "area": "area_upper",
+   "x": 2,
+   "y": 10,
+   "span_x": 2,
+   "loot_slots": [
+    "loot_new_02"
+   ]
+  },
+  {
+   "id": "c_4_10",
+   "type": "corridor",
+   "name": "Passage 4,10",
+   "area": "area_bandit",
+   "x": 4,
+   "y": 10
+  },
+  {
+   "id": "c_5_10",
+   "type": "corridor",
+   "name": "Passage 5,10",
+   "area": "area_bandit",
+   "x": 5,
+   "y": 10
+  },
+  {
+   "id": "c_6_10",
+   "type": "corridor",
+   "name": "Passage 6,10",
+   "area": "area_bandit",
+   "x": 6,
+   "y": 10
+  },
+  {
+   "id": "c_7_10",
+   "type": "corridor",
+   "name": "Passage 7,10",
+   "area": "area_bandit",
+   "x": 7,
+   "y": 10
+  },
+  {
+   "id": "c_8_10",
+   "type": "corridor",
+   "name": "Passage 8,10",
+   "area": "area_bandit",
+   "x": 8,
+   "y": 10
+  },
+  {
+   "id": "c_9_10",
+   "type": "corridor",
+   "name": "Passage 9,10",
+   "area": "area_bandit",
+   "x": 9,
+   "y": 10
+  },
+  {
+   "id": "c_10_10",
+   "type": "corridor",
+   "name": "Passage 10,10",
+   "area": "area_bandit",
+   "x": 10,
+   "y": 10
+  },
+  {
+   "id": "c_12_10",
+   "type": "corridor",
+   "name": "Passage 12,10",
+   "area": "area_bandit",
+   "x": 12,
+   "y": 10
+  },
+  {
+   "id": "c_0_11",
+   "type": "corridor",
+   "name": "Passage 0,11",
+   "area": "area_upper",
+   "x": 0,
+   "y": 11
+  },
+  {
+   "id": "c_2_11",
+   "type": "corridor",
+   "name": "Passage 2,11",
+   "area": "area_upper",
+   "x": 2,
+   "y": 11
+  },
+  {
+   "id": "c_4_11",
+   "type": "corridor",
+   "name": "Passage 4,11",
+   "area": "area_bandit",
+   "x": 4,
+   "y": 11
+  },
+  {
+   "id": "c_6_11",
+   "type": "corridor",
+   "name": "Passage 6,11",
+   "area": "area_bandit",
+   "x": 6,
+   "y": 11
+  },
+  {
+   "id": "room_7_11",
+   "type": "room",
+   "name": "Chamber 7,11",
+   "area": "area_bandit",
+   "x": 7,
+   "y": 11,
+   "loot_slots": [
+    "loot_new_04"
+   ]
+  },
+  {
+   "id": "c_8_11",
+   "type": "corridor",
+   "name": "Passage 8,11",
+   "area": "area_bandit",
+   "x": 8,
+   "y": 11
+  },
+  {
+   "id": "c_9_11",
+   "type": "corridor",
+   "name": "Passage 9,11",
+   "area": "area_bandit",
+   "x": 9,
+   "y": 11
+  },
+  {
+   "id": "c_10_11",
+   "type": "corridor",
+   "name": "Passage 10,11",
+   "area": "area_bandit",
+   "x": 10,
+   "y": 11
+  },
+  {
+   "id": "c_12_11",
+   "type": "corridor",
+   "name": "Passage 12,11",
+   "area": "area_bandit",
+   "x": 12,
+   "y": 11
+  },
+  {
+   "id": "c_2_12",
+   "type": "corridor",
+   "name": "Passage 2,12",
+   "area": "area_bandit",
+   "x": 2,
+   "y": 12
+  },
+  {
+   "id": "c_6_12",
+   "type": "corridor",
+   "name": "Passage 6,12",
+   "area": "area_bandit",
+   "x": 6,
+   "y": 12
+  },
+  {
+   "id": "c_7_12",
+   "type": "corridor",
+   "name": "Passage 7,12",
+   "area": "area_bandit",
+   "x": 7,
+   "y": 12
+  },
+  {
+   "id": "c_8_12",
+   "type": "corridor",
+   "name": "Passage 8,12",
+   "area": "area_bandit",
+   "x": 8,
+   "y": 12
+  },
+  {
+   "id": "c_10_12",
+   "type": "corridor",
+   "name": "Passage 10,12",
+   "area": "area_bandit",
+   "x": 10,
+   "y": 12
+  },
+  {
+   "id": "c_11_12",
+   "type": "corridor",
+   "name": "Passage 11,12",
+   "area": "area_bandit",
+   "x": 11,
+   "y": 12
+  },
+  {
+   "id": "c_12_12",
+   "type": "corridor",
+   "name": "Passage 12,12",
+   "area": "area_bandit",
+   "x": 12,
+   "y": 12
+  },
+  {
+   "id": "c_13_12",
+   "type": "corridor",
+   "name": "Passage 13,12",
+   "area": "area_bandit",
+   "x": 13,
+   "y": 12
+  },
+  {
+   "id": "c_2_13",
+   "type": "corridor",
+   "name": "Passage 2,13",
+   "area": "area_bandit",
+   "x": 2,
+   "y": 13
+  },
+  {
+   "id": "c_5_13",
+   "type": "corridor",
+   "name": "Passage 5,13",
+   "area": "area_bandit",
+   "x": 5,
+   "y": 13
+  },
+  {
+   "id": "c_6_13",
+   "type": "corridor",
+   "name": "Passage 6,13",
+   "area": "area_bandit",
+   "x": 6,
+   "y": 13
+  },
+  {
+   "id": "c_7_13",
+   "type": "corridor",
+   "name": "Passage 7,13",
+   "area": "area_bandit",
+   "x": 7,
+   "y": 13
+  },
+  {
+   "id": "c_8_13",
+   "type": "corridor",
+   "name": "Passage 8,13",
+   "area": "area_bandit",
+   "x": 8,
+   "y": 13
+  },
+  {
+   "id": "c_7_14",
+   "type": "corridor",
+   "name": "Passage 7,14",
+   "area": "area_bandit",
+   "x": 7,
+   "y": 14
+  },
+  {
+   "id": "c_7_15",
+   "type": "corridor",
+   "name": "Passage 7,15",
+   "area": "area_bandit",
+   "x": 7,
+   "y": 15
+  }
+ ],
+ "edges": [
+  {
+   "id": "e01",
+   "from": "town_entrance",
+   "to": "sewer_grate",
+   "door": "plain"
+  },
+  {
+   "id": "e02",
+   "from": "town_entrance",
+   "to": "entry_hall",
+   "door": "plain"
+  },
+  {
+   "id": "e03",
+   "from": "entry_hall",
+   "to": "mess_hall",
+   "door": "plain"
+  },
+  {
+   "id": "e04",
+   "from": "entry_hall",
+   "to": "collapsed_gallery",
+   "door": "plain"
+  },
+  {
+   "id": "e05",
+   "from": "mess_hall",
+   "to": "foreman_office",
+   "door": "plain"
+  },
+  {
+   "id": "e06",
+   "from": "mess_hall",
+   "to": "slag_passage",
+   "door": "plain"
+  },
+  {
+   "id": "e07",
+   "from": "slag_passage",
+   "to": "smelter_hall",
+   "door": "plain"
+  },
+  {
+   "id": "e08",
+   "from": "smelter_hall",
+   "to": "storeroom",
+   "door": "locked",
+   "solutions": [
+    "puzzle",
+    "magic_key",
+    "pick_lock",
+    "break"
+   ],
+   "note": "closed door guards storeroom; puzzle opens it (PROPOSAL, puzzle is Systems'/team's)"
+  },
+  {
+   "id": "e09",
+   "from": "smelter_hall",
+   "to": "new_room",
+   "door": "secret",
+   "base": "plain",
+   "solutions": [
+    "search",
+    "magic"
+   ]
+  },
+  {
+   "id": "e10",
+   "from": "collapsed_gallery",
+   "to": "ore_lift",
+   "door": "plain"
+  },
+  {
+   "id": "e11",
+   "from": "ore_lift",
+   "to": "barracks",
+   "door": "plain"
+  },
+  {
+   "id": "e12",
+   "from": "barracks",
+   "to": "toll_hall",
+   "door": "plain"
+  },
+  {
+   "id": "e13",
+   "from": "hidden_cache",
+   "to": "toll_hall",
+   "door": "stuck",
+   "solutions": [
+    "break"
+   ],
+   "note": "optional shortcut; stuck doors can only be broken"
+  },
+  {
+   "id": "e14",
+   "from": "toll_hall",
+   "to": "boss_room",
+   "door": "plain"
+  },
+  {
+   "id": "e15",
+   "from": "boss_room",
+   "to": "descent",
+   "door": "plain"
+  },
+  {
+   "id": "e16",
+   "from": "new_room",
+   "to": "hidden_cache",
+   "door": "plain"
+  },
+  {
+   "id": "e17",
+   "from": "ore_lift",
+   "to": "c_7_3",
+   "door": "plain"
+  },
+  {
+   "id": "e18",
+   "from": "toll_hall",
+   "to": "room_9_5",
+   "door": "plain"
+  },
+  {
+   "id": "e19",
+   "from": "puzzle_clue_site",
+   "to": "c_5_1",
+   "door": "plain"
+  },
+  {
+   "id": "e20",
+   "from": "c_5_1",
+   "to": "room_4_0",
+   "door": "plain"
+  },
+  {
+   "id": "e21",
+   "from": "mess_hall",
+   "to": "c_6_1",
+   "door": "plain"
+  },
+  {
+   "id": "e22",
+   "from": "room_9_5",
+   "to": "c_9_4",
+   "door": "plain"
+  },
+  {
+   "id": "e23",
+   "from": "c_9_4",
+   "to": "c_10_4",
+   "door": "plain"
+  },
+  {
+   "id": "e24",
+   "from": "entry_hall",
+   "to": "c_8_1",
+   "door": "plain"
+  },
+  {
+   "id": "e25",
+   "from": "room_4_0",
+   "to": "c_3_0",
+   "door": "plain"
+  },
+  {
+   "id": "e26",
+   "from": "c_3_0",
+   "to": "c_3_1",
+   "door": "plain"
+  },
+  {
+   "id": "e27",
+   "from": "c_3_1",
+   "to": "c_4_1",
+   "door": "plain"
+  },
+  {
+   "id": "e28",
+   "from": "c_4_1",
+   "to": "room_3_2",
+   "door": "plain"
+  },
+  {
+   "id": "e29",
+   "from": "slag_passage",
+   "to": "c_5_3",
+   "door": "plain"
+  },
+  {
+   "id": "e30",
+   "from": "c_5_3",
+   "to": "room_4_3",
+   "door": "plain"
+  },
+  {
+   "id": "e31",
+   "from": "room_4_3",
+   "to": "c_4_4",
+   "door": "plain"
+  },
+  {
+   "id": "e32",
+   "from": "c_4_4",
+   "to": "c_4_5",
+   "door": "plain"
+  },
+  {
+   "id": "e33",
+   "from": "c_4_5",
+   "to": "c_4_6",
+   "door": "plain"
+  },
+  {
+   "id": "e34",
+   "from": "c_3_1",
+   "to": "room_3_2",
+   "door": "plain"
+  },
+  {
+   "id": "e35",
+   "from": "room_3_2",
+   "to": "c_3_3",
+   "door": "plain"
+  },
+  {
+   "id": "e36",
+   "from": "c_4_6",
+   "to": "room_4_7",
+   "door": "plain"
+  },
+  {
+   "id": "e37",
+   "from": "room_4_7",
+   "to": "room_4_8",
+   "door": "plain"
+  },
+  {
+   "id": "e38",
+   "from": "room_4_8",
+   "to": "c_4_9",
+   "door": "plain"
+  },
+  {
+   "id": "e39",
+   "from": "room_4_8",
+   "to": "c_5_8",
+   "door": "plain"
+  },
+  {
+   "id": "e40",
+   "from": "c_5_8",
+   "to": "c_5_9",
+   "door": "plain"
+  },
+  {
+   "id": "e41",
+   "from": "c_5_9",
+   "to": "c_6_9",
+   "door": "plain"
+  },
+  {
+   "id": "e42",
+   "from": "puzzle_controls_site",
+   "to": "c_7_4",
+   "door": "plain"
+  },
+  {
+   "id": "e43",
+   "from": "room_9_5",
+   "to": "c_9_6",
+   "door": "plain"
+  },
+  {
+   "id": "e44",
+   "from": "c_10_4",
+   "to": "c_10_5",
+   "door": "plain"
+  },
+  {
+   "id": "e45",
+   "from": "c_10_5",
+   "to": "c_10_6",
+   "door": "locked",
+   "solutions": [
+    "magic_key",
+    "pick_lock",
+    "break"
+   ],
+   "note": "PROPOSAL: a magic key, a pick or breaking opens it; not the puzzle"
+  },
+  {
+   "id": "e46",
+   "from": "c_10_6",
+   "to": "room_11_6",
+   "door": "plain"
+  },
+  {
+   "id": "e47",
+   "from": "town_entrance",
+   "to": "c_8_0",
+   "door": "plain"
+  },
+  {
+   "id": "e48",
+   "from": "c_8_0",
+   "to": "c_9_0",
+   "door": "stuck",
+   "solutions": [
+    "break"
+   ],
+   "note": "PROPOSAL: stuck, so it must be broken; never on a route the plain-door check needs"
+  },
+  {
+   "id": "e49",
+   "from": "c_6_9",
+   "to": "c_6_10",
+   "door": "plain"
+  },
+  {
+   "id": "e50",
+   "from": "c_6_10",
+   "to": "c_6_11",
+   "door": "plain"
+  },
+  {
+   "id": "e51",
+   "from": "room_4_7",
+   "to": "c_3_7",
+   "door": "plain"
+  },
+  {
+   "id": "e52",
+   "from": "c_3_7",
+   "to": "c_3_8",
+   "door": "plain"
+  },
+  {
+   "id": "e53",
+   "from": "c_3_8",
+   "to": "c_3_9",
+   "door": "plain"
+  },
+  {
+   "id": "e54",
+   "from": "c_3_1",
+   "to": "c_2_1",
+   "door": "secret",
+   "base": "plain",
+   "solutions": [
+    "search",
+    "magic"
+   ],
+   "note": "PROPOSAL: found by search or magic; opens as a plain door"
+  },
+  {
+   "id": "e55",
+   "from": "c_2_1",
+   "to": "c_2_0",
+   "door": "plain"
+  },
+  {
+   "id": "e56",
+   "from": "c_2_0",
+   "to": "c_1_0",
+   "door": "plain"
+  },
+  {
+   "id": "e57",
+   "from": "c_6_11",
+   "to": "room_7_11",
+   "door": "secret",
+   "base": "plain",
+   "solutions": [
+    "search",
+    "magic"
+   ],
+   "note": "PROPOSAL: found by search or magic; opens as a plain door"
+  },
+  {
+   "id": "e58",
+   "from": "room_7_11",
+   "to": "c_7_10",
+   "door": "plain"
+  },
+  {
+   "id": "e59",
+   "from": "c_7_10",
+   "to": "c_8_10",
+   "door": "plain"
+  },
+  {
+   "id": "e60",
+   "from": "c_4_5",
+   "to": "room_2_5",
+   "door": "plain"
+  },
+  {
+   "id": "e61",
+   "from": "room_2_5",
+   "to": "c_3_6",
+   "door": "plain"
+  },
+  {
+   "id": "e62",
+   "from": "c_3_6",
+   "to": "c_2_6",
+   "door": "plain"
+  },
+  {
+   "id": "e63",
+   "from": "collapsed_gallery",
+   "to": "c_9_2",
+   "door": "plain"
+  },
+  {
+   "id": "e64",
+   "from": "c_9_2",
+   "to": "c_9_1",
+   "door": "plain"
+  },
+  {
+   "id": "e65",
+   "from": "c_9_1",
+   "to": "c_10_1",
+   "door": "plain"
+  },
+  {
+   "id": "e66",
+   "from": "c_10_1",
+   "to": "c_10_2",
+   "door": "plain"
+  },
+  {
+   "id": "e67",
+   "from": "c_8_10",
+   "to": "c_9_10",
+   "door": "plain"
+  },
+  {
+   "id": "e68",
+   "from": "c_4_6",
+   "to": "c_5_6",
+   "door": "plain"
+  },
+  {
+   "id": "e69",
+   "from": "c_5_6",
+   "to": "room_6_6",
+   "door": "plain"
+  },
+  {
+   "id": "e70",
+   "from": "room_6_6",
+   "to": "c_6_7",
+   "door": "plain"
+  },
+  {
+   "id": "e71",
+   "from": "c_6_7",
+   "to": "c_6_8",
+   "door": "plain"
+  },
+  {
+   "id": "e72",
+   "from": "c_6_8",
+   "to": "c_7_8",
+   "door": "plain"
+  },
+  {
+   "id": "e73",
+   "from": "c_7_8",
+   "to": "c_8_8",
+   "door": "plain"
+  },
+  {
+   "id": "e74",
+   "from": "c_8_8",
+   "to": "c_9_8",
+   "door": "locked",
+   "solutions": [
+    "magic_key",
+    "pick_lock",
+    "break"
+   ],
+   "note": "PROPOSAL: a magic key, a pick or breaking opens it; not the puzzle"
+  },
+  {
+   "id": "e75",
+   "from": "c_9_8",
+   "to": "room_8_9",
+   "door": "plain"
+  },
+  {
+   "id": "e76",
+   "from": "room_8_9",
+   "to": "c_7_9",
+   "door": "plain"
+  },
+  {
+   "id": "e77",
+   "from": "c_9_8",
+   "to": "c_9_7",
+   "door": "plain"
+  },
+  {
+   "id": "e78",
+   "from": "c_3_9",
+   "to": "c_2_9",
+   "door": "plain"
+  },
+  {
+   "id": "e79",
+   "from": "c_2_9",
+   "to": "c_1_9",
+   "door": "plain"
+  },
+  {
+   "id": "e80",
+   "from": "c_1_9",
+   "to": "c_0_9",
+   "door": "stuck",
+   "solutions": [
+    "break"
+   ],
+   "note": "PROPOSAL: stuck, so it must be broken; never on a route the plain-door check needs"
+  },
+  {
+   "id": "e81",
+   "from": "room_11_6",
+   "to": "c_12_6",
+   "door": "plain"
+  },
+  {
+   "id": "e82",
+   "from": "c_4_9",
+   "to": "c_4_10",
+   "door": "plain"
+  },
+  {
+   "id": "e83",
+   "from": "c_4_10",
+   "to": "c_5_10",
+   "door": "plain"
+  },
+  {
+   "id": "e84",
+   "from": "c_6_7",
+   "to": "c_7_7",
+   "door": "plain"
+  },
+  {
+   "id": "e85",
+   "from": "c_4_10",
+   "to": "room_2_10",
+   "door": "plain"
+  },
+  {
+   "id": "e86",
+   "from": "c_4_5",
+   "to": "c_5_5",
+   "door": "plain"
+  },
+  {
+   "id": "e87",
+   "from": "room_2_5",
+   "to": "c_1_5",
+   "door": "plain"
+  },
+  {
+   "id": "e88",
+   "from": "c_1_5",
+   "to": "c_1_6",
+   "door": "locked",
+   "solutions": [
+    "magic_key",
+    "pick_lock",
+    "break"
+   ],
+   "note": "PROPOSAL: a magic key, a pick or breaking opens it; not the puzzle"
+  },
+  {
+   "id": "e89",
+   "from": "c_1_6",
+   "to": "room_1_7",
+   "door": "plain"
+  },
+  {
+   "id": "e90",
+   "from": "room_1_7",
+   "to": "c_1_8",
+   "door": "plain"
+  },
+  {
+   "id": "e91",
+   "from": "c_9_10",
+   "to": "c_10_10",
+   "door": "plain"
+  },
+  {
+   "id": "e92",
+   "from": "c_10_10",
+   "to": "c_10_9",
+   "door": "plain"
+  },
+  {
+   "id": "e93",
+   "from": "c_6_11",
+   "to": "c_6_12",
+   "door": "plain"
+  },
+  {
+   "id": "e94",
+   "from": "c_6_12",
+   "to": "c_6_13",
+   "door": "plain"
+  },
+  {
+   "id": "e95",
+   "from": "c_5_8",
+   "to": "c_5_7",
+   "door": "plain"
+  },
+  {
+   "id": "e96",
+   "from": "c_2_9",
+   "to": "c_2_8",
+   "door": "plain"
+  },
+  {
+   "id": "e97",
+   "from": "c_2_8",
+   "to": "c_2_7",
+   "door": "plain"
+  },
+  {
+   "id": "e98",
+   "from": "room_1_7",
+   "to": "c_0_7",
+   "door": "plain"
+  },
+  {
+   "id": "e99",
+   "from": "c_0_7",
+   "to": "c_0_6",
+   "door": "plain"
+  },
+  {
+   "id": "e100",
+   "from": "c_0_6",
+   "to": "c_0_5",
+   "door": "plain"
+  },
+  {
+   "id": "e101",
+   "from": "c_0_5",
+   "to": "c_0_4",
+   "door": "plain"
+  },
+  {
+   "id": "e102",
+   "from": "c_0_4",
+   "to": "c_1_4",
+   "door": "plain"
+  },
+  {
+   "id": "e103",
+   "from": "c_1_4",
+   "to": "c_2_4",
+   "door": "plain"
+  },
+  {
+   "id": "e104",
+   "from": "room_2_5",
+   "to": "c_3_4",
+   "door": "plain"
+  },
+  {
+   "id": "e105",
+   "from": "c_10_10",
+   "to": "c_10_11",
+   "door": "plain"
+  },
+  {
+   "id": "e106",
+   "from": "c_12_6",
+   "to": "c_12_7",
+   "door": "plain"
+  },
+  {
+   "id": "e107",
+   "from": "room_11_6",
+   "to": "c_11_7",
+   "door": "plain"
+  },
+  {
+   "id": "e108",
+   "from": "c_9_4",
+   "to": "c_9_3",
+   "door": "plain"
+  },
+  {
+   "id": "e109",
+   "from": "c_9_8",
+   "to": "room_10_8",
+   "door": "plain"
+  },
+  {
+   "id": "e110",
+   "from": "room_3_2",
+   "to": "c_2_2",
+   "door": "plain"
+  },
+  {
+   "id": "e111",
+   "from": "c_2_2",
+   "to": "c_1_2",
+   "door": "plain"
+  },
+  {
+   "id": "e112",
+   "from": "c_10_11",
+   "to": "c_10_12",
+   "door": "plain"
+  },
+  {
+   "id": "e113",
+   "from": "c_10_12",
+   "to": "c_11_12",
+   "door": "plain"
+  },
+  {
+   "id": "e114",
+   "from": "c_10_6",
+   "to": "c_10_7",
+   "door": "plain"
+  },
+  {
+   "id": "e115",
+   "from": "c_2_2",
+   "to": "c_2_3",
+   "door": "plain"
+  },
+  {
+   "id": "e116",
+   "from": "c_2_3",
+   "to": "c_1_3",
+   "door": "plain"
+  },
+  {
+   "id": "e117",
+   "from": "c_12_6",
+   "to": "c_13_6",
+   "door": "plain"
+  },
+  {
+   "id": "e118",
+   "from": "c_13_6",
+   "to": "c_13_5",
+   "door": "plain"
+  },
+  {
+   "id": "e119",
+   "from": "c_9_0",
+   "to": "c_10_0",
+   "door": "plain"
+  },
+  {
+   "id": "e120",
+   "from": "c_10_9",
+   "to": "c_11_9",
+   "door": "plain"
+  },
+  {
+   "id": "e121",
+   "from": "c_10_4",
+   "to": "c_10_3",
+   "door": "plain"
+  },
+  {
+   "id": "e122",
+   "from": "room_10_8",
+   "to": "c_12_8",
+   "door": "plain"
+  },
+  {
+   "id": "e123",
+   "from": "c_12_8",
+   "to": "c_13_8",
+   "door": "plain"
+  },
+  {
+   "id": "e124",
+   "from": "c_1_0",
+   "to": "c_0_0",
+   "door": "plain"
+  },
+  {
+   "id": "e125",
+   "from": "c_0_0",
+   "to": "c_0_1",
+   "door": "plain"
+  },
+  {
+   "id": "e126",
+   "from": "c_0_1",
+   "to": "c_1_1",
+   "door": "plain"
+  },
+  {
+   "id": "e127",
+   "from": "c_0_7",
+   "to": "c_0_8",
+   "door": "plain"
+  },
+  {
+   "id": "e128",
+   "from": "c_12_8",
+   "to": "room_12_9",
+   "door": "plain"
+  },
+  {
+   "id": "e129",
+   "from": "room_12_9",
+   "to": "c_12_10",
+   "door": "plain"
+  },
+  {
+   "id": "e130",
+   "from": "c_12_10",
+   "to": "c_12_11",
+   "door": "plain"
+  },
+  {
+   "id": "e131",
+   "from": "c_12_11",
+   "to": "c_12_12",
+   "door": "secret",
+   "base": "plain",
+   "solutions": [
+    "search",
+    "magic"
+   ],
+   "note": "PROPOSAL: found by search or magic; opens as a plain door"
+  },
+  {
+   "id": "e132",
+   "from": "c_12_12",
+   "to": "c_13_12",
+   "door": "plain"
+  },
+  {
+   "id": "e133",
+   "from": "c_4_10",
+   "to": "c_4_11",
+   "door": "secret",
+   "base": "plain",
+   "solutions": [
+    "search",
+    "magic"
+   ],
+   "note": "PROPOSAL: found by search or magic; opens as a plain door"
+  },
+  {
+   "id": "e134",
+   "from": "c_10_1",
+   "to": "c_11_1",
+   "door": "plain"
+  },
+  {
+   "id": "e135",
+   "from": "c_10_0",
+   "to": "c_11_0",
+   "door": "locked",
+   "solutions": [
+    "magic_key",
+    "pick_lock",
+    "break"
+   ],
+   "note": "PROPOSAL: a magic key, a pick or breaking opens it; not the puzzle"
+  },
+  {
+   "id": "e136",
+   "from": "room_2_10",
+   "to": "c_1_10",
+   "door": "plain"
+  },
+  {
+   "id": "e137",
+   "from": "c_1_10",
+   "to": "c_0_10",
+   "door": "locked",
+   "solutions": [
+    "magic_key",
+    "pick_lock",
+    "break"
+   ],
+   "note": "PROPOSAL: a magic key, a pick or breaking opens it; not the puzzle"
+  },
+  {
+   "id": "e138",
+   "from": "c_0_10",
+   "to": "c_0_11",
+   "door": "plain"
+  },
+  {
+   "id": "e139",
+   "from": "c_7_7",
+   "to": "c_7_6",
+   "door": "plain"
+  },
+  {
+   "id": "e140",
+   "from": "c_13_5",
+   "to": "c_13_4",
+   "door": "plain"
+  },
+  {
+   "id": "e141",
+   "from": "c_13_4",
+   "to": "c_12_4",
+   "door": "plain"
+  },
+  {
+   "id": "e142",
+   "from": "c_1_3",
+   "to": "c_0_3",
+   "door": "plain"
+  },
+  {
+   "id": "e143",
+   "from": "c_6_13",
+   "to": "c_7_13",
+   "door": "plain"
+  },
+  {
+   "id": "e144",
+   "from": "c_7_13",
+   "to": "c_7_12",
+   "door": "stuck",
+   "solutions": [
+    "break"
+   ],
+   "note": "PROPOSAL: stuck, so it must be broken; never on a route the plain-door check needs"
+  },
+  {
+   "id": "e145",
+   "from": "c_7_12",
+   "to": "c_8_12",
+   "door": "plain"
+  },
+  {
+   "id": "e146",
+   "from": "c_11_0",
+   "to": "c_12_0",
+   "door": "plain"
+  },
+  {
+   "id": "e147",
+   "from": "c_13_5",
+   "to": "c_12_5",
+   "door": "plain"
+  },
+  {
+   "id": "e148",
+   "from": "c_12_5",
+   "to": "c_11_5",
+   "door": "secret",
+   "base": "plain",
+   "solutions": [
+    "search",
+    "magic"
+   ],
+   "note": "PROPOSAL: found by search or magic; opens as a plain door"
+  },
+  {
+   "id": "e149",
+   "from": "c_11_5",
+   "to": "c_11_4",
+   "door": "plain"
+  },
+  {
+   "id": "e150",
+   "from": "c_8_12",
+   "to": "c_8_13",
+   "door": "plain"
+  },
+  {
+   "id": "e151",
+   "from": "c_8_10",
+   "to": "c_8_11",
+   "door": "plain"
+  },
+  {
+   "id": "e152",
+   "from": "room_2_10",
+   "to": "c_2_11",
+   "door": "plain"
+  },
+  {
+   "id": "e153",
+   "from": "c_6_13",
+   "to": "c_5_13",
+   "door": "plain"
+  },
+  {
+   "id": "e154",
+   "from": "c_13_6",
+   "to": "c_13_7",
+   "door": "plain"
+  },
+  {
+   "id": "e155",
+   "from": "c_2_11",
+   "to": "c_2_12",
+   "door": "plain"
+  },
+  {
+   "id": "e156",
+   "from": "c_2_12",
+   "to": "c_2_13",
+   "door": "plain"
+  },
+  {
+   "id": "e157",
+   "from": "c_7_13",
+   "to": "c_7_14",
+   "door": "plain"
+  },
+  {
+   "id": "e158",
+   "from": "c_7_14",
+   "to": "c_7_15",
+   "door": "plain"
+  },
+  {
+   "id": "e159",
+   "from": "c_10_11",
+   "to": "c_9_11",
+   "door": "plain"
+  },
+  {
+   "id": "e160",
+   "from": "c_13_8",
+   "to": "c_14_8",
+   "door": "plain"
+  },
+  {
+   "id": "e161",
+   "from": "c_10_6",
+   "to": "c_9_6",
+   "door": "plain"
+  },
+  {
+   "id": "e162",
+   "from": "c_8_8",
+   "to": "room_8_9",
+   "door": "plain"
+  },
+  {
+   "id": "e163",
+   "from": "c_7_7",
+   "to": "c_7_8",
+   "door": "plain"
+  },
+  {
+   "id": "e164",
+   "from": "c_1_8",
+   "to": "c_1_9",
+   "door": "plain"
+  },
+  {
+   "id": "e165",
+   "from": "c_3_3",
+   "to": "room_4_3",
+   "door": "plain"
+  },
+  {
+   "id": "e166",
+   "from": "c_1_8",
+   "to": "c_2_8",
+   "door": "plain"
+  },
+  {
+   "id": "e167",
+   "from": "c_11_12",
+   "to": "c_12_12",
+   "door": "plain"
+  },
+  {
+   "id": "e168",
+   "from": "room_2_10",
+   "to": "c_3_9",
+   "door": "plain"
+  },
+  {
+   "id": "e169",
+   "from": "c_2_4",
+   "to": "room_2_5",
+   "door": "plain"
+  },
+  {
+   "id": "e170",
+   "from": "c_9_2",
+   "to": "c_9_3",
+   "door": "plain"
+  },
+  {
+   "id": "e171",
+   "from": "c_7_3",
+   "to": "c_7_4",
+   "door": "plain"
+  },
+  {
+   "id": "e172",
+   "from": "c_8_11",
+   "to": "c_8_12",
+   "door": "plain"
+  },
+  {
+   "id": "e173",
+   "from": "c_6_8",
+   "to": "c_6_9",
+   "door": "plain"
+  },
+  {
+   "id": "e174",
+   "from": "c_2_4",
+   "to": "c_3_4",
+   "door": "plain"
+  },
+  {
+   "id": "e175",
+   "from": "c_11_5",
+   "to": "room_11_6",
+   "door": "plain"
+  },
+  {
+   "id": "e176",
+   "from": "c_2_7",
+   "to": "c_3_7",
+   "door": "plain"
+  },
+  {
+   "id": "e177",
+   "from": "c_1_10",
+   "to": "c_1_9",
+   "door": "stuck",
+   "solutions": [
+    "break"
+   ],
+   "note": "PROPOSAL: stuck, so it must be broken; never on a route the plain-door check needs"
+  },
+  {
+   "id": "e178",
+   "from": "c_2_0",
+   "to": "c_3_0",
+   "door": "plain"
+  },
+  {
+   "id": "e179",
+   "from": "room_1_7",
+   "to": "c_2_7",
+   "door": "plain"
+  },
+  {
+   "id": "e180",
+   "from": "c_8_0",
+   "to": "c_8_1",
+   "door": "plain"
+  },
+  {
+   "id": "e181",
+   "from": "c_8_1",
+   "to": "c_9_1",
+   "door": "plain"
+  },
+  {
+   "id": "e182",
+   "from": "room_10_8",
+   "to": "c_11_9",
+   "door": "plain"
+  }
+ ],
+ "reserved": [
+  "town_entrance",
+  "storeroom",
+  "puzzle_clue_site",
+  "puzzle_controls_site",
+  "ore_lift",
+  "sewer_grate",
+  "boss_room",
+  "descent"
+ ],
+ "quest_destinations": {
+  "figure_task_destination": "ore_lift"
+ },
+ "puzzle": {
+  "id": "puzzle_storeroom",
+  "clue": "puzzle_clue_site",
+  "controls": "puzzle_controls_site",
+  "opens_edge": "e08"
+ }
+}

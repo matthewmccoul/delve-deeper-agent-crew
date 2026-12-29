@@ -1,0 +1,10 @@
+[T008-sw-sound] agent=development-software-engineer exit=0 error=False turns=266 cost_usd=0.38759177000000006 staged=False permission_denials=4
+y earlier draft is gone.
+
+Full detail, evidence labels and open items are in `work/T008/software_report.md`.
+
+STATUS: built
+OUTPUTS: work/T008/software_report.md; Source/DelveDeeperTest/DDSound.h; Source/DelveDeeperTest/DDSound.cpp; Tests/t008_import_sounds.py; Tests/t008_sound_run_test.py; Tests/t008_import_sounds_result.txt; Saved/Screenshots/T008/t008_sound_run_results.txt; work/unreal_logs/test_t008_sound_run_test_20261225T173236Z.log; work/unreal_logs/build_20261225T165043Z.log
+ISSUES: (1) a person must listen to every sound (owner: the lead); (2) nine sounds not yet played in a run (owner: QA Tester or the next sound run); (3) the door-close sound, and coin for the toll and the healer, need a design decision (owner: World/Systems design and the sound owner); (4) `dd_moves.open_chest` counts only the pack, so a chest that gives gold reads FAIL (owner: `Tests/dd_moves.py`); (5) an earlier `software_report.md` was overwritten without being read first (owner: development-software-engineer, noted here for the record).
+
+FACT-FINDERS: Systems Analyst - please check whether `Tests/dd_moves.py` `open_chest` (line 574) should count gold and consumables as well as the pack. In run 173236Z the chest opened (the lid is open in `Saved/Screenshots/T008/sound_after_door.png`, snd_chest_open and snd_coin are in the log, and the game said "You find 5 gold" and gave a Healing potion), but the check read pack 1 to 1 and reported FAIL. Other tests will read the same check as a broken chest.

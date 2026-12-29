@@ -1,0 +1,11 @@
+[T008-sw-errands-2] agent=development-software-engineer exit=0 error=False turns=35 cost_usd=0.32041291999999993 staged=False permission_denials=0
+ed for, a kill after accepting counts and one before does not) is unverified at runtime.
+- [Producer] Two background builds were started by mistake in this run (b7a4e697f and bsryxgy96), which broke the one-build rule. Both have finished or been killed. The first one's output is the failed 082105Z build.
+- [Team, errand-rules] Bring is passed over, and the round advances at the slay report. The team needs to confirm this reading.
+- [Team / DDDemoDirector] `DDDemoDirector.cpp` (~line 1722, `Quest->Observe`) needs the `<hero>#r<round>` key for rounds after 0. This is a later job.
+- [Systems / core] The core state "completed" after Report is assumed, not verified. The core source tree is missing from this fork.
+- [Narrative] Creature names are hard-coded in CreatureName; `{node_name}` is hard-coded to "mine"; `{reward_item}` shows the item id; there is no decline line in watcher_lines.json.
+- [UI/UX] The button labels "Accept the task", "Decline" and "Report the kill" are my own text.
+- [Systems] Saves from before this change that have a completed ore lift but ReadyDay -1 get no offer (migration gap). Also open: the 10-day withdrawal is checked only at press time, the "too slow" line is not built, and cold/warm by stage > 0 is rough.
+
+FACT-FINDERS: CTP - the errand design passes over the bring step and advances the round at the slay report. Is that the right reading of errand-rules.md, and do the 10% reward and the three-item pool need a team decision before the acceptance test?

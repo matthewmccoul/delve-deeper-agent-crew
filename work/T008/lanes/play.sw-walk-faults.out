@@ -1,0 +1,17 @@
+T008-sw-walk-faults is waiting its turn. This hour (8:03 PM to 9:03 PM Eastern): $10.83 of $15.00. 5-hour window: $41.22 of $75.00 (55%), resets 10:03 PM. CRAWLING until 9:03 PM, 2 minutes between steps.
+[T008-sw-walk-faults] agent=development-software-engineer exit=0 error=False turns=56 cost_usd=0.07820150999999999 staged=False permission_denials=1
+the Software Engineer's design check, so I did not make it.
+- **No loot pile (fault 1):** Not confirmed as a code fault. About 60% of crawler kills roll nothing by the authored chances (gold 33%, item 10%). The drop-rate question goes to the Systems Designer.
+- **Town figure silent (fault 3) and clerk page after Back (fault 4):** Not reached.
+
+**Not run**
+- No test of the boss fix. The next step is a test that puts the hero in the doorway and beside the boss, then checks his yaw with `unreal_shot.sh`.
+
+**Design questions for the Producer:** toll price and gold income; which road is the way (WG3-2); ore-lift wraiths and the e63 detour (WG3-3); whether "no pile after a kill" is acceptable by design.
+
+Report: `work/T008/software_report_sw-walk-faults.md` (exists, checked).
+
+STATUS: partial
+OUTPUTS: work/T008/software_report_sw-walk-faults.md; Source/DelveDeeperTest/DDSceneCreature.cpp (edited: boss turn only)
+ISSUES: Software Engineer (next run): fix the spot id passed on room change for the death record (fault 5); confirm the loot pile (fault 1); faults 3 and 4 not reached. QA or next engineer: write and run the boss-facing test. Systems Designer: crawler drop rates, toll price, gold income. World Designer: ore-lift wraiths and e63 detour.
+FACT-FINDERS: research - how a character's current room id is kept up to date on a room change in Unreal (to fix the stale spot in the death record), and whether DDSceneLayout already knows the room's spot id at the moment of a door crossing.

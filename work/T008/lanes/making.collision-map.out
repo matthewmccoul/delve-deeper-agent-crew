@@ -1,0 +1,18 @@
+[T008-collision-map] agent=development-development-systems-analyst exit=0 error=False turns=39 cost_usd=0.04118481 staged=False permission_denials=2
+d, open the editor or run any test.
+
+The main finding is that the risk sits in a small core of files, not across the features. `DDGameTypes.h` and the save/load block in `DDGameStore.cpp` are touched by four pieces (Hobb, seer, minimap, chests). `AdvanceDay` in `DDGameStore_World.cpp` is touched by Hobb and rest. The map proposes an order that runs these one at a time, and lets the design-only briefs and hands run alongside.
+
+Two items are open:
+- The live streams in `work/T008/live/` that mention overlap were not read in full, so I have not confirmed a real clash.
+- The proposal to give one engineer ownership of the save struct changes authority and needs the developer's approval.
+
+FACT-FINDERS: CTP - Is there evidence in T008 live streams (`sw-hobb`, `sw-chests-2`, `sw-minimap`, `sw-hands`) of two engineers editing the same file or save block, and did it cause a rebuild or a lost change? This decides whether the save-struct owner proposal is needed now.
+
+STATUS: built
+OUTPUTS: work/T008/analysis/collision_map.md
+ISSUES:
+- Bash `ls` and `wc` on `/mnt/c/src/a8_freeform_unreal/...` were refused as outside the allowed folders. Line counts came from Grep. The output file was confirmed with `ls` inside the crew folder.
+- Live streams listed by the overlap search were not opened in full. Owner: the Producer, to route the CTP question above.
+- Save-struct ownership proposal changes authority. Owner: the developer decides.
+- No build, editor run or test was done. Evidence is STATIC.

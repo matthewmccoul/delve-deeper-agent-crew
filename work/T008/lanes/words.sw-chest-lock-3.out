@@ -1,0 +1,15 @@
+[T008-sw-chest-lock-3] agent=development-software-engineer exit=0 error=False turns=93 cost_usd=0.17517969 staged=False permission_denials=2
+ their own run from town.
+
+Those changes are not yet run. The brief allowed one run, and that run is used.
+
+**Decision for the Producer:** approve a second run of `orchestration/unreal_test.sh t008_locks_test.py` to test the warrior's break roll and stuck door e13. Thief rows need a separate run from town.
+
+**Stray file:** my manual screenshot landed in another run's folder, `shots/test_t008_purse_save_test_20261227T054651Z/`. It shows that run's editor, not mine.
+
+Report: `work/T008/software_report_sw-chest-lock-3.md`. All listed output files exist.
+
+STATUS: needs-revision
+OUTPUTS: work/T008/software_report_sw-chest-lock-3.md; Tests/t008_locks_test.py (project, Python only); work/unreal_logs/test_t008_locks_test_20261227T054823Z.log; work/unreal_logs/shots/test_t008_locks_test_20261227T054823Z/; work/unreal_logs/build_20261227T054644Z.log
+ISSUES: (1) Producer: approve a second run to reach the chest and door e13. (2) Producer: thief test needs its own run from town. (3) World Designer: `back_wall` values in chests.json are stale (800-wide rooms); nothing reads them. (4) Producer: decide on the chest yaw question (should a chest always face away from its back wall). (5) Stray screenshot in the purse-save run folder.
+FACT-FINDERS: Systems Analyst - why stuck door e13 did not break in 12 blows in the earlier run (sw-chest-lock-2), and why the game store was not found after entering the dungeon in the same session. The warrior break and the e13 test both depend on these answers.

@@ -1,0 +1,17 @@
+[T008-sw-package-assets-1] agent=development-software-engineer exit=0 error=False turns=188 cost_usd=0.3009008699999999 staged=False permission_denials=5
+rified.
+
+Report: `work/T008/software_report_sw-package-assets-1.md` (exists, confirmed with `ls`).
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-package-assets-1.md; Source/DelveDeeperTest/DDCreatePreview.cpp; Source/DelveDeeperTest/DDMenuPack.cpp; Tests/t008_sw_package_assets_1_test.py; work/unreal_logs/build_20261227T144315Z.log; work/unreal_logs/shots/test_t008_sw_package_assets_1_test_20261227T151258Z/
+ISSUES:
+- Blue checkered slab and blue disc are unnamed; nothing in the town or floor spawn code matches them. Owner: Producer, via the fact-finders.
+- The 48-pixel spacer leaves "Miss chance 36%" clipped at scroll end. Owner: Producer decides whether to raise it (one rebuild).
+- Icon art missing from the project (`/DelveDeeperContent/Icons`). Owner: Asset Curator.
+- Packaging not run; the 5.8 `DirectoriesToAlwaysCook` and `RuntimeDependencies` settings are unverified.
+- The `DDCreatePreview.cpp` comment edit came after the build and was not rebuilt.
+- White specks left unchanged.
+- Test runs 1-5 failed on harness or script choices; no game fault was found. QA should know Begin needs alignment, class and name, and that Warrior needs STR 12.
+
+FACT-FINDERS: CTP - The package shows a blue checkered tilted slab and a blue disc that the editor build does not spawn in TownLevel (the town and floor spawns in DDDemoDirector.cpp and DDFloorMapActor.cpp do not match). Which source puts them in the package, and which file should be checked first? Needed before the next package.

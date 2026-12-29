@@ -1,0 +1,12 @@
+[T008-sys-talk-3] agent=development-systems-designer exit=0 error=False turns=18 cost_usd=0.04652964000000001 staged=False permission_denials=0
+(inspection) and SIMULATED (worked examples in `python3 -I`: 15%, 35%, 49%, 64%). Nothing was run in Unreal.
+
+STATUS: needs-revision (the JSON closure fields and two worked-example lines conflict with the md; the owner of the disk edit must confirm the rule or the file must be restored)
+OUTPUTS: work/T008/design/talk-rules.md, work/T008/design/talk_rules.json
+ISSUES:
+- Systems Designer / Producer: confirm closing score rule (right after failure, per Producer choice 1). The JSON edit made by someone else contradicts it, in `closed_options`, `reopens_when`, `judgment.reopens_closed`, `changes_version_3`, and the poor-talker and good-talker examples.
+- Systems Designer: compare haggle, healer, races and doors values in the JSON against git history of v2 (`values_unverified`).
+- Narrative Designer: `work/T008/design/talk_lines.json` still shows gift returned, buy refusal without the gold-below-price trigger, loot-fail fight-like lines, missing closed-state line, "stair"/"descent", duplicate "Business is business.", unused blanks, boss name placeholder.
+- Software Engineer: confirm `TalkPassChancePct` name and removal; confirm item gift value field and category mapping; confirm which level value the talk roll takes (same as `SearchChancePct`).
+- User (through the Producer): approve or amend the closure rule, the gift roll term (gift both moves score and rolls), the hostile-on-failure extension for peace and dungeon asks, and the boss turn-back cost.
+- FACT-FINDERS: none requested.

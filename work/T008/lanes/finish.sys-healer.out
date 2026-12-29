@@ -1,0 +1,16 @@
+[T008-sys-healer] agent=development-systems-designer exit=0 error=False turns=23 cost_usd=0.7426229999999999 staged=False permission_denials=0
+thing to heal, nothing is charged. If the purse is short, there is no heal and no charge.
+- Revival is unchanged: still 10 gold, and still done first when a body is waiting.
+
+**Price:** I kept the numbers the team already set in `talk_rules.json`: 5 gold + 3 per level, using the character's highest class level. That is 8 gold at level 1 and 35 at level 10. The game does not read these numbers yet. The healer costs more than potions on purpose: potions are limited because the shop does not restock, and the inn heals for free but costs a day, which triggers assessments and respawns. So the player chooses between spending gold and spending a day.
+
+The file also holds six checks for QA and notes for the Software Engineer.
+
+STATUS: built
+OUTPUTS: work/T008/design/healer-rules.md
+ISSUES:
+- Software Engineer: the game does not read `talk_rules.json` "healer" yet (no `afflict` in Source). It needs a `healer_heal` town action beside `healer_revive` and one store call; see section 5 of the spec.
+- Producer: the "Haggling, healer rates, seer" row in `work/T007/packets/unfinished.md` needs updating. The brief did not name that file, so I did not edit it.
+- Team decision (lead's Dec 27 note): should the healer also restore mana? Proposed no.
+- Fatigue is in the GDD but not in the game (`dungeon_rest.fatigue_restored` "TBD"). It is out of scope here and needs an owner.
+- QA: nothing has been run in Unreal (NOT RUN; this brief needed no launch). Use the checks in section 6 once it is built.

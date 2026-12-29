@@ -1,0 +1,14 @@
+[T008-nar-hid-lines] agent=development-narrative-designer exit=0 error=False turns=16 cost_usd=0.3881286 staged=False permission_denials=1
+
+- **Style:** each line names the kind of hiding place and the item actually in it, in the same short two-part style as hid_01 to hid_16.
+- **No coin counts:** I left the number of coins out, so the line stays true if the amounts are changed later.
+- **Doors:** each of these four entries has a `door` field (e54, e131, e133, e148). I didn't know whether that means the spot sits behind a secret door or next to one, so no line mentions a door.
+- **Checks:** the file still parses as JSON, all 20 entries have a written line, and there are no placeholders left. That is done-list item 17's test ("no placeholder shows"), checked in the file.
+- **`ls`:** the brief asked me to confirm the file with `ls`, but that was refused because the path is outside my allowed folder. The Python check opened the file, so it does exist.
+
+STATUS: built
+OUTPUTS: /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Plugins/DelveDeeperContent/Content/Data/hidden.json (lines for hid_17 to hid_20)
+ISSUES:
+- Software Engineer / QA Tester: show these four lines in the game by searching each spot. NOT RUN - Unreal (only the Producer, Software Engineer and QA Tester can run it).
+- Producer: `ls` is refused for paths under `/mnt/c/src/a8_freeform_unreal/`. That is the game folder, so briefs that ask agents to check their files there with `ls` will keep failing.
+- World Designer: if the `door` field means the spot is behind a secret door, a door detail could be added to these lines later. It doesn't block anything now.

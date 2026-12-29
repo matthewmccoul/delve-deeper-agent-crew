@@ -1,0 +1,11 @@
+[T008-curator-races-4] agent=development-asset-curator exit=0 error=False turns=113 cost_usd=0.16535969000000003 staged=False permission_denials=1
+- Sleeve-seam and cuff speckles (human, dwarf, elf). Owner: me, if the reviewers want them gone; the fix would extend the pull-in to arms.
+- Yeti wrist fur island and shoulder fur edges. Owner: me.
+- Yeti face may sit lighter than the brief's stone range. Owner: reviewers to judge.
+- Tusks not confirmed in close-up. Owner: me.
+
+FACT-FINDERS: research - I need to know whether the bright specks on the sleeve seams come from skin showing at the cuffs or from a pattern in the shirt's own texture, because the torso fix does not reach the sleeves and I have not confirmed the cause, and the brief asks for a decision on it.
+
+STATUS: built
+OUTPUTS: work/T008/assets/races/four_races_4.png, work/T008/assets/races/yeti_views_4/closeup.png, work/T008/assets/races/closeups_4/dwarf_belt/closeup.png, work/T008/assets/races/closeups_4/human_shirt/closeup.png, work/T008/assets/human/, work/T008/assets/dwarf/, work/T008/assets/elf/, work/T008/assets/races/look/human_look.glb, work/T008/assets/races/look/dwarf_look.glb, work/T008/assets/races/look/elf_look.glb, work/T008/assets/races/build_races.py, work/T008/assets/races/side_by_side_4.py, work/T008/register/T008-curator-races-4.md
+ISSUES: sleeve-seam speckles (curator, if the reviewers ask); Yeti wrist fur island and shoulder fur edges (curator); Yeti face tone to be judged by reviewers; tusks not confirmed (curator); hair licence lines not re-read this run (curator, low risk); Unreal import and Blender not run (Software Engineer / user's PC).

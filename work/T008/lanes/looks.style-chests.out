@@ -1,0 +1,12 @@
+T008-style-chests is waiting its turn. This hour (10:50 AM to 11:50 AM Eastern): 48.8 of 53.1 million tokens (92% of the hour's budget). 5-hour window: 48.8 of about 265 million (18%), resets 3:50 PM. CRAWLING until 11:50 AM, 2 minutes between steps.
+[T008-style-chests] agent=development-style-guide exit=0 error=False turns=81 cost_usd=0.08740077999999998 staged=False permission_denials=0
+rep that the file has one `Overall score:` line and one `Verdict:` line)
+OUTPUTS: work/T008/reviews/style-chests.md
+ISSUES:
+- Owner: Producer. The on-screen text, hands and shield are another piece and were not judged. Typography, narrative and animation rules were dropped from scoring for this piece.
+- Owner: Producer. FACT-FINDERS: style guide - is the amber lock glow on the chest a sanctioned chest indicator, and is a red open-chest lining a sanctioned palette colour? Ember red is only allowed for danger, hostility, damage or fire; the reference "Blood and ember" reds are for blood and fire. Answering this decides whether P3 and P4 stand as written.
+- Owner: Producer. The lid-open motion and torch flicker cannot be judged from stills (A1, A4 not checked). A short run in the editor, with a recorded clip, is needed to judge them.
+- Limit: all colour judgements are STATIC visual estimates by eye, with no pixel measurement. The lid-shape difference between the shut and open pictures is a mistake risk I flagged for the lead's test, not a scored rule.
+- Note: all 41 images in `work/inputs_pictures/` were opened in the earlier stretch of this run. In this stretch I re-opened only the two chest pictures, typography_refs_02 and ui_refs_05, and the report says so.
+
+REVIEW: reject - the open chest's bright red lining reads as danger (P4), the amber lock keeps glowing on the empty chest (P3), and the chest has no 2 px amber target outline (U2); fix those and the score should clear 80.

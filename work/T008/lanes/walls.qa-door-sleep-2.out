@@ -1,0 +1,16 @@
+[T008-qa-door-sleep-2] agent=development-qa-tester exit=0 error=False turns=54 cost_usd=2.7648386 staged=False permission_denials=1
+l. The level builds no door between two corridor squares. I took the ids from the map file without checking which doors actually exist, so the script refused to save. With only one run allowed, I couldn't fix it and run again. Reading the code, the unlocked door should load open, but that is unverified.
+
+My two pictures show e135 and e57 open with a clear way through, and a timed screenshot shows no popups. The editor log has only the usual harmless NVIDIA warning and no Python errors.
+
+I approve the change for what was tested. Save and load needs one more editor run, with the plain doors picked from the doors actually in the level.
+
+STATUS: needs-revision
+OUTPUTS: work/T008/reviews/qa-door-sleep-2.md; /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Tests/qa_door_sleep_2_test.py (test script I wrote in the Unreal project; the brief names only the review)
+ISSUES:
+- Check 3 (save and load) NOT RUN because of my script mistake. Next step: a brief allowing one editor run, with the plain doors taken from the doors actually in the level. The Producer briefs it, development-qa-tester runs it.
+- The extra "found door wakes" row should be dropped. It is a test error, not a defect (development-qa-tester).
+- Finding F2 from the first round (a plain door opened with E may load shut) was not reached and stays open with its owner.
+- The `ls` check of the script file was blocked because it is outside the crew folder. The run used it, and its results file is in the run folder.
+
+REVIEW: approve

@@ -1,0 +1,16 @@
+[T008-sw-map-marks] agent=development-software-engineer exit=0 error=False turns=92 cost_usd=0.17082242999999994 staged=False permission_denials=5
+ot in the brief's shape list.
+
+Open items:
+- **Copy not done.** Owner: Producer or lead. Copy `DelveDeeperTest/Saved/Screenshots/T008/map_small.png` to `work/T008/assets/minimap/small_2.png` and `map_big.png` to `big_2.png`, then check the sizes.
+- **Way-down shape.** Owner: UX Designer. Decide the shape, or approve the coral.
+- **Footprint warnings.** The editor log shows minimap footprint overlaps at 5,2 and 6,4. They come from room footprint data, not from my code. Owner: World Designer or whoever sets the footprints.
+- **Help text.** The `words.json` edit is not checked as JSON and is not in a picture.
+- **Not checked:** secret doors, and the key in a room with many marks.
+
+The report is at `work/T008/software_report_sw-map-marks.md`.
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-map-marks.md; DelveDeeperTest source (DDMinimap.cpp, DDDemoDirector.cpp, DDDemoHUD.cpp, words.json); pictures at DelveDeeperTest/Saved/Screenshots/T008/map_small.png and map_big.png (copies into work/T008/assets/minimap/ NOT DONE)
+ISSUES: copy of the two pictures blocked by the sandbox (owner: Producer or lead); way-down coral is off-palette and colour-only (owner: UX Designer); footprint overlap warnings at 5,2 and 6,4 (owner: World Designer); help text JSON not validated (owner: software engineer, next run, or QA)
+FACT-FINDERS: UX Designer - confirm the way-down (stairs) shape and whether coral is allowed; the style guide palette has no coral, and the shape must not rely on colour alone.

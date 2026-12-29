@@ -1,0 +1,14 @@
+[T008-sw-flee-2] agent=development-software-engineer exit=0 error=False turns=6 cost_usd=0.12117223000000002 staged=False permission_denials=0
+n()` added for the HUD.
+- `DDDemoHUD.cpp`: draws "X: Flee" during a fight. Not compiled or seen on screen.
+- `Tests/t008_sw_flee_2_test.py`: the test script is written but not run. It checks the hold, the swing, the single free attack, the 5 XP, the crawler going home and the hero walking again.
+
+**Open items**
+- Build blocker: the lane editing `DDTownFigure.cpp` needs to rename the local `Id`. After that, one build and then the test.
+- Talk during a fight: `DDTalker.cpp` carries T008 edits that reverse the refusal to talk while hunted. That conflicts with the flee rules, which give talk to sw-fight-talk. I left it alone.
+- Free-attack reach: the flee rules leave open whether a free attack needs the creature within 1.5 times its reach or at any distance. That is the team's decision.
+
+FACT-FINDERS: CTP - Is the free-attack reach in flee-rules.md "any distance" or "within 1.5 times reach"? The answer decides which hunters get a free attack when the hero flees from further away. It matters because the test expects exactly one attack. (Team decision under the lead's standing authorization in t008 notes.)
+
+OUTPUTS: work/T008/software_report_sw-flee-2.md (confirmed by Glob); DelveDeeperTest/Tests/t008_sw_flee_2_test.py (confirmed by Glob); work/unreal_logs/build_20261227T082521Z.log
+ISSUES: build blocked by the C4458 error in DDTownFigure.cpp (owner: the lane editing that file); talk-during-fight conflict in DDTalker.cpp (owner: sw-fight-talk); free-attack reach is a team decision.

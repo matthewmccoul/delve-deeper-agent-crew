@@ -1,0 +1,20 @@
+[T008-sw-talk-in-3] agent=development-software-engineer exit=0 error=False turns=73 cost_usd=0.11285221999999999 staged=False permission_denials=1
+*Open for the Systems Designer:** whether "at hostile" means before or after the gift, and what ends an encounter. I built "before" and "hero out of sight", both as proposals.
+
+FACT-FINDERS: Development Systems Analyst - whether the liked-gift stop should stay separate from the score rule, given that at the normal start score (10 → 25) the score rule already stops the creature; and what "at hostile" means (before or after the gift) and what ends an encounter. The answer decides whether the new code stays or is cut.
+
+STATUS: built
+OUTPUTS:
+- work/T008/software_report_sw-talk-in-3.md
+- Source/DelveDeeperTest/DDSceneCreature.h, DDSceneCreature.cpp, DDTalker.cpp (in `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest`)
+- Tests/t008_sw_talk_in2_test.py (same project)
+- work/unreal_logs/build_20261227T054500Z.log
+- work/unreal_logs/test_t008_sw_talk_in2_test_20261227T054937Z.log
+- work/unreal_logs/shots/test_t008_sw_talk_in2_test_20261227T054937Z/t008_sw_talk_in2_results.txt (plus 4 screenshots, not yet viewed)
+
+ISSUES:
+- The test does not separate the new stop from the score rule at score 25. QA Tester owns a follow-up test if the Producer wants one.
+- The build log says "Target is up to date" with 0 actions. The test confirms the loaded code, but the build log does not. Dev Theatre or Producer to note.
+- "At hostile" timing and encounter end are PROPOSALs for the Systems Designer.
+- Minimap footprint overlap warnings (5,2 and 6,4) are for the World Designer.
+- FACT-FINDERS line above.

@@ -1,0 +1,17 @@
+T008-sw-chest-new-tops is waiting its turn. This hour (3:50 PM to 4:50 PM Eastern): 72.0 of 58.1 million tokens (124% of the hour's budget). 5-hour window: 72.0 of about 291 million (25%), resets 8:50 PM. CRAWLING until 4:50 PM, 4 minutes between steps.
+[T008-sw-chest-new-tops] agent=development-software-engineer exit=0 error=False turns=92 cost_usd=0.14364125000000005 staged=False permission_denials=4
+work/T008/assets/chests/` were refused because the source is outside the crew folder. The pictures are at `Saved/Screenshots/T008/chest_look_shut.png` and `chest_look_open.png`.
+- The open chest is not yet diagnosed. The E press does not reach `chest_01`, though it is within reach. Suspects are the sight trace, the Z difference, or an empty prompt.
+
+Report: `work/T008/software_report_sw-chest-new-tops.md` (exists, confirmed by `ls`).
+
+OUTPUTS: work/T008/software_report_sw-chest-new-tops.md; DDChest.h and DDChest.cpp (game project `Source/DelveDeeperTest/`); Tests/t008_chest_look.py; work/unreal_logs/build_20261225T215815Z.log; work/unreal_logs/test_t008_chest_look_20261225T225105Z.log
+
+ISSUES:
+- Software Engineer (next run): the E press never opens `chest_01`. Diagnose the focus path, then make the script check for the open state.
+- Producer: approve or route copies of the two pictures into `work/T008/assets/chests/`.
+- Producer: confirm 3:49 PM (brief) vs 3:25 PM (files) for the third set.
+- Systems Designer / user: the 3 s hoard hold is a PROPOSAL, not an approved value.
+- Software Engineer: the first build failure in `DDChest.h` (EXIT=6) is unexplained.
+
+FACT-FINDERS: Systems Analyst - the chest look test, run twice, never reaches chest_01's focus, so the E press does nothing while the script's rows still pass. Need: why the E focus fails at 150 cm (DDTargetInSight, GetPrompt, Z difference), and whether the test should check the open state so a pass means the chest opened.

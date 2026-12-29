@@ -1,0 +1,15 @@
+[T008-sw-fixed-walls-2] agent=development-software-engineer exit=0 error=False turns=251 cost_usd=0.7664710899999998 staged=False permission_denials=3
+ld_20261228T005126Z.log` (build of record), plus the earlier round 2 build logs
+- The three round 2 shots folders under `work/unreal_logs/shots/`
+
+ISSUES:
+- Producer: perf-view `-game` route needed at both switch values, with the command in the report's Round 2 section. Until one exists, draw calls stay NOT RUN.
+- Producer / QA: a play session is needed for the door and wall checks at switch 1.
+- Producer: packaged Shipping build not run; the Shipping claim is STATIC.
+- Producer: eight-way speed test, not run by me.
+- Producer: check for a leftover UnrealBuildTool process from the duplicate build.
+- Development software engineer, next run: replace the deprecated `set_level_viewport_camera_info` in the round 1 test scripts. The round 2 scripts do not use it.
+- QA: the 100 cm material repeat is unverified in the engine; lighting of runtime Static meshes is unchecked in a game session.
+- Producer: ledger rows to check in `agent_design/tests/run_ledger.csv`, label prefix T008-sw-fixed-walls.
+- FACT-FINDERS: research - UE 5.8: do runtime-spawned Static meshes that share one material batch into fewer draw calls, and what do the CSV profiler's default categories record for draw calls (so a missing row can be told apart from zero)?
+- FACT-FINDERS: development-systems-analyst - the draw-call count did not fall in the round 1 editor-viewport captures (158 vs 158), and the first switch-1 run gave 1933. Is the capture method the problem, and what should the perf-view run measure instead?

@@ -1,0 +1,14 @@
+[T008-sw-flee-3] agent=development-software-engineer exit=0 error=False turns=92 cost_usd=0.12219101999999998 staged=False permission_denials=3
+2 (foreman_office, puzzle_clue_site) and 6,4 (smelter_hall, puzzle_controls_site). Not from the flee code.
+- Ledger row `T008-sw-flee-3` is not written yet; the harness writes it.
+
+**Report:** `work/T008/software_report_sw-flee-3.md`. Outputs confirmed with `ls`.
+
+OUTPUTS: work/T008/software_report_sw-flee-3.md; Tests/t008_sw_flee_2_test.py (in /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/); work/unreal_logs/shots/test_t008_sw_flee_2_test_20261227T091959Z/ (results, editor.log, window_log.txt, screenshot); work/unreal_logs/test_t008_sw_flee_2_test_20261227T091959Z.log; work/unreal_logs/build_20261227T083111Z.log
+
+ISSUES:
+- FACT-FINDERS: CTP - Team question for the "creature goes home" rule: does it count as met when the creature never left its spawn spot? My test reads it as met if the creature is not hunting and is within 20 cm of its pre-fight spot. This is a test reading, not an approved rule. Also needed: a test for a creature that wandered off its spot during the fight, and the precondition that a kill ends the fight (the test now states it).
+- Owner sw-fight-talk: the talk-during-fight conflict in DDTalker.cpp (from sw-flee-2) is still open. I did not edit it.
+- Producer: route the minimap footprint overlap warnings to the World Designer.
+- Owner of `work/unreal_logs/shots/test_t008_sw_fight_talk_test_20261227T083115Z/`: decide what to do with the misattributed screenshot.
+- Harness: the ledger row for `T008-sw-flee-3` is not yet in `agent_design/tests/run_ledger.csv`.

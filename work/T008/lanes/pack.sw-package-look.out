@@ -1,0 +1,14 @@
+[T008-sw-package-look] agent=development-software-engineer exit=0 error=False turns=97 cost_usd=0.14535045999999993 staged=False permission_denials=3
+sk:** `GetAssetByObjectPath` returns nothing until the Asset Registry has finished loading. A `WaitForCompletion()` call would guard against that, but I did not add it because the brief allows one editor build. The packaged run will show whether it is needed.
+
+Report: `work/T008/software_report_sw-package-look.md`. It also serves as the per-job name report, unless the Producer wants a different name.
+
+OUTPUTS: `Source/DelveDeeperTest/DDAssets.cpp`, `Config/DefaultGame.ini` (line 11), `work/T008/software_report_sw-package-look.md`
+ISSUES:
+- Producer: package again and check the creation page (body, parts, arrows, preview background). Check the log for `[DDTorchHolder] missing part` and missing-asset lines.
+- Producer: the packaging block at the top of `DefaultGame.ini` was already there when I started; I could not confirm who wrote it.
+- If the packaged run still shows no body, the next step is `WaitForCompletion()` in `RegistryHas` (owner: development-software-engineer).
+- Stepper arrows: needs an editor shot to tell style from disabled (owner: QA or Producer).
+- Minimap footprint overlap warnings at 5,2 and 6,4 are existing map-data warnings (owner: World Designer).
+
+FACT-FINDERS: research - Confirm that `FPackageName::DoesPackageExist` returns false for assets inside cooked .pak files in UE 5.8, and that `IAssetRegistry::GetAssetByObjectPath` is valid in a packaged build right after startup (is `WaitForCompletion` needed?). This decides whether the DDAssets fix is complete.

@@ -1,0 +1,16 @@
+[T008-sw-fights] agent=development-software-engineer exit=0 error=False turns=334 cost_usd=0.5748001349999999 staged=False permission_denials=4
+5T233224Z.log; work/unreal_logs/test_t008_fights_crawler_test_20261225T231155Z.log
+
+ISSUES:
+- Two-crawler balance: about 4 to 5% win under the design's numbers. User decision: keep numbers with the second crawler deeper (placed), or raise HP (not decided). Owner: Producer, to the user.
+- `work/T008/design/fights.md`: the standard buy is 31 points, which is illegal. Owner: Systems Designer.
+- `work/T008/software_report_sw-rest-ambush.md` is missing. Owner: Producer.
+- Ambush change not played in the editor. Owner: QA Tester.
+- Placements to confirm: room_3_2 `span_x` 2; hidden_cache reachability. Owner: World Designer and Systems Designer.
+- Nine `fig_enc_new_*` creature pieces not checked against the planned spots. Owner: World Designer.
+- DDSceneDoorway error (run 225338Z), probably `Tests/dd_moves.py` `_walk_through` line ~804. Mitigated in my test; cause not proven. Owner: owner of dd_moves.py.
+- Stale "squares" comment at `DDDemoDirector.cpp` line 118. Owner: Software Engineer.
+- Old-place records and picture scripts still name the old places (report section 7). Owner: QA Tester.
+- Minimap footprint overlaps in existing data (foreman_office/puzzle_clue_site; smelter_hall/puzzle_controls_site). Owner: World Designer.
+- Old values to restore if wanted: monsters.json mon_1 dmg_min 3, dmg_max 6, attack_s 1.0; second mess crawler at (5000, 1600); golems at (6150, 1850) and (6200, 1600). Owner: Producer.
+- FACT-FINDERS lines above (Systems Designer, Systems Analyst, QA Tester).

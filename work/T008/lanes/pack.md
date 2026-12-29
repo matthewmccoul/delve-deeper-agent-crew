@@ -1,0 +1,21 @@
+# Lane: pack
+
+- [x] software-engineer sw-package-data-2 | timeout: 1800 -> 3:38 AM, built
+- [x] software-engineer sw-package-look | timeout: 6000 -> 4:33 AM, built
+- [x] software-engineer sw-preview | timeout: 6000 -> 5:31 AM, needs-revision
+- [x] software-engineer sw-preview-2 | timeout: 6000 -> 6:51 AM, needs-revision
+- [x] software-engineer sw-preview-3 | timeout: 6000 -> 6:52 AM, running since 6:51 AM
+- [x] software-engineer sw-preview-4 | timeout: 6000 -> 7:17 AM, running since 6:52 AM
+- [x] software-engineer sw-preview-5 | timeout: 6000 -> 7:27 AM, built
+- [x] software-engineer sw-preview-6 | timeout: 6000 -> 7:30 AM, running since 7:27 AM
+- [x] software-engineer sw-preview-7 | timeout: 6000 -> 7:48 AM, needs-revision
+- [x] software-engineer sw-preview-8 | timeout: 6000 -> 8:30 AM, needs-revision
+- [x] software-engineer sw-fight-view-2 | timeout: 6000 -> 9:26 AM, needs-revision
+- [x] software-engineer sw-fight-view-3 | timeout: 3600 -> 9:41 AM, needs-revision
+- [x] software-engineer sw-fight-view-4 | timeout: 3600 -> 9:51 AM, built
+- [x] software-engineer sw-fight-view-5 | timeout: 3600 -> 10:14 AM, needs-revision
+- [x] software-engineer sw-fight-view-6 | timeout: 3600 -> 10:36 AM, blocked
+- [x] software-engineer sw-menu-tidy-2 | timeout: 6000 -> 11:10 AM, built
+- [x] software-engineer sw-map-marks | timeout: 6000 -> 11:34 AM, needs-revision
+- [x] software-engineer sw-drop-feet | timeout: 6000 -> 11:41 AM, needs-revision
+- [x] qa-tester qa-take-back | timeout: 4500 -> 11:51 AM, approved

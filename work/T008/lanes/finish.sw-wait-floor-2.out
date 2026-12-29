@@ -1,0 +1,11 @@
+[T008-sw-wait-floor-2] agent=development-software-engineer exit=0 error=False turns=102 cost_usd=0.14966235 staged=False permission_denials=2
+−3 absence left Hobb at 60. That follows the decided numbers, and I changed nothing.
+- **New warnings in the run:** two minimap footprint overlaps (foreman_office/puzzle_clue_site and smelter_hall/puzzle_controls_site), owned by the World Designer's layout lane. I did not fix them.
+
+Status: built. Report: `work/T008/software_report_sw-wait-floor-2.md`. The new test is `Tests/t008_wait_floor_test.py` in the project folder. I did not write the ledger row; the launcher records runs.
+
+FACT-FINDERS: systems analyst - please read the run log at `work/unreal_logs/test_t008_wait_floor_test_20261227T095517Z.log` and my report, and say whether a coin gift cancelled by a 10-day absence (Hobb 60 -> 60) is the balance the team wants.
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-wait-floor-2.md; /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/DDWatchers.cpp; /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Tests/t008_wait_floor_test.py; work/unreal_logs/build_20261227T095052Z.log; work/unreal_logs/test_t008_wait_floor_test_20261227T095517Z.log; /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Saved/Screenshots/T008/t008_wait_floor_test_results.txt
+ISSUES: Systems Analyst to read the run and confirm the 60 -> 60 balance (FACT-FINDERS line above); World Designer to look at the two minimap footprint overlaps; earlier build errors in other lanes' files (DDGameStore_Play.cpp `MeleeMissPctOf`, DDGameStore.cpp `MorningSnapshot`) belong to those lanes and are not fixed here.

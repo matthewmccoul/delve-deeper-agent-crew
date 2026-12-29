@@ -1,0 +1,8 @@
+[T008-sw-trap-thief] agent=development-software-engineer exit=0 error=False turns=61 cost_usd=0.12476308999999998 staged=False permission_denials=1
+t_01 already sprung. The editor log shows a second sprung event from the warrior's pawn 17 ms after the thief's new game was saved, before the thief was placed. Is this a test-ordering fault (the warrior stays on the plate) or a game defect (a leftover pawn from a finished game still fires plates in a new game)? This is needed before any rerun, because the fix differs.
+
+FACT-FINDERS: CTP - Pit disarm failed 5 of 7 times in two runs, and each failure set the trap off. Should a failed disarm roll trigger the trap (the GDD only says "a triggered trap goes off"), and is the rate right? This is a question for the Systems Designer, framed so the Producer can route it.
+
+STATUS: needs-revision
+OUTPUTS: work/T008/software_report_sw-trap-thief.md; DelveDeeperTest/Tests/t008_disarm_test.py (edited); work/unreal_logs/shots/test_t008_disarm_test_20261227T021354Z/ (run 1); work/unreal_logs/shots/test_t008_disarm_test_20261227T021654Z/ (run 2, duplicate)
+ISSUES: (1) Game 0 dart re-trigger: test ordering or game defect; the proposed go_up() fix needs the Producer's OK for a rerun; owner Software Engineer with the Systems Analyst. (2) Pit disarm fails 5 of 7: rule question for the Systems Designer. (3) Run 2 game 211821 placed in a town interior with no layout rebuild: owner Software Engineer (town/layout). (4) Accidental duplicate run 2: Producer to record. (5) Trap size in the found picture NOT SEEN; carried NOT SEEN items from sw-trap-looks. (6) Ledger check for label T008: Producer or QA.

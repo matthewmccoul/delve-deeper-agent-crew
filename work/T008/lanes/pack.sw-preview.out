@@ -1,0 +1,14 @@
+[T008-sw-preview] agent=development-software-engineer exit=0 error=False turns=171 cost_usd=0.24220848000000003 staged=False permission_denials=5
+ew_test.py`
+- Pictures: `Saved/Screenshots/T008/sw_human.png`, `sw_yeti.png`, `sw_yeti_arrow.png`
+- Results: `Saved/Screenshots/T008/t008_sw_preview_test_results.txt`
+- Test log: `work/unreal_logs/test_t008_sw_preview_test_20261227T102705Z.log`
+
+STATUS: needs-revision
+OUTPUTS: work/T008/software_report_sw-preview.md; DDCreatePreview.cpp/.h and DDMenuCreate.cpp (edited, shared); Tests/t008_sw_preview_test.py; Saved/Screenshots/T008/sw_human.png, sw_yeti.png, sw_yeti_arrow.png, t008_sw_preview_test_results.txt; work/unreal_logs/build_20261227T102238Z.log; work/unreal_logs/test_t008_sw_preview_test_20261227T102705Z.log
+ISSUES:
+- Magenta body is unresolved. Owner: Producer, to route to a fresh engineer or the Systems Analyst.
+- Hair "<" and skin swatches cannot be pressed by `dd.click`. Needs a `DDTestInput.cpp` change (index argument or named press). Owner: Producer.
+- FACT-FINDERS: Systems Analyst - the creation preview shows a magenta body although the tint code reads base colours fine and the log shows no error; the skin and hair tints never log. Need the cause and which material slot names the body uses, since a guessed fix risks the wrong one.
+- FACT-FINDERS: Systems Analyst - confirm the model's forward axis (FacingYaw) and whether the level's directional light reaches the preview, since show-only lists may not filter lights.
+- The editor-window picture was not captured: `unreal_shot.sh` ran after the short test had ended. Owner: Producer, for a longer or held test window.

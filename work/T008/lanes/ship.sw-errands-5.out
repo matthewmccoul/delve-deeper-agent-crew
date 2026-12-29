@@ -1,0 +1,12 @@
+[T008-sw-errands-5] agent=development-software-engineer exit=0 error=False turns=103 cost_usd=0.2044573700000001 staged=False permission_denials=2
+ (TSR VALU on NVIDIA) and no new errors from the errand code.
+
+ISSUES:
+- Test setup (me, software engineer): unequip the knife before the bring check in step 2, then re-run `t008_sw_errands5_test.py` to reach 18 of 18. Not done in this run.
+- `DDDemoDirector.cpp` (~1406–1419): the Figure-kind ore-lift offer has no day gate, so a later round's ore lift can be offered the same day through that path. Outside the named files; owner is the Producer, or the team if it is to be changed.
+- `DDGameTypes.h` (~458): the `AcceptDay` comment is out of date now that a dead hero's errand is refreshed. Comment only, outside the named files.
+- Old-save edge: a second hero in an old save who had already finished the plain `hero` ore lift will be offered it again. Accepted as a known gap for dev and test saves (recorded in decisions item 8).
+- Team to confirm: whether a wait's days should count against an errand. The design says they do not (recorded as decided in item 4); the Analyst should confirm.
+- Build note: the 10:06:41 build was up to date, so the compile evidence for the current source is the 10:06:01 log.
+
+FACT-FINDERS: Systems Analyst - please check the `DDDemoDirector.cpp` Figure ore-lift path (~1406–1419), which has no day gate, and whether the Figure path and the town figure path should share one gate; also confirm that a dead hero's wait days not counting against an errand (decisions item 4) is the intended rule, and whether the old-save duplicate-ore-lift edge needs a migration.

@@ -1,0 +1,13 @@
+[T008-curator-races-10] agent=development-asset-curator exit=0 error=False turns=64 cost_usd=0.10563349000000002 staged=False permission_denials=5
+ did not check what it looks like in the Elf render.
+
+**ISSUES**
+- **Hip skin through trousers (owner: Software Engineer and the reviewers).** Skin shows through the trousers at both hips in jagged flaps. This needs a fix or an accept decision before the Elf is passed as final.
+- **Test not run (owner: Software Engineer).** `Tests/t008_races_import.py` is not in the crew folder, so the import test has not run. The Software Engineer must re-run it against the new Elf files.
+- **Yeti not built (owner: Asset Curator, next run).** Its code paths are unchanged in logic, checked by reading only (STATIC).
+- **Licence check still open (owner: Asset Curator and QA Tester).** The AGPL check on the `clothes_1` and `clothes_3` licence lines has not been done, because the `.mhclo` files are not in the crew folder.
+- **Human/Dwarf check log not saved in the crew folder.** The redirect was refused, so the output went to a temp folder only.
+
+OUTPUTS: `work/T008/assets/races/build_races.py`, `work/T008/assets/races/build_races_with_elf_coat.py`, `work/T008/assets/races/make_coat_copy.py`, `work/T008/assets/races/elf_10.png`, `work/T008/assets/races/preview_elf_run10/`, `work/T008/assets/races/look/elf_look.glb`, `work/T008/assets/races/build_elf_run10.log`, `work/T008/assets/elf/`, `work/T008/register/T008-curator-races-10.md`
+
+ISSUES: see the list above. Hip skin through trousers and the import test (Software Engineer); the Yeti build and the AGPL licence check (Asset Curator and QA Tester).

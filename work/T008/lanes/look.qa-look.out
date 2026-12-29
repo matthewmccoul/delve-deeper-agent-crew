@@ -1,0 +1,12 @@
+[T008-qa-look] agent=development-qa-tester exit=0 error=False turns=87 cost_usd=6.2989304 staged=False permission_denials=1
+ need re-aiming as the design already proposes, or tests that passed before will start failing.
+
+To write the tests I created a script, `Tests/t008_look_qa_test.py`. The brief named only the report, but the run needed a script; no game code was changed. The editor log has four warnings, none from game code: one is my script's outdated trace setting, and two are overlapping minimap footprints.
+
+A second run is needed once D1 is fixed and I've repaired the test (keep the hero alive, better stand-finding, setups for checks 3, 4, 5 and 7). That needs your OK for one more launch.
+
+STATUS: needs-revision
+OUTPUTS: work/T008/qa_report_qa-look.md; also written (not named in the brief): /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Tests/t008_look_qa_test.py
+ISSUES: D1, torch holders cannot be focused → Software Engineer. Old test scripts stand level and aimed low and need re-aiming → Software Engineer. Checks 3, 4, 5, 6, 7 and 8 need a second qa-look launch after D1 and my test repairs, for the Producer to allow. FACT-FINDERS: Development Systems Analyst - should DDTargetInSight treat a collision-less wall mount (the torch holder) as seen, for example by tagging its parts DDSightPiece or moving its aim point off the wall, and do other collision-less interactables have the same gap? This blocks torch use and check 4.
+
+REVIEW: reject - torch holders cannot be focused under the new rule (D1), and the wide-door and legacy checks are still unproven because the hero died before those steps.

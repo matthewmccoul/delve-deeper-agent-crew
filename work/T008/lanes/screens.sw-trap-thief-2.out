@@ -1,0 +1,11 @@
+T008-sw-trap-thief-2 is waiting its turn. This hour (11:03 PM to 12:03 AM Eastern): $11.37 of $15.00. 5-hour window: $26.90 of $75.00 (36%), resets 3:03 AM. CRAWLING until 12:03 AM, 2 minutes between steps.
+[T008-sw-trap-thief-2] agent=development-software-engineer exit=0 error=False turns=71 cost_usd=0.11887452000000001 staged=False permission_denials=2
+er / UI:** minimap footprint overlaps at 5,2 and 6,4.
+- **Software Engineer, town/layout:** the `from_town` ADDSceneSpawn warning predates this task (16 hits in an earlier run). The run 2 game 211821 placement failure did not recur, and its cause is still unexplained.
+- **Producer or QA:** the ledger rows for T008. I did not write to the ledger.
+
+Report: `work/T008/software_report_sw-trap-thief.md` (section 11).
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-trap-thief.md (section 11 added); DelveDeeperTest/Source/DelveDeeperTest/DDTraps.cpp (edited); DelveDeeperTest/Source/DelveDeeperTest/DDGameStore_World.cpp (edited); DelveDeeperTest/Tests/t008_disarm_test.py (edited); work/unreal_logs/shots/test_t008_disarm_test_20261227T050529Z/t008_disarm_test_results.txt; work/unreal_logs/shots/test_t008_disarm_test_20261227T050529Z/editor.log; work/unreal_logs/shots/test_t008_disarm_test_20261227T050529Z/window_log.txt; work/unreal_logs/build_20261227T050357Z.log; work/unreal_logs/build_20261227T050434Z.log; work/unreal_logs/build_20261227T050446Z.log
+ISSUES: (1) Failed-disarm rule and the 34% chance: Systems Designer. (2) Leftover pawn in a new game: Software Engineer with the Systems Analyst; the PROPOSAL 2 gate does not cover it. (3) Minimap footprint overlaps: World Designer / UI. (4) from_town ADDSceneSpawn warning and run 2 game 211821 placement: Software Engineer, town/layout path. (5) Ledger rows for T008: Producer or QA. (6) Run wrapper log is 0 bytes: Producer to note.

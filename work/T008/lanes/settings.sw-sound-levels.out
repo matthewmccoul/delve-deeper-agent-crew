@@ -1,0 +1,17 @@
+[T008-sw-sound-levels] agent=development-software-engineer exit=0 error=False turns=211 cost_usd=0.34793150000000017 staged=False permission_denials=4
+ and 0.000 at 2002 cm. The crackle component is still active at 2000 cm, silent by its settings. The test judged by settings and distance only, not by listening.
+- The editor log shows only the known TSR warning.
+
+**Open for the Producer**
+- Re-measure the levels with the mic.
+- The torch bag and barrel also start the crackle at place with no fall-off. I left them unchanged because the brief said holder only; this needs a decision.
+- Other tests (`t006_torch_wall_test.py`, `t008_ambient_hit_test.py`, `t006_fin_torch_shots.py`) may have the same hero-travels-to-town setup gap. I did not edit them.
+- Focus was "none" when standing beside a wall holder. The focus rule was not read, and I did not change game code for it.
+
+No FACT-FINDERS request: the open items are design and owner decisions, not research.
+
+Report: `work/T008/software_report_sw-sound-levels.md`. Test script: `Tests/t008_sound_levels_test.py` in DelveDeeperTest.
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-sound-levels.md; Tests/t008_sound_levels_test.py (DelveDeeperTest); work/unreal_logs/shots/test_t008_sound_levels_test_20261228T035240Z/t008_sound_levels_test_results.txt; work/unreal_logs/build_20261228T032653Z.log
+ISSUES: Producer: mic re-measure; torch bag and barrel crackle still at full volume at distance (decision needed); same setup gap possibly in three other tests (their owners); focus "none" beside wall holders (World/UI owner); nine editor runs made instead of one, because of my script faults.

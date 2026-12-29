@@ -1,0 +1,43 @@
+{
+  "_comment": "Per-agent --allowedTools for headless runs. Grants only; no permission-mode override. Owner: definition-software-engineer. Demo grants for development-producer/-systems-designer/-narrative-designer/-qa-tester added 2026-11-04 for the bandit-encounter demo (staged runs only). Grants for all ten development roles present as of the ten-agent workflow test (2026-11-04). 2026-11-11: compilers (g++ gcc clang clang++ cmake make ninja ctest) for the Software Engineer and QA; WebFetch for the Systems Designer; orchestration/run_check.sh (prints EXIT=<code>) for every role that has python3; the Critic gets its own entry. Added later: the Style Guide Agent (Read Write Edit Glob Grep), the failure analyst (Read Write Glob Grep) and the Software Engineer's coder (Read Write Edit Glob Grep, python3 and run_check.sh) have their own entries, and the Software Engineer may also run orchestration/dispatch_batch.sh.",
+  "definition-producer": "Read Write Edit Glob Grep Bash(orchestration/invoke_agent.sh:*) Bash(python3:*) Bash(ls:*) Bash(sha256sum:*) Bash(wc:*) Bash(orchestration/run_check.sh:*)",
+  "definition-development-systems-analyst": "Read Write Edit Glob Grep WebSearch",
+  "definition-software-engineer": "Read Write Edit Glob Grep WebSearch Bash(python3:*) Bash(ls:*) Bash(wc:*) Bash(sha256sum:*) Bash(diff:*) Bash(orchestration/invoke_agent.sh:*) Bash(chmod:*) Bash(mkdir:*) Bash(cp:*) Bash(orchestration/run_check.sh:*)",
+  "definition-qa-tester": "Read Write Edit Glob Grep Bash(python3:*) Bash(ls:*) Bash(wc:*) Bash(sha256sum:*) Bash(diff:*) Bash(grep:*) Bash(orchestration/run_check.sh:*)",
+  "_deny": {
+    "_comment": "Per-agent --disallowedTools (deny rules win over grants). The reviewers may not read the files that hold the user's own words (producer_talk.md, decisions.md), the other agents' briefs, the agents' run logs, or their live streams (work/*/live).",
+    "development-style-guide": "Read(./producer_talk.md) Edit(./producer_talk.md) Read(./decisions.md) Edit(./decisions.md) Read(./work/*/briefs/**) Edit(./work/*/briefs/**) Read(./agent_design/tests/logs/**) Read(./work/*/live/**) Read(./agent_design/tests/run_ledger.csv)",
+    "development-asset-scout": "Read(./producer_talk.md) Read(./decisions.md) Read(./agent_design/tests/logs/**) Read(./work/*/live/**)",
+    "development-critic": "Read(./producer_talk.md) Edit(./producer_talk.md) Read(./decisions.md) Edit(./decisions.md) Read(./work/*/briefs/**) Edit(./work/*/briefs/**) Read(./agent_design/tests/logs/**) Read(./work/*/live/**)"
+  },
+  "_staged_default": "Read Write Edit Glob Grep WebSearch Bash(python3:*) Bash(ls:*) Bash(wc:*) Bash(orchestration/run_check.sh:*)",
+  "_test_default": "Read Write Glob Grep",
+  "development-producer": "Read Write Edit Glob Grep WebSearch Bash(orchestration/invoke_agent.sh:*) Bash(orchestration/consult_batch.sh:*) Bash(ls:*) Bash(wc:*) Bash(sha256sum:*) Bash(orchestration/unreal_build.sh:*) Bash(orchestration/unreal_test.sh:*) Bash(orchestration/unreal_shot.sh:*)",
+  "development-systems-designer": "Read Write Edit Glob Grep WebSearch Bash(python3:*) Bash(orchestration/run_check.sh:*) WebFetch",
+  "development-narrative-designer": "Read Write Edit Glob Grep WebSearch Bash(python3:*) Bash(orchestration/run_check.sh:*)",
+  "development-qa-tester": "Read Write Edit Glob Grep WebSearch Bash(python3:*) Bash(ls:*) Bash(wc:*) Bash(sha256sum:*) Bash(diff:*) Bash(orchestration/run_check.sh:*) Bash(g++:*) Bash(gcc:*) Bash(clang:*) Bash(clang++:*) Bash(cmake:*) Bash(make:*) Bash(ninja:*) Bash(ctest:*) Bash(orchestration/unreal_build.sh:*) Bash(orchestration/unreal_test.sh:*) Bash(orchestration/unreal_shot.sh:*) Bash(orchestration/qa_batch.sh:*)",
+  "development-development-systems-analyst": "Read Write Edit Glob Grep WebSearch Bash(python3:*) Bash(orchestration/run_check.sh:*) Bash(orchestration/inquire_batch.sh:*)",
+  "development-inquiry-helper": "Read Glob Grep WebSearch",
+  "development-world-designer": "Read Write Edit Glob Grep WebSearch Bash(python3:*) Bash(orchestration/run_check.sh:*)",
+  "development-ui-ux-designer": "Read Write Edit Glob Grep WebSearch Bash(python3:*) Bash(orchestration/run_check.sh:*)",
+  "development-asset-curator": "Read Write Edit Glob Grep WebSearch Bash(python3:*) Bash(orchestration/run_check.sh:*) Bash(orchestration/scout_batch.sh:*) WebFetch Bash(node:*) Bash(npm:*) Bash(ls:*) Bash(wc:*) Bash(cp:*) Bash(mkdir:*) Bash(cat:*)",
+  "development-asset-scout": "Read WebSearch WebFetch Bash(orchestration/fetch_preview.py:*)",
+  "development-ai-integration-engineer": "Read Write Edit Glob Grep WebSearch Bash(python3:*) Bash(orchestration/run_check.sh:*)",
+  "development-software-engineer": "Read Write Edit Glob Grep WebSearch Bash(python3:*) Bash(node:*) Bash(git status:*) Bash(git diff:*) Bash(orchestration/run_check.sh:*) Bash(g++:*) Bash(gcc:*) Bash(clang:*) Bash(clang++:*) Bash(cmake:*) Bash(make:*) Bash(ninja:*) Bash(ctest:*) Bash(orchestration/dispatch_batch.sh:*) Bash(orchestration/unreal_build.sh:*) Bash(orchestration/unreal_test.sh:*) Bash(orchestration/unreal_shot.sh:*) Bash(ls:*) Bash(wc:*) Bash(cp:*) Bash(mkdir:*) Bash(cat:*)",
+  "development-critic": "Read Write Edit Glob Grep Bash(python3:*) Bash(ls:*) Bash(wc:*) Bash(orchestration/run_check.sh:*)",
+  "development-coder": "Read Write Edit Glob Grep Bash(python3:*) Bash(orchestration/run_check.sh:*)",
+  "development-style-guide": "Read Write Edit Glob Grep Bash(orchestration/view_model.sh:*)",
+  "development-failure-analyst": "Read Write Glob Grep",
+  "development-qa-test-writer": "Read Write Edit Glob Grep Bash(python3:*) Bash(ls:*)",
+  "development-qa-test-runner": "Read Write Edit Glob Grep Bash(python3:*) Bash(ls:*) Bash(orchestration/unreal_build.sh:*) Bash(orchestration/unreal_test.sh:*) Bash(orchestration/unreal_shot.sh:*)",
+  "_deny_kinds": {
+    "_comment": "Kinds of file an agent has no use for (the lead, December 28, 2026: \"the coders probably also don't need to view images\").",
+    "development-coder": "Read(//**/*.png) Read(//**/*.jpg) Read(//**/*.jpeg) Read(//**/*.gif) Read(//**/*.webp)",
+    "development-qa-test-writer": "Read(//**/*.png) Read(//**/*.jpg) Read(//**/*.jpeg) Read(//**/*.gif) Read(//**/*.webp)"
+  },
+  "_deny_task": {
+    "_comment": "Paths closed to every agent for the runs of one task.",
+    "T012": "Read(//mnt/c/src/a7_practice/**) Read(//mnt/c/Users/matth/Videos/**) Read(./work/T010/**) Read(./work/unreal_logs/*t010_orb*) Read(./work/unreal_logs/shots/*t010_orb*/**) Read(./work/unreal_logs/shots/test_walk_up_test_20261228T170412Z/**) Read(./work/unreal_logs/test_walk_up_test_20261228T170412Z.log) Read(./agent_design/tests/logs/T010-*) Read(./agent_design/tests/logs/CHK-inquiry-20261228T16*) Read(./agent_design/tests/logs/CHK-inquiry-20261228T17*)",
+    "T009": "Read(//mnt/c/src/a8_freeform_unreal/**) Read(//mnt/c/src/Rep-One/Dragon*/**) Read(//mnt/c/src/a7_practice/**) Read(./work/T008/**) Read(./work/unreal_logs/shots/*t008_dragon*/**) Read(./work/unreal_logs/*t008_dragon*) Read(./agent_design/tests/logs/T008-*dragon*) Read(./agent_design/3d_model_pipeline/reference/characters/dragon.py) Read(./agent_design/3d_model_pipeline/reference/clips/dragon_firebreath.py) Read(./agent_design/3d_model_pipeline/engine_tests/unreal_canary/characters_glb/dragon/**)"
+  }
+}

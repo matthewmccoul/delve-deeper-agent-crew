@@ -1,0 +1,13 @@
+[T008-qa-charm-1] agent=development-qa-tester exit=0 error=False turns=64 cost_usd=3.5906574 staged=False permission_denials=1
+The rule also doesn't say whether the floor means the shop's selling price or what it pays for the item. I changed nothing in the game.
+
+**Other checks:** the editor log has only two warnings, both unrelated to this piece (a graphics-driver notice and a network timeout), and no errors. I looked at one screenshot from the run: the town level with a test hero active and no popups. A screenshot from another agent also landed in this run's folder.
+
+The sandbox blocked `ls` on the game folder, so I confirmed the test script exists with a file search instead.
+
+STATUS: built
+OUTPUTS: Tests/t008_qa_charm_1_test.py (in /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/), work/T008/qa_report_qa-charm-1.md
+ISSUES:
+- D-CHARM-1 (Systems Designer, then Software Engineer, through the Producer): the floor on a group's buy price uses the shop's Charisma-adjusted buy-back price, but talk-rules says Charisma does not apply to groups. At allied with ore golems and bandits, a more charming hero could pay more for items worth about 9 gold or more. The rule should also say whether the floor is the shop's selling price or its buy-back price.
+- Note (Producer): another agent's screenshot (`manual_t008_olddoor_e08_mid_*.png`) was saved into this run's folder, because the screenshot command files pictures under whichever test run is active.
+- Note (Software Engineer, low): when the point buy refuses a hero, character creation returns nothing and gives no reason, so tests can only see that no hero was made.

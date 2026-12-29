@@ -1,0 +1,70 @@
+{
+ "version": "0.1",
+ "task": "T007-world-places",
+ "status": "PROPOSAL",
+ "author": "development-world-designer",
+ "units": "cm, Unreal axes, pos [x,y,z]",
+ "traps": [
+  {
+   "id": "trap_02",
+   "type": "gust",
+   "pos": [
+    8775,
+    4025,
+    0
+   ],
+   "yaw": 0,
+   "plate_cm": [
+    90,
+    90
+   ],
+   "way_round_cells": [
+    [
+     8775,
+     3975,
+     0
+    ],
+    [
+     8775,
+     4075,
+     0
+    ]
+   ],
+   "difficulty": {
+    "notice": 3,
+    "notice_r2": 0,
+    "disarm": 3,
+    "resist": 2
+   },
+   "status": "PROPOSAL"
+  },
+  {
+   "id": "trap_pit_01",
+   "type": "pit",
+   "pos": [6500, 1400, 0],
+   "yaw": 0,
+   "plate_cm": [90, 90],
+   "way_round_cells": [[6500, 1300, 0], [6500, 1500, 0]],
+   "difficulty": {"notice": 1, "notice_r2": 0, "disarm": 3, "resist": 2},
+   "damage": {"rolls": 1, "sides": 6},
+   "resist_each_hit": false,
+   "drop_cm": 60,
+   "afflict": {"kind": "stun", "base_pct": 100, "seconds": 2, "no_con_roll": true},
+   "status": "PROPOSAL (kind PROPOSAL; numbers are placeholders from trap_02; damage 1d6 from the T008 brief)"
+  },
+  {
+   "id": "trap_dart_01",
+   "type": "dart_volley",
+   "pos": [4650, 2400, 0],
+   "yaw": 0,
+   "plate_cm": [90, 90],
+   "way_round_cells": [[4650, 2250, 0], [4650, 2550, 0]],
+   "difficulty": {"notice": 2, "notice_r2": 0, "disarm": 3, "resist": 2},
+   "damage": {"rolls": 2, "sides": 4},
+   "resist_each_hit": true,
+   "afflict": {"kind": "poison", "base_pct": 50, "min_pct": 10, "max_pct": 90, "per_hit": true},
+   "status": "PROPOSAL (kind PROPOSAL; numbers are placeholders; damage 1d4 twice from the T008 brief, each dart with its own resist roll)"
+  }
+ ],
+ "note": "Three traps: trap_02 gust (T007), trap_pit_01 and trap_dart_01 (T008, places from work/T008/design/places.md section 2). Damage: rolls x sides per trap kind; a trap with no damage roll uses rules.json trap_torch fail_damage."
+}

@@ -1,0 +1,10 @@
+[T008-style-chests-2] agent=development-style-guide exit=0 error=False turns=69 cost_usd=0.08925857 staged=False permission_denials=0
+age or a painted pattern, not dust (M1 partial). Make it a thin, even dust film that settles in the grooves and seams, darkest at the seams, with dark wood showing at the edges.
+- **Fixes before the chests go in:** M1 (the pale lid top), M3 (the clean highlight on the round gold knob) and P5 (the saturated blue gem). Each is a partial now.
+- **Lives in other pieces:** M2 (floor and room light) belongs to the Software Engineer's piece; the amber line and floor light were not judged.
+- **To confirm in the engine:** whether the open lid's flatter top edge reads as the same chest as the domed shut lid (round 1 asked for the barrel curve to hold), and M5 (the chest beside other props).
+- **Viewing record:** the 41 images in `work/inputs_pictures/` were all viewed earlier in this run, before the context was summarised, and were not re-opened here. Reference comparisons are by eye, not measured.
+
+Category scores (kept: Palette, Materials, Information; dropped: Typography, UI, Animation, Narrative, since no rule in them could be judged from the model): Palette 32.8, Materials 25.0, Information 25.0. Total 82.8, no HARD rule failed, so the verdict is accept. The accept rests on rules judged from the picture, and the U2 engine check above is the condition.
+
+REVIEW: approve - chests score 82.8 with no HARD fail, on rules judged from the still; the U2 outline check in an engine shot is the condition, and the pale lid top, gold knob highlight and blue gem should be fixed in the next pass.

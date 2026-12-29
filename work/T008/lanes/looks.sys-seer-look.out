@@ -1,0 +1,16 @@
+[T008-sys-seer-look] agent=development-systems-designer exit=0 error=False turns=20 cost_usd=0.043935025 staged=False permission_denials=1
+ery_far` key, `kBlurPercent` in place of the hard-coded 25, and confirming "far, very far" wording.
+
+STATUS: built
+OUTPUTS: work/T008/reviews/systems-seer.md
+ISSUES:
+- Narrative Designer: write the `hints.body` lines in `seer_lines.json`, and the engineer confirms the key name. (Body hints are silently skipped now.)
+- Engineer: remove the "spot id to confirm" note in `DDSeer.cpp`; use `kBlurPercent`; remove or use `very_far`.
+- QA: run the failed-vision branch (force a fail) and a second read on the same day in the game. Until then those paths stay STATIC.
+- User (via Producer): approve or reject P1 (one reading per day) and P2 (half price on a failed vision, day used). Both are PROPOSAL.
+- Producer: confirm "far, very far" as two words.
+- World Designer: confirm the up-stair exists before `stairs_up` is added to the pool.
+- Systems Designer (PROPOSAL, for the user's decision): standing and monster hints are polish, and need the god and faction pipeline first.
+- FACT-FINDERS: CTP - Ask whether the failed-vision rule (pay half, lose the day) and one-reading-per-day are what the design means by "a chance to tell", since the GDD text does not say. This changes the player's gold and time choices, and nobody has decided it yet.
+
+REVIEW: approve - The seer reads, charges gold, and her hints point at real things on the floor (STATIC) and match the GDD's approximate, non-AI form; the gaps (standing, monsters, body lines, untested fail path) are rough and listed for polish, not wrong.

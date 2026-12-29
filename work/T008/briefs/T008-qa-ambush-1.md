@@ -1,0 +1,5 @@
+piece: fights
+
+An ambushed rest now places a creature near the hero in entry_hall and in foreman_office (`work/T008/software_report_sw-ambush.md`, `Tests/t008_sw_ambush_test.py`). What nobody has seen is the creature fight. One launch, by the same way of setting the hero down in entry_hall: rest until a night is ambushed; the creature hunts the hero, reaches them and strikes; the hero strikes back and kills it, or flees. One picture of the creature at the hero. Then rest again until a night is not ambushed, and see that "You wake rested." is said and that HP and fatigue come back. Keep the hero alive by script between the rests, not during the fight's first two blows. If the creature stands still, say where it stood, where the hero stood and what the log says about its path.
+
+Mend nothing in the game. Test: `Tests/t008_qa_ambush_1_test.py`. Report: `work/T008/qa_report_qa-ambush-1.md`. Game: `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/`. When in doubt, lean on the fact-finders. Build it, have it looked at once by everyone who needs to look, and ask when you are unsure. Asking never means stopping. We are smarter together.

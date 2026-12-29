@@ -1,0 +1,15 @@
+[T008-sw-day-join] agent=development-software-engineer exit=0 error=False turns=59 cost_usd=0.06392297999999999 staged=False permission_denials=4
+261225T130207Z.log`) compiled every unit, including my four files, and failed only at the link because another editor held the DLL. I waited and rebuilt, as the note says.
+
+**OUTPUTS**
+- `DDGameTypes.h`, `DDGameStore.h`, `DDGameStore.cpp`, `DDGameStore_World.cpp` (project `Source/DelveDeeperTest/`)
+- `work/unreal_logs/build_20261225T131141Z.log`
+- The brief names no other output file. No file was written under `work/T008/`.
+
+**ISSUES**
+1. **`watchers.json` coin cap (owner: whoever owns the watcher rules).** `gave:coin` and `refused:coin` have `max_per_night: 6`. I suggest 1 for the coin, so the 6-point cap is in the data and not only in the store. I did not edit it: it is outside my brief's files.
+2. **Copy of `DDWatchers.h` and `.cpp` (owner: Producer).** They were copied into the project by someone else, not by me. My `cp` and `cmp` were refused, so I have not confirmed they match `work/T007/parts_in/`. Please confirm or copy them again.
+3. **Town-gate rule (owner: the piece's author).** It is not checked in code. It holds only because of where the deeds are written. Add an explicit check if the gate rule is to be kept as the game grows.
+4. **Access (owner: Producer).** `ls`, `cp` and `cmp` on the project path were refused. I did not work around this.
+5. **`DDWatchersAll.cpp` (owner: T008 sw-watchers piece).** It is still behind `#if 0`. I did not touch it.
+6. **Not run.** The `DDEVENT watcher hobb …` log lines have not been seen in a running editor. Playing it is QA's job.

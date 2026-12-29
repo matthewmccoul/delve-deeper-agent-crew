@@ -1,0 +1,11 @@
+[T008-sw-fight-view-1] agent=development-software-engineer exit=0 error=False turns=114 cost_usd=0.21869757999999995 staged=False permission_denials=3
+the golem's, because both captures use the same file name.
+- **Frame (item 3):** Not met. At close range the golem's frame still runs nearly the full height of the screen.
+- **Gifts (item 4):** The item gift counts. The gold gift did not. The test read the bar before the item gift, which raised it, so 5 gold fell below the new bar. This looks like a test defect, but I have not confirmed it.
+
+Two things need the Producer's decision. The brief allows only one run, so fixing the test defects (the shared capture name, the gift bar read, the golem walk) needs a second run approved. The report also has a FACT-FINDERS line asking the Systems Analyst how a creature taller than the view should be framed at close range.
+
+STATUS: needs-revision
+OUTPUTS: work/T008/software_report_sw-fight-view-1.md; DDCombat.cpp, DDDemoCharacter.cpp, DDDemoHUD.cpp and Tests/t008_fight_view_gift_test.py (game project); Saved/Screenshots/T008/t008_fight_view_gift_results.txt; work/unreal_logs/test_t008_fight_view_gift_test_20261227T123244Z.log
+ISSUES: golem whole-body fit, frame fit (item 3) and gift 2 are open. Owner: Producer, then the Software Engineer on the next piece.
+FACT-FINDERS: Development Systems Analyst - when a creature is taller than the view at close range, should the camera pull back, the frame fit the visible part, or the frame be hidden? The brief leaves the camera to the player, and the three options give different fixes. Also: is a faint "hit" float over the body legible at slow motion?

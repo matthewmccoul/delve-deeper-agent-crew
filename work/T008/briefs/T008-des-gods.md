@@ -1,0 +1,5 @@
+piece: watchers
+
+Write `work/T008/design/gods-act-rules.md` and any data it needs. GDD, "Assessment Consequences, Gods": favor or disfavor can for a time change drop rates, stats, and the chances to haggle, negotiate and search, and gods can place enemies. Today only giving an item and a searching bonus work; `loot_bias` and `place_enemy` are switched off in `watchers.json` and nothing uses them. Give one small, clear version of each, its size, how long it lasts, and when a god uses it. Also a drop table for each of the three monster types, moved by favor. The stand-in judge must be able to choose all of these. One or two pages, with test criteria.
+
+The done-list is `demo_done_list.md` in the crew folder. Decisions are the team's to make; put nothing back to the lead. Game: `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/`. Reference (study only): `/mnt/c/Users/matth/DelveDeeperTest_bake`. Rough is fine; the rule must work and no game rule is left out. When in doubt, lean on the fact-finders. Build it, have it looked at once by everyone who needs to look, and ask when you are unsure. Asking never means stopping. We are smarter together.

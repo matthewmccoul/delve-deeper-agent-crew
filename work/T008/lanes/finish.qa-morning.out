@@ -1,0 +1,16 @@
+[T008-qa-morning] agent=development-qa-tester exit=0 error=False turns=66 cost_usd=2.6841969999999993 staged=False permission_denials=1
+und as its own pile, and the gift was used up once. Picture: `qa_morning_found.png`, which shows the line in the on-screen message list |
+
+Two things to know:
+- **Check 3 did not use a real creature.** Because of "no walking", the kill went through the same game call a creature makes when it dies, made in town. Nothing in this run covered a real fight leading up to that call. The existing gift test (`t008_god_gift_test.py`) does walk to a real kill.
+- **Two iron helms ended up on the ground.** The golem's ordinary loot roll also gave an iron helm, by chance. The code is meant to drop the gift as a separate pile next to the usual loot, so this is not a bug. A player who gets both may not know which helm was the gift except from the message. I left that with the Systems Designer, if they want it.
+
+The editor log had one warning, about the NVIDIA graphics driver (TSR 16-bit VALU), which has nothing to do with this piece. The window picture taken after play ended shows no popups.
+
+Defects: none.
+
+STATUS: built
+OUTPUTS: work/T008/qa_report_qa-morning.md; /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Tests/t008_qa_morning_test.py (my test script). The run's results and editor log copy are in `work/unreal_logs/shots/test_t008_qa_morning_test_20261227T102828Z/`; the three pictures are in `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Saved/Screenshots/T008/`.
+ISSUES: none blocking. The two-helms note is for the Systems Designer, through the Producer, if they want it.
+
+REVIEW: approve

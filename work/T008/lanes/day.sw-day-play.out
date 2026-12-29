@@ -1,0 +1,18 @@
+T008-sw-day-play is waiting its turn. This hour (7:50 AM to 8:50 AM Eastern): 52.0 of 52.7 million tokens (99% of the hour's budget). 5-hour window: 157.2 of about 263 million (60%), resets 10:50 AM. CRAWLING until 8:50 AM, 4 minutes between steps.
+[T008-sw-day-play] agent=development-software-engineer exit=0 error=False turns=87 cost_usd=0.16294672999999996 staged=False permission_denials=2
+ and who decides the caps?
+
+OUTPUTS: work/T008/software_report_day_play.md; Tests/t008_day_play_test.py (project); Source/DelveDeeperTest/DDTalker.cpp (mend, built); Plugins/DelveDeeperContent/Content/Data/npc_dialogue.json (action fields); Saved/Screenshots/T008/t008_day_play_test_results.txt; Saved/Screenshots/T008/hobb_talking.png
+
+ISSUES:
+- Coin path not working: gold and gave:coin unchanged. Owner: Software Engineer (next step above).
+- Picture and editor log not yet reviewed by me. Owner: Software Engineer.
+- npc_dialogue.json "Give him a coin" line still says the coin cannot be taken yet, though it is now taken. Owner: Narrative Designer / Producer.
+- looks.json (around line 156) still says "beggar" in its status text. Owner: the asset or narrative owner; not changed by me.
+- Dungeon rest and ambush are not in Source (only a comment at DDServiceTown.cpp:74). Owner: Systems Designer / Software Engineer.
+- Absence source: dungeon deeds reset the clock via AddDeed (DDGameStore_Play.cpp:578–596). Owner: Systems Designer.
+- Coin cap: 6 points per coin, one coin per day. Owner: Systems Designer.
+- The ±15 move limit is clamped in code but not checked in ValidateAnswer. Owner: AI Integration Engineer.
+- The choice list (warm, neutral, cool, wary) is not defined in watchers.json. Owner: Systems Designer.
+- Hobb's knowledge scope is not specified. Owner: Systems Designer / AI Integration Engineer.
+- All-five-models-fail handling is open in the GDD. Owner: Producer, to the user.

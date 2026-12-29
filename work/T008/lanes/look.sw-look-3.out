@@ -1,0 +1,13 @@
+[T008-sw-look-3] agent=development-software-engineer exit=0 error=False turns=113 cost_usd=0.21102972 staged=False permission_denials=4
+ctor name is unreadable. The old-aim result is not tied to a named actor, so I will fix it before any re-run.
+- The screenshot from this run landed in another piece's run folder, because two runs shared the editor.
+- The minimap footprints overlap at 5,2 and 6,4. These are new warnings for the world piece.
+
+FACT-FINDERS: QA - re-run look check 4 and the `dd.Look.Legacy` comparison on the holder and Figure aims, and judge `look_holder_1.png`. Why: the holder aim relies on a new own-aim override that only this run has tested.
+
+Report: `work/T008/software_report_sw-look-3.md`
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-look-3.md; work/unreal_logs/build_20261227T083111Z.log; work/unreal_logs/test_t008_look_holder_aim_20261227T083313Z.log; work/unreal_logs/shots/test_t008_look_holder_aim_20261227T083313Z/t008_look_holder_aim_results.txt; DDDemoInteractable.h/.cpp, DDTorchHolder.h/.cpp, DDTraps.h (Source/DelveDeeperTest/); dd_moves.py, dd_outline.py, t008_look_holder_aim.py (Tests/)
+ISSUES: QA re-check and picture judgement (QA); holder test logging bug (me, to fix before any re-run); editor-overlap screenshot (Producer); DDTownFigure C4458 (errands piece owner); minimap overlap warnings (world/map piece); lead decisions on the sw-look-1 items still open.
+FACT-FINDERS: QA - re-run look check 4 and the dd.Look.Legacy comparison on the holder and Figure aims, and judge look_holder_1.png; why: the holder aim rests on a new own-aim override that only the holder run has tested.

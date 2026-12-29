@@ -1,0 +1,23 @@
+[T008-sw-morning-words] agent=development-software-engineer exit=0 error=False turns=63 cost_usd=0.08539448999999998 staged=False permission_denials=1
+ce no longer appears anywhere in the source.
+
+Checks:
+- STATIC: grep finds no "Nothing you did was noticed" in `Source/DelveDeeperTest`.
+- EXECUTED: `orchestration/unreal_build.sh`, exit 0, "Result: Succeeded". Log: `work/unreal_logs/build_20261227T092848Z.log`. No warnings or errors in the log.
+- NOT RUN: no game run, no `unreal_test.sh`, no screenshot. Nothing is marked tested; QA does that. The three QA test criteria are in the report.
+
+OUTPUTS:
+- `Source/DelveDeeperTest/DDWatchers.cpp` (edited; in `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/`)
+- `Source/DelveDeeperTest/DDGameStore_Play.cpp` (edited; same folder)
+- `Source/DelveDeeperTest/DDMenuShop.cpp` (edited; same folder)
+- `work/T008/software_report_morning.md` (report; confirmed with `ls`)
+- `work/unreal_logs/build_20261227T092848Z.log` (build log; confirmed with `ls`)
+
+The three game source files were not listed with `ls`, because the session only allows listing inside the crew folder. The build log shows all three were compiled, and each edit reported success.
+
+ISSUES:
+- The engine's fallback text for a missing `monsters.<id>.name` key is not confirmed. All three gift monsters have names in words.json, so this should not come up in play. Owner: QA, if it shows.
+- The quiet and gift lines are hard-coded, not in `watcher_lines.json`. Moving them to data is a polish item, which the lead has said can wait. Owner: Producer, to schedule later.
+- No FACT-FINDERS request: nothing in this piece was unsure.
+
+STATUS: built

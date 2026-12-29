@@ -1,0 +1,32 @@
+version: 2
+task: T008
+piece: sw-gods-act-2 (development-software-engineer); amended by sw-gods-act-3 (development-software-engineer)
+author role: development-software-engineer
+status: team decisions for the build, PROPOSAL-level where marked; not approved rules
+inputs read: work/T008/design/gods-act-rules.md (sections 2, 3, 6); work/T008/design/decisions-gods-act.md; work/T008/briefs/T008-sw-gods-act-2.md; work/T008/briefs/T008-sw-gods-act-3.md; work/T008/fact_finding/sw-gods-act-2.1-analyst.md; work/T008/fact_finding/sw-gods-act-2.2-squad.md; work/T008/software_report_sw-gods-act.md; temp notes gdd-first and lead-team-decides (in force for T008)
+evidence label: STATIC for the rules as written; EXECUTED for the place_enemy path (test log work/unreal_logs/test_t008_gods_act_2_test_20261227T091530Z.log). The sw-gods-act-3 changes are STATIC until the sw-gods-act-3 build and test log are cited in software_report_sw-gods-act-3.md.
+
+# Decisions taken in this build (place_enemy, drops by favour, debug setter)
+
+These are recorded as the team's decisions under the lead's standing direction (T008 note lead-team-decides: "a demo that plays"). They are not the lead's words and not approved rules. Rule changes beyond these go to the user.
+
+D-1. place_enemy spawns one creature of the god's kind (Quill: mon_1, Brannoc: mon_2, Vauthe: mon_3) at one of six named nodes: mess_hall, collapsed_gallery, slag_passage, ore_lift, smelter_hall, storeroom. Start node = nodes[(Day + god_index) % 6]; the node already taken by another god tonight is passed over. Built: PickPlaceNode in DDGodsAct.cpp. Place_enemy is only chosen on hostile or threatening nights (JudgeOne, DDWatchers.cpp).
+D-2. The placed creature lives in the store as the hero's PlacedNode (saved as placed_node). The layout (DDSceneLayout::SyncPlacedEnemies) spawns it as spot id placed_<god>_<node> and removes any placed creature that is no longer wanted.
+D-3. The placed creature is cleared when killed (the kill path in DDGameStore_Play.cpp skips MarkMonsterDead for placed_ spots and clears PlacedNode, so it is not marked dead for good), and at the next day advance for the active hero (DDGodsAct::ClearPlaced in AdvanceDay). Kill XP and deeds still count (spec section 2).
+D-4. Drops from a placed creature use its own kind's table, moved by the hero's band for each god's stat (DDGodsAct::BandedMonster, spec section 4). Built, STATIC only: no kill has been run.
+D-5. Hero-node case: the node the hero stands in is skipped by place_enemy, and the next free node is taken. Built in sw-gods-act-3 (STATIC until the test): the hero-node condition is gone from SyncPlacedEnemies (DDSceneLayout.cpp), and the skip is done once, on the night, in PickPlaceNode (DDGodsAct.cpp). The hero's node comes from DDGodsAct::HeroNodeFor: only when Hero.Place is Dungeon, from the live pawn position if one exists, else from Hero.Position, through the director's NodeIdAt. In town nothing is skipped. (The brief for sw-gods-act-3 calls this "D-6"; that number is already the cap below, so this entry keeps D-5. See ISSUES.)
+D-6. Cap of one place_enemy per night: the team does not add an explicit cap. The analyst (sw-gods-act-2.1) found the cap holds by construction under the stand-in judge: each god takes one act per night, and the place_enemy node is picked once per night, so a second placed creature from the same night cannot appear. When the LLM judge replaces the stand-in, an explicit cap is to be added (one place_enemy per god per night). Not built as a separate check.
+D-7. Test-only setter DDGameStore::DebugSetWatcherScore (DDGodsActDebug.cpp, DDGameStore.h): sets a god's score for a test without the judge. Team decision: allowed for the test only; it changes no rule. It does not appear in play.
+D-8. The debug line in JudgeOne prints `DDEVENT god_act <god> <action> loot <n> check <name> <n> stat <name> <n>`. On a place_enemy night the bias is zero by design (the action replaces it), and the line shows +0 None +0. This is expected, not a fault.
+D-9. Take-next (gods-act-rules line 33), built in sw-gods-act-3 (STATIC until the test): when the judge's act cannot be done (place_enemy with no free node or a band above 1; give_item with no usable item or a band below 3; stat_bonus with no boost_stat named; loot_bias and check_bonus always can be done), the god takes the next act on its list, once, and the game logs `DDEVENT god_act <god> <act> cannot be done on day <n>; takes next: <next>`. Order of the list: the favour list at band 3 or 4, the disfavour list at band 0 or 1; the next act is the one after the judge's pick, wrapping to the first. If that one cannot be done either, the god does nothing tonight and the log says so. The fallback rotation (stand-in) is unchanged. Built as DDJudge::OfferedActions (DDWatchersAll.cpp) and ApplyAct (DDWatchers.cpp).
+D-10. A give_item act while a gift from the same god is still out counts as done (no new gift; the old one stays). Team decision: a second gift from the same god while the first is out is not what the rules ask for, and the god has still acted. Built in sw-gods-act-3, STATIC.
+
+# Open items (not decided; raised in ISSUES)
+
+O-1. Closed in sw-gods-act-3: the hero-node take-next, now D-5 and D-9.
+O-2. The explicit cap of one place_enemy per night, to be added with the LLM judge (see D-6).
+O-3. The non-active hero's PlacedNode is not cleared at a day advance (only the active hero's is). Limit, STATIC.
+O-4. A hero who steps onto a placed node later is not re-synced until the next OnChanged or BeginPlay. Found in the analyst review as a stale Hero.Position too: Hero.Position is set on arrival and at EndPlay, not while walking (DDDemoGameMode.cpp SaveHeroPlace), so a dungeon rest can see an old position. HeroNodeFor prefers the live pawn to cover this; the stale value is a finding for the Software Engineer's next pass.
+O-5. JudgeOne's fallback check name uses Checks[(Day / 3) % 3]; spec section 3 says (Day / 4 + god_index) % 3. The main rotation in DDJudge is fixed; only the fallback differs. The analyst reads the fallback as a design choice that may be wrong; not changed in sw-gods-act-3. To be decided by the team (the lead's direction).
+O-6. AreaOfSpot for placed spots is unverified (a kill inside a placed spot may not know its area).
+O-7. Drops by favour are not measured in the game: sw-gods-act-3 rolls the tables with a script (see the report); an in-game kill is still NOT RUN.

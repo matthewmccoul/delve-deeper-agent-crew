@@ -1,0 +1,17 @@
+[T008-sw-stand-helper] agent=development-software-engineer exit=0 error=False turns=64 cost_usd=0.10164612 staged=False permission_denials=3
+ached on PASS. The help text now carries the NOT RUN-not-FAIL rule. `stand_at`, `stand_at_point` and `stand_in_front` are unchanged.
+- `Tests/t008_stand_helper_test.py` (new): stands the hero in `entry_hall`, `smelter_hall` and `c_3_1`.
+
+**Editor run (EXECUTED):** log `work/unreal_logs/test_t008_stand_helper_test_20261228T031618Z.log`. Entry hall moved 186 cm, smelter hall 65 cm, corridor c_3_1 183 cm, all PASS. The editor log shows one unrelated driver warning and no errors.
+
+**Not done:** no live picture. The window had closed before `unreal_shot.sh` ran, so that is NOT RUN.
+
+**Issues for the Producer:**
+1. `stand_in_front` still writes FAIL on a setup failure. That contradicts the new help-text rule. I left it because the brief said no new behaviour for the old moves.
+2. The run's END row reads PASS even when setup fails. This does not affect the current test, but it should be fixed in `run()` later.
+3. I added a facing loop that the brief did not ask for. It tries the kept facing first, then the four square directions. `smelter_hall` needed it. It can be removed if the brief's single hold is wanted.
+4. QA should review `stand_in_cell` the next time it is used.
+
+STATUS: built
+OUTPUTS: `Tests/dd_moves.py`, `Tests/t008_stand_helper_test.py` (test project); `work/T008/software_report_sw-stand-helper.md`; `work/unreal_logs/shots/test_t008_stand_helper_test_20261228T031618Z/t008_stand_helper_test_results.txt`
+ISSUES: see items 1–4 above; owner is the Producer for 1–3, QA for 4.

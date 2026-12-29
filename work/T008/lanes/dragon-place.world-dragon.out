@@ -1,0 +1,17 @@
+note: the check of the agent files found something, and the run went on with .claude/agents: cross-set duplicate name 'development-style-guide': .claude/agents/development-style-guide.md and agent_design/development_candidates/development-style-guide.md differ
+[T008-world-dragon] agent=development-world-designer exit=0 error=False turns=11 cost_usd=0.5010174 staged=False permission_denials=0
+ion (1500, 11550, 0) at yaw 190, size 400 × 400 × 350, solid. That puts it on the east side of the mine arch with a 400 cm gap, so it is beside the entrance but not in front of the arch or the doorway.
+- **Out of the way:** heroes coming up from the dungeon arrive 1500 cm to its left, so they never land in it. It stands 700 cm inside the east wall of the path and well away from the nearby crate and lamp post. A hero walking up to the mine sees it on the right.
+- **Facing:** yaw 190 turns it toward the doorway and the arriving hero. There is open sky above, so the fire it breathes upward hits nothing.
+- **Checked:** I worked the gaps out from the sizes in `town_layout.json` and confirmed the new file reads as valid JSON.
+
+STATUS: built
+
+OUTPUTS: work/T008/design/dragon_place.json, work/T008/design/dragon_place.md
+
+ISSUES:
+- **Software Engineer: adding it.** Add the entry to the `pieces` list in `town_layout.json`.
+- **Software Engineer: facing.** If the dragon model's front doesn't point along Unreal's forward (+X) axis after import, turn the yaw by the difference.
+- **Software Engineer: arch width.** If the arch model turns out wider than the 1800 cm in its size field, move the dragon further east, to x 1900 at most.
+- **Asset Curator / Software Engineer: collision.** For the dragon to block walking it needs a collision body. Without one, heroes can walk through it, which does no harm.
+- **QA:** a screenshot near the mine entrance, to check the dragon's size, spot and facing.

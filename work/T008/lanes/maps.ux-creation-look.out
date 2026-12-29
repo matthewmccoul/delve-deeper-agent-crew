@@ -1,0 +1,15 @@
+[T008-ux-creation-look] agent=development-ui-ux-designer exit=0 error=False turns=8 cost_usd=0.501325 staged=False permission_denials=0
+class is closed ends at "Not open to th…". Fix: put the race buttons on two rows and let those lines wrap. Must fix.
+3. **The faint line under the title isn't "Drafts".** It's the hidden game screen showing through: "Brann Lv 1 Warrior". The "20 gold" at the top right belongs to the dead hero, whose gold stays with his body. Fix: hide the name and gold while creating a character. Cosmetic and cheap.
+4. **The character preview is black in both pictures**, so the face, hair and clothes choices show no visible result. A screenshot might simply miss the preview, so someone needs to check it once on screen before calling it a bug.
+
+Step 1 of the brief said to confirm with `ls`, but my role only lets me run Python, so I checked with a Python size check instead (5,776 bytes).
+
+STATUS: built
+OUTPUTS: work/T008/reviews/ux-creation-page.md
+ISSUES:
+- Software Engineer, via the Producer: fix 1 to 3 with small styling and layout changes, then check the black preview (4) once on screen.
+- Producer: the Software Engineer's report calls the faint line under the title "Drafts". It is the game screen showing through (point 3); please correct it if the report is carried forward.
+- Systems Designer, via the Producer: should Begin warn when stat points are left unspent? This is only a question.
+
+REVIEW: reject - the layout structure and pinned Buttons are fine, but picked options look disabled and race/class labels are cut off, so a new player cannot tell what they chose or why a class is closed.

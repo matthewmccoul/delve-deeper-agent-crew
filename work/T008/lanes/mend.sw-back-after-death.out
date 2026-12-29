@@ -1,0 +1,12 @@
+[T008-sw-back-after-death] agent=development-software-engineer exit=0 error=False turns=126 cost_usd=0.20293114000000007 staged=False permission_denials=3
+oftware Engineer). Static hypothesis; needs a measured layout.
+3. **Menu panels absent from pictures** (owner: Producer/QA).
+4. **Back default** (owner: the lead). The crew decision says Back returns to the death page; the lead must confirm or change it.
+5. **Esc change** (owner: Producer). Needs approval.
+6. **Brightness not measured** (owner: QA or a later brief). The camera-roll check is only a proxy.
+7. **Brief path mismatch** (owner: Producer). The brief names `DDMenuShop.cpp`; the Back code is in `DDMenuCreate.cpp`.
+8. **Pre-existing C4996 warning** in `DDTestInput.cpp` line 170 (owner: whoever owns that file).
+
+FACT-FINDERS: Development Systems Analyst - read the cycle 2 result before the next brief. Back and Begin were never pressed because `dd.click` found no "Back" or "Begin" on the creation page, and no picture shows a menu panel. The likely cause is a bottom row clipped by a tall page at 1280×720 (static hypothesis). Ask how to press those buttons without relying on `dd.click`'s visibility check, and how to get a picture that shows the menu.
+
+OUTPUTS: work/T008/software_report_sw-back-after-death.md; Source/DelveDeeperTest/DDMenu.h; Source/DelveDeeperTest/DDMenu.cpp; Source/DelveDeeperTest/DDMenuCreate.cpp; Tests/t008_back_after_death_test.py (DelveDeeperTest project); work/unreal_logs/build_20261227T003205Z.log; work/unreal_logs/test_t008_back_after_death_test_20261227T004648Z.log; work/unreal_logs/shots/test_t008_back_after_death_test_20261227T011810Z/editor.log

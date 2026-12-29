@@ -1,0 +1,15 @@
+[T008-sw-purse-taken] agent=development-software-engineer exit=0 error=False turns=99 cost_usd=0.12020393 staged=False permission_denials=2
+ipt. I fixed it and re-ran once.
+- Not checked: the barracks piece's visibility (I did not inspect the screenshot), QA's 812-line road test (not run), and the potion refusal at runtime.
+
+**Report:** `work/T008/software_report_sw-purse-taken.md`.
+
+**Issues:**
+- Storeroom seal may stay visible if the game reloads with the door already open (`DDDemoDirector.cpp` around `HandleDoorOpened`). I saw this by reading the code, did not test it, and did not change it. Owner: Software Engineer.
+- Two minimap footprint overlaps and one character movement iteration warning are new in the log. Owner: Systems or World Designer for the overlaps; not mine.
+
+FACT-FINDERS: Systems Analyst or QA - please check whether a refused potion buy shows any shop line. Ask whether `ShopBuy`'s silent early return (dead, not in Town, or missing character) is the cause, or whether the line does not reach the log or HUD. It matters because the brief asks this directly and QA's log showed no line.
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-purse-taken.md; work/unreal_logs/build_20261227T053957Z.log; work/unreal_logs/test_t008_purse_save_test_20261227T055117Z.log; work/unreal_logs/shots/test_t008_purse_save_test_20261227T055117Z/t008_purse_save_test_results.txt; Tests/t008_purse_save_test.py (new, in the Windows project)
+ISSUES: storeroom seal on reload (Software Engineer); minimap overlap and movement warnings (Systems/World Designer); refused potion buy runtime check (QA, via FACT-FINDERS line above)

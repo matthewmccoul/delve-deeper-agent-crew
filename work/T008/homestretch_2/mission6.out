@@ -1,0 +1,143 @@
+Run folder: C:/src/Rep-One/fact_finders/reader_squad/runs/2026-12-27_10-42-AM_ET
+7 readers assigned, 7 reader runs, $0.1065, 415 seconds
+Biggest step, in tokens: Manager 65361, reader run 1 13955, reader run 3 10284, reader run 4 9960, reader run 2 17245, reader run 5 8860, reader run 6 16892, reader run 7 4565
+
+# Demo_Homestretch review #2, mission 6: unused answers that carry a game rule
+
+**Scope.** Sources are the desk log (requests_now.md) and the seven reader reports. Every reader covered its parts to the last line. The .cpp and .h files cited below (DDTalk, DDTalker, DDSceneCreature, DDWatchers, DDGameStore_World, DDGameStore_Play, DDGameStore, DDDemoDirector, DDSeer, DDLoot, DDMenuPack, DDSearch, DDDemoInteractable, DDDemoCharacter, DDAmbush, DDFloorMapActor, DDMenuShop, DDChest.h) are not in the files given. The readers had text only, so every code claim is the analyst's read. Documents cited inside the reports (GDD 08_Final_GDD_Extracted.txt, decisions-rules.md, talk-rules.md, rules.json, shop_stock.json) were not read directly. Two exact-line checks matched the reports: sw-talk-in-3.1-analyst.md line 11 (hostile cap is 39) and qa-road-purse.1-ctp.md line 99 (purse respawns on every load).
+
+"In" below means a player can do it or meet it from the game's own screens and keys. "Not verified" means no report checked it in play.
+
+---
+
+**1. Talking during a fight, and whether a calm talk ends it** (desk log lines 20, 31, 32; 12:57 AM and 2:49 AM ET)
+- **Answer:** sw-talk-in-3.1-analyst.md. The gift gate returns early while the creature is hunting (DDTalker.cpp:423, .h:48), so talk is refused during a hunt. The walk-home gate (WasStruck/bAlerted, DDTalker.cpp:432) covers only the walk home. The stop flag (bTalkStopped) changes behaviour only at monster score 0–4 (DDSceneCreature.cpp:575, 588, 597). A liked gift lifts the score 10→25, and the stage check at :597 already stops that kind, so the flag adds nothing in the common case. "Encounter" has two meanings, which is unresolved. "At hostile" is read as the score before the gift (DDTalker.cpp:466), not confirmed. The engineer's claim that the cap can stop the rise is wrong: the hostile cap is 39 (DDTalk.cpp:167; gain cap :490). sw-fight-talk-2.1-research.md is incomplete and has no decision file.
+- **Rule:** talk-rules.md v4 §1 and §3, line 43 (PROPOSAL): "this encounter". The build says "until standing falls". Flee rules §1 say talk and negotiate work during a fight, but the build refuses talk during a hunt. Which is the rule is not decided.
+- **Used or not:** Not used. No decision. Per the analyst, a liked gift does not end a fight because IsHunting stays true. In: yes, the player meets the refusal (not played).
+- **Builder must:**
+  1. Systems Designer decides whether talk works during a fight and whether a calm talk ends it. The reports do not name the owner of the talk gate.
+  2. If calm talk ends a fight, choose Proposal A or B. A keeps both edits, makes the Systems Designer write one meaning of "encounter", confirms "at hostile" as the score before the gift, and puts the liked item first in the gift picker in place of FirstPackItem. B cuts the flag and lifts the score to ≥20 at hostile. B is a rule change for the user.
+  3. World Designer or Software Engineer confirms that ordinary bandits at stage 0 do not attack on sight (DDSceneCreature.cpp:582–601, inside if(bHostile)). The GDD and talk-rules §1 say they should.
+
+**2. One gift a day** (desk log line 41; 7:16 AM ET; brief line 11)
+- **Answer:** sw-talk-names.2-ctp.md, lines 76–80, 93. The gate blocks a second gift to the same group on the same in-game day (GiftDay, DDTalk.cpp:550). Only a town rest or Wait advances the day. A day step does not let two gifts land on one day (line 76). Brief line 11 must be rewritten whichever option is chosen.
+- **Rule:** no approved rule. The design file says "status: PROPOSAL. Nothing here is an approved rule." The GDD has no gift limit (line 79).
+- **Used or not:** Not approved. The gate exists in code per the analyst. In: yes, the player meets the refusal on a second same-day gift. A town rest is free and always succeeds (GDD line 761; inn.cost_gold 0 in rules.json; cited, not verified).
+- **Builder must:**
+  1. Choose a day step (town rest) or accept the refusal. Rewrite brief line 11 either way.
+  2. Decide per hero or per group (TalkOf(Hero, Group), line 78).
+  3. Do not add a third route for bandits. Seven answers raised a different group on the same day, but DDTalk.cpp:269–271 keeps bandit monsters in one group.
+  4. Verify that a trifle (small gold gift) uses the day's slot (DDTalk.cpp:550). This is unverified.
+  5. Reconcile DDTalk.cpp:479 and :551, which say a second same-day gift is worth something.
+  6. Fix the gold-gift test row, which reads PASS in one place and FAIL→INFO after a run (line 80).
+  7. Confirm that a refused gift stays in the pack (line 93; not confirmed in every case).
+  8. Trade is not a gift and is not covered by the gate (sw-talk-names lines 39, 77).
+  9. Name the approver. None is recorded.
+
+**3. Trade worth** (desk log line 33; 2:57 AM ET)
+- **Answer:** not in the files given. The negotiate answer for line 33 (sell price × stage pay × taste against the shop buy price) lies in a file not given. sw-talk-names (lines 39, 77) mentions trade only as a non-gift route and gives no worth figure.
+- **Rule:** no rule in the files given.
+- **Used or not:** No.
+- **Builder must:** Get the negotiate answer before setting any trade worth. Then compare the trade payout with the shop buy price and decide whether it is too generous or too harsh. Do not assume a figure.
+
+**4. Death spot and positions that go stale** (desk log lines 9, 17, 22; 9:12 PM, 12:38 AM, 12:47 AM ET)
+- **Answer:** inquiry-systems-analyst-failure-05-1.1-squad.md. No hero Position is read in DDLoot, DDMenuPack or DDServiceTown. The only stored SpotId read is at DDMenuPack ~554. That drop check tests only IsNone and has no staleness guard. The body's place is EDDBodyState::Home. HealBodies re-checks no state before ReviveCharacter (~126). The DDLoot header (lines 4–8) says a pile shows only if its SpotId is in the place set. The code (194–209) draws every pile and shows blocked piles with a warning. The disagreement is noted; the intent is not settled. sw-back-after-death-2.1-analyst.md covers only the Back button, not this rule.
+- **Rule:** no decision file.
+- **Used or not:** Not used. The code trusts the stored SpotId with no staleness guard, per the analyst. In: yes, the pile and its warning are on screen (per analyst).
+- **Builder must:**
+  1. Decide the death-spot rule: room where the hero fell, or stored spot. The answer to log line 17 is not in the files given.
+  2. Settle the DDLoot header against the code at 194–209.
+  3. Add a state check in HealBodies before ReviveCharacter.
+  4. Add a staleness guard at DDMenuPack ~554.
+  5. Find how the current room id is kept up to date on room change (log line 9). The answer is not in the files given.
+
+**5. Backups after death** (desk log line 27; 2:38 AM ET)
+- **Answer:** sw-backups.1-analyst.md. A hero dead at backup time stays dead, with body and gear. A hero who died after the backup comes back alive on restore, because restore brings back the world as it was at backup time. Per the analyst, RestoreBackup swaps the whole saved game (DDGameStore.cpp:1190). Restore also autosaves (AutosaveNow 1200–1201, not read). Nothing guards a restore during the daily update (report line 67). The phrase "the dead stay as they were in it" is not in the GDD (brief line 3; GDD 343, 660–661, 806–808 cited). The engineer's line "Restore does not revive anyone" (report line 26) holds only for someone dead in the backup.
+- **Rule:** PROPOSAL 1 keeps the whole-world snapshot and rewords the rule. PROPOSAL 2 restores only from the load/select screen, or refuses during the daily update.
+- **Used or not:** Not used. The decision file (work/T008/design/decisions-*.md) is not written. No death-backup test exists yet (engineer report line 50). In: yes, restore is a player route. The log's question about whether the restore route is clunky under Save & Load is answered only by Proposal 2. The one-slot question has no answer in the reports.
+- **Builder must:** Pick Proposal 1, Proposal 2, or both, and write the decision file. Reword the GDD phrase. Add a test for death then backup. Add a guard for restore during the daily update. Answer the one-slot question.
+
+**6. Best held level for notice, negotiation and ambush** (desk log line 26; 2:13 AM ET)
+- **Answer:** sw-second-class-2.1-analyst.md. BestHeldLevel (DDGameStore_Play.cpp:611) returns the highest level among the hero's classes. Notice (DDGameStore_World.cpp:1256; formula work/T007/design/rules.md:60) matches the GDD (observed). Negotiation (DDTalk.cpp:361) is correct only if PerLevel is positive; the sign is unchecked. Ambush (DDAmbush.cpp:265) sets the creature count to Clamp(HeroLevel,1,MaxCreatures). The analyst calls best-level choice "the team's choice, not a GDD rule."
+- **Rule:** the GDD's class-derived rule. No decision file.
+- **Used or not:** Not used. The code uses the best held level, per the analyst. The ambush change has not been played (sw-fights.2-analyst.md). The file work/T008/software_report_sw-rest-ambush.md is not in the files given; reader 1 reported it missing (sw-fights.2-analyst.md line 56). In: not verified.
+- **Builder must:** Decide the ambush level rule (best or selected). The analyst recommends ruling out the selected-level option. Check the PerLevel sign at DDTalk.cpp:361. Add a comment at DDGameStore_Play.cpp:609, or use a per-class pattern like BestSearchChance. Play the ambush change.
+
+**7. Toll and barracks purse** (desk log line 28; 2:39 AM ET; line 19 is a separate question)
+- **Answer:** qa-road-purse.1-ctp.md, lines 99 and 101. The purse respawns on every dungeon load. It is spawned at DDDemoDirector.cpp:441 with no taken check. bPurseTaken is set at :1249 and is not saved or loaded in the source the analyst searched. In QA run 2, the hero took the detour through toll_hall and e12 to the barracks and gained the 100-gold purse (gold 11→111). No bandit attacked and no toll was charged in that run. The report does not say whether anything calls TollFor (DDRules 1678–1682).
+- **Rule:** not stated in the report. The QA report lists this as the top problem.
+- **Used or not:** Not used. The defect is open. The Software Engineer owns the fix, and it must be fixed before the balance test. In: yes, the purse was reached on the detour. No toll was seen.
+- **Builder must:** Stop the respawn. Check the taken state before the spawn at DDDemoDirector.cpp:441 and save bPurseTaken. Find whether anything calls TollFor. Settle how the 100-gold purse is placed (DDDemoDirector ~441 against dungeon_layout.json; log line 28). Fix before the balance test.
+
+**8. Hobb's rumour to a hostile hero** (desk log line 29; 2:48 AM ET)
+- **Answer:** sw-hobb-rumor.2-research.md. Decision 2 (work/T008/design/decisions-rules.md lines 20–28) gives each hero one rumour per in-game day. Read literally, that includes hostile heroes. The GDD beggar clause (08_Final_GDD_Extracted.txt 352–354) sets no limit, and it defines hostile only as "attacks on sight" (line 264). The code (per analyst: DDWatchers.cpp 1269–1273, comment 1185) gives the hostile band tier "none". God-standing lines appear only for threatening and above (1301–1305). In seer_hints_more.json lines 32–53, the allied lines contain "cards", so none of them pass; Narrative must write allied lines. The QA test that a hostile hero gets nothing was suggested, but the QA log was not read in full.
+- **Rule:** decision 2 and the GDD clause conflict. The code agrees with neither on the literal reading, and no owner has decided.
+- **Used or not:** Not used. The build gives a hostile hero nothing (per analyst). Decision 2 literally says one. In: a hostile hero meets nothing from Hobb (per analyst's read).
+- **Builder must:** The owner decides whether a hostile hero gets a rumour (decision 2) or none (code). If none, amend decision 2 and the GDD clause. Narrative writes the allied lines. Keep or add the QA test.
+
+**9. A failed disarm** (desk log line 13; 10:09 PM ET)
+- **Answer:** sys-disarm.1-research.md. No source was found for the reference games Mordor: The Depths of Dejenol or Shining in the Darkness. Questions 1–3 (spring or retry on failure; thief disarm rates) are unresolved. Wizardry and RPGClassics are noted as analogues, not reference games. Per the analyst (DDGameStore_World.cpp 1268–1279): chance = TrapDisarmChancePct(Dex mod) − 5 per difficulty point, clamped 0–100. A failed roll calls SpringTrap with no resist roll, and only Dex is used. GDD line 291 says "A found trap can be disarmed or avoided. A triggered trap goes off." The GDD gives no failed-disarm outcome or rate. The pit rate of 20–34% and the 15-point penalty have no source.
+- **Rule:** no decision.
+- **Used or not:** Not used. The code springs the trap on a failed disarm (per analyst). In: the disarm key path is not reported.
+- **Builder must:** Decide the failed-disarm outcome. Spring is the current behaviour; retry is not decided. Source the rate from the OCR'd Dejenol manual, a Shining FAQ, or a ROM disassembly. Write the outcome into the GDD. Report the in-game disarm key path.
+
+**10. The seer's seed** (desk log line 7; 8:05 PM ET)
+- **Answer:** sw-seer-seed-2.1-analyst.md. DDSeer::Read mixes the hero id into the seed (DDSeer.cpp:746). Save-and-reload before each reading changes only dd.seer.testseed, and this is accepted as the test method in place of a second-hero check. The engineer's runs gave different readings for seeds 9001, 9002 and 9003. Seed 9001 repeats (software report lines 13, 24–31; the meaning of "repeats" was not checked). The analyst ran nothing. The test rows are in Tests/t008_seer_test.py 340–354.
+- **Rule:** no decision. Proposal A is test-only. The report proposes no change to the shared DDGameStore accessor.
+- **Used or not:** Test-side only. In: readings come from the seed, and the player meets the hints. The in-game check is not reported.
+- **Builder must:**
+  1. Adopt Proposal A (test-only, with save-reload).
+  2. Add the missing checks: "Command not recognized"; a seed-0 replay; the day, daily record and hints.
+  3. The developer settles seed 0 on the same day: same or re-roll (the code hashes hero and day, and the test expects "same").
+  4. Confirm whether test save slot 47 uses the same path as backup restore.
+  5. Routing: Producer, QA, Lead.
+
+**11. Same-bandit-once** (desk log line 8; 10:05 PM ET)
+- **Answer:** sw-night-2.1-analyst.md. This is not a blocker, and no live run is needed before QA. The effect can be seen from the score and the log. The guard is real and per creature: DDSceneCreature.cpp:114–118. The first blow on a bandit sets bAttackNoted and logs one attacked:bandit deed. Later blows log nothing. Expected: one blow on a bandit twice gives 30→24 with the guard (×1, −6), and 30→18 without it (×2). Related code: DDSceneCreature.cpp:106–134; DDWatchers.cpp:430–469; score rules watchers.json 15–24 and 519–533. The engineer's executed run is 022107Z (per report; raw log not read). The band-gate option is not settled in the reports.
+- **Rule:** the guard is in the code (per analyst). The answer itself is not yet used.
+- **Used or not:** Code yes; QA row not added. In: yes, the effect shows through the score and the log (per analyst).
+- **Builder must:**
+  1. Add the QA row: strike one bandit twice on a new day, rest, expect ×1.
+  2. Check that re-creation when the hero leaves and returns does not double-count (inferred, not checked).
+  3. Decide the band-gate option.
+  4. Fix the "Nothing you did was noticed" wording (see polish).
+
+**12. First creation needing STR 12** (desk log line 39; 7:32 AM ET)
+- **Answer:** sw-first-start.1-ctp.md is the primary source. Per the analyst (DDGameStore_Play.cpp 147–194), every class needs one stat at 12: STR for Warrior, DEX for Thief, INT for Mage. A no-game bug at 185–192 is fixed; the brief's "150" bug is out of date. The requirements are in rules.json: warrior STR 12 at lines 63–65, thief DEX 12 at 159–161, mage INT 12 at ~248–250. rules.json line 2 says "PROPOSAL" and line 6 says "Numbers for the demo." The GDD says specific requirements are "TBD in testing" (line 134; GDD 453, 632–640), as do work/T007/design/rules.md:25 and work/T008/design/screens.md:437. The reader found no decision in decisions.md or producer_talk.md. The human cost is 6 of 27 points (Dwarf 5, Yeti 4, Elf 7). The test covers one of 20 combinations. The point-buy cap is 27 in code (rules.json; FDDRules::PointBuyLegal; the game refuses 31) but 31 in the design (sw-fights.2-analyst.md lines 7, 12, 46–48). can_pick is unexplained (Thief true; Warrior and Mage false). Lines 577–582 disagree (How 3 against When 3) on whether the alignment and class-mismatch lines show.
+- **Rule:** placeholder, not decided.
+- **Used or not:** Used in code, per the analyst. In: yes, a new player meets the requirement at creation.
+- **Builder must:**
+  1. Decide whether 12 is a decision or a placeholder.
+  2. If it is a decision, record it and update the GDD and screens. If it is a placeholder, label it as one.
+  3. Decide the point-buy cap: 27 or 31.
+  4. Extend the test beyond one of 20 combinations.
+  5. Resolve lines 577–582.
+  6. Explain can_pick.
+
+**13. The interactable's root part** (desk log line 40; 6:27 AM ET)
+- **Answer:** qa-hid-1.1-squad.md. Only ADDSearchStone (DDSearch.cpp:141) and ADDLootPile (DDLoot.cpp:81–82) make their own Body the root. The base constructor makes Mesh the root (DDDemoInteractable.cpp:139–140). Both of those classes leave Mesh and Label behind. The other seven (ADDChest, ADDBodyInteractable, ADDSceneDoor, ADDTalker, ADDTorchBarrel, ADDTorchHolder, ADDTownFigure) do not replace the root. SetRootComponent is called three times, not two. Aim is handled by GetOwnAimPoint (DDDemoInteractable.h:147) and DDLookAimOf (header 177; .cpp 39–76). ADDChest is PROPOSAL code and is not built (DDChest.h lines 1, 8). The verdicts are "likely", from code only. The hero-side focus code (DDDemoCharacter) was not read. The brief, QA log and design doc were not opened.
+- **Rule:** the answer to the desk question is that only two classes replace the root.
+- **Used or not:** Answered; no change made. In: not verified, because the hero side was not read.
+- **Builder must:** When a new interactable replaces the root, keep Mesh and Label working, since both are left behind. Check GetOwnAimPoint and DDLookAimOf against the new root. Decide the root before building ADDChest. Verify aim in play.
+
+**14. The stuck door e13** (desk log lines 10, 21, 24; 12:05 AM, 1:01 AM, 1:15 AM ET)
+- **Answer:** sw-chest-lock-4.1-analyst.md. e13 appears only in the door tests (t008_locks_test.py:202, 215, 239). Those tests pass only because the chest tests run first and leave the hero at Z 100. dd_moves.py:225 and :241 keep the current Z. The cause is that the test places the hero at Z 0 into the room slab (DDFloorMapActor.cpp:520–531, 20 units thick, top Z +10). The test records the hero falling to Z −49 (t008_locks_test.py:86–87). The game's focus check at DDDemoCharacter.cpp:642 (|dZ| ≥ 250) is correct per the analyst. Line of sight is checked at :648. The fix is to put the hero at Z 100. This is a test-side fix, not a game rule.
+- **Rule:** the game rule is not changed. The test is wrong.
+- **Used or not:** No change made yet. In: per the analyst, a player at the correct height can focus the door. A break in play is not reported.
+- **Builder must:**
+  1. Move the test hero to Z 100 in t008_locks_test.py, and stop the chest tests from leaving state for the door tests.
+  2. Re-run e13.
+  3. The answer to the e13 link-fix question (desk log line 10) is not in the files given: the search-and-traps file is not among them.
+  4. Check the "E at chest_03 gives no refusal or pick message" issue (line 10).
+  5. Line 21 asks why the game store is not found after dungeon entry. The reports as I have them do not answer that.
+  6. qa-road-purse.1-ctp.md mentions e13 and e16 (lines 56, 58, 112). Its contents were not checked, and the win may need them.
+
+---
+
+**Polish (not on the rule list; looks and packaging are skipped)**
+- Shop refusal: shop_stock.json con_potion qty 3, no restock. words.json:108 "come back later" is proposed as "No {item} left." (sw-purse-taken). The message goes to the HUD only (DDGameStore.cpp:1322) and likely reaches DDDemoHUD.cpp:72–81 (unconfirmed).
+- "Nothing you did was noticed" after one blow is untrue (day.none, DDMenuShop.cpp:595; screens.md:140).
+- The Back button on the death screen (sw-back-after-death-2.1-analyst.md) is UI.
+- Monster hint names: readable hint names (log line 34). The seer pool at DDTalk.cpp:541 adds god and bandit standings that have no place (DDSeer.cpp:575–590, 612–615). The fix is to keep only bHasPlace (DDTalk.cpp:541). This is wording; the Systems Designer confirms.
+- TalkOffer out parameters (log line 35) are a code tidy-up, not a rule.
+- Desk log lines 44 and 53, and the picture, hand, preview, tools and packaging entries, are not covered here.

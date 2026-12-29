@@ -1,0 +1,17 @@
+[T008-sw-rest-key] agent=development-software-engineer exit=0 error=False turns=5 cost_usd=0.07935488999999998 staged=False permission_denials=0
+ force a rebuild because touching files outside the crew folder needs approval.
+- **Test:** `Tests/t008_rest_test.py` is not written and nothing has been run in the editor.
+- **Report:** `work/T008/software_report_sw-rest-key.md` is written and confirmed with `ls`. It labels everything STATIC and records the build as not confirmed.
+
+OUTPUTS:
+- Code in `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/`: `DDDemoCharacter.h/.cpp`, `DDSceneCreature.h`, `DDMenu.h/.cpp`, `DDMenuShop.cpp`, `DDAmbush.h/.cpp`
+- `Plugins/DelveDeeperContent/Content/Data/words.json`
+- `work/T008/software_report_sw-rest-key.md`
+- Build logs: `work/unreal_logs/build_20261225T165846Z.log`, `build_20261225T165905Z.log`
+
+ISSUES:
+- **Build not picking up changes.** Owner: Producer and Systems Analyst. FACT-FINDERS: development systems analyst, why UnrealBuildTool reports "Target is up to date" with 0 actions after source edits in this WSL-mounted project, and how to force a rebuild.
+- **`DDMenuShop.cpp` changed on disk** after my edit, by another engineer. I did not revert it. Owner: Producer, to confirm both sets of changes are kept.
+- **Systems Designer:** the 25% ambush chance and the "nearby" distance are PROPOSAL values from `rules.json`. Also confirm that Z does nothing in town, since the inn is the town rest.
+- **Narrative Designer:** the five `rest.*` lines in `words.json` are stand-ins.
+- **Next run:** get the build to compile, then write and run the test and the editor log check.

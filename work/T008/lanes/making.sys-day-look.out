@@ -1,0 +1,21 @@
+T008-sys-day-look is waiting its turn. This hour (12:50 PM to 1:50 PM Eastern): 52.1 of 56.7 million tokens (92% of the hour's budget). 5-hour window: 201.9 of about 284 million (71%), resets 3:50 PM. CRAWLING until 1:50 PM, 4 minutes between steps.
+[T008-sys-day-look] agent=development-systems-designer exit=0 error=False turns=22 cost_usd=0.04858625500000001 staged=False permission_denials=0
+928) must come out after the test.
+- The absence floor (scores never drop below the starting value) is not yet confirmed in the code.
+- The dungeon rest's Constitution heal (stat value versus modifier) is still an open question, not an approved rule.
+
+The fix for Switch is a PROPOSAL for the Software Engineer and the Systems Designer to choose: a short retrieval timer that brings the body home at the next day's update, then a test row for Switch → rest → body home → revive.
+
+STATUS: built
+OUTPUTS: work/T008/reviews/systems-day.md
+ISSUES:
+- Software Engineer: make Switch bring the body home (retrieval return path in `AdvanceDay`), remove the two TEMP T007 logs, and add a Switch test row.
+- Software Engineer: mark `give_item` as "chosen, not applied" in the log until gifts are built.
+- QA Tester: retest Switch after the fix; check the absence floor; grep player-facing text for "beggar" and confirm Hobb Teague is named.
+- AI Integration Engineer: correct the Hobb worked example in `work/T008/design/watchers.md` (45→49, one coin).
+- Systems Designer: decide the CON heal reading and the retrieval timer value; both stay open.
+- Producer: the gods' identities and action limits still need the user's approval before they become rules.
+
+FACT-FINDERS: none needed for this review.
+
+REVIEW: reject - the Switch path leaves the dead body in Retrieving with no return path, so a Switch can never revive it (GDD Win and Loss Conditions, Death and Persistent World State); fix and add a test row.

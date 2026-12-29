@@ -1,0 +1,15 @@
+[T008-sw-settings-text] agent=development-software-engineer exit=0 error=False turns=24 cost_usd=0.025391260000000002 staged=False permission_denials=1
+_logs/build_20261228T021833Z.log`: the build log (Result: Succeeded, EXIT=0, DDMenu.cpp compiled).
+
+Checks:
+- Search for "top right", "Settings can" and "Settings … top right" across the project (excluding Binaries, Intermediate, Saved and DerivedDataCache), and across `Plugins/DelveDeeperContent/Content`, which holds the data files. The only hits are code comments in DDDemoHUD.cpp and DDMenuCreate.cpp, which the player cannot read. The Help page text is in DDMenu.cpp, so it is covered by the same edit.
+- One editor build, run in the background as the note asks. It succeeded with no errors. Its log shows DDMenu.cpp compiled, so the new text is in the game. No editor test was run.
+- I could not `ls` the Windows-side project file (the allowlist only covers the crew folder), so I confirmed the edit by search and by the Edit tool's success message. The crew-side report and build log were confirmed with `ls`.
+
+Evidence: EXECUTED for the build (log above). The text change itself is STATIC (inspection and search). Nothing was tested in the editor, and nothing is marked tested.
+
+NOT RUN: the on-screen check of the Settings page wording in the editor. That belongs to QA, and it is also listed in the report's open ISSUES.
+
+ISSUES:
+- QA Tester (through the Producer): look at the Settings page text on screen once, and the pause menu with a hero present (both already listed in the report; not run here).
+- No FACT-FINDERS request: the change is a one-line wording fix with no open question.

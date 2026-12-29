@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "task": "T008",
+  "piece": "day",
+  "author": "development-systems-designer",
+  "status": "PROPOSAL",
+  "evidence": "STATIC",
+  "day_order": [
+    "resolve_rest_or_ambush",
+    "advance_calendar",
+    "return_bodies_due",
+    "encounter_recover_then_suppress",
+    "ask_seven_watchers_once",
+    "write_day_log_and_save"
+  ],
+  "town_rest": {
+    "status": "APPROVED_OVERRIDE",
+    "cost_gold": 0,
+    "heal": "full",
+    "days": 1,
+    "never_fails": true,
+    "applies_pending_levels": true,
+    "lifts_xp_cap": true,
+    "skill_points_per_level": 1
+  },
+  "dungeon_rest": {
+    "status": "PROPOSAL",
+    "days": 1,
+    "ambush_chance_pct": 25,
+    "ambush_only_in_dungeon": true,
+    "good_rest_heal": "10 + CON stat value (GDD fact; stat-value vs modifier is OPEN)",
+    "good_rest_base_heal": 10,
+    "fatigue_restored": "TBD",
+    "good_rest_applies_pending_levels": true,
+    "good_rest_lifts_xp_cap": true,
+    "broken_rest_gives_benefits": false,
+    "broken_rest_advances_day": true,
+    "broken_rest_asks_watchers": true,
+    "ambush_effect": "combat_now_one_group_from_local_table (PROPOSAL)"
+  },
+  "wait_after_death": {
+    "status": "PROPOSAL",
+    "days_base": 6,
+    "days_roll": "d6",
+    "floor_1_range": [7, 12],
+    "advance_calls": 1,
+    "watcher_updates": 1
+  },
+  "suppression": {
+    "status": "PROPOSAL",
+    "per_kill_pct": 10,
+    "per_type_interval_cap_pct": 30,
+    "total_cap_pct": 60,
+    "recovery_pct_of_remaining_per_day": 20,
+    "visit_alone_changes_nothing": true,
+    "respawn_pct_per_day_source": "rules.json respawn.pct_per_day"
+  },
+  "watchers": {
+    "status": "GDD_FACT_with_PROPOSAL_stand_in",
+    "asked_per_day_advance": 7,
+    "groups": {"npc": 3, "god": 3, "faction": 1},
+    "scope": "active_character_only",
+    "score_min": 0,
+    "score_max": 100,
+    "bands": [
+      {"stage": "hostile", "min": 0, "max": 19, "value": -2},
+      {"stage": "threatening", "min": 20, "max": 39, "value": -1},
+      {"stage": "neutral", "min": 40, "max": 59, "value": 0},
+      {"stage": "friendly", "min": 60, "max": 79, "value": 1},
+      {"stage": "allied", "min": 80, "max": 100, "value": 2}
+    ],
+    "timeout_seconds": 15,
+    "retries": 1,
+    "failed_call_keeps_old_score": true,
+    "stand_in_hobb": {
+      "rule": "score_next = clamp(score_prev + clamp(sum(capped deed points) + absent_penalty, -15, 15), 0, 100)",
+      "source": "watchers.json T007-ai-hobb"
+    }
+  },
+  "open_questions": [
+    "CON in dungeon heal: stat value or modifier",
+    "fatigue value and effect",
+    "ambush monster group and first strike",
+    "suppression amounts and recovery meaning",
+    "profiles and deed rules for two NPCs, three gods, faction",
+    "all five model rungs fail: handling TBD"
+  ]
+}

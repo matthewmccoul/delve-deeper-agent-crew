@@ -1,0 +1,6 @@
+{
+  "trap_sprung_pit": "The trap goes off. The floor drops out from under you, a little way, and you climb out at the pit's edge.",
+  "trap_sprung_dart_volley": "The trap goes off. Two darts snap out of the wall, one after the other, and either may miss you.",
+  "disarm_failed_pit": "Your fingers slip and the trap clicks over. The floor drops away a little under you, and you climb out at the pit's edge.",
+  "disarm_failed_dart_volley": "Your fingers slip and the trap clicks over. Two darts snap out of the wall, one after the other, and either may miss you."
+}

@@ -1,0 +1,19 @@
+[T008-sys-fights-look] agent=development-systems-designer exit=0 error=False turns=26 cost_usd=1.3111214 staged=False permission_denials=0
+one argues against the decision:
+- **Dungeon-rest ambush:** it brings one creature per hero level, so two crawlers only arrive from level 2. A level-2 warrior wins 27% without a potion and 73% with one; level 3 wins 55% and 90%. The difficulty ramps up as it should.
+- **Gods placing enemies:** they could put a second crawler near the first. Their limits aren't written yet.
+
+**For the lead:** the point buy matters a lot. A legal DEX-heavy warrior beats one crawler 99% of the time. A minimum warrior with STR 12, DEX 6, CON 6 wins only 63%, and the game doesn't tell the player this.
+
+STATUS: built
+OUTPUTS: work/T008/reviews/sys-fights.md, work/T008/design/fights.md
+
+ISSUES:
+- World Designer: golem B could move about 200 cm away from door e35 if the two golems are seen waking together through `c_3_3`.
+- World Designer and QA: the `hidden_cache` crawler may see through an open door e16 and chase the hero into the bandit camp.
+- QA: play the two golem rooms, the `hidden_cache` crawler and a level-2 dungeon-rest ambush in Unreal. I have not run Unreal.
+- User, through the Producer: the 27-point rule and starting HP are the lead's call. The first fight depends heavily on how points are spent.
+- UI/UX: the player needs some sign that a golem is a "come back later" monster, and the help menu needs advice on spending points.
+- Systems (later): when the gods' limits are written, they should forbid placing a second creature within sight of one already standing at level 1.
+
+REVIEW: approve

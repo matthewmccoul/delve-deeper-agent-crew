@@ -1,0 +1,18 @@
+- [x] software-engineer sw-fixed-walls | timeout: 6000 -> 6:59 PM, needs-revision
+- [x] software-engineer sw-fixed-walls-2 | timeout: 5400 -> 8:04 PM, built
+- [x] software-engineer sw-fixed-walls-3 | timeout: 2400 -> 8:11 PM, built
+- [x] software-engineer sw-fixed-walls-4 | timeout: 2400 -> 8:17 PM, built
+- [x] software-engineer sw-fixed-walls-5 | timeout: 1800 -> 8:20 PM, built
+- [x] software-engineer sw-fixed-walls-6 | timeout: 2400 -> 8:50 PM, built
+- [x] qa-tester qa-fixed-walls | timeout: 3600 -> 9:09 PM, approved
+- [x] software-engineer sw-hidden-door-look | timeout: 5400 -> 9:17 PM, needs-revision
+- [x] software-engineer sw-hidden-door-look-2 | timeout: 5400 -> 9:35 PM, needs-revision
+- [x] qa-tester qa-hidden-doors | timeout: 5400 -> 9:55 PM, rejected: find, open and save/load pass, but my test pinned the hero inside the wall's collision, so "stops the hero", "walk through" and the plain-wall pictures from 250 cm were never really tested
+- [x] qa-tester qa-hidden-doors-2 | timeout: 5400 -> 10:10 PM, approved
+- [x] software-engineer sw-stand-helper | timeout: 2400 -> 10:18 PM, built
+- [x] software-engineer sw-holder-aim | timeout: 2400 -> 11:00 PM, blocked
+- [x] qa-tester qa-holder-aim | timeout: 2400 -> 11:05 PM, running since 11:02 PM
+- [x] software-engineer sw-door-sleep | timeout: 2400 -> 12:44 AM, built
+- [x] qa-tester qa-door-sleep | timeout: 3000 -> 1:04 AM, approved
+- [x] qa-tester qa-door-sleep-2 | timeout: 2400 -> 1:19 AM, approved
+- [x] qa-tester qa-door-sleep-3 | timeout: 1800 -> 1:28 AM, running since 1:19 AM

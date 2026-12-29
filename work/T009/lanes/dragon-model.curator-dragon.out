@@ -1,0 +1,15 @@
+note: the check of the agent files found something, and the run went on with .claude/agents: cross-set duplicate name 'development-producer': .claude/agents/development-producer.md and agent_design/development_candidates/development-producer.md differ; cross-set duplicate name 'development-qa-test-runner': .claude/agents/development-qa-test-runner.md and agent_design/development_candidates/development-qa-test-runner.md differ; cross-set duplicate name 'development-qa-test-writer': .claude/agents/development-qa-test-writer.md and agent_design/development_candidates/development-qa-test-wr
+[T009-curator-dragon] agent=development-asset-curator exit=0 error=False turns=77 cost_usd=3.8623068000000007 staged=False permission_denials=0
+d
+
+I checked that every file exists with Python (sizes), not `ls`, because my Bash is limited to Python.
+
+ISSUES:
+- **Software Engineer, via the Producer:**
+  - The viewer draws the raw mesh with the fire at full size. If Unreal's default pose does the same, the fire will show until an animation plays, so keep `Idle` looping at all times.
+  - Whether the 35% see-through fire looks right in Unreal is untested.
+- **Producer:**
+  - The brief's paths don't include `work/placeholders.csv` or `work/asset_sources.md`, so I wrote neither. Please add the placeholder row: `dragon,work/T009/assets/dragon/dragon.glb,generated,no free dragon asset searched; made new on lead's order,rigged quadruped winged dragon with idle and upward fire breath in style-guide palette; CC0 or CC-BY or owned; FBX or GLB,T009,2026-12-29,open,`. Also add the `self-generated` source and the dragon as `selected` in asset_sources.md, or give me those paths.
+  - The guide's optional independent check (`reference/external_check`) needs node, which my Bash rules don't allow, so it was not run.
+  - Please send the dragon for style review and QA review.
+- **FACT-FINDERS: research team** - Does Unreal's glTF importer show a skinned mesh in its bind pose with joint scales from the file's rest transform? And does it import alphaMode BLEND at baseColorFactor alpha 0.35 as a translucent material? The dragon's fire is hidden by a 0.001 joint scale and made see-through by that material, and neither has been tried in Unreal.

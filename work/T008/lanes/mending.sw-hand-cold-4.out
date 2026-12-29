@@ -1,0 +1,8 @@
+[T008-sw-hand-cold-4] agent=development-software-engineer exit=0 error=False turns=1 cost_usd=0.05837498 staged=False permission_denials=0
+The background colour job (bstdhn4y8) was stopped at its time limit and produced no output. I have not restarted it. The hand colours in the report come from a separate foreground run that finished, so the report does not depend on the stopped job. The report is unchanged.
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-hand-cold-4.md
+ISSUES: (1) Style Guide Agent: judge whether the light hero's hand reads as skin in town daylight; a faint blue cast remains by my sample (blue-minus-red +19, down from +28). (2) Producer: my shopkeeper sample box is unreliable, so the shopkeeper comparison needs a verified box or the Style Guide Agent's look. (3) World / minimap owner: minimap footprint overlaps at 5,2 and 6,4 in the run output (not from this change). (4) The shared editor log was overwritten by other runs, so this run's `skin_write` values are not verified in the log.
+
+FACT-FINDERS: none requested.

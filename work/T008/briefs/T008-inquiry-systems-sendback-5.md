@@ -1,0 +1,6 @@
+piece: chests
+The Style Guide Agent did not approve the treasure chests, for the first time. Its report: `/home/matth/ELVTR-AI-Dev-Course/crew/a8_freeform/work/T008/reviews/style-chests.md`. What it was asked: `/home/matth/ELVTR-AI-Dev-Course/crew/a8_freeform/work/T008/briefs/T008-style-chests.md`. The pictures it judged: `/home/matth/ELVTR-AI-Dev-Course/crew/a8_freeform/work/T008/reviews/pictures/chest_look_shut.png` and `chest_look_open.png` in the same folder. How the chest is built and lit in the game: `DDChest.cpp` in `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/`.
+
+Answer every question in `/home/matth/ELVTR-AI-Dev-Course/crew/a8_freeform/sys_analyst_failure_Qs.md`, in up to two paragraphs each, as that file asks.
+
+From the Producer: my own thought is to make the lining dark, put out the lock's light when the chest is open, and wear the wood and the iron, all as one short job for the Asset Curator and a few lines for an engineer. The thin amber outline around whatever the hero is looking at is a rule for everything a hero can use, and not only for chests, so I would build it once for all of them, as its own piece. The cold, dark stone around the chest belongs to the dungeon and not to the chest. Say so if you see a hole in that.

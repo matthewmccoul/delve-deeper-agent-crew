@@ -1,0 +1,10 @@
+[T008-sw-body-position] agent=development-software-engineer exit=0 error=False turns=6 cost_usd=0.13364591000000003 staged=False permission_denials=0
+ld not close editor windows from here. Please check that none from these runs is still open.
+
+Across the four copies, the body landed at the fall point (0.0 cm off) and 400 cm from the doorway each time. The fix is still only tested by this scripted death, not by a real fight or by QA.
+
+The report and the progress row now say that four runs happened, only the first of them intended, and that all have finished.
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-body-position.md; Source/DelveDeeperTest/DDDemoGameMode.h; Source/DelveDeeperTest/DDDemoGameMode.cpp; Tests/dd_body_position_test.py; work/unreal_logs/build_20261227T055033Z.log; work/unreal_logs/test_dd_body_position_test_20261227T055215Z.log; work/unreal_logs/test_dd_body_position_test_20261227T055304Z.log; work/unreal_logs/test_dd_body_position_test_20261227T055353Z.log; work/unreal_logs/test_dd_body_position_test_20261227T055441Z.log; Saved/Screenshots/T008/dd_body_position_test_results.txt
+ISSUES: (1) four runs of dd_body_position_test.py in all, of which only 055215Z was intended; the other three (055304Z, 055353Z, 055441Z) finished with 9 of 9 PASS each, and none is queued; owner Producer or lead, to check no editor window from these runs is still open; (2) dropped piles filed under "adventurers_hall" (Play.cpp ~816/831), DDLoot, DDMenuPack.cpp ~554 and DDServiceTown HealBodies not traced; owner reader squad (see the FACT-FINDERS line in the report); (3) body-at-fall-point as a GDD rule; owner Systems Designer.

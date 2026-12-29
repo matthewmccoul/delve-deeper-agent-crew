@@ -1,0 +1,18 @@
+[T008-sw-drop-feet] agent=development-software-engineer exit=0 error=False turns=45 cost_usd=0.058234910000000015 staged=False permission_denials=2
+s True and `IsTrapDisarmed` is False.
+- Pictures, all looked at: `Saved/Screenshots/T008/t008_sw_mapmarks_test_001_small_marks_on.png`, `_002_large_marks_on.png`, `_003_small_marks_off.png`, `_004_large_marks_off.png`. In the marks-on large map the loot icon sits beside the hero arrow. In the marks-off pictures the trap mark is gone and the loot icon remains.
+
+**Not done**
+- pick_up failed: the pack and gold did not change and the prompt was empty, so the pile was not the focused interactable. take-torch failed too, so "both marks gone" failed.
+- I made no second run. The notes allow one run per change, and the fault is not yet shown to be the test's own.
+- Not run: the reload check and the creation-page route.
+
+**Issues**
+- Store owner: the dungeon rest in `DDGameStore_World.cpp` (about line 546) stores the raw pawn location without the minus-100 foot offset. Not my file, not changed.
+- Next piece (me): aim the test at the pile before pick-up, then rerun once.
+- Systems Designer, via Producer: where a sprung pit trap leaves the hero. The hero moved from Passage 8,1 to 0,0 and the pile stayed at 8,1.
+- FACT-FINDERS: CTP - Should a hero who springs a pit trap be moved to the pit's edge, and does that move count as leaving the pile behind? This decides whether the marks-off picture is valid.
+
+OUTPUTS: `work/T008/software_report_sw-drop-feet.md`, `Source/DelveDeeperTest/DDGameStore_Play.cpp`, `Tests/t008_sw_mapmarks_test.py`, the four pictures above.
+
+ISSUES: see the list above.

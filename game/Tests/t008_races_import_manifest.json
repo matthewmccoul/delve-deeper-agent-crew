@@ -1,0 +1,178 @@
+{
+ "/Game/T008/dwarf": {
+  "beard_1": {
+   "mtime": 1798236649,
+   "rule": "T006-rig-v4",
+   "size": 1488524
+  },
+  "body": {
+   "mtime": 1798236645,
+   "rule": "T006-rig-v4",
+   "size": 1723220
+  },
+  "clothes_1": {
+   "mtime": 1798236648,
+   "rule": "T006-rig-v4",
+   "size": 3637212
+  },
+  "clothes_2": {
+   "mtime": 1798236648,
+   "rule": "T006-rig-v4",
+   "size": 4517764
+  },
+  "clothes_3": {
+   "mtime": 1798236648,
+   "rule": "T006-rig-v4",
+   "size": 2879256
+  },
+  "face_1": {
+   "mtime": 1798236648,
+   "rule": "T006-rig-v4",
+   "size": 3303516
+  },
+  "face_2": {
+   "mtime": 1798236648,
+   "rule": "T006-rig-v4",
+   "size": 3323508
+  },
+  "face_3": {
+   "mtime": 1798236649,
+   "rule": "T006-rig-v4",
+   "size": 3316956
+  },
+  "hair_1": {
+   "mtime": 1798236648,
+   "rule": "T006-rig-v4",
+   "size": 1812300
+  },
+  "hair_2": {
+   "mtime": 1798236648,
+   "rule": "T006-rig-v4",
+   "size": 1130196
+  },
+  "hair_3": {
+   "mtime": 1798236648,
+   "rule": "T006-rig-v4",
+   "size": 2300196
+  },
+  "hair_4": {
+   "mtime": 1798236648,
+   "rule": "T006-rig-v4",
+   "size": 1361936
+  }
+ },
+ "/Game/T008/elf": {
+  "body": {
+   "mtime": 1798236655,
+   "rule": "T006-rig-v4",
+   "size": 1723112
+  },
+  "clothes_1": {
+   "mtime": 1798236659,
+   "rule": "T006-rig-v4",
+   "size": 4899608
+  },
+  "clothes_2": {
+   "mtime": 1798232067,
+   "rule": "T006-rig-v4",
+   "size": 6468076
+  },
+  "clothes_3": {
+   "mtime": 1798236659,
+   "rule": "T006-rig-v4",
+   "size": 2879264
+  },
+  "face_1": {
+   "mtime": 1798236659,
+   "rule": "T006-rig-v4",
+   "size": 3315320
+  },
+  "face_2": {
+   "mtime": 1798236659,
+   "rule": "T006-rig-v4",
+   "size": 3335312
+  },
+  "face_3": {
+   "mtime": 1798236659,
+   "rule": "T006-rig-v4",
+   "size": 3328768
+  },
+  "hair_1": {
+   "mtime": 1798236659,
+   "rule": "T006-rig-v4",
+   "size": 1812312
+  },
+  "hair_2": {
+   "mtime": 1798236659,
+   "rule": "T006-rig-v4",
+   "size": 1130208
+  },
+  "hair_3": {
+   "mtime": 1798236659,
+   "rule": "T006-rig-v4",
+   "size": 2300208
+  },
+  "hair_4": {
+   "mtime": 1798236659,
+   "rule": "T006-rig-v4",
+   "size": 1361944
+  }
+ },
+ "/Game/T008/yeti": {
+  "body": {
+   "mtime": 1798210573,
+   "rule": "T006-rig-v4",
+   "size": 4854240
+  },
+  "clothes_1": {
+   "mtime": 1798210574,
+   "rule": "T006-rig-v4",
+   "size": 2267612
+  },
+  "clothes_2": {
+   "mtime": 1798199792,
+   "rule": "T006-rig-v4",
+   "size": 4517772
+  },
+  "clothes_3": {
+   "mtime": 1798199792,
+   "rule": "T006-rig-v4",
+   "size": 2879260
+  },
+  "face_1": {
+   "mtime": 1798210573,
+   "rule": "T006-rig-v4",
+   "size": 5037544
+  },
+  "face_2": {
+   "mtime": 1798210574,
+   "rule": "T006-rig-v4",
+   "size": 5058160
+  },
+  "face_3": {
+   "mtime": 1798210574,
+   "rule": "T006-rig-v4",
+   "size": 5051416
+  },
+  "hair_1": {
+   "mtime": 1798199792,
+   "rule": "T006-rig-v4",
+   "size": 1812304
+  },
+  "hair_2": {
+   "mtime": 1798199792,
+   "rule": "T006-rig-v4",
+   "size": 1130200
+  },
+  "hair_3": {
+   "mtime": 1798199792,
+   "rule": "T006-rig-v4",
+   "size": 2300200
+  },
+  "hair_4": {
+   "mtime": 1798199792,
+   "rule": "T006-rig-v4",
+   "size": 1361940
+  }
+ }
+}

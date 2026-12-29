@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "version": "0.1",
+    "task": "T008",
+    "piece": "seer",
+    "author": "development-narrative-designer",
+    "status": "PROPOSAL, not approved by the user",
+    "inputs_read": "work/T008/briefs/T008-narr-seer-hints.md; work/T008/reviews/systems-seer.md; seer_lines.json (as it stands in the DelveDeeperContent Data folder, shape and blanks); temp notes t008-hobb, t008-walls, t008-debug-readout",
+    "evidence": "STATIC (text written and checked for shape and forbidden words; not heard or read in game)",
+    "speaker": "seer_npc",
+    "shape_note": "Same shape as seer_lines.json. Monster, body and chest are lists keyed under hints. Standing is nested one level: hints.god_standing and hints.faction_standing, each keyed by stage. Stage names are the keys only, never in the text.",
+    "blanks": "Only {direction} and {distance}, the blanks her file already uses. No new blanks. The game fills them from current state. No stage name, no number, and nothing about who the Mysterious Figure serves.",
+    "merge_note": "Merge by key. hints.chest repeats the three lines already in seer_lines.json unchanged, so a merge that replaces by key gives the same text. Her existing hints.ore_lift, hints.hidden, hints.boss and hints.stairs_up are not changed here.",
+    "open": "Standing lines wait on the god and faction data from the AI pipeline (review gap G1). Until the game can read a stage, the engineer decides which list to offer; this file does not decide it."
+  },
+  "hints": {
+    "body": [
+      "A body lies to the {direction}, {distance}. Someone's, and not long cold.",
+      "The cards show a fallen one to the {direction}, {distance}. Their gear is still on them.",
+      "Something lies still to the {direction}, {distance}. The cards say it has been waiting for you."
+    ],
+    "monster": [
+      "Something with teeth prowls to the {direction}, {distance}. Keep your light low.",
+      "A monster stirs to the {direction}, {distance}. It is awake, and it is hungry.",
+      "The cards show a beast to the {direction}, {distance}, moving about. Don't walk in blind."
+    ],
+    "chest": [
+      "A chest sits to the {direction}, {distance}. Shut or open, I can't tell.",
+      "I see a chest glinting {distance}, toward the {direction}.",
+      "The cards show a chest somewhere to the {direction}, {distance}. Only roughly."
+    ],
+    "god_standing": {
+      "hostile": [
+        "The gods have turned their eyes from you, and not kindly. Walk careful.",
+        "Something above has marked you for trouble. I can feel the chill of it."
+      ],
+      "threatening": [
+        "The gods are watching you sideways, and not with a smile.",
+        "There is a frown on the gods' side of things. Mind your steps."
+      ],
+      "neutral": [
+        "The gods have not made up their minds about you. They are still looking.",
+        "Nothing above has taken a side in you yet. The cards shrug."
+      ],
+      "friendly": [
+        "A god has a soft spot for you. Don't waste it.",
+        "The gods are minded to help you, a little. The cards like your luck."
+      ],
+      "allied": [
+        "The gods stand near you. The cards have not shown me a clearer sky.",
+        "Something above has taken you under its wing. That is rare, and the cards are glad of it."
+      ]
+    },
+    "faction_standing": {
+      "hostile": [
+        "The toll crew has a knife out for you, and they have been waiting for you to walk by.",
+        "The bandits would rather see you in a ditch than at the toll. The cards are sure of it."
+      ],
+      "threatening": [
+        "The toll crew eyes you hard. They want their coin, and they want it now.",
+        "The bandits are sour toward you. Keep your purse close."
+      ],
+      "neutral": [
+        "The bandits don't know what to make of you yet. They are not sure whether you are prey.",
+        "The toll crew shrugs at you. You are just another face at the stair."
+      ],
+      "friendly": [
+        "The toll crew speaks well of you. That is rare, and it is worth something.",
+        "The bandits think you are worth a nod. Some of them, anyway."
+      ],
+      "allied": [
+        "The toll crew would lift the chain for you. Ask kindly, and they will let you through.",
+        "The bandits count you as one of their own. That is a rare thing, and they are proud of it."
+      ]
+    }
+  }
+}

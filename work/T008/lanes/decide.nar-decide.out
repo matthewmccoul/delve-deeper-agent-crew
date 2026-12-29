@@ -1,0 +1,17 @@
+[T008-nar-decide] agent=development-narrative-designer exit=0 error=False turns=21 cost_usd=0.883714 staged=False permission_denials=0
+lso goes against "someone is always watching". It will be replaced by three quiet lines, chosen by the day number:
+- "The town goes about its morning. If anyone marked what you did, they are keeping it to themselves."
+- "Smoke from the chimneys, carts at the mine mouth. Nobody has a word for you this morning. That is not the same as nobody watching."
+- "A quiet morning. The shop unbolts its door, Hobb counts his coins, and the drain says nothing. Whatever was seen is being kept."
+
+**To build (tiny, Software Engineer):** change that one string in `DDMenuShop.cpp` at line 600. The old wording was the Producer's, not the lead's, so the crew can change it.
+
+The file also has three checks for QA.
+
+STATUS: built
+OUTPUTS: work/T008/design/decisions-words.md
+ISSUES:
+- Software Engineer (through the Producer): build the three small changes above. The god gift and morning page decisions in `work/T008/design/decisions-words.md` list the file and line for each.
+- Narrative Designer, next run: once these are built, move the four gift lines and three quiet lines into `watcher_lines.json`. Replace the unused `loot_for` lines for Brannoc and Vauthe, which name the item. The brief did not let me edit that file.
+- Systems Designer: a band move that lands on neutral still has no morning line of its own. The new quiet lines cover it for now, but it is still an open rule.
+- User, through the Producer: the god identities (Brannoc, Quill, Vauthe) are still PROPOSAL, waiting for the user's approval.

@@ -1,0 +1,96 @@
+Run folder: C:/src/Rep-One/fact_finders/reader_squad/runs/2026-12-27_01-40-AM_ET_2
+6 readers assigned, 6 reader runs, $0.1367, 410 seconds
+Biggest step, in tokens: Manager 71374, reader run 1 22711, reader run 2 28359, reader run 3 9229, reader run 4 22040, reader run 5 23337, reader run 6 4884
+
+# Demo_Homestretch_review #1, mission 2: what the game-rule code actually does
+
+**Scope:** The 15 rules were checked against the DelveDeeper source (DDTalk, DDServiceTown, DDWatchers, DDWatchersAll, DDMenu, DDMenuPending, DDMenuCreate, DDMenuPack, DDDemoHUD, DDTestInput) and the GDD extract (lines 1-830). Line numbers are source lines. "Not in files read" means the behaviour is not in the squad's assigned ranges. It does not mean the project lacks it.
+
+## Table
+
+| Rule (GDD lines) | In code? | Where | What is missing |
+|---|---|---|---|
+| 1. XP cap one point below the second level up; lifted by a successful rest (246-253, 221-223) | partial | DDMenuPack.cpp 180-187: cap shown via XpCap(SelLevel) at 181; "X / Y for next level" from XpForNextLevel at 184; "X, top level" at 185-187. Warning "XP paused. Rest to gain your next level." at 198-202. DDDemoHUD.cpp NextLevelXp 156-163 returns XpCap(Level-1)+1 and -1 at top level. DDServiceTown.cpp RestAtInn 72-100 calls UDDGameStore::InnRest (89); its comment (84-85) says InnRest lifts the cap. | No code in the files read stops XP at the cap; the cap is display only. Cap values are in FDDRules::XpCap / rules.json (not read). The rest lift is only claimed by a comment. The comments at DDMenuPack 180 and DDDemoHUD 154-155 say "the next level"; the arithmetic and the 150-for-level-1 example fit the GDD only if XpCap(L) is one below the second level above L (level 1 caps at 499 when level 3 needs 500). No off-by-one was confirmed; the wording is loose. HUD line 209 prints -1 at top level. |
+| 2. Choosing which class earns XP; taking a second class; highest-value rule (302-316) | partial | DDMenuPack 166-178 (selected class level and XP); 169-172 and 197 (total XP); 234-243 (best max HP/MP across held classes); 275-283 (proficiency if any held class has it). DDMenuCreate: one class at creation (FCreateForm::ClassId, single name, line 50; class required, 179), matching 302-304. DDDemoHUD DrawStatPanel 165-212 uses the selected class. | No control found for choosing which class earns XP until the next rest (305-307). No code adds a second class or checks its stats, race, and alignment (252-253). XP routing to classes is in code not read. |
+| 3. One skill point per level on any of six stats, up to race FinalMax (312, 186-188, 299-300) | partial | DDMenuPack 203 (points shown); 209 (race max Race(Ch.Race).FinalMax); 214-222 ("+" disabled with no points or at max); 226 (SpendSkillPoint). DDServiceTown 92-96 plays a level-up sound when SkillPoints rise on rest. | The one-point-per-level grant is not in the files read (presumably UDDGameStore::InnRest). SpendSkillPoint body is outside the range. Race FinalMax values are in race data not read. The six-stat list is not checked. |
+| 4. Rest restores 10 + Constitution HP up to max; dungeon ambush cancels the benefits; the rest attempt advances the day (221-229, 161-167, 755-756) | partial (display and town entry only) | DDServiceTown 72-100 RestAtInn → Store->InnRest (89); the dungeon refusal (84-85) keeps dungeon rest rules in the store. DDMenuPack 233 (ConMod); 247-248 (max HP and mana display). | The heal amount is not in the files read. The comment at DDServiceTown 84-85 says "full heal", which does not match "10 + Constitution, up to max". Unresolved; InnRest is outside the range. No ambush check or cancellation found. The day advance is claimed only by a comment. |
+| 5. Flee: one free attack per enemy; very low XP (267-269) | no | Not found in files read. | All flee, free-attack, and combat XP logic. The GDD gives no number for "very low". |
+| 6. Negotiation outcomes; XP once per stage per group (263-264, 270-283, 766-768) | partial | DDTalk.cpp TalkDo 368-521: PayOnce (171-176) with keys stage_%d (496), peace_%d (+5, 453), hint_%d_%s (+10, 468), loot (+10, 479). XpPaid stored per hero per group (TalkOf 122-132). TalkCan 303-365 gates peace (threatening), dungeon (neutral), and loot (friendly); roll clamped 5-85. Save and load: TalkToJson 193-224, TalkFromJson 226-266. TalkStruck 524-531; TalkLootTaken 534-538. | Group-key match unresolved. Numbers() (84-85) maps cave_crawler→mon_1, ore_golem→mon_2, mine_wraith→mon_3, bandit_faction→bandits. GroupOf (188-190) returns the raw monster id for non-bandit monsters. TalkDo's Likes/Dislikes lookups (425-426) use Id, and where Id comes from was not traced. If it is the raw id, those three monsters would miss their mon_N keys. Reward values are hard-coded. Built-in talk numbers are hard-coded at 24-29 and 61. "More XP than combat" (766-768) cannot be compared; combat XP is not in the files read. |
+| 7. Haggle once per in-game day (323-324) | partial | DDTalk.cpp TalkOffer 285-300 calls HagglePriceFor(..., true) at 297. | No once-per-day gate in the files read. HagglePriceFor is outside the range. The daily gift limit (326-329) is a different gate. |
+| 8. Healer heals all afflictions for gold; revival with a small chance of losing 1 Con or permanent death (325-327, 761-764) | partial | DDServiceTown HealBodies 102-149 calls UDDGameStore::ReviveCharacter (126) and ignores its result; comment at 123 says the fee comes from the dead character's purse first; coin sound 142-146 includes permanent death. OpenHall 161-169 opens "creation". | No affliction-heal function in the files read. The revival chance, Con loss, and permanent-death roll are inside ReviveCharacter (outside range). The call site ignores the result, so any failure message must come from inside that function. Healer prices are TBD in the GDD (761-764); no price values found. |
+| 9. Magic key opens one lock, once (328-329, 292) | partial | DDMenuPack 545-546 (key excluded from Use); 334-337 ("Opens one lock, once"); 710 (hotbar candidate). DDTalk CategoryOf 110-120 classifies open_lock_once items as "key". DDDemoHUD DrawQuickBar 328-335 includes open_lock_once keys on the hotbar; the Spells page filter does not, so a key may show on one and not the other. | The lock-opening action and the one-use consumption are not in the files read. Locked-door outcomes (picked, unlocked by magic, or broken; 292) are not found. |
+| 10. Four door types (plain, secret, locked, stuck); three trap effects; search formula inputs (56, 289-292) | no | Not found in files read. Visual traces only: DDDemoHUD DDDoorLeafOf 412-424 and DDOutlineBounds 530-551; trap prompt "E  Disarm the plate" 771-780 via DDTraps::NoticedPlateActorNear (772). | Door-type handling, trap effects, and search (Int, Wis, level, class per 289-290; formula TBD in GDD). The disarm handler is outside the range. |
+| 11. Gear and gold stay with the dead body; Wait advances time with one update for the whole wait (332, 46-47, 224-232, 339-342, 755-756) | partial | Gear: DDMenuPack Equip 526-531, Use 550-555, Unequip 491-496, Drop 573-578; worn items cannot be dropped (479-482); no gold on the pack page. Gold: DDServiceTown comment 123 implies the purse stays with the body until a revival fee is taken. Watchers: DDWatchers AssessAll 925-941 is the once-per-night watcher update, not a Wait. | The body-loot and gold-on-body logic is not in the files read. No Wait handler, search-until-found, or one-update-per-wait logic found. |
+| 12. Autosave continuous, with its contents; backups (656-662, 343-345) | partial | DDMenuCreate DoBegin 681: Store->AutosaveNow() after character creation; failure logged only (683). DDMenu GetSaveRows 195-220 (bHasAutosave from S.bReadable, 210). Save page rows 1002-1004 show "Autosave: <label>" or "No autosave". "Load autosave" always shown (1016-1017) with no enabled condition. Autosave-load confirmation text at 590 and 620. Talk and watcher state have their own JSON: TalkToJson 193-224; WatchersToJson/FromJson 1079-1164. | What AutosaveNow writes, and when it fires, is outside the range; the only call in the files read is at creation. Whether talk and watcher JSON enter the autosave is not verified. Continuous autosave is not found beyond creation. Backup create and restore are not found in the files read. |
+| 13. Seven watchers on stand-in code, with room for an API; score bands of 20 (347-348, 372-373, 649-652, 703-714, 609-612) | partial (seven ids and bands in code; the API slot is a stub) | Seven ids in MorningPath DDWatchers 418-427: hobb, shopkeeper, mysterious_figure, god_good, god_neutral, god_evil, bandits. Live stand-in path: FDDStandInMind::Assess 1007-1022 → StandInAnswer 617-668. AssessAll 925-941: JudgeOne runs first; AssessOne (stand-in) runs only if JudgeReady is false or JudgeOne fails. API slot: FDDAnthropicMind::Assess 1036-1045 (stub). DDJudge::Judge anthropic branch DDWatchersAll 276-282 fails before any network call. MindFor 678-681 picks the API slot only if mind_setting is "anthropic". Bands: BandOf 525-529 (five bands of 20, capped at band 4); StageOf DDWatchersAll 129-136 (thresholds 20/40/60/80; config overrides 168-171). Clamps: score 0-100 (345); move ±15 (344). | No request to any API is built. The seven-watcher count is not enforced in code: LoadConfig (DDWatchersAll 258-262) needs at least one watcher; the count is in watchers.json (not read). No timeout, retry, or five-model fallback code in the files read (GDD 649-652, 703-714); the 15 s timeout and fallback exist only in the comment at 1029-1035. All-fail decision (711-713) not implemented. Late async answers are dropped (DDWatchers 719-720). LoadConfig failure sets GLoaded (487-509) with no retry. Defaults hard-coded: start 45, move 15, per-night cap 1 (DDWatchers 124-127, 145). |
+| 14. Bandit boss toll by standing; allied passes, hostile attacks; any way down the descent wins (385-390, 773-774) | no (toll and descent rule not found; standing inputs exist) | Standing input: DDWatchersAll stand-in boss standing 333-341 (uses R.BossScore only if R.bHasBoss). DDWatchers 803-804 bans bandit_boss from god gifts. Win page DDDemoHUD 819-836 draws when Director->IsDemoOver() (821), lines from WinPageLines() (824). | Toll payment, passage by standing, hostile attack, and the descent-wins check are not in the files read. The bHasBoss setter is outside the range. Whether IsDemoOver ties to the descent is not verified. |
+| 15. Hotbar; message log; help menu (396-411, 799) | partial | Hotbar: DDDemoHUD DrawQuickBar 319-362 (six slots, keys 1-6 at 321 and 349; spells 324-327; consumable pack items 328-335; equipment icons 340-348). Menu note: DDMenuPack 724-725 "No buttons: the places fill by themselves". Log: DDDemoHUD BindStore 59-70; OnStoreMessage 72-81 keeps 50 lines (MaxStored 76); DrawHUD 882-937 draws store LogLines (906), wraps at 56% width (909-919), dims older rows (920-924), caps at 12 rows (925-927). Help: DDMenu PressHelpTab 526-530; help tab in the tab column 848-867; HelpTabBody 1072-1075 and BuildHelpPage 1077-1107 with five tabs wired (1091-1095: Keys, The game, Town, Dungeon, Death). | No number-key press handling in the files read (DrawHUD 838-847 calls DrawQuickBar only). Which events are written to the log is outside the range. Help body text depends on words.json keys ui.help.<tab> (1074), which were not checked. The HUD strip at 709-710 is fixed text, not the help menu. |
+
+## Stubbed or temporary code
+
+- **FDDAnthropicMind::Assess** (DDWatchers.cpp 1036-1045): stub. It always reports "not set up". It is live only when mind_setting is "anthropic" (MindFor 678-681). The intended design in the comment (1029-1035) uses a key from an environment variable; no key value is present.
+- **DDJudge::Judge anthropic branch** (DDWatchersAll.cpp 276-282): fails before any network call, so every watcher night falls back to the stand-in.
+- **Stand-in watcher logic marked TEMPORARY**: DDWatchers.cpp 672 ("TEMPORARY, for testing only") and 1005 ("TEMPORARY"). This is the live decision path (1007-1022 and 617-668).
+- **DDLogTalkerFrame** (DDDemoHUD.cpp 474-528): comment 471-473 reads "T008 outline measure ... TEMPORARY: remove before run 2". It is called from DrawHUD at 800-804 whenever an ADDTalker is outlined. No #if guard is visible in 469-476 or 796-807, so it appears to run in the normal draw path. Compile-out status is not confirmed.
+- **DDMenuPending.cpp**: comment only; the creation stand-in was removed (T007).
+- **Status headers**: DDMenuPack, DDWatchers, and DDWatchersAll say "written, NOT built, NOT tested". DDTestInput says "built (compiled in T007 editor build); not run".
+
+## Hard-coded or placeholder values
+
+- Talk: peace +5, hint +10, loot +10 (DDTalk 453, 468, 479); built-in talk numbers at 24-29 and 61; roll clamp 5-85. Daily gain cap min(100, 20*(band+2)-1) at 162-169 (not a listed rule).
+- Watchers: defaults start 45, move 15, per-night cap 1 (DDWatchers 124-127, 145); band thresholds 20/40/60/80 (DDWatchersAll 129-136).
+- Creation: races Human, Elf, Dwarf, Yeti (DDMenuCreate 453-456); genders Male, Female, Other (468-473); body names body_m and body_f (389, 393, 431, 435, 479, 481). The comment at 34-36 ("Human only") is stale.
+- HUD: HealthWord thresholds 0.8, 0.5, 0.2 (DDDemoHUD 38-45, marked PROPOSAL); MaxRows 12 (925); torch bag 4.0 s (854); icon path /Game/T007/Icons/icon_%s (127); person box sizes (448, 461, 468); map hide on "TownLevel" (743).
+- PROPOSAL labels: miss-chance line with zero DEX and armour (DDMenuPack 244-249); god gift lists (DDWatchers 149, 786-789); friendly blur split (DDWatchers 1169).
+- Test output folder Saved/Screenshots/T008 (DDTestInput 443).
+
+## Present in a menu but not wired, or player-visible problems
+
+- **Developer buttons on the player Save & Load page**: "debugSAVE" (save_debugsave → PressDebugSave) and "debugLOAD" (save_debugload → PressDebugLoad) at DDMenu.cpp 1034-1038.
+- **Debug saves**: only slot 1 (DDMenu 212-216, 236). DoDebugSave (547-559) logs only (552, 556), so the player sees nothing. PressLoadDebugSave uses NewestDebugSaveId, which is always "1" (609-637), and warnings go to the log only (615).
+- **"Load autosave"** is always shown (DDMenu 1016-1017), with no check for whether an autosave exists.
+- **QuitGame** is unbound (DDMenu 189 comment). Quit() falls back to FPlatformMisc::RequestExit(false) (772-782, line 780).
+- **Death and creation paths**: Esc cannot close the death page (463-466) or creation opened from death (469-472). PressBack (521-524) does not check bCreationFromDeath, a possible gap. The creation Back button does check it (DDMenuCreate 756-773; 766 and 770).
+- **Creation class buttons** are always enabled (DDMenuCreate 566-568); FirstProblem (169-193) blocks Begin instead.
+- **Say** (DDServiceTown 18-27) is not called anywhere in the file.
+- **Allied shopkeeper line** is not wired (DDWatchers 968 comment).
+- **Buy and sell** in DDServiceTown defer to ShopBuy and ShopSell (outside range).
+- **HUD hint strip** (DDDemoHUD 709-710) is fixed text only.
+
+## Code paths that look unreachable from normal play (files read only)
+
+- **DDTestInput.cpp 17-474**: the whole file is inside `#if !UE_BUILD_SHIPPING` (17 to 474). Console commands: dd.key (178-228; registered 448-451), dd.click (230-395; 453-456), dd.type (397-429; 458-461), dd.form (432-436; 463-466), dd.shot (440-446; 468-471). DDDumpCreationForm is declared at 38 and called at 435. Shipping builds exclude these; non-shipping builds reach them only through the console.
+- **DDMenuCreate.cpp**: GDebugForm (706-708) and DDDumpCreationForm (803-824), both under `#if !UE_BUILD_SHIPPING` (dd.form).
+- **DDWatchersAll.cpp**: ParseAnswerJson (447-484) and CallLogLine (486-503) have no callers in the files read.
+- **DDWatchers.cpp**: PickLine (247) and DeedCountedToday (265) have no callers in range.
+- **DDMenuPending.cpp** (1-2): comment only.
+- Not unreachable, but gated: the win page (DDDemoHUD 819-836) shows only when IsDemoOver() is true.
+
+## Unresolved: outside the read ranges, not confirmed absent
+
+- UDDGameStore::InnRest (heal amount, cap lift, skill-point grant, ambush)
+- UDDGameStore::ReviveCharacter (revival chance, Con loss, permanent death, fee)
+- HagglePriceFor (once-per-day gate)
+- ShopBuy and ShopSell
+- FDDRules::XpCap, XpForNextLevel, and rules.json values
+- SpendSkillPoint
+- watchers.json (the seven entries)
+- DDRules monster ids (the mon_N key match in rule 6)
+- AutosaveNow and the autosave contents; UDDGameStore::NoteDeed callers
+- DDTraps, lock and door code, the search formula, flee, Wait
+- The bHasBoss setter; DDSeer and HobbRumour
+- words.json ui.help.* keys
+- DDOutlineScreenBox, the rest of its body
+
+## Points checked against the exact source lines
+
+- DDMenuPack 176-187: XpCap and XpForNextLevel display, as in rule 1.
+- DDDemoHUD 150-165: NextLevelXp. The formula and the 150-for-level-1 example fit the GDD's second-level-up cap. No off-by-one confirmed.
+- GDD 244-253: the level-1 example (cap 499, level 3 at 500) is the GDD rule.
+- DDServiceTown 72-100: the "full heal" comment conflicts with the GDD's 10 + Con wording; unresolved.
+- DDTalk 80-90, 186-191, 398-431: monster key mapping, GroupOf, and the Likes lookup. The mismatch is unresolved (rule 6).
+- DDWatchers 416-429: the seven watcher ids match GDD 347-348.
+- DDWatchers 923-941 (AssessAll): one path per watcher per night.
+- DDMenu 1012-1040: the debugSAVE and debugLOAD buttons exist on the player page.
+- DDDemoHUD 469-476 and 796-807: no #if guard around DDLogTalkerFrame in the lines read.
+- DDTestInput 14-19 and 470-475: the shipping guard covers the whole file.

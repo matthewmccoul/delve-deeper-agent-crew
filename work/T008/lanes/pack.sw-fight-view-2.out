@@ -1,0 +1,10 @@
+[T008-sw-fight-view-2] agent=development-software-engineer exit=0 error=False turns=113 cost_usd=0.16146892999999998 staged=False permission_denials=1
+emoCharacter.cpp (game tree, `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/`); Tests/t008_fight_view2_test.py; results `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Saved/Screenshots/T008/t008_fight_view2_results.txt`; pictures `t008_fight_view2_002_sw_fv2_golem_word.png` (same folder)
+ISSUES:
+- Software Engineer: re-run once with a crawler word picture under `sw_fv2_crawler_*` before this is seen-working. The crawler word did not appear in the run.
+- QA: judge the frame, the edge, the word position and the golem walk. The golem walk failed (1573 cm short); the golem was teleported.
+- Producer/lead: combat-only wider FOV (analyst ISSUE 2); golem height in cm (analyst ISSUE 5); fire the tilt at reach (analyst Proposal B) or at fight start (brief wording; I followed the brief); frame cut for doors and plates; whether the message feed (lower-left) covers the frame.
+- Producer: the stray first copy of the report at `/mnt/c/src/a8_freeform/work/T008/software_report_sw-fight-view-2.md` is mine and should be deleted by someone allowed to edit that tree.
+- The helper's pictures (`_001_sw_float_miss`, `_003_sw_float_hit`) use the helper's names, and which fight they show is unclear ("side=crawler").
+
+FACT-FINDERS: Development Systems Analyst - please check the posed-bone frame and the tilt-to-body-centre (is the 80% hide rule right, and should the frame cut apply to doors and plates?), and the missing crawler word picture, because the helper's float labels make the run hard to read.

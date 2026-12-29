@@ -1,0 +1,11 @@
+[T008-sw-holder-aim-2] agent=development-software-engineer exit=0 error=False turns=84 cost_usd=0.14156889000000003 staged=False permission_denials=2
+rning, no errors.
+
+I did not start a third run because this job is past its 1800-second stop limit. The next step is a settle wait before the 90 cm measurement and one extra log row for the pawn position after the teleport, then one more run. QA's full check comes after that.
+
+The report is at `work/T008/software_report_sw-holder-aim-2.md`. It includes a FACT-FINDERS line to the Systems Analyst on the focus and the stand position.
+
+STATUS: needs-revision
+OUTPUTS: work/T008/software_report_sw-holder-aim-2.md; Source/DelveDeeperTest/DDTorchHolder.cpp; Source/DelveDeeperTest/DDTorchHolder.h; Tests/dd_moves.py; Tests/t008_holder_aim_test.py; work/unreal_logs/test_t008_holder_aim_test_20261228T041213Z.log; work/unreal_logs/shots/test_t008_holder_aim_test_20261228T041213Z/; work/unreal_logs/build_20261228T040639Z.log
+ISSUES: (1) 90 cm stand check failed at 112.4 cm, probably momentum after the teleport; owner Software Engineer, fix in the test setup and rerun. (2) `stand_in_cell` left the pawn far from the cell centre; cause unexplained; owner Software Engineer. (3) Focus None at 112 cm inside reach; owner Systems Analyst / QA. (4) Cup and eye heights unknown; owner Systems Analyst / World Designer.
+FACT-FINDERS: systems analyst - Why is the game's focus None for an empty holder 112 cm away, inside reach 170, when the aim point lands 9 cm from the holder origin? Is the sight trace blocked, or is focus only set once the pawn has settled? The holder-aim fix only works if focus lands.

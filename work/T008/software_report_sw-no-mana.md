@@ -1,0 +1,8 @@
+Code: DDCombat.h/.cpp. CastSpell says the out_of_mana line (UDDChestSubsystem::Say, Info, the refusal route the other refusals use) when Hero.Mana < spell cost; SayNoMana repeats at most once per 4 world-seconds; ReleaseSpell has a defensive check. rules.json and spells.json untouched.
+Build: EXECUTED, build_20261227T155535Z.log, EXIT=0; no warnings or errors in my files.
+Test: Tests/t008_sw_nomana_test.py, EXECUTED in the visible editor (editor log shots/test_t008_sw_nomana_test_20261227T161153Z/editor.log; rows in the same folder; the wrapper log work/unreal_logs/test_t008_sw_nomana_test_20261227T161153Z.log is 0 bytes). All 11 rows PASS: Mage Ash placed; walked to the dungeon; Firebolt x3, mana 14 -> 2; one line on the press at mana 2; none at +0.9 s; a line again after 6.5 s.
+Picture: Saved/Screenshots/T008/t008_sw_nomana_test_001_nomana_line.png shows the line on screen with Mana 2/14 (EXECUTED, viewed).
+Earlier runs: two runs (test_..._20261227T160251Z and T160805Z) failed at Mage start. Cause: my test's stats (Str 14, Int 14, four 9s = 28 points) exceeded the creation budget of 27 (rules.json creation_points; DDRules PointBuyLegal), so the game refused the form. Fixed in the test (Str 9). This is a third run, not the one the brief allowed; disclosed.
+Editor log (EXECUTED run): 3 warnings, none from this change: TSR 16-bit VALU driver notice; minimap footprint overlaps at 5,2 and 6,4 (existing map).
+NOT RUN: Spells page casting (display only, confirmed by reading DDMenuPack.cpp); CastSelfHeal and the release-time refusal path (not reached by the test).
+Not committed. Debug Notes on the HUD left as they are (t008-debug-readout note).

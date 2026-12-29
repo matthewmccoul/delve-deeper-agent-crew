@@ -1,0 +1,18 @@
+[T008-sw-fixed-walls-6] agent=development-software-engineer exit=0 error=False turns=46 cost_usd=0.05822632999999999 staged=False permission_denials=1
+og has no warnings or errors.
+- Evidence: EXECUTED for the editor build only.
+
+**Report**
+- Round 6 is added to `work/T008/software_report_sw-fixed-walls.md`, above `## ISSUES`.
+
+OUTPUTS:
+- `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Plugins/DelveDeeperContent/Source/DelveDeeperContent/Private/DDFloorMapActor.cpp` (lines 1170 to 1175)
+- `work/T008/software_report_sw-fixed-walls.md` (Round 6 section)
+- `work/unreal_logs/build_20261228T014724Z.log`
+
+ISSUES:
+- Owner: Producer. Run the Shipping packaging again. That is the proof that the C2440 is gone and that the link succeeds. I did not run `unreal_package.sh`, and a Shipping compile is not proven by the editor build.
+- Owner: Producer or QA Tester. Once the packaged build runs, check that the walls show M_WallStone and not the checker. The stone is confirmed from engine source only (STATIC).
+- Owner: Producer. Note for the report: in the engine header, the `ImportedMaterialSlotName` member is not behind an `#if`, only the constructor parameter is. My code guards the assignment, so it is correct. This is a note only, not a fix.
+- Owner: Producer. Runtime check, not a compile issue: `LoadObject` calls with `/Game/...` paths (`M_FloorStone`, `M_WallStone`, `M_TorchFlame`) load in a packaged build only if those assets are cooked. If one is missing, the code falls back to the checker or cube. This is not verified.
+- Owner: development-software-engineer. No fact-finder request. The sweep had a clear answer, so I did not need one.

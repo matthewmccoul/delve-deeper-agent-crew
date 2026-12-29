@@ -1,0 +1,11 @@
+[T008-sw-preview-5] agent=development-software-engineer exit=0 error=False turns=92 cost_usd=0.12637910999999996 staged=False permission_denials=2
+w_preview_probe_test.py` calls the removed `ProbeNow` and is obsolete. Please retire it.
+- `Source/DelveDeeperTest/DDCreatePreviewProbe.cpp` is empty but still in place. I have no delete tool, so please remove it.
+- The brief says the picture is squeezed into a 320 x 480 box. It is not: that box is already 2:3, the same as 512 x 768. I made no size change. The brief's swatch row is also not in `DDMenuCreate.cpp`.
+- FACT-FINDERS: Development Systems Analyst - Does the human hero's skin tint match the highlighted lightest skin square? The screenshot is too small to tell, and the skin tint may be hidden by the lighting. If it does not match, should the lights or the tint be changed?
+
+Report: `work/T008/software_report_sw-preview-5.md`. Pictures: `Saved/Screenshots/T008/sw_human.png` and `sw_yeti.png` (both confirmed present).
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-preview-5.md; Saved/Screenshots/T008/sw_human.png; Saved/Screenshots/T008/sw_yeti.png; Saved/Screenshots/T008/t008_sw_preview_test_results.txt; work/unreal_logs/build_20261227T122159Z.log; work/unreal_logs/test_t008_sw_preview_test_20261227T122307Z.log
+ISSUES: Skin match unconfirmed (Systems Analyst, see FACT-FINDERS above). Stale probe test and empty `DDCreatePreviewProbe.cpp` to remove (Producer). Duplicate build start (my mistake; both succeeded). The 320 x 480 box is not squeezed, so no size change (Producer to confirm). Hair arrow and skin swatch NOT RUN. Pause redraw not visible in these two frames.

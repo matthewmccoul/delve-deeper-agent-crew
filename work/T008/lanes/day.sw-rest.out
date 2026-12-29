@@ -1,0 +1,11 @@
+[T008-sw-rest] agent=development-software-engineer exit=0 error=False turns=119 cost_usd=0.14676161 staged=False permission_denials=3
+ent belongs in the suppression key.
+- How respawn chance combines with suppression. My reading is RespawnPct × (1 − S/100), which is a PROPOSAL.
+- Which spawns count as "nearby" for an ambush.
+
+FACT-FINDERS: CTP - Is "hunted" (blocking a dungeon rest) a rule the Systems Designer must set, and what counts as hunted (in view, chasing, within a range, any awake creature of the level)? It blocks the key/menu step.
+FACT-FINDERS: Development Systems Analyst - `InnRest` and `DungeonRest` both call `AdvanceDay` and `ApplyPendingLevels`. Is that duplication acceptable before the monsters step, or should a shared helper come first?
+
+STATUS: needs-revision (partial: dungeon rest store function built and compiled; key, ambush fight, deed area and monsters remain)
+OUTPUTS: work/T008/software_report.md; Plugins/DelveDeeperContent/Content/Data/rules.json; Source/DelveDeeperTest/DDRules.h; Source/DelveDeeperTest/DDRules.cpp; Source/DelveDeeperTest/DDGameTypes.h; Source/DelveDeeperTest/DDGameStore.h; Source/DelveDeeperTest/DDGameStore_World.cpp; work/T007/packets/unfinished.md; work/unreal_logs/build_20261225T155922Z.log; work/unreal_logs/build_20261225T160539Z.log; work/unreal_logs/build_20261225T161113Z.log
+ISSUES: Producer and Systems Designer own the "hunted" definition, fatigue, alignment in suppression, respawn-with-suppression and the "nearby" ambush rule (see report section 5). The next Software Engineer run owns the key/menu, ambush spawn, deed area, suppression, save/load and tests.

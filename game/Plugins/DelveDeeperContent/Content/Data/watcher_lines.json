@@ -1,0 +1,667 @@
+{
+  "_format_version": 1,
+  "meta": {
+    "piece": "watchers",
+    "task": "T008",
+    "author": "development-narrative-designer",
+    "status": "PROPOSAL",
+    "evidence": "STATIC",
+    "approval": "Not approved. Gods' identities are TBD in the GDD and need the user's approval. All lines await human review.",
+    "sources": [
+      "08_Final_GDD_Extracted.txt: Watchers and Town Characters; Assessment Consequences; Encounter Choices and Outcomes",
+      "work/lore.md (Hobb Teague)",
+      "Plugins/DelveDeeperContent/Content/Data/hobb_lines.json (T007 PROPOSAL, bands and tiers reused)",
+      "Plugins/DelveDeeperContent/Content/Data/figure_ore_lift_quest.json (T001 PROPOSAL, offer and report model)",
+      "Plugins/DelveDeeperContent/Content/Data/words.json (shop lines)"
+    ],
+    "blank_rule": "Every price, item, creature, place, gold amount, day count, god name and check name is a {blank}. The game fills it from current game state. No value is hard-coded here.",
+    "stage_keys": ["hostile", "threatening", "neutral", "friendly", "allied"],
+    "sight_rule": "T008 settled rule (Producer). Each watcher knows only: (a) what happens where it stands, (b) what the hero tells it, (c) what the town says. The Mysterious Figure goes by what the hero reports and may sound doubtful. Hobb's rumours are hearsay; a vague rumour never names an exact place. Gods speak only of matters that are theirs. Lines that claimed more were reworded.",
+    "changes_T008": [
+      "mysterious_figure.errands.slay_a.offer (warm): 'There is a {creature} ... troubles me' -> 'I hear there is a {creature} in the {node_name} that troubles folk' (hearsay, not sight).",
+      "mysterious_figure.errands.slay_a.not_done_yet: 'still walks ... I can see it from here' -> 'You have not told me the {creature} is dead' (reports only).",
+      "mysterious_figure.errands.slay_b.done: 'I heard it stop, through the bars' -> 'You say ... I did not hear it stop. I will take your word' (reported, may doubt).",
+      "mysterious_figure.errands.bring.not_done_yet: 'I see no {item} in your hands' -> 'You have not brought me the {item}' (not seen).",
+      "mysterious_figure.errands.report_creature.done_present: 'It is there still. ... Now I know.' -> 'You say the {creature} is there still ... I shall write it down.'",
+      "mysterious_figure.errands.report_creature.done_gone: 'Gone. ...' -> 'You say it is gone. ... Thank you, friend.'",
+      "mysterious_figure.nothing_to_give: 'Still watching through the bars' -> 'Still waiting behind the bars' (no sight claim).",
+      "hobb_teague.rumours_by_stage.neutral (vague): dropped {what} from the vague place rumour; now 'something ... out in the rock'.",
+      "hobb_teague.rumours_by_stage.friendly (god): 'has been asking after you' -> 'Word is ... they say ... That's all I've heard.'",
+      "hobb_teague.rumours_by_stage.allied (place): 'Here's what I know' -> 'Here's what I've heard'; 'And {god_name} thinks well of you' -> 'And they say ...'.",
+      "hobb_teague.rumours_by_stage.allied (creature): 'Listen close. The {creature} ... is weak' -> 'They say the {creature} ... is weak'; 'And {npc_name} speaks of you kindly' -> 'And they say ...'.",
+      "hobb_teague.face: added (from work/lore.md, T001). id kept as 'beggar'.",
+      "hobb_teague.hobb_bands: added, copied from hobb_lines.json under the same names. Changed only: friendly useful 'I'll tell you true:' -> 'I'll tell you what I've heard:'; allied useful 'Here's a true one.' -> 'Here's one I heard.'. 'Listen close: ... You didn't hear it from me.' unchanged.",
+      "gods.*: no changes made (see ISSUES for Vauthe seen:show deed).",
+      "T008 mend (Narrative Designer, Critic REVIEW: reject, work/T008/critic/critic_report.md): (1) Vauthe nature: the Figure's patron is no longer stated; the Figure and Vauthe are hinted together. (2) Gods' intervention lines reworded so each names only an authored option: give_item (Brannoc and Vauthe loot_for: a creature carries the item), loot_bias_up (Quill loot_for), loot_bias_down (loot_against, all three), place_enemy (placement_against, Quill). No line gives gold, takes or curses the hero's items, or puts an item on the floor. (3) Hobb friendly and allied greetings: exclamation marks removed (lore.md:10). (4) Hobb 'since yesterday' dropped (line 58). (5) {deed} convention sentence reworded; no line opens with {deed}. (6) Mysterious Figure hostile line added (hostile_no_offer). (7) Morning-after lines no longer describe a change in standing (for example 'looking up', 'cooled', 'soured', 'how far we've come'), per line 58."
+    ],
+    "no_mechanics": "Lines describe what the player sees. They do not set thresholds, rewards, chances or god powers. The Systems Designer owns those. A god only acts through authored options (see gods.*.intervention_lines and watchers.json allowed_actions).",
+    "blank_list": {
+      "{creature}": "Monster display name, e.g. Cave crawler, Ore golem, Mine wraith, Bandit",
+      "{item}": "Item display name",
+      "{node_name}": "Map place name, e.g. Ore lift, Collapsed gallery",
+      "{what}": "What is known about a place or thing (filled from current game state)",
+      "{direction}": "Compass or relative direction from the town gate",
+      "{distance}": "Distance phrase, e.g. a short walk, half a day, far",
+      "{price}": "Gold amount",
+      "{gold}": "Gold amount (alias used in errand rewards)",
+      "{reward_item}": "A rare item, chosen by the game",
+      "{days}": "Day count, e.g. number of days since a visit",
+      "{god_name}": "Name of one of the three gods, from gods.*.name",
+      "{check}": "Check the god affects, e.g. haggling, negotiation, searching",
+      "{npc_name}": "Name of a watcher, e.g. Hobb Teague, the shopkeeper",
+      "{hero}": "The active adventurer's name"
+    },
+    "closing_notes": [
+      "Hobb is called Hobb Teague in the game text; the internal id stays beggar.",
+      "The Mysterious Figure never says why he wants things. No line names a purpose.",
+      "Rumours never give exact coordinates, scores or stages. Tiers say how clear a rumour is, not the hero's stage.",
+      "Town lines are written for broad daylight. Nothing here relies on dungeon torch light.",
+      "Morning-after lines (T008, Narrative Designer): PROPOSAL. Each watcher has three lines for up and three for down, in morning_after. A line never gives a score or a number. It is only said after a night on which the feeling moved, so it may say warmer or colder. It shows the reaction and names one deed in passing with {deed}.",
+      "{deed} is filled only from that watcher's own deed list in work/T008/design/watchers.json, and the text comes from deed_phrases below. Each phrase is a whole noun phrase that reads after 'the' or on its own, so every line works with every phrase the watcher can see. Some lines open a sentence with {deed}: the game gives the phrase a capital letter there.",
+      "The game should pick, for an up line, a deed that raised the score that night, and for a down line, one that lowered it. The lines are written so that a deed of the other sign would still read, but this is a request for the Software Engineer, not a rule.",
+      "The stage is shown by mood_words (one mood word per band). Up lines are written warm or glad in tone; down lines are written cool or wary. A band move that lands on neutral has no line of its own; that is an open rule for the Systems Designer."
+    ]
+  },
+  "mood_words": {
+    "_status": "PROPOSAL. Five words, one per band. Replaces the four-word list in T007. The Software Engineer joins this list with the code.",
+    "hostile": "wary",
+    "threatening": "cool",
+    "neutral": "neutral",
+    "friendly": "warm",
+    "allied": "glad"
+  },
+
+  "mysterious_figure": {
+    "id": "mysterious_figure",
+    "speaker": "Mysterious Figure",
+    "kind": "npc",
+    "alignment": "loosely Evil",
+    "setting_line": "A pair of glowing eyes behind the bars of a sewer drain. Long green arms with pointed fingers.",
+    "never_says": "why he wants any errand done",
+    "offer_gate": "Offers come only from the sewer grate. The game picks the errand and the blanks. Cold and warm variants come from the quest's stage rule. At hostile he makes no offer at all; the hostile_no_offer lines play in its place.",
+    "errands": [
+      {
+        "errand_id": "fig_slay_creature_a",
+        "kind": "slay",
+        "blanks": ["{creature}", "{node_name}"],
+        "offer": {
+          "cold": "Slay the {creature} in the {node_name}. Do not bring me its hide. I only want it dead.",
+          "warm": "I hear there is a {creature} in the {node_name} that troubles folk. Slay it, friend, and I shall remember the kindness."
+        },
+        "accepted_ack": "Good. Go on, then. The {node_name} will not wait.",
+        "done": "You say the {creature} is dead. Good. Good. There is still so much work.",
+        "not_done_yet": "You have not told me the {creature} is dead. Go on, and tell me when it is."
+      },
+      {
+        "errand_id": "fig_slay_creature_b",
+        "kind": "slay",
+        "blanks": ["{creature}", "{node_name}"],
+        "offer": {
+          "cold": "The {creature} in the {node_name} is in my way. Remove it.",
+          "warm": "Do this for me, and the {node_name} will be quieter for both of us. Slay the {creature}."
+        },
+        "accepted_ack": "Yes. Keep your eyes open down there. Things move.",
+        "done": "You say the {creature} has stopped moving. I did not hear it stop. I will take your word, for now.",
+        "not_done_yet": "You have not yet put the {creature} down. I am patient. Mostly."
+      },
+      {
+        "errand_id": "fig_bring_item",
+        "kind": "bring",
+        "blanks": ["{item}", "{node_name}"],
+        "offer": {
+          "cold": "Bring me a {item}. Find it in the {node_name}. Do not make me ask twice.",
+          "warm": "I need a {item}, and the {node_name} is where it sleeps. Bring it to the grate and I will be grateful."
+        },
+        "accepted_ack": "Then fetch it. Quickly, quietly, the way you do everything.",
+        "done": "The {item}. Let me see it. Yes. Yes, that will do.",
+        "not_done_yet": "You have not brought me the {item}. Perhaps it is still in the {node_name}."
+      },
+      {
+        "errand_id": "fig_report_place",
+        "kind": "report",
+        "blanks": ["{node_name}"],
+        "offer": {
+          "cold": "Go to the {node_name}. Look. Come back and tell me what was there.",
+          "warm": "Go to the {node_name}, friend, and tell me what you found. Every detail. Do not leave anything out."
+        },
+        "accepted_ack": "Go, then. I will wait here. I am good at waiting.",
+        "done": "So. The {node_name}. You tell me what was there, and I shall write it down. Thank you.",
+        "not_done_yet": "You have not been to the {node_name} yet, or you have not told me what you saw."
+      },
+      {
+        "errand_id": "fig_report_creature",
+        "kind": "report",
+        "blanks": ["{creature}", "{node_name}"],
+        "offer": {
+          "cold": "Is the {creature} still in the {node_name}? Go and see. Report back.",
+          "warm": "Check on the {creature} in the {node_name} for me, and tell me how it fares."
+        },
+        "accepted_ack": "Check. Report. That is all. Simple things are the best things.",
+        "done_present": "You say the {creature} is there still. Thank you. I shall write it down.",
+        "done_gone": "You say it is gone. Then someone else has been busy. Thank you, friend.",
+        "not_done_yet": "You have not told me about the {creature} yet."
+      },
+      {
+        "errand_id": "fig_bring_item_b",
+        "kind": "bring",
+        "blanks": ["{item}"],
+        "offer": {
+          "cold": "I have use for a {item}. Bring one. I shall not ask where you found it.",
+          "warm": "A {item}, if you find one. You know what I am looking for. You always do."
+        },
+        "accepted_ack": "Yes. Yes. Find it, and bring it here.",
+        "done": "The {item}, at last. You are useful. Do not let it go to your head.",
+        "not_done_yet": "No {item} yet. The grate is still cold."
+      }
+    ],
+    "reward_lines": {
+      "none": "Nothing for it. There is still much work to be done.",
+      "item": "Take this. It is not for you to understand. Take {reward_item}, and go.",
+      "none_short": "No reward. Not today."
+    },
+    "hostile_no_offer": [
+      "The eyes do not turn to the grate when you come near. A green finger stays folded in the dark. There is nothing for you here, and I will not pretend otherwise.",
+      "No voice comes up through the bars. The grate is shut to you. Whatever you came for, you will not get it from me.",
+      "The eyes stay on the drain and not on you. \"No. Not for you. Go on, and do not come back to the grate asking.\""
+    ],
+    "nothing_to_give": [
+      "Still here. Still waiting behind the bars.",
+      "There is much work left. Much.",
+      "Do not ask what it is for. You would not like the answer.",
+      "Go on. The dark does not mind waiting, and neither do I.",
+      "Nothing for you today. Come back when there is something to do."
+    ],
+    "after_done_repeat": "Done already? Then find me something else, or go away.",
+    "handover": "A long green hand slides through the bars, takes the {item}, and is gone.",
+    "withdrawn": "Too slow. Someone else will do it. Do not ask who.",
+    "bring_equipped_only": "Not the one on your back. A spare. I do not strip the living.",
+    "morning_after": {
+      "up": [
+        "The eyes behind the bars narrow, pleased. \"I have noted {deed}. Good.\"",
+        "A green finger taps once on the grate. \"You are learning. {deed}. Do not get comfortable.\"",
+        "The voice is quiet and almost warm. \"Yes, {deed}. There is still much work, and you are fit for it.\""
+      ],
+      "down": [
+        "The eyes leave the grate and come back a moment later, colder. \"Noted, and kept: {deed}.\"",
+        "A long silence. \"You made me wait, and I noted {deed}. I do not forget a wait.\"",
+        "\"Find me something else to do, and be quick about it. {deed} is noted.\""
+      ]
+    }
+  },
+
+  "shopkeeper": {
+    "id": "shopkeeper",
+    "speaker": "Shopkeeper",
+    "kind": "npc",
+    "alignment": "loosely Neutral",
+    "greeting_by_stage": {
+      "hostile": "The shopkeeper does not look up. \"Coin first, if you're buying. And keep your hands where I can see them.\"",
+      "threatening": "The shopkeeper sets down a ledger slowly. \"You again. Look, and don't touch the stock.\"",
+      "neutral": "The shopkeeper looks up from the counter. \"Pick what you need. Mind the prices.\"",
+      "friendly": "The shopkeeper nods, almost warmly. \"Ah, {hero}. The good stock is out today. Take a look.\"",
+      "allied": "The shopkeeper pushes a crate aside and smiles. \"{hero}! For you, I'll keep the {item} under the counter. Price is {price} gold.\""
+    },
+    "haggle_won": [
+      "The shopkeeper grunts and scratches out a figure. \"Fine. {price} gold for the {item}, and not a copper more.\"",
+      "\"You drive a hard bargain, {hero}. {price} gold, and I'm robbed.\"",
+      "He sighs and slides the {item} across. \"Take it at {price}. Tell no one I'm soft.\""
+    ],
+    "haggle_lost": [
+      "\"No. The price stands at {price} gold. Next customer, please.\"",
+      "The shopkeeper laughs without humour. \"Haggle? In this town? Pay the {price} or walk.\"",
+      "\"You want a bargain, go and find the dwarves' gold. The {item} is {price} gold.\""
+    ],
+    "shop_open_note": "Reuse words.json shop_greeting as the default line when no stage line is used; the stage lines are the greeting by standing.",
+    "morning_after": {
+      "up": [
+        "The shopkeeper counts his coins twice this morning, then nods at the counter. \"I have noted {deed}. Mind you keep it up.\"",
+        "He does not look up from the ledger. \"I have not forgotten {deed}. Have a look at the stock.\"",
+        "He pushes the good shelf a little toward you. \"Mind the prices all the same. {deed} was fair enough.\""
+      ],
+      "down": [
+        "The shopkeeper's pen stops over the ledger. \"I wrote down {deed}, and I do not like what I wrote.\"",
+        "He shuts the strongbox a little harder than he needs to. \"Do not expect the same price next time, after {deed}.\"",
+        "\"Keep your hands on your own purse, and we shall get on. I have {deed} in the book.\""
+      ]
+    }
+  },
+
+  "hobb_teague": {
+    "id": "beggar",
+    "speaker": "Hobb Teague",
+    "kind": "npc",
+    "alignment": "loosely Good",
+    "rumour_rule": "One rumour per visit at most. Tier shows how clear the rumour is: wrong, vague, clear, useful. Wrong rumours are told as truth and are not marked. He never promises a rumour is true.",
+    "rumours_by_stage": {
+      "hostile": [
+        {
+          "tier": "wrong",
+          "text": "Word is {what} lies to the {direction}, {distance}. Don't go near it, mind. Bad crowd about, they say.",
+          "about": "place"
+        },
+        {
+          "tier": "wrong",
+          "text": "They say {god_name} laughs at you in the square. I wouldn't trust a word of it, but there it is.",
+          "about": "god"
+        },
+        {
+          "tier": "wrong",
+          "text": "Word is the {creature} has gone quiet, all the way down to the {node_name}. Easy pickings, they say. Easy.",
+          "about": "creature"
+        }
+      ],
+      "threatening": [
+        {
+          "tier": "vague",
+          "text": "They say there's something {direction} in the mine. Could be a {creature}. Could be the wind.",
+          "about": "creature"
+        },
+        {
+          "tier": "vague",
+          "text": "Word is {god_name} doesn't much care for you. Or cares a great deal. Hard to say, with gods.",
+          "about": "god"
+        },
+        {
+          "tier": "vague",
+          "text": "Somebody said a {item} turned up {distance} from the gate. I didn't see it. I only heard.",
+          "about": "item"
+        }
+      ],
+      "neutral": [
+        {
+          "tier": "vague",
+          "text": "There's talk of something {direction} of here, out in the rock. Not much more than talk, mind.",
+          "about": "place"
+        },
+        {
+          "tier": "vague",
+          "text": "The shopkeeper says {npc_name} is watching you. I say everybody's watching everybody. Ha.",
+          "about": "watcher"
+        },
+        {
+          "tier": "vague",
+          "text": "Word is the {creature} come and go, {direction}. Some days you'll find it, some days not.",
+          "about": "creature"
+        }
+      ],
+      "friendly": [
+        {
+          "tier": "clear",
+          "text": "Word is {what} lies {direction}, {distance}. Don't tell the bandits I said so.",
+          "about": "place"
+        },
+        {
+          "tier": "clear",
+          "text": "Word is {god_name} has been asking after you, friend. Not unkindly, they say. That's all I've heard.",
+          "about": "god"
+        },
+        {
+          "tier": "clear",
+          "text": "The bandits say the {creature} near the {node_name} is theirs to rob. Take care, if you go.",
+          "about": "creature"
+        }
+      ],
+      "allied": [
+        {
+          "tier": "useful",
+          "text": "Here's what I've heard, and from more than one mouth. {what} is {direction} of the {node_name}, {distance}. And they say {god_name} thinks well of you. Go on, now.",
+          "about": "place"
+        },
+        {
+          "tier": "useful",
+          "text": "Listen close. They say the {creature} near the {node_name} is weak to a clever blow. The bandits have heard it too. And they say {npc_name} speaks of you kindly.",
+          "about": "creature"
+        },
+        {
+          "tier": "useful",
+          "text": "Word is the bandit boss keeps a {item} {direction}, {distance} off. The gods? They watch you. Don't ask me which way.",
+          "about": "item"
+        }
+      ]
+    },
+    "gods_and_others_lines": {
+      "others_speak_well": "They say the square thinks well of you, friend. Keep on like that.",
+      "others_speak_ill": "Folk say you've been a nuisance. I told them you're not so bad. Mostly."
+    },
+    "face": {
+      "_status": "PROPOSAL (T008). Taken from work/lore.md, T001 entry for Hobb Teague. Text for the artist and UI; no mechanic.",
+      "appearance": "About sixty, thin and stooped. Grey stubble, a knitted cap, a long patched coat. A burn scar across the back of his right hand. A pale ash crutch; his left leg is short below the knee. A tin cup on a string, and a cloth sack at his side.",
+      "name_in_game": "Hobb Teague"
+    },
+    "hobb_bands": {
+      "_status": "T007 PROPOSAL copied verbatim from Plugins/DelveDeeperContent/Content/Data/hobb_lines.json, under the same names, except the three rumour lines marked in changes_T008. Band keys are T007's; see ISSUES.",
+      "hostile": {
+        "greeting": [
+          "Keep your distance, friend. I've had my fill of folk today.",
+          "Hm. It's you. I'm not up to talk, so talk quick.",
+          "Stand where I can see your hands. Old habits.",
+          "My leg aches and my cup's empty. Say what you need, then go."
+        ],
+        "coin_given": [
+          "Coin's coin. I'll take it, but don't think it buys you a kind word.",
+          "Hm. Fine. Into the cup. That's all it buys.",
+          "Thanks, I suppose. Next time, don't make me ask twice."
+        ],
+        "refused": [
+          "Keep it, then. Your purse, your business. I won't ask again.",
+          "Right. Walk on by. Folk always do.",
+          "Hm. Mind the gate on your way out."
+        ],
+        "farewell": [
+          "Off with you. Mind the road.",
+          "Go on, then. Don't come back with blood on you."
+        ],
+        "rumor": [
+          { "tier": "none", "text": "I've got nothing for you today." },
+          { "tier": "none", "text": "Ask me again when you've earned it." },
+          { "tier": "none", "text": "Not a word. I'm keeping my mouth shut." }
+        ],
+        "morning_after": {
+          "up": [
+            "Something's eased a little. Don't get used to it.",
+            "Hm. You kept your hands off me yesterday. I noticed."
+          ],
+          "down": [
+            "I remember how you walked past me yesterday. I haven't forgotten.",
+            "Things are sour between us. You know why."
+          ]
+        }
+      },
+      "threatening": {
+        "greeting": [
+          "Well now. Mind the crutch, it's no friend to puddles. Keep to your side.",
+          "Hm. Here's the adventurer. Make it quick.",
+          "Don't scare me, friend. I'm sixty years old and half a leg short.",
+          "Oh. You again. Careful where you put your feet."
+        ],
+        "coin_given": [
+          "That's something. Not much, but something.",
+          "Thanks. Don't make a habit of it. Or do.",
+          "Coin's welcome. The cup's been light for days."
+        ],
+        "refused": [
+          "No? Fair enough. Folk have their reasons.",
+          "Well. Mind your purse, then.",
+          "Pass me by, then. I won't chase you."
+        ],
+        "farewell": [
+          "Go on. Watch the road.",
+          "Take care out there, and come back the same way you came."
+        ],
+        "rumor": [
+          { "tier": "vague", "text": "Word is the mine has more bandits than it should." },
+          { "tier": "vague", "text": "They say the bottom of the mine is no place for a short night." },
+          { "tier": "vague", "text": "Word is something is wrong in the old smelter hall." }
+        ],
+        "morning_after": {
+          "up": [
+            "You've been civil lately. I notice that.",
+            "Something's easy between us. I'll let it stay that way."
+          ],
+          "down": [
+            "You've been cold to me lately. I notice that too.",
+            "Something's sour. Don't ask me what."
+          ]
+        }
+      },
+      "neutral": {
+        "greeting": [
+          "Morning, friend. Got a coin for an old man?",
+          "Hello, hello. Good to see a face that doesn't flinch.",
+          "Afternoon. The gate's busy today. Mind the carts.",
+          "There you are. Come sit by the cup a minute."
+        ],
+        "coin_given": [
+          "Thank you kindly. That'll buy me bread tonight.",
+          "Well now, that's good of you. I won't forget it.",
+          "A coin in the cup. The town's not all bad, then."
+        ],
+        "refused": [
+          "Ah, no? All right. Times are hard for everyone.",
+          "No coin? That's your choice. I won't hold it against you much.",
+          "Fair enough. Keep your purse close, then."
+        ],
+        "farewell": [
+          "Take care down there, friend.",
+          "Off you go. Come back safe."
+        ],
+        "rumor": [
+          { "tier": "vague", "text": "They say the old storeroom is locked tight for a reason." },
+          { "tier": "vague", "text": "Word is the bandits don't like being watched." },
+          { "tier": "useful", "text": "They say {what} is to the {direction}, {distance}. Don't tell the bandits I said so." }
+        ],
+        "morning_after": {
+          "up": [
+            "Things are good between us. I like that.",
+            "You've been kind. I won't forget it."
+          ],
+          "down": [
+            "You've been less kind lately. I've noticed.",
+            "Hm. Things are cool between us."
+          ]
+        }
+      },
+      "friendly": {
+        "greeting": [
+          "There's my friend. Come close, and mind the crutch.",
+          "Ah, the one who doesn't walk past. Sit, sit.",
+          "Good to see you, friend. The cup's been waiting.",
+          "Hello, friend. I was hoping you'd come by today."
+        ],
+        "coin_given": [
+          "Bless you. That's a kindness I'll not forget.",
+          "A coin from a friend is worth two from anyone else.",
+          "Thank you, friend. Here, let me pay you back with a word."
+        ],
+        "refused": [
+          "That's all right, friend. I know you've got your reasons.",
+          "No coin today? I'll still be glad to see you tomorrow.",
+          "Maybe next time. You're still welcome here."
+        ],
+        "farewell": [
+          "Go careful, friend. Come back and tell me how it went.",
+          "Take care down there. I'll be here when you're back."
+        ],
+        "rumor": [
+          { "tier": "vague", "text": "Word is the bandits are counting their coin more than usual." },
+          { "tier": "useful", "text": "I'll tell you what I've heard. {what} is to the {direction}, {distance}. Or near enough." },
+          { "tier": "useful", "text": "Keep this to yourself. They say {what} is to the {direction}, {distance}." }
+        ],
+        "morning_after": {
+          "up": [
+            "Look at you, coming back to see me. I'm glad of it.",
+            "The town's been talking about you, and it's kind talk."
+          ],
+          "down": [
+            "I've felt a chill from you lately. I hope it's only the weather.",
+            "You've let me down a little. We can mend it."
+          ]
+        }
+      },
+      "allied": {
+        "greeting": [
+          "My friend. Sit by me, the gate can mind itself.",
+          "Here's the one I've been hoping to see. How's the mine treating you?",
+          "Come in out of the wind, friend. I saved you the good spot.",
+          "There you are. Tell me all about it."
+        ],
+        "coin_given": [
+          "You don't need to pay me. But thank you, truly.",
+          "Friends share, and so do I. Here, a bit back.",
+          "That's generous. I'll put it to good use for the whole gate."
+        ],
+        "refused": [
+          "Keep it, friend. Your need's bigger than mine today.",
+          "Never mind. I'd never think less of you for it.",
+          "All right. You'll get it back in other ways."
+        ],
+        "farewell": [
+          "Go safe. The gate's always open for you.",
+          "Come back soon. I'll keep your spot warm."
+        ],
+        "rumor": [
+          { "tier": "useful", "text": "Here's one I heard from someone who'd know. {what} is to the {direction}, {distance}." },
+          { "tier": "useful", "text": "Listen close. They say {what} is to the {direction}, {distance}. You didn't hear it from me." },
+          { "tier": "useful", "text": "Take this one as a gift. The fellow who told me swore {what} was to the {direction}, {distance}." }
+        ],
+        "morning_after": {
+          "up": [
+            "Friend, you've come all the way to me. I'll remember it.",
+            "Good on you, friend. We're as close as folk get."
+          ],
+          "down": [
+            "You've done a poor thing, friend. I'll still call you friend.",
+            "A bad day's a bad day. You're still my friend."
+          ]
+        }
+      }
+    }
+  },
+
+  "gods": {
+    "good": {
+      "id": "god_good",
+      "kind": "god",
+      "alignment": "Good",
+      "name": "Brannoc, the Hearth-Keeper",
+      "nature": "Brannoc is the god of the lit window and the shared loaf. He is the patron of people who look after their own: the old, the injured, the ones forgotten by the town. He does not care where you go or what you kill, only how you treat the people you leave behind. His favour is quiet, a warm hand at the door. When he turns away, it is because he has seen someone stand over a fallen neighbour and walk on. The mine is not his, and he does not claim it. He claims the town, and so he claims the hero who lives in it. His own followers say he is slow to anger and slower to forgive.",
+      "values": "care for the vulnerable; sharing; keeping promises to neighbours",
+      "likes_text": "stopping to help; sharing food and coin with those who have none; returning what was borrowed",
+      "dislikes_text": "leaving the injured behind; cruelty to the weak; breaking an oath made in the square",
+      "favour_line": "A warm draught passes through the {check}. Whatever you were doing, it goes a little easier.",
+      "disfavour_line": "The lamp by the town gate gutters when you pass it. Brannoc has seen what you did.",
+      "intervention_lines": {
+        "loot_for": "A gift rides on a stranger on the road: {item}. The blade that finds him finds the gift.",
+        "check_for": "Brannoc steadies your hand. Your {check} comes out cleaner than it should.",
+        "placement_against": "Something hurt is found in the {node_name}. Brannoc will not say what it is for.",
+        "loot_against": "Brannoc turns the mine's purses away from you. Some of what the dark would give up stays in it, for a while.",
+        "check_against": "Brannoc turns his face. Your {check} goes wrong in your hands."
+      },
+      "morning_after": {
+        "up": [
+          "A lamp in the square burns a little brighter this morning. Brannoc has seen {deed}.",
+          "Warmth passes over the gate like a loaf going round a table. Brannoc has kept {deed} in mind.",
+          "A door is left open on the lane for a stranger. Brannoc remembers {deed}, and is glad of it."
+        ],
+        "down": [
+          "The lamp by the town gate gutters as you pass it. Brannoc has not forgotten {deed}.",
+          "A cold draught runs across the square, and the bread on the stall is no longer warm. Brannoc has seen {deed}.",
+          "Brannoc turns his face from the square. {deed} is why, and he is slow to forgive."
+        ]
+      }
+    },
+    "neutral": {
+      "id": "god_neutral",
+      "kind": "god",
+      "alignment": "Neutral",
+      "name": "Quill, the Tally-Keeper",
+      "nature": "Quill keeps the ledger of the world. Every debt, every sale, every coin passed across a counter is written in Quill's book, and Quill is fair, or claims to be. The god does not take sides in a fight; the god takes sides in a deal. Quill favours the honest trader, the sharp haggler who names a fair price, the hunter who pays what he owes. Quill dislikes the thief and the cheat, but also the one who never settles accounts. The mine is an enormous debt that no one has yet paid. The town feels Quill's pen on every bargain, and in the mine Quill's favour is most felt in what lies at the bottom of a sack.",
+      "values": "fair dealing; settled debts; balance without sentiment",
+      "likes_text": "fair trades; paying debts on time; a haggle won cleanly",
+      "dislikes_text": "cheating; unpaid debts; taking what was never offered",
+      "favour_line": "Quill's pen scratches in your favour. The {check} goes smoothly, like a sum that adds up.",
+      "disfavour_line": "A line is drawn through your name in an unseen book. The {check} feels less certain than it did.",
+      "intervention_lines": {
+        "loot_for": "Quill's ledger runs generous in the mine for a while. Coin is more likely to turn up for you.",
+        "check_for": "Your {check} runs true. Quill has balanced the sum in your favour, for now.",
+        "placement_against": "A creature is waiting in the {node_name}. Quill sent word, and nothing more.",
+        "loot_against": "Quill's ledger runs tight in the mine for a while. Less loot turns up for you.",
+        "check_against": "Quill has marked your {check} as overdue. It goes badly."
+      },
+      "morning_after": {
+        "up": [
+          "A page in an unseen ledger is turned in your favour. Quill has entered {deed} and found it clean.",
+          "A fair sum adds up somewhere in the square. Quill has balanced {deed}, and the figures agree.",
+          "The quill scratches once, neatly. {deed} is settled, for now."
+        ],
+        "down": [
+          "A line is ruled through a column of figures. Quill has entered {deed}, and the sum does not add up.",
+          "The ledger is shut a little too firmly. Quill has marked {deed} against you, and will not let it lie.",
+          "Somewhere a sum is marked overdue. {deed} is not forgotten, and it is not settled."
+        ]
+      }
+    },
+    "evil": {
+      "id": "god_evil",
+      "kind": "god",
+      "alignment": "Evil",
+      "name": "Vauthe, the Hollow Eye",
+      "nature": "Vauthe watches from the dark under things. It is the god of the drain, the cellar and the grate: the places where what is unseen waits for its use. Vauthe does not want worship; it wants attention, and it collects the attention of every creature and every person who has ever looked down a hole and felt something look back. The Mysterious Figure's eyes look out through the sewer bars, and the same dark is near them. Whose errand-giver the figure is, or whom it serves, is never said, and the game does not say it either. Vauthe favours those who make use of the dark: the sly, the ones who go down quietly, those who give what they must give without asking why. Vauthe's disfavour is the cold feeling of being counted. Its ambitions are never stated, and the wise do not ask.",
+      "values": "watchful patience; usefulness; secrets kept",
+      "likes_text": "errands done without questions; quiet work in the dark; loyalty to the grate",
+      "dislikes_text": "open show; being seen to be good; refusing a useful task",
+      "favour_line": "Somewhere under the square, something smiles. Your {check} goes well, and you are not sure why.",
+      "disfavour_line": "The drain is quiet when you pass it. Too quiet. Something has noticed you, and it has not forgotten.",
+      "intervention_lines": {
+        "loot_for": "Something in the {node_name} carries a {item}, and it will not give it up until it is dead.",
+        "check_for": "Vauthe whispers in the back of your mind. Your {check} comes easily.",
+        "placement_against": "A creature has crept up to the {node_name}, and it is waiting for you there.",
+        "loot_against": "The dark keeps its loot under the grate. Less of it comes up for you, for a while.",
+        "check_against": "A hand touches your shoulder in the dark. Your {check} fails at the worst moment."
+      },
+      "morning_after": {
+        "up": [
+          "Under the grate something settles and goes quiet. Vauthe has kept {deed} in mind, and is content, for now.",
+          "A cold attention in the drain turns a little warmer. Vauthe has watched {deed}.",
+          "Nothing is said. The grate hums low, as it does when something is pleased. {deed} is why."
+        ],
+        "down": [
+          "The drain goes quiet in a way that is not restful. Vauthe has counted {deed}.",
+          "Vauthe does not care for the sum. {deed} has been counted and filed away.",
+          "A hand touches the back of your neck, from under the grate. Vauthe has watched {deed}, and remembers it."
+        ]
+      }
+    }
+  },
+  "bandits": {
+    "id": "bandits",
+    "speaker": "The bandit crew",
+    "kind": "faction",
+    "alignment": "morally grey (no alignment term)",
+    "note": "The crew speaks through its members at the mine mouth. The boss has no lines here; the boss belongs to the faction and is not an eighth assessor.",
+    "morning_after": {
+      "up": [
+        "At the mine mouth a bandit lifts a cup in your direction. \"You're all right, you are. {deed} counts for something.\"",
+        "The crew's talk stops when you walk past. Then, from the back: \"Keep that up, and we'll talk business. {deed} is noted.\"",
+        "A bandit counts the stash on a cloth and makes room for you. \"{deed} is in the book, and the boss knows.\""
+      ],
+      "down": [
+        "A bandit spits in the dirt. \"Remember {deed}. The boss says you pay for it.\"",
+        "The crew closes ranks at the mine mouth. \"Don't come by this way without paying the toll. {deed} is not forgotten.\"",
+        "Someone counts coins on a cloth and does not look up. \"It's down in the book, against you: {deed}.\""
+      ]
+    }
+  },
+  "deed_phrases": {
+    "_rule": "PROPOSAL. One phrase for each deed id in work/T008/design/watchers.json. Each is a whole noun phrase. The game fills {deed} with the phrase for a deed the watcher can see; no number is ever part of it.",
+    "gave:coin": "the coin you gave",
+    "refused:coin": "the coin you would not give",
+    "greeted:hobb": "the greeting you gave at the gate",
+    "passed:hobb": "the way you walked past the gate",
+    "sold:low": "the goods you sold too cheap",
+    "bought:high": "the full price you paid at his counter",
+    "sold:rare": "the rare thing you sold him",
+    "bought:big": "the big purchase you made at his counter",
+    "haggle:won": "the haggle you won",
+    "haggle:lost": "the haggle you lost",
+    "errand:accepted": "the errand you took from the grate",
+    "errand:done": "the errand you finished for the grate",
+    "errand:dropped": "the errand you walked away from",
+    "errand:refused": "the offer you turned down at the grate",
+    "helped:injured": "the hurt one you helped",
+    "left:injured": "the hurt one you left behind",
+    "broke:oath": "the promise you broke in the square",
+    "returned:loan": "the loan you paid back",
+    "paid:debt": "the debt you paid",
+    "unpaid:debt": "the debt you still owe",
+    "took:unoffered": "what you took without asking",
+    "rest:dungeon": "the night you slept in the dungeon",
+    "seen:show": "the show you made in the square",
+    "attacked:bandit": "the bandit you attacked",
+    "robbed:bandit": "the robbery on the mine road",
+    "gave:gift": "the gift you gave the crew",
+    "quest:done": "the job you did for the crew",
+    "befriended:bandit": "the bandit you won over",
+    "offended:bandit": "the insult you gave a bandit"
+  }
+}

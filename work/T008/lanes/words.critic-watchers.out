@@ -1,0 +1,14 @@
+[T008-critic-watchers] agent=development-critic exit=0 error=False turns=89 cost_usd=0.21951672000000003 staged=False permission_denials=3
+the piece is rejected, not built)
+
+OUTPUTS: work/T008/critic/critic_report.md
+
+ISSUES:
+- Narrative (watchers owner): line 580 states the Mysterious Figure's patron as fact. Mended wording is in the report, item 1. Gods' identities stay proposals until the user approves them (watchers.md:102; watcher_lines.json:9).
+- Narrative and Systems Designer: lines 525, 528, 556, 559, 587 and 590 give the gods item, gold and curse effects that the GDD (376-378) and the authored list (watchers.json:294) do not allow. Each line needs an authored option. The Systems Designer must confirm each option exists (watcher_lines.md:22).
+- Systems Designer: watchers.json:296 and :307 map the floor-drop wording to give_item and loot_bias_up. These mappings contradict the carried-item rule at :294.
+- Narrative, MINOR word mends: exclamation marks at watcher_lines.json:437 and :474 (lore:10); "since yesterday" at :352 (line 58); the convention sentence at :59 that the file does not keep; the god trigger wording at watchers.md:72 and watchers.json:199.
+- Narrative: the Figure's hostile-offer gap (watcher_lines.json:80) has no hostile offer text. This is for Narrative, not a contradiction.
+- No fact-finder request. The gods' identities are a user decision, and the Producer must take that to the user.
+
+REVIEW: reject - watcher_lines.json:580 states the Mysterious Figure's patron as fact, and lines 525 to 590 give the gods item, gold and curse effects that the GDD and the authored action list do not allow.

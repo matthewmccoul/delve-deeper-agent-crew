@@ -1,0 +1,18 @@
+T008-ux-map-look-2 is waiting its turn. This hour (4:50 PM to 5:50 PM Eastern): 72.8 of 79.2 million tokens (92% of the hour's budget). 5-hour window: 150.3 of about 396 million (38%), resets 8:50 PM. CRAWLING until 5:50 PM, 2 minutes between steps.
+[T008-ux-map-look-2] agent=development-ui-ux-designer exit=0 error=False turns=13 cost_usd=0.02244165 staged=False permission_denials=0
+ap shows a chest one square below the hero, but I cannot see it on the big map. The hero's arrow may be covering it. Needs a check; if confirmed, shrink or outline the arrow.
+
+**Can wait:** small-map marks other than the arrow, shut-door and doorway icons being close in the key, open/locked/stuck doors, zoom, trap marks, hidden-room behaviour, and a picture of the Help page.
+
+**Not done:** I did not measure pixels, so the contrast figures are computed from palette values and an estimated panel colour. I could not compare the copied pictures byte for byte with the source, because the source is outside the crew folder.
+
+STATUS: needs-revision
+OUTPUTS: work/T008/reviews/ux-map-2.md
+ISSUES:
+- Software Engineer: build the way-down mark and key row; set the panel to Deep umber and the fog to Dungeon stone; check the known chest next to the hero on the big map.
+- Narrative Designer: confirm or write the key word "Way down".
+- Producer: byte-for-byte check of `small_2.png` and `big_2.png` against the DelveDeeperTest source is still open.
+- QA Tester: picture check of the known chest beside the hero and of the Help page with "N map" (both NOT RUN here).
+- UI/UX Designer (me, next pass): palette check once the values are in (NOT RUN - pixel sampling).
+
+REVIEW: reject - the way-down mark is still off-palette coral and colour-only, the big map's panel is too light for Bone text (about 3:1 by estimate, against T4), and a known chest may be hidden under the hero's arrow; each fix is small.

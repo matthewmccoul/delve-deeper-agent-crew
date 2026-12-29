@@ -1,0 +1,10 @@
+[T008-sw-settings-4] agent=development-software-engineer exit=0 error=False turns=41 cost_usd=0.06986081000000002 staged=False permission_denials=3
+ckage, on a fresh folder, check that `sg.*Quality` reads 1 in `GameUserSettings.ini`, that `GraphicsDefaultsVersion=2`, and that the `DDEVENT graphics_defaults quality=1 fps=60` line appears in the log. Then check that the Settings page shows Medium.
+- Producer: a player who chose Epic at marker 1 looks the same in the file as the untouched Epic default, so that player is reset to Medium once. Decide whether to accept this or leave marker-1 files alone.
+- Earlier rounds, still open: the Medium vs Epic comparison; packaged checks for VSync and the `sg` keys; the TSR driver advisory; the Shipping link of `DDMenuCreate.cpp`; the live creation close path preview.
+
+FACT-FINDERS: Development Systems Analyst - whether a file at marker 1 that reads Epic is always the untouched default, given that the package could have written Epic itself. The answer decides whether the migration resets anything a player chose.
+
+STATUS: built (round 4 of T008-sw-settings; editor build EXECUTED; first-start change STATIC, not run; not seen-working)
+OUTPUTS: work/T008/software_report_sw-settings.md; Source/DelveDeeperTest/DDMenu.cpp (project copy at C:\src\a8_freeform_unreal\DelveDeeperTest); work/unreal_logs/build_20261228T015932Z.log; work/unreal_logs/build_20261228T015917Z.log
+ISSUES: Producer - packaged first-start check in the next package; Producer - decide on the Epic-at-marker-1 case; Development Systems Analyst - marker-1 rule (FACT-FINDERS line above); earlier open items listed in the report.

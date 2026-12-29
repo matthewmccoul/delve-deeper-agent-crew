@@ -1,0 +1,13 @@
+[T008-curator-races-11] agent=development-asset-curator exit=0 error=False turns=50 cost_usd=0.06760822 staged=False permission_denials=1
+r can keep them.
+
+STATUS: needs-revision
+OUTPUTS: work/T008/assets/races/elf_11.png, work/T008/assets/races/build_elf_races11.log, work/T008/assets/races/compose_elf_11.py, work/T008/assets/races/build_races.py, work/T008/assets/elf/, work/T008/assets/races/look/elf_look.glb, work/T008/register/T008-curator-races-11.md
+ISSUES:
+- Both faults remain (hip flap, hand hole). Owner: next curator run on `races`. Start from probe 9e and the shared body steps (`remove_covered_body`, `close_shirt_seams`), not from the Elf-only path, which is now gone.
+- Coat ambiguity: the brief says "the Human's whole body and clothes", but the Elf's coat (`clothes_2`) is still removed, as decided in run 10. Owner: Producer, to decide whether the coat returns.
+- Licence checks still open: the AGPL/GPL line inside the `.mhclo` files for shirts02 and the knitted sweater, and the MakeHuman base body licence line (not re-read here). Source page URLs are `unknown` in the register. Owner: curator.
+- Art-direction fit of the Elf is for the style reviewers and the user to judge from `elf_11.png`. Owner: Producer.
+- FACT-FINDERS: research team - Need to know where the Elf's flaps and hand hole come from in the shared body steps. Matters because the Human path and the Elf path are now identical, so the cause must be in code both use. Start from `work/T008/assets/races/probe_elf_9e.py` (probe 9e).
+
+REVIEW: reject - the hip flap and the hand hole are still visible in `elf_11.png`, so the requested fix is not met.

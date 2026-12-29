@@ -1,0 +1,14 @@
+[T008-style-hands] agent=development-style-guide exit=0 error=False turns=183 cost_usd=0.21493213999999997 staged=False permission_denials=0
+ed, and a clear approval is blocked.
+2. **Producer:** confirm whether the held torch is the open register row T006-torch_hand or another file. If it is an open row, the section 10 waivers (M1, M2, M4, M5, A1) apply to that prop only and the scores need redoing.
+3. **Producer:** the brief says "knife", but the held item is sword-length with a cross-guard. Settle the name.
+4. **Producer, town daylight (note t008-town-daylight):** the town-picture scene reads dim and shadowed, against the user's direction. Route to the owner of the town and world piece.
+5. **UI piece, P5:** the HUD bars in the town picture (pink-red HP, pale periwinkle Mana) look pastel. Outside this candidate; not scored here.
+6. **Producer:** the 41 files in `work/inputs_pictures/` were viewed earlier in this run, before compaction, and were not reopened for this report. Please have a fresh pass at the next start, as the standing rule asks.
+7. **Optional FACT-FINDERS: Development Systems Analyst.** Should town daylight become a numbered rule? The guide has none, so the town-daylight fault cannot be scored.
+
+STATUS: built (the style report only; no content was changed)
+OUTPUTS: work/T008/reviews/style-hands.md
+ISSUES: see the list above. Owners are the Producer, the UI piece and the town and world piece.
+
+REVIEW: reject - the town hand reads as a cold pale glove, the town is dim against the user's daylight direction, and P1 (HARD) is not yet measured; the rough dungeon hands are otherwise recognisable and fine.

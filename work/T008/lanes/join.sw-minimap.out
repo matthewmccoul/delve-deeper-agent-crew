@@ -1,0 +1,18 @@
+[T008-sw-minimap] agent=development-software-engineer exit=0 error=False turns=22 cost_usd=0.02852267 staged=False permission_denials=4
+e HUD joins, then the director joins, then the build. The reading and writing of the .cpp alone is about 12,000 tokens.
+
+OUTPUTS:
+- `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/DDMinimap.h` (new, verified by Glob)
+- `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/DDGameTypes.h` (MapFog field added, by Edit)
+- `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/DDGameStore.cpp` (map_fog save and load added, by Edit)
+
+ISSUES:
+- Next small job (development-software-engineer): place `DDMinimap.cpp` into the project in pieces; then the HUD, character and director joins; then the build. Owner: Producer to start it.
+- Confirm where `DDTypes.h`, `FDDMapNode` and `FDDMapEdge` are defined, and that the `DDMinimap.h` include path resolves. Owner: the next Software Engineer run.
+- The save JSON Schema for `map_fog` was not found in this folder. Owner: Software Engineer, with the schema owner.
+- The chest cell conversion, the floor origin and the 800 cm cell size need the World Designer's check. Owner: World Designer.
+- Narrative must approve the `minimap.*` words, and a words-table home must be confirmed. Owner: Narrative Designer.
+- The "walls at full reference height" rule in the header is as the brief says; no change was made for it.
+- The copy of `work/T007/parts_in/DDMinimap.h` is left where it is (not mine to move).
+
+FACT-FINDERS: none needed yet; the open items above are for their owners, not for a fact-finding team.

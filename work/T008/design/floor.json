@@ -1,0 +1,99 @@
+{
+  "version": "0.1",
+  "task": "T008-world-floor",
+  "author": "development-world-designer",
+  "status": "PROPOSAL (layout as the game's own data currently has it; nothing approved)",
+  "evidence": "STATIC (read from game data) + EXECUTED (work/T008/tests/floor_check.py, log work/T008/tests/floor_check.log)",
+  "units": "cm, Unreal axes, pos [x,y,z]. Yaw 0 = +x, 90 = +y. Walking floor z=0. Walls and ceilings at full reference height for all rules.",
+  "sources": {
+    "graph": "Plugins/DelveDeeperContent/Content/Data/floor1_map_16.json (161 nodes, 182 edges e01-e182; the full list is there, not copied here)",
+    "pieces": "Plugins/DelveDeeperContent/Content/Data/dungeon_layout.json (200 pieces, 82 door pieces)",
+    "hidden": "Plugins/DelveDeeperContent/Content/Data/hidden.json",
+    "traps": "Plugins/DelveDeeperContent/Content/Data/traps.json",
+    "chests": "Plugins/DelveDeeperContent/Content/Data/chests.json",
+    "puzzle": "Plugins/DelveDeeperContent/Content/Data/storeroom_puzzle.json"
+  },
+  "grid": {
+    "rule": "cell (col,row) centre = (col*800, row*800). A two-row room (span_y 2) centres at row+0.5 (e.g. entry_hall (7,1) span 2 -> [5600,1200]). Footprint 700, wall 50.",
+    "door_rule": "E-W neighbours: door at x = midpoint, y = row*800 - 55. N-S neighbours: door at y = midpoint, x = col*800 - 55.",
+    "door_piece_fields": "id door_eNN, model door_plain|door_secret|door_locked|door_stuck, kind door, pos, yaw, size [x,y,z], solid, edge eNN"
+  },
+  "entrance": {"node": "town_entrance", "grid": [7, 0], "spawn_piece": {"id": "from_town", "pos": [5600, 0, 0], "yaw": 90}},
+  "stairs": {"node": "descent", "grid": [8, 7], "piece": {"id": "descent_descent_stairs", "pos": [6400, 5600, 0], "yaw": 180, "size": [300, 300, 200]}, "guard": {"node": "boss_room", "grid": [8, 6], "piece": "boss_room_bandit_boss", "pos": [6400, 4800, 0], "slot": "enc_boss"}},
+  "plain_spine": {
+    "note": "The route every class can walk with no lock, no secret, no roll, and no key. Found by BFS over plain doors only (STATIC).",
+    "route": [
+      {"from": "town_entrance", "edge": "e02", "to": "entry_hall", "pos_door": [5545, 600, 0]},
+      {"from": "entry_hall", "edge": "e04", "to": "collapsed_gallery", "pos_door": [6000, 1345, 0], "note": "piece sits 200 cm south of the expected grid line y=1545; FLAG, low priority (Software Engineer to check in Unreal)"},
+      {"from": "collapsed_gallery", "edge": "e10", "to": "ore_lift", "pos_door": [6345, 2000, 0]},
+      {"from": "ore_lift", "edge": "e11", "to": "barracks", "pos_door": [6345, 2800, 0]},
+      {"from": "barracks", "edge": "e12", "to": "toll_hall", "pos_door": [6345, 3600, 0]},
+      {"from": "toll_hall", "edge": "e14", "to": "boss_room", "pos_door": [6345, 4400, 0]},
+      {"from": "boss_room", "edge": "e15", "to": "descent", "pos_door": [6345, 5200, 0]}
+    ],
+    "traps_on_spine": ["trap_pit (collapsed_gallery, PROPOSAL, see work/T008/design/places.md)"],
+    "boss_gate": "boss_room is a toll, not a lock in the check. GDD: threatening start; neutral/friendly lower toll; allied passes; hostile attacks. Any way down wins. Toll amount TBD; the check treats it as passable for all classes."
+  },
+  "rooms_named": [
+    {"id": "town_entrance", "grid": [7, 0], "centre": [5600, 0], "area": "area_upper", "note": "spawn from_town"},
+    {"id": "sewer_grate", "grid": [6, 0], "centre": [4800, 0], "area": "area_upper", "npc": "mysterious_figure"},
+    {"id": "entry_hall", "grid": [7, 1], "span_y": 2, "centre": [5600, 1200], "area": "area_upper"},
+    {"id": "mess_hall", "grid": [6, 2], "centre": [4800, 1600], "area": "area_upper", "encounters": ["enc_mess_1"]},
+    {"id": "foreman_office", "grid": [5, 2], "centre": [4000, 1600], "area": "area_upper", "puzzle": "clue (carving at [3760,1262,0])"},
+    {"id": "collapsed_gallery", "grid": [8, 2], "centre": [6400, 1600], "area": "area_upper", "encounters": ["enc_gallery_1"], "traps": ["trap_pit (PROPOSAL)"]},
+    {"id": "slag_passage", "grid": [6, 3], "centre": [4800, 2400], "area": "area_upper", "traps": ["trap_dart (PROPOSAL)"]},
+    {"id": "ore_lift", "grid": [8, 3], "centre": [6400, 2400], "area": "area_lift", "encounters": ["enc_lift_1"], "figure_task_destination": true},
+    {"id": "smelter_hall", "grid": [6, 4], "centre": [4800, 3200], "area": "area_upper", "puzzle": "controls site"},
+    {"id": "storeroom", "grid": [5, 4], "centre": [4000, 3200], "area": "area_upper", "loot": ["loot_store_1", "loot_store_2"], "traps": ["trap_store needle_lock (map placeholder)"]},
+    {"id": "hidden_cache", "grid": [7, 5], "centre": [5600, 4000], "area": "area_lift", "loot": ["loot_cache_1"], "hidden": true},
+    {"id": "new_room", "grid": [6, 5], "centre": [4800, 4000], "area": "area_upper", "name": "Bandit camp", "hidden": true, "CONFLICT": "dungeon_layout has 3 camp bandits here; floor1 map says no encounters"},
+    {"id": "barracks", "grid": [8, 4], "centre": [6400, 3200], "area": "area_bandit", "encounters": ["enc_bandit_patrol"]},
+    {"id": "toll_hall", "grid": [8, 5], "centre": [6400, 4000], "area": "area_bandit", "encounters": ["enc_bandit_toll"]},
+    {"id": "boss_room", "grid": [8, 6], "centre": [6400, 4800], "area": "area_bandit", "encounters": ["enc_boss"]},
+    {"id": "descent", "grid": [8, 7], "centre": [6400, 5600], "area": "area_bandit"}
+  ],
+  "unreached_by_plain_doors": {
+    "note": "These 11 nodes need a lock, secret, stuck door or the puzzle. Checked by BFS (STATIC).",
+    "nodes": ["storeroom (behind e08 locked, puzzle)", "new_room (behind e09 secret)", "hidden_cache (behind e13 stuck, from toll_hall)", "c_9_0, c_10_0, c_11_0, c_12_0 (behind e48 stuck)", "c_0_9, c_0_10, c_0_11 (behind e80 stuck / e137 locked / e177 stuck)", "c_4_11 (behind e133 secret)"]
+  },
+  "locks_and_secrets": [
+    {"edge": "e08", "type": "locked", "from": "smelter_hall", "from_grid": [6, 4], "to": "storeroom", "to_grid": [5, 4], "door_pos": [4400, 3145, 0], "yaw": 90, "no_lockpick_solution": ["puzzle_storeroom (PROPOSAL, places.md)", "magic_key (con_key)"], "note": "Puzzle opens it for every class; key bypasses it."},
+    {"edge": "e09", "type": "secret", "from": "smelter_hall", "to": "new_room", "to_grid": [6, 5], "door_pos": [4745, 3600, 0], "yaw": 0, "no_lockpick_solution": ["search (roll, all classes)", "magic (roll: Mage spell_unlock; no key needed for the find)"], "contents": "new_room (bandit camp); hid_04 floor_gap [4775,3925,0] gold 4 d3"},
+    {"edge": "e13", "type": "stuck", "from": "hidden_cache", "to": "toll_hall", "door_pos": [6000, 3945, 0], "yaw": 90, "no_lockpick_solution": ["break (roll: Warrior, Thief, Mage each have break_base; rules.json)"], "contents": "hidden_cache: loot_cache_1 [5850,3750,0] and shelf"},
+    {"edge": "e45", "type": "locked", "from": "c_10_5", "to": "c_10_6", "door_pos": [7945, 4400, 0], "yaw": 0, "no_lockpick_solution": ["magic_key", "pick_lock (Thief)", "break (roll)"], "contents": "bandit side corridors (east of toll hall)"},
+    {"edge": "e48", "type": "stuck", "from": "c_8_0", "to": "c_9_0", "door_pos": [6800, -55, 0], "yaw": 90, "no_lockpick_solution": ["break (roll)"], "contents": "north-east corridors, unreached by plain doors"},
+    {"edge": "e54", "type": "secret", "from": "c_3_1", "to": "c_2_1", "door_pos": [2000, 745, 0], "yaw": 90, "no_lockpick_solution": ["search (roll)", "magic (roll)"], "contents": "none placed yet; see places.md (PROPOSAL)"},
+    {"edge": "e57", "type": "secret", "from": "c_6_11", "to": "room_7_11", "door_pos": [5200, 8745, 0], "yaw": 90, "no_lockpick_solution": ["search (roll)", "magic (roll)"], "contents": "chest_05 rich lock 2 [5300,9965,0]; loot_new_04_purse [5750,8650,0]"},
+    {"edge": "e74", "type": "locked", "from": "c_8_8", "to": "c_9_8", "door_pos": [6800, 6345, 0], "yaw": 90, "no_lockpick_solution": ["magic_key", "pick_lock (Thief)", "break (roll)"], "contents": "unreached-by-plain corridor east"},
+    {"edge": "e80", "type": "stuck", "from": "c_1_9", "to": "c_0_9", "door_pos": [400, 7145, 0], "yaw": 90, "no_lockpick_solution": ["break (roll)"], "contents": "west corridors"},
+    {"edge": "e88", "type": "locked", "from": "c_1_5", "to": "c_1_6", "door_pos": [745, 4400, 0], "yaw": 0, "no_lockpick_solution": ["magic_key", "pick_lock (Thief)", "break (roll)"], "contents": "west corridors"},
+    {"edge": "e131", "type": "secret", "from": "c_12_11", "to": "c_12_12", "door_pos": [9545, 9200, 0], "yaw": 0, "no_lockpick_solution": ["search (roll)", "magic (roll)"], "contents": "none placed yet; far corner"},
+    {"edge": "e133", "type": "secret", "from": "c_4_10", "to": "c_4_11", "door_pos": [3145, 8400, 0], "yaw": 0, "no_lockpick_solution": ["search (roll)", "magic (roll)"], "contents": "none placed yet"},
+    {"edge": "e135", "type": "locked", "from": "c_10_0", "to": "c_11_0", "door_pos": [8400, -55, 0], "yaw": 90, "no_lockpick_solution": ["magic_key", "pick_lock (Thief)", "break (roll)"], "contents": "north-east corridors"},
+    {"edge": "e137", "type": "locked", "from": "c_1_10", "to": "c_0_10", "door_pos": [400, 7945, 0], "yaw": 90, "no_lockpick_solution": ["magic_key", "pick_lock (Thief)", "break (roll)"], "contents": "west corridors"},
+    {"edge": "e144", "type": "stuck", "from": "c_7_13", "to": "c_7_12", "door_pos": [5545, 10000, 0], "yaw": 0, "no_lockpick_solution": ["break (roll)"], "contents": "south corridors"},
+    {"edge": "e148", "type": "secret", "from": "c_12_5", "to": "c_11_5", "door_pos": [9200, 3945, 0], "yaw": 90, "no_lockpick_solution": ["search (roll)", "magic (roll)"], "contents": "none placed yet"},
+    {"edge": "e177", "type": "stuck", "from": "c_1_10", "to": "c_1_9", "door_pos": [745, 7600, 0], "yaw": 0, "no_lockpick_solution": ["break (roll)"], "contents": "west corridors"}
+  ],
+  "counts": {"plain": 165, "locked": 6, "secret": 6, "stuck": 5, "total_doors": 182},
+  "magic_key_on_floor": "con_key: hid_14 floor_gap [10375,5625,0] d5 (the only key placed on the floor; shop also stocks con_key)",
+  "check_results": {
+    "file": "work/T008/tests/floor_check.py",
+    "log": "work/T008/tests/floor_check.log",
+    "result": "PASS",
+    "routes": {
+      "Warrior": {"no_key": "PASS", "magic_key": "PASS"},
+      "Thief": {"no_key": "PASS", "magic_key": "PASS"},
+      "Mage": {"no_key": "PASS", "magic_key": "PASS"}
+    },
+    "deterministic_plain_route": "PASS (no rolls, no key)",
+    "assumptions": ["Rolled methods (break, search, magic, pick) are repeatable attempts (ASSUMPTION; Systems Designer to confirm).", "Pick is Thief-only (ASSUMPTION; rules.json gives every class a pick chance and has no cannot-pick flag)."]
+  },
+  "issues": [
+    "T007 scan (work/T007/design/places.md) says entry_hall, mess_hall, foreman_office, slag_passage, smelter_hall and storeroom are not reached from spawn. This check says entry_hall, slag_passage and smelter_hall ARE plain-reachable. Owner: Software Engineer, then World Designer to rerun.",
+    "new_room conflict: dungeon_layout camp bandits vs floor1 'no encounters'. Owner: World Designer and Systems Designer.",
+    "e04 piece y 1345 vs expected 1545. Owner: Software Engineer (Unreal check).",
+    "Chest and loot ids use room_X_Y names; confirm mapping to floor nodes. Owner: World Designer.",
+    "Model names door_plain/door_secret/door_locked/door_stuck: check they match the Unreal door assets. Owner: Software Engineer."
+  ]
+}

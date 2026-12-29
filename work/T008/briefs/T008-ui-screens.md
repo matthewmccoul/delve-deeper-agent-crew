@@ -1,0 +1,6 @@
+piece: screens
+The project is `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/`, code in `Source/DelveDeeperTest/`, tests in `Tests/`. The game's data tables are the `.json` files the code reads with `UDDMapLibrary::ReadDataFile`; find where they live before you write. You asked for this job. Read what the screens already have before you design: `DDDemoHUD.cpp`, `DDMenu.cpp` and the `DDMenu*.cpp` pages. Many of the things you named exist from the last task.
+
+Write `work/T008/design/screens.md`, short enough to build from: the box for talking to a creature (its choices, and its mood in words, never a number); how a night's change is shown, so a player connects it to what they did; the rest that went well and the rest that was broken; the class page and taking a second class; haggling on the shop page; the bigger map. For each: what is on it, which key opens it, its words by name for `words.json`, and what happens when something is not possible. Then list what is missing or hard to read on today's HUD and message log, in the order it hurts most.
+
+Build it, have it looked at once by everyone who needs to look, and ask when you are unsure. Asking never means stopping. We are smarter together.

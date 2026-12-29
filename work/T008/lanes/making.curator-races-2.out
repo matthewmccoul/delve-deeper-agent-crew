@@ -1,0 +1,15 @@
+[T008-curator-races-2] agent=development-asset-curator exit=0 error=False turns=57 cost_usd=0.13529975 staged=False permission_denials=2
+s.py`, `work/T008/assets/races/compose_look.py`, `work/T008/assets/races/look/elf_look.glb`, `work/T008/assets/races/look/yeti_look.glb`, `work/T008/assets/elf/`, `work/T008/assets/yeti/`, `work/T008/register/T008-curator-races-2.md`
+
+STATUS: needs-revision
+
+ISSUES:
+- Yeti fur and bare torso (development-asset-curator): thin fur with holes, bare skin showing at the chest; fix the fur mask and the offset near the torso, then re-render.
+- Elf ears (development-asset-curator): no close-up yet; render one before judging.
+- Yeti strap and belt colour and material values (development-asset-curator): viewer values differ from the build script; check.
+- Clothes_1 licence line (development-asset-curator): read the `.mhclo` licence line before the yeti look is used; the CC-BY record is from the T007 register.
+- Human and dwarf rebuild (development-asset-curator): not rebuilt in this run; rebuild if the reviewers want them in the same pass.
+- Build log file (development-asset-curator): save the console output of the build and the side-by-side run to a file under `work/T008/assets/races/`.
+- Art direction and the 2.2 m height and bare-face read (user or reviewers): look review needed; I have not recorded any approval.
+
+FACT-FINDERS: CTP - The yeti body reads as naked skin with patchy fur, and I cannot tell whether this is a shading, alpha-mask or geometry-offset fault. Ask which of the three it is, and what fur-shell method a stylised furred humanoid normally uses for a clean, even coat.

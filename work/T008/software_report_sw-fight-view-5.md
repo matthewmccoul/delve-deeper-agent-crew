@@ -1,0 +1,11 @@
+version 1 | T008 | development-software-engineer (piece: fights, sw-fight-view-5) | STATUS: needs-revision | inputs: brief T008-sw-fight-view-5.md, analyst sw-fight-view-4.1-analyst.md, temp notes t008-*
+1. Edit (STATIC): DDDemoCharacter.cpp UpdateFocusLook: 35-degree keep window (FightKeepLimit) for the current focus while FightOn() and the creature IsHunting(); plus one log line "T008 fight-view-5 angle=... limit=... fightkeep=...". No other rule changed.
+2. Build (EXECUTED): orchestration/unreal_build.sh, Succeeded, EXIT=0, work/unreal_logs/build_20261227T145819Z.log.
+3. Test (EXECUTED, run exit 0): Tests/t008_sw_fight_view5_test.py; results Saved/Screenshots/T008/t008_sw_fight_view5_results.txt; midswing PNG t008_sw_fight_view5_001_fv5_golem_midswing.png.
+4. Result: 60 swings counted, 0 held, 0 angle lines. NO ANGLE EVIDENCE. The hero was DEAD for all swings (the midswing PNG shows "The dark takes you" and "The fight is over"). Cause (STATIC): UpdateFocusLook skips the candidate loop when HeroDown() is true (bHeroDead gate), so no focus exists and the angle log never prints. The aim geometry was not tested. Do NOT read this as "aim never past the limit" or as "keep works/fails".
+5. Why the hero died: "on foot" walk into golem reach took HP to 0 (row "hero hp 0 on the way"); the test never logged hp or dead state, and the heal call (HealCharacter) only raises HP and does not clear bDead, so the heal did not revive. A teleport beside the golem followed (labelled in the results file, script move).
+6. Turn test (EXECUTED, not valid): yaw 162.9 -> 252.9, "focus lets go True" is trivial (no focus existed); "focus returns" FAIL (no focus existed).
+7. Editor log (python3 -I orchestration/editor_log.py): 1 new warning, LogD3D12RHI TSR 16-bit VALU disabled on NVIDIA (unrelated).
+8. NOT RUN: fight-keep with a living hero; mid-swing picture with prompts visible (the PNG shows the dead hero, no prompts); the golem attacking a dead hero is unknown.
+9. Second run: the brief asks for one run; needs Producer agreement. The test fix is known (log hp/HeroDown each swing; avoid the walk kill; keep hero alive).
+10. ISSUES: (a) Producer: approve a second run with a live hero? (b) FACT-FINDERS line sent to analyst. (c) HUD showed HP 13/13 while the death prompt showed; unresolved, owner Producer/analyst.

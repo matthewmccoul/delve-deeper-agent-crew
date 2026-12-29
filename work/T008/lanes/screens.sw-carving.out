@@ -1,0 +1,15 @@
+note: the check of the agent files found something, and the run went on with .claude/agents: cross-set duplicate name 'development-producer': .claude/agents/development-producer.md and agent_design/development_candidates/development-producer.md differ
+[T008-sw-carving] agent=development-software-engineer exit=0 error=False turns=75 cost_usd=0.11551529 staged=False permission_denials=1
+rector.cpp` and `DDDemoInteractable`. Walls and shut doors still block. I rejected letting the slab ignore sight, since it would let rays pass thin walls. The Producer and I need to agree on this before I change the shared gate.
+
+No game code changed in this job and no build was run; only the probe script changed.
+
+FACT-FINDERS: research - How do the Unreal Python API's `line_trace_single` results expose the hit component's tags, so a probe can name a tagged piece? This matters for checking the proposed fix from the probe side.
+
+STATUS: blocked
+OUTPUTS: work/T008/software_report_sw-carving.md; Tests/storeroom_puzzle_test.py (in /mnt/c/src/a8_freeform_unreal/DelveDeeperTest); Saved/Screenshots/T008/storeroom_puzzle_results.txt; Saved/Screenshots/T008/storeroom_open.png; work/unreal_logs/test_storeroom_puzzle_test_20261226T121035Z.log
+ISSUES:
+- Producer and Software Engineer: agree or refuse the tagged-slab fix (a shared-gate change to DDTargetInSight, DDDemoDirector and DDSceneLayout). The carving cannot be read until it is agreed. This is the only blocker.
+- Producer: the pick rack and furnace spot swap in DDDemoDirector.cpp is an earlier job's change that nobody has reviewed.
+- QA: the storeroom chain passes, but the carving read does not. Do not mark this seen-working.
+- Producer, for the Systems Analyst: the probe finds the door by its number (`DDFloorDoor_<n>`), a naming convention, not the game's door pointer. It is fine for the look; the game's pointer is the authority.

@@ -1,0 +1,16 @@
+[T008-sw-new-game-1] agent=development-software-engineer exit=0 error=False turns=121 cost_usd=0.15784517000000006 staged=False permission_denials=5
+ce (STATIC unless noted):
+- Changes: `DDSceneCarry.h/.cpp`, `DDTorchBag.h/.cpp`, `DDGameStore.h/.cpp`, and `words.json`.
+- EXECUTED build: `work/unreal_logs/build_20261227T122228Z.log` (plus the two extra logs, 122231Z and 122235Z).
+- EXECUTED test: `work/unreal_logs/shots/test_t008_olddoor_e08_test_20261227T122443Z/t008_olddoor_e08_test_results.txt`, with the editor log at `Saved/Logs/DelveDeeperTest.log`.
+
+OUTPUTS: `work/T008/software_report_sw-new-game-1.md`; `Source/DelveDeeperTest/DDSceneCarry.h/.cpp`, `DDTorchBag.h/.cpp`, `DDGameStore.h/.cpp`; `Plugins/DelveDeeperContent/Content/Data/words.json`.
+
+ISSUES:
+- (a) Acceptance not met: games 2 and 3 never reached the door. Owner: Producer, after a diagnosis (QA if the test's aim is at fault; SW if the game places the pawn wrongly).
+- (b) Extra build run, disclosed in the report.
+- (c) The reload-game-1 step is missing from the test script. Owner: QA.
+- (d) Brief item 2 is partly swept. Owner: Producer, to decide whether to sweep the rest.
+- (e) A load from inside a level (pause menu) with no level change leaves live Director state. Not checked. Owner: Producer.
+
+FACT-FINDERS: CTP - In one editor session, the second and third games fail to focus the storeroom door e08 at 150 cm (8 re-aims, no focus, view on a wall), while the first game focuses it at 0 re-aims. We need to know whether the cause is the test's aim, or the game placing the pawn or a blocker in later games, before anyone re-runs the test or changes the door code.

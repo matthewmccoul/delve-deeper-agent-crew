@@ -1,0 +1,16 @@
+[T008-qa-old-door-1] agent=development-qa-tester exit=0 error=False turns=74 cost_usd=3.5767946 staged=False permission_denials=1
+*
+  - Minimap footprints overlap at 5,2 (foreman_office/puzzle_clue_site) and at 6,4 (smelter_hall/puzzle_controls_site).
+  - The other warnings were the NVIDIA TSR warning, a harmless Python deprecation warning, and two movement warnings in run 1.
+  - No popups in the screenshots.
+
+The test is now set to run all three steps again. Once the bug is fixed, one run of all three steps checks the fix.
+
+STATUS: needs-revision
+OUTPUTS: work/T008/qa_report_qa-old-door-1.md, /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Tests/t008_olddoor_e08_test.py (the report is confirmed with ls; the test file is confirmed with Glob, because ls was blocked outside the crew folder)
+ISSUES:
+- D-T008-OD1 (bug, Software Engineer): a new game in the same session keeps the previous game's storeroom puzzle state, so e08 gets no prompt. Clear the stash on new_game, then rerun the test with all three steps.
+- Failed break roll not seen (QA): the break opened on its first roll. A rerun, or a weaker warrior, would show the failure path.
+- Pick failure message disagrees with the rule (Narrative Designer / Software Engineer).
+- Minimap footprint overlaps at 5,2 and 6,4 (World Designer / Software Engineer).
+- FACT-FINDERS: Development Systems Analyst - check whether other per-game state is carried across new games by `UDDSceneCarry` or other GameInstance subsystems (quest text, torches, scene state). Back-to-back test runs in one session can then pass or fail because of the game before, not the code under test.

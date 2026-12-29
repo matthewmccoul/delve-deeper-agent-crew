@@ -1,0 +1,37 @@
+flowchart TD
+    BIG["Something too big for one agent<br/>(a book, a log, a saved chat)"]
+    BIG --> CUT["Cut into pieces of about 60k tokens,<br/>at natural breaks such as chapters"]
+
+    CUT --> P1["Piece 1"]
+    CUT --> P2["Piece 2"]
+    CUT --> P3["Piece 3"]
+    CUT --> P4["Piece 4 and so on"]
+
+    subgraph L1["Layer 1: readers, all at once, each under 80k"]
+        R1["Reader 1"]
+        R2["Reader 2"]
+        R3["Reader 3"]
+        R4["Reader 4 and so on"]
+    end
+
+    P1 --> R1
+    P2 --> R2
+    P3 --> R3
+    P4 --> R4
+
+    subgraph L2["Layer 2: managers, each under 80k, about 30 readers' notes apiece"]
+        M1["Manager A"]
+        M2["Manager B"]
+    end
+
+    R1 -->|"about 2k of notes,<br/>with line numbers"| M1
+    R2 -->|"notes"| M1
+    R3 -->|"notes"| M2
+    R4 -->|"notes"| M2
+
+    M1 -->|"notes, line numbers kept"| TOP
+    M2 -->|"notes, line numbers kept"| TOP
+    TOP["Top agent, under 80k<br/>writes the final answer"]
+
+    TOP --> ANS["The answer, saying where each thing was found"]
+    TOP -.->|"checks the exact lines<br/>when something matters"| BIG

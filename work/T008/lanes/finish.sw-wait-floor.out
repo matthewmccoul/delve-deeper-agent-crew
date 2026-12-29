@@ -1,0 +1,14 @@
+[T008-sw-wait-floor] agent=development-software-engineer exit=0 error=False turns=108 cost_usd=0.11556941 staged=False permission_denials=1
+ Logs: `work/unreal_logs/build_20261227T083715Z.log`, `build_20261227T085543Z.log`, `build_20261227T090937Z.log`.
+
+**Not run:** the link, the editor, any test, and the morning page (belongs to sw-morning-words). The Anthropic judge prompt does not yet carry `DaysAdvanced`.
+
+Report: `work/T008/software_report_sw-wait-floor.md`
+
+STATUS: needs-revision
+OUTPUTS: work/T008/software_report_sw-wait-floor.md; work/T008/design/decisions-wait-floor.md; /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/DDRules.h, DDRules.cpp, DDGameStore_World.cpp, DDWatchers.h, DDWatchers.cpp, DDWatchersAll.h, DDWatchersAll.cpp; /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Plugins/DelveDeeperContent/Content/Data/rules.json
+ISSUES:
+- Build blocked by other-lane files (`DDGodsAct.cpp`, `DDSceneLayout.cpp`, `DDTownFigure.cpp`). Owner: Producer, to route to the lane editing them. I will rebuild once they compile.
+- Growth per floor (100%) is a placeholder. Owner: Systems Designer.
+- Anthropic judge prompt does not carry `DaysAdvanced`. Owner: AI Integration Engineer.
+- FACT-FINDERS: CTP - Please question the wait-after-death decision in work/T008/design/decisions-wait-floor.md: a single 7-to-12-day advance for a Wait, floor scaling (doubling per floor, PROPOSAL, no approved curve), and the length reaching the judges only as a reason line, not a score change. Ask whether the 9.5-day average and the absence term (capped at 3 blocks) make a Wait too cheap or too harsh for done-list item 9.

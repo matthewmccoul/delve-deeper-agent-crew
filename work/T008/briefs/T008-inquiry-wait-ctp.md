@@ -1,0 +1,3 @@
+piece: rest
+
+A short question for the Development Systems Analyst. Read the Critical Thinking Pipeline's report `work/T008/fact_finding/sw-wait-floor.1-ctp.md` (its "The answers together" and "Conclusion"), and `JudgeOne` in `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/DDWatchers.cpp`, about 857 to 910. The team keeps the wait's numbers for the demo. The next job, `work/T008/briefs/T008-sw-wait-floor-2.md`, mends the day count so that a deed on the day of death no longer hides the whole wait. Is that mend right, does it upset anything that reads `GreetDay`, and is there anything in the report the next job must know that its brief leaves out? One page. The CTP report uses US Eastern times.

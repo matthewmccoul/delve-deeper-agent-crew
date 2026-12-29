@@ -1,0 +1,16 @@
+[T008-sw-hobb-rumor] agent=development-software-engineer exit=0 error=False turns=62 cost_usd=0.09051764999999999 staged=False permission_denials=3
+227T074012Z.log`
+- `work/unreal_logs/build_20261227T074326Z.log`
+- `Source/DelveDeeperTest/DDWatchers.cpp` and `DDWatchers.h` (game project at `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/`)
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-hobb.md; /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/DDWatchers.cpp; /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/DDWatchers.h; work/unreal_logs/build_20261227T074012Z.log; work/unreal_logs/build_20261227T074326Z.log
+ISSUES:
+- Team (Systems Designer / Narrative): should hostile heroes get a rumour? Decision 2 says yes; team data says "none".
+- Narrative Designer: write Hobb-specific god-standing lines; seer "cards" lines are skipped.
+- Data owner / AI Integration Engineer: `watchers.json` Hobb `line_keys` names do not match `watcher_lines.json`; align if the assessment will emit them.
+- QA Tester: test the rumour rule in the editor (not run by me).
+- Another piece: minimap footprint overlaps in the editor log.
+- Me: I started a second build by mistake; it succeeded and is noted in the report.
+
+FACT-FINDERS: research - Does the GDD or the team's decisions say whether Hobb should give a rumour to a hostile hero (decision 2 says every hero gets one a day; the GDD says the beggar gives rumours but hostility is not defined for them), and which god-standing lines fit Hobb (not the seer)? Needed so the Narrative and Systems owners can decide the hostile case and the wording before QA tests it.

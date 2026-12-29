@@ -1,0 +1,18 @@
+T008-narr-talk-2 is waiting its turn. This hour (8:50 AM to 9:50 AM Eastern): 51.5 of 52.7 million tokens (98% of the hour's budget). 5-hour window: 217.1 of about 263 million (82%), resets 10:50 AM. CRAWLING until 9:50 AM, 4 minutes between steps.
+[T008-narr-talk-2] agent=development-narrative-designer exit=0 error=False turns=9 cost_usd=0.025820150000000004 staged=False permission_denials=0
+ss_name}` stays as a placeholder.
+- **Gate reference:** it now carries the buy refusal rule, the closed rule, the second-gift and loot-taken states, and the turn-back rule, all from talk-rules.md version 3.
+
+**Not changed, as the brief asked:** the Critic's finding 8 (cap wording) and finding 9 (loot count) are rules work and do not touch the lines.
+
+**Not done here:** `work/T008/design/talk_lines.md` is still the version 1 note. It is not in the brief's output list, so I left it alone. It now disagrees with the JSON on the blanks and the stair wording, and whoever owns it should update it.
+
+**Hobb Teague:** the talk lines do not mention him, so the `beggar` id stays only in the internal data.
+
+STATUS: built
+OUTPUTS: work/T008/design/talk_lines.json
+ISSUES:
+- Re-review by the Critic (round 2) is needed before this is taken as settled. Owner: Producer.
+- Rules gaps the lines now depend on, for the Systems Designer and user: the gift bars and flat bonus, whether a beast can take a gift only before the first blow, the loot count, the boss's name (still NOT YET NAMED), and whether a failed ask that drops into hostile attacks. Owner: Systems Designer; user decides rule changes.
+- `talk_lines.md` is stale (version 1). Owner: Narrative Designer on the next brief that names it.
+- The Systems Analyst and the Critical Thinking Pipeline were not consulted this run. I did not ask for a fact-finder because the brief asked for review by the Critic; the Producer can add a request if wanted.

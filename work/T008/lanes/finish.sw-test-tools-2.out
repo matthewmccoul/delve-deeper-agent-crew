@@ -1,0 +1,18 @@
+[T008-sw-test-tools-2] agent=development-software-engineer exit=0 error=False turns=119 cost_usd=0.16203963 staged=False permission_denials=2
+ source (in `Source/DelveDeeperTest/` and `Tests/`, written once each): `DDTestInput.cpp`, `DDGameStore_Play.cpp`, `Tests/dd_moves.py`, `Tests/t008_qa_menu_4_test.py`.
+
+What the run shows (EXECUTED):
+- E1 passes: "No Game is loaded; nothing to back up." is new on the page after Yes.
+- E2 fails, as expected: "debugSAVE failed: no game is loaded." does not appear, because the game shows no on-screen debugSAVE message. I left the row as it is.
+- New dead-hero rows pass: apply_death gives hp 0 and dead; heal_character(10) returns 0 and the hero stays dead; bring_body_home, then revive_character, gives hp 12 and alive.
+- Revival used the game's ReviveCharacter call. The healer's paid revival screen is NOT RUN.
+- The debugSAVE row was not changed to pass.
+
+ISSUES:
+- E2 checks for a sentence the game does not show. Owner: Producer and QA, to decide whether to keep the row or change what it tests.
+- Not exercised by any row: the strict-token refusal and the loud part-match warning. Owner: QA, if they want those covered.
+- The healer's paid revival UI path is NOT RUN. Owner: QA.
+- The shared `Saved/Logs/DelveDeeperTest.log` has lines from another session after this run ended (15.33.22 to 15.33.45), including engine self-test "Error test:" lines. I did not read them as this run's errors.
+- D5 and the two "page says why" rows now pass, after failing before. I have not attributed that to these mends.
+- `DDDemoCharacter.cpp` is not touched by me.
+- Nothing here is tested. QA decides that.

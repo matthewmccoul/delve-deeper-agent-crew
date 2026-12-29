@@ -1,0 +1,158 @@
+=== consultation 1 of 11: T008-consult-systems-designer (development-systems-designer, brief work/T008/briefs/T008-consult-systems-designer.md) exit=0 ===
+he lead can give that approval, so the Producer should put it to the lead.
+
+**What could go wrong, and who can settle it**
+- Seven pieces each build their own day hook. Fix: item 1 above first.
+- Every number is TBD, so the pieces will invent them and freeze them in code. Fix: PROPOSAL tables approved by the lead.
+- About 20 rows are still waiting. "whole-game" will not land unless the core loop lands early.
+- Stand-in watcher decisions may look random or LLM-like. The CTP should test that.
+- Reference-game search, XP and wait-time rules are unknown to us. The research team should look them up, with dates and sources.
+
+FACT-FINDERS: CTP - Is the day-trigger-first order right, and do the stand-in watcher rules read as authored and not random, given the GDD says gods and NPCs must visibly change? Needed before the watchers are built, because they set the order.
+FACT-FINDERS: research - How do Phantasy Star, Shining in the Darkness and Mordor: The Depths of Dejenol handle search odds, the XP curve, and time or rest costs? Cite URL and date. Needed to set PROPOSAL values for search, XP and Wait.
+
+CONSULT-REPLY: DISAGREE (job: write the PROPOSAL rules and CSV tables for rest-and-day, levels/XP, search, negotiation, Wait/revival, fewer-monsters and the stand-in watcher rules, labelled TBD until the lead approves; then answer the Producer's question on the order. Why: the list has no owner for the rules every daily and search piece depends on, and no piece can finish without them.)
+
+=== consultation 2 of 11: T008-consult-world-designer (development-world-designer, brief work/T008/briefs/T008-consult-world-designer.md) exit=0 ===
+nd the puzzle solved both by a lockpicker and by a non-picker holding a magic key. This needs no Unreal and no answer from anyone.
+- A puzzle proposal for the development team to decide, marked PROPOSAL.
+
+**4. What may go wrong**
+
+- Several rows say "waiting" while their rules are TBD (races, classes, haggle, gods). The Systems Designer's rules must come first, or the rows will stall.
+- Door solvability depends on the breaking rule above. This is a rules gap, so it goes to the Systems Designer, not to the fact-finders.
+- Whether the Mysterious Figure's tasks can run without the AI is a narrative and gameplay question for the Narrative Designer and the Systems Designer.
+- Fact-finder for the design gaps: the CTP, on whether the floor's routes and the death loop, as currently listed, can be solved end to end without picking or magic.
+
+CONSULT-REPLY: DISAGREE (job: write the town and floor layout specs with stable IDs, plus the JSON graph and a `-I` Python reachability check, so that the non-picking route and the magic-key route to the descent are verified now, and raise the door-breaking rule and the Mysterious Figure's row with the Systems Designer and the Producer.)
+
+STATUS: built
+OUTPUTS: none (read-only consult; no files written)
+ISSUES: Producer: add rows for the town map, the Mysterious Figure, consumables and magic keys, body retrieval and Wait, search and secrets, and the town rest. Systems Designer: the rule for breaking stuck and locked doors, and the search formula.
+
+=== consultation 3 of 11: T008-consult-narrative-designer (development-narrative-designer, brief work/T008/briefs/T008-consult-narrative-designer.md) exit=0 ===
+judgment after a rest shows the daily loop (GDD 607-617). The stand-in should be simple code, as the lead asked.
+
+**3. What I can start now, without waiting.**
+- A negotiation string table for the three monster types, with blanks for items, prices and quest targets. STATIC, PROPOSAL.
+- A Mysterious Figure profile and task text, with no reward numbers.
+- Shopkeeper and Hobb profile JSON, with the "forbidden revelations" fields filled in.
+- Gods: identities are TBD in the GDD (line 362). I can write PROPOSAL names, but they stay proposals until the user approves them.
+
+**4. What I see going wrong.**
+- The "watchers" row bundles seven judges, a stand-in brain and the faction. It should split into at least three rows: townspeople, gods, faction-with-boss.
+- Hard-coded prices in lines would break the blanks rule (GDD 35-37 of section 03, "fills each line's blanks from current game state"). Every price in the text must be a blank.
+- The fact-finder question: the Critical Thinking Pipeline, on "how does each watcher learn of a deed" (GDD NC-F3, partial in the revision record). Research can check what the GDD commits to.
+
+I disagree with "no job for me": I would take items 3 and the first two rows of item 2 now.
+
+CONSULT-REPLY: DISAGREE (job: write the monster negotiation string table with blanks, the Mysterious Figure task profile and the shopkeeper and Hobb profile JSON, all marked PROPOSAL, because negotiate is the first visible piece and nothing in the list yet gives it voices.)
+
+=== consultation 4 of 11: T008-consult-ui-ux-designer (development-ui-ux-designer, brief work/T008/briefs/T008-consult-ui-ux-designer.md) exit=0 ===
+; message-log categories and triggers; floating-text events; selection highlight; the rest-outcome and day-change screens; wireframes for creation, stats, inventory, leveling and class pages; and the negotiate box. I can also check the four existing help pages against the GDD list. This needs no program and no one else's output.
+
+**4. What I see going wrong.**
+- The work order has no feedback owner. Each piece will ship its own ad-hoc text, and the log and HUD will never be coherent. Fix: add one row for the spine and one for menus.
+- Demeanor-only relationships may be invisible. If Hobb's change is one line at the inn, a player will not connect it to a later visit. The GDD rejected explicit displays (PP-F1), so this is a real risk to the one-wow idea. Ask the CTP (Who, What, Why, How) to test whether demeanor alone is readable, and what the stand-in brains must change for the change to show at all.
+- The research team can check how the reference games (Phantasy Star, Shining in the Darkness, Mordor) presented message logs and status. That is cheap and settles a lot of layout questions.
+- Stand-in watchers that never change demeanor will make the daily loop look dead, even if the code runs.
+
+CONSULT-REPLY: DISAGREE (job: write the HUD, message-log, floating-text, selection and menu specs now as STATIC Markdown with string IDs, plus the negotiate dialogue spec. Why: the work order has no feedback spine and no menu rows, and every other piece depends on them to be understood.)
+
+=== consultation 5 of 11: T008-consult-software-engineer (development-software-engineer, brief work/T008/briefs/T008-consult-software-engineer.md) exit=0 ===
+use input.
+- The minimap, which needs only the fog already written.
+- Locked and stuck doors, with a stand-in for picking.
+- The manual pages, once Narrative supplies their text.
+- The save schema, which I own.
+
+**What I think is going wrong, and the teams to ask**
+
+- **Numbers that are TBD.** Race stat ranges, XP table, favor magnitudes, the search and negotiation formulas, and the puzzle are not in the GDD. Coders must not invent them. Stand-ins are fine if they are labelled as stand-ins. Ask the **Critical Thinking Pipeline** (How and Why) whether the stand-ins are safe to ship, and whether any row is blocked on a design decision it has not yet made.
+- **Concurrent edits to one project.** Several pieces writing into `Source/DelveDeeperTest/` will collide on shared headers and on the editor. Contracts first, and one build at a time, as the one-editor note says.
+
+FACT-FINDERS: CTP - Check the ordering in work_order.md against the GDD: which rows are blocked on TBD numbers or unwritten designs (search formula, puzzle, favor magnitudes, race stat ranges), and whether stand-ins are acceptable for each. This decides what can ship before design answers come.
+
+CONSULT-REPLY: DISAGREE (job: write the day-advance and save contract (per-character relationship record, saved-state JSON Schema, one day event) into work/T008/code/contracts/ before any watcher or gods piece starts, then build the hobb proof on it, since the list has no row for either and every later row depends on them.)
+
+=== consultation 6 of 11: T008-consult-ai-integration-engineer (development-ai-integration-engineer, brief work/T008/briefs/T008-consult-ai-integration-engineer.md) exit=0 ===
+sters mistake a stand-in table for an AI assessment. Mitigation: label stand-in output in game and in the log.
+- Wait over 30 days could run the update 30 times. A test must check one update per entity per day.
+- After a Switch, it is unclear whose relationships the Wait update reads. The GDD says "only the active character" (GDD "Runtime AI"), but the dead adventurer was active when the Wait began. This is a TBD for the Producer to take to the Systems Designer.
+- The Wait length is numerically TBD (GDD "Revision Planning Basis"). The stand-in should take it as an input.
+
+FACT-FINDERS: research - what the current DeepSeek API documentation says about rate limits, JSON output and error codes (the GDD cites a 20 October 2026 reference), so the stand-in's shape matches the later swap; and whether Qwen, GLM and MiMo have usable APIs. The fifth model is a user decision, not research.
+FACT-FINDERS: CTP - whether a stand-in table of authored deltas quietly becomes an invented mechanic, and whether seven calls at once is worth keeping for stand-ins.
+
+CONSULT-REPLY: DISAGREE (job: build the watcher pipeline as one path, with JSON Schemas for the assessment record and call log, a labelled PROPOSAL stand-in brain per entity starting with Hobb and then the bandit stage and boss toll, and a SIMULATED mock harness for valid, malformed, timeout and per-model failure; because the list has no daily-trigger row, folds Hobb into that path, and omits the figure, the Wait trigger and alignment.)
+
+=== consultation 7 of 11: T008-consult-asset-curator (development-asset-curator, brief work/T008/briefs/T008-consult-asset-curator.md) exit=0 ===
+little more to finish and show the dungeon working.
+
+I would start with the town look and the free sound search, because both are in my hands and need nobody's approval. The town look is a set of premade free assets, checked against the MakeHuman licence rule in t008-licences.
+
+**What I can start now, without waiting:**
+- Source free-licence sounds and write the licence rows for each, in `work/T008/register/`.
+- Search for daylight town pieces (buildings, trees, clothing) with the licence rule applied to each file.
+- Make Elf, Dwarf and Yeti stand-ins from the existing rig, marked `stand-in` in the register, so the races row has something to test.
+
+**What I think is going wrong, and who could settle it:**
+- Licence risk on the MakeHuman pieces. A pack page can say CC0 while a file inside says GPL. Research team: check each pack's file-level licence before anything is used.
+- A style mix-up. Stand-in races, placeholder monsters and daylight town could clash. CTP should judge whether the style reads as one world before we build on it.
+- Sound has no owner, so it could be dropped by default. The Producer should decide who owns it; the Systems Analyst can say whether the GDD requires it for the demo.
+
+CONSULT-REPLY: DISAGREE (job: source free-licence sounds for the core actions and the town-daylight pieces, both with licence rows in work/T008/register/, and make the three race stand-ins; because sound has no owner, and the town look and races are on the GDD but not on the list.)
+
+=== consultation 8 of 11: T008-consult-qa-tester (development-qa-tester, brief work/T008/briefs/T008-consult-qa-tester.md) exit=0 ===
+ear, and run EXECUTED tests on anything joined. None of that needs the other rows to be finished.
+
+**4. What I see going wrong.**
+- "Written, not joined" (`minimap`, `seer`, `hobb`) is not done. Hobb in particular is a stand-in brain that has to pass the once-per-day check before it counts.
+- The `Sent back` column reads 0 for every row, and no piece has a test method. That makes "done" a matter of opinion. Each row should name its test cases and whether they were EXECUTED.
+- The `watchers` row says "Hobb's part is the pattern". The other two NPCs, three gods and the faction must be built on the same validation: schema, one update per entity per day, failed calls fall back and are never skipped.
+- Fact-finding: the CTP could settle whether the day trigger and the saved-mid-update rule conflict with how Unreal saves. A research pass on Unreal save-game idempotence would help too. I have no call here to say which is right.
+
+I disagree with the shape of the list, not its items. The rows describe pieces but not how they are tested, and the day trigger is missing.
+
+CONSULT-REPLY: DISAGREE (job: write the end-to-end test case CSV for the day loop, recovery and saving, from GDD "Systems" (line 201), "Runtime AI: Daily Relationships" (line 607) and "Saving and loading" (line 656), and run EXECUTED checks on each piece as it is joined. This is needed because the list has no row for the day trigger or the once-per-day rule, and no piece has a test method, so "done" cannot be checked.)
+
+=== consultation 9 of 11: T008-consult-critic (development-critic, brief work/T008/briefs/T008-consult-critic.md) exit=0 ===
+the fewer-monsters rule. The GDD's own constraint table says to "validate one daily relationship change early" (the constraints table, Planned Response column). Join the written pieces (hobb, seer, minimap) first; they are cheapest.
+- **Search, secret doors and traps.** This is the dungeon's hidden feel.
+- **The boss toll and the descent.** This is the win. Without it, the demo has no end.
+
+Fix the chest fall-through first, since it is a visible break.
+
+**4. What you can start now, without waiting**
+
+Narrative lines for the Figure's errands and the beggar's rumors. Drop tables for chests and monsters. The lists of spells, weapons, armour and consumables with their counts. The toll rule by standing (line 385). None of these needs code.
+
+**What I see going wrong**
+
+Stand-in brains could be mistaken for the designed assessments. Keep them labelled as stand-ins in each row. The GDD leaves gods' identities TBD (line 362), so do not settle them while building. The "whole-game" row is last; run a short whole-game check after each piece joins, not once at the end. For the scope question, ask the CTP. For the pace of the pieces, ask the Systems Analyst.
+
+Consult reply on scope: I would add the missing rows above before the work order is treated as complete.
+
+CONSULT-REPLY: DISAGREE (job: when the list is revised, check each added row against the GDD lines cited here, and review the search, shop, Figure, and inventory pieces as they land, so the gaps are caught before they are built.)
+
+=== consultation 10 of 11: T008-consult-style-guide (development-style-guide, brief work/T008/briefs/T008-consult-style-guide.md) exit=0 ===
+, but a whole-game checkpoint should come sooner, with a rough version of the three above, so we see the game early. Chests and hands are already the right first two.
+
+**3. What I can do now.** Checks that need no one to wait: a style pass on Hobb's new name, face and lines against N1 to N3 and the Hobb voice row, and a style pass on the town look against the Claw of the Dragon reference (`eq1_gallery_23.jpg`). Those are checks on the build, so they follow it. Nothing else is open to me alone.
+
+**4. What I see going wrong.** The style guide has no town rules. Its M2 (dim torch light) and the other dark-stone rules describe the dungeon only. Once the town is in daylight, a rule-based check will mark the town as failing. That is a gap in the guide, not in the town. The user should decide, and I'd put it in ISSUES; I can't edit the guide. A research check on the Hobb and town assets' licences would also help; the Asset Curator should have that recorded.
+
+I disagree with "no job for me", because the town and Hobb rows will need a style check as soon as they are built.
+
+CONSULT-REPLY: DISAGREE (job: once the town-daylight and Hobb rows are built, open every image in `work/inputs_pictures/`, then check the town against `eq1_gallery_23.jpg` and Hobb's name, face and lines against N1 to N3 and the Hobb voice row, and report before the whole-game checkpoint; and raise to the Producer that the style guide needs a town section, since M2 and the dark-stone rules cover the dungeon only.)
+
+=== consultation 11 of 11: T008-consult-development-systems-analyst (development-development-systems-analyst, brief work/T008/briefs/T008-consult-development-systems-analyst.md) exit=0 ===
+r level, and one owner for the shared day event. Otherwise the parallel work will tread on itself. The Critical Thinking Pipeline should test this sequencing before the crew runs it at scale, with the question "what breaks if two of these change the same file on the same day?"
+- **Nothing has closed.** The list shows 0 sent back and 0 seen working on every row. Work that is "joined" but not reviewed is the same as not done, and the GDD's human review gate asks for each feature to be reviewed before it is built on. The research team could find how other multi-agent game teams gate their merges.
+- **Token growth.** The GDD's Token Budget allows about 14.9M tokens for development. Twenty-one pieces at once is a large number of concurrent runs. I would like the analyst's per-piece cost figures before we run them all together, and the GDD's constraint says to revise the method with the developer before extending the budget.
+
+**Job I would do:** write a short dependency and collision map of the work order against the GDD (a STATIC document under `work/T008/analysis/`), then watch the parallel pieces' live streams for shared-file edits, and report process findings as they arise.
+
+CONSULT-REPLY: DISAGREE (job: write a dependency and collision map of the work order against the GDD, flagging the missing day spine, the death and descent rows, and shared-file collisions between parallel pieces; then watch the live streams for shared-file edits and report process findings as they arise.)
+
+=== batch: 11 consultations, 0 did not exit 0 ===

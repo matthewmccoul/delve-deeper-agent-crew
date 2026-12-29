@@ -1,0 +1,110 @@
+{
+  "_meta": {
+    "version": 1,
+    "piece": "hobb",
+    "task": "T008",
+    "brief": "work/T008/briefs/T008-nar-hobb-gods.md",
+    "author": "development-narrative-designer",
+    "status": "PROPOSAL. Awaits human review. The gods' names are themselves PROPOSAL (watcher_lines.json meta.approval).",
+    "evidence": "STATIC (written and parsed with python3; not seen in game)",
+    "inputs_read": [
+      "08_Final_GDD_Extracted.txt: Watchers and Town Characters (Beggar); Assessment Consequences (NPCs: 'I'll bet ____ curses your name', 'They say ____ checks for you under his bed at night')",
+      "work/T008/design/watcher_lines.json (Hobb's voice: hobb_teague.hobb_bands, rumours_by_stage; gods.*.name and how the gods' own lines name them)",
+      "work/T008/design/watchers.json (sight rule, god links)",
+      "/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Plugins/DelveDeeperContent/Content/Data/seer_lines.json god_standing (to keep Hobb distinct from the seer)",
+      "work/T008/fact_finding/hobb-rumour-sendback-analyst.md"
+    ],
+    "keys": "Top level: god key (good, neutral, evil, as in watcher_lines.json gods.*). Under each: standing (hostile, threatening, neutral, friendly, allied), each a list of lines. Pick one line at random. The standing is that god's standing toward the active hero.",
+    "blank_rule": "The only blank is {god_name}. Fill it with the short name the gods' own lines use in game text: see _fill. Not the full title ('Brannoc, the Hearth-Keeper' reads badly mid-sentence). No line opens with {god_name}, so no capital is needed.",
+    "voice_rule": "Hobb's voice from watcher_lines.json: short plain sentences, 'friend', 'Hm.', 'mind', no exclamation marks. Every line is hearsay ('Word is', 'They say', 'Folk say'): he repeats talk, he never reads cards or claims to have seen a god. No line gives a number or names a stage.",
+    "pronouns": "Brannoc: he. Quill: no pronoun used. Vauthe: it. As in watcher_lines.json gods.*.nature.",
+    "knowledge_rule": "No line says who the Mysterious Figure serves or links Vauthe to him. No full-game story reveal.",
+    "how_true": "These lines are keyed by the god's real standing. Whether Hobb's rumour is true or wrong, and how often he gives a god rumour at all, is the rumour rule's business (Hobb's own standing, tiers, decisions-rules.md), not this file's. For a wrong rumour the game may take a line from another standing; every line is worded as talk, so that still reads."
+  },
+  "_fill": {
+    "good": "Brannoc",
+    "neutral": "Quill",
+    "evil": "Vauthe"
+  },
+  "good": {
+    "hostile": [
+      "I'll bet {god_name} curses your name. Slow to anger, they say, and slower to forgive. That's what I've heard.",
+      "Word is {god_name} won't have your name said at his table. They say the lamps go dim when folk speak of you. Just talk, mind.",
+      "They say doors on the lane shut when you pass, and that it's {god_name} who shuts them. Folk will say anything."
+    ],
+    "threatening": [
+      "Word is {god_name} has his eye on you, and not the warm one. Mind how you treat folk, friend.",
+      "They say there's no place set for you at {god_name}'s table these days. Only talk, mind.",
+      "Folk at the gate say {god_name} is cross with you. Not angry. Cross. Hm."
+    ],
+    "neutral": [
+      "Word is {god_name} hasn't made up his mind about you. Watching how you treat folk, they say.",
+      "They say {god_name} hasn't said a word about you, good or bad. Could be he's busy. Lots of us to look after.",
+      "Hm. Nobody's heard {god_name} speak of you at all. I'd take that as a start."
+    ],
+    "friendly": [
+      "Word is {god_name} leaves the lamp lit for you. That's what the talk says, and I like the sound of it.",
+      "They say {god_name} smiles when your name comes up. Not that anybody's seen him smile.",
+      "Folk say {god_name} has you down as one who stops for others. Keep it so, friend."
+    ],
+    "allied": [
+      "They say {god_name} checks the door at night to see you're home safe. Can't swear to it. But it warms me, hearing it.",
+      "Word is {god_name} counts you among his own. I've heard it from more than one mouth.",
+      "They say {god_name} keeps a seat by the fire for you, friend, right by his own. That's the talk, anyhow."
+    ]
+  },
+  "neutral": {
+    "hostile": [
+      "Word is {god_name} has your name in red ink, with a line through it. I only heard it. I don't read ledgers.",
+      "They say {god_name} curses your name at every sum that won't add up. Folk do talk.",
+      "Folk at the counters say {god_name} wants paying, and it's you who owes. Settle up, if it's true."
+    ],
+    "threatening": [
+      "They say {god_name} has you marked overdue. Not a debt yet. Overdue.",
+      "Word is {god_name} doesn't trust your figures. Pay what you owe, friend, is all I'd say.",
+      "Hm. Folk say {god_name} keeps a sharp pen ready for you. Only talk, mind."
+    ],
+    "neutral": [
+      "Word is {god_name}'s book has you down as even. Nothing owed, nothing owing. That's what they say.",
+      "They say {god_name} hasn't added you up yet. Still counting.",
+      "Nobody's heard of {god_name} writing you in or out, friend. A clean page, if the talk's right."
+    ],
+    "friendly": [
+      "Word at the counters is {god_name} likes the way you deal. Fair price, fair word, they say.",
+      "They say your column adds up in {god_name}'s book. Neat as you like.",
+      "Folk say {god_name} would lend to you, if gods lent. That's kind talk, from what I hear."
+    ],
+    "allied": [
+      "They say {god_name} writes your name in a clean hand, friend, and underlines it. I heard that twice this week.",
+      "Word is {god_name} counts you square, and then some. More than one mouth says so.",
+      "They say {god_name} keeps a page just for you, and every sum on it comes out your way. Who'd have thought."
+    ]
+  },
+  "evil": {
+    "hostile": [
+      "They say {god_name} checks for you under the bed at night. The dark, afraid of you, or wanting you. Folk can't agree which.",
+      "Word is {god_name} curses your name down every drain in town. I keep away from drains. You might too.",
+      "Folk say the cellars go cold when your name's spoken, and that's {god_name}. Hm. I'd sooner not know."
+    ],
+    "threatening": [
+      "Word is {god_name} is counting you. They say you don't want to be counted, friend.",
+      "Folk say the drains go quiet when you walk by, and that's {god_name} listening. Only talk. Mostly.",
+      "They say {god_name} keeps your name somewhere dark. Not kindly kept, from what I hear."
+    ],
+    "neutral": [
+      "They say {god_name} hasn't noticed you. Lucky, if it's true. I'd keep it that way.",
+      "Word is {god_name} looked up out of the dark at you, and looked away again. That's all anybody's heard.",
+      "Hm. Nobody's said a word about you and {god_name}. With that one, no word is a good word."
+    ],
+    "friendly": [
+      "Word is {god_name} likes you. I don't know that I'd want that, friend, but there it is.",
+      "They say {god_name} keeps you in mind, down in the dark. Folk mean it as good news. I'm not sure I do.",
+      "Folk say the drains hum when you pass, the way they do when {god_name} is pleased. Make of it what you like."
+    ],
+    "allied": [
+      "They say {god_name} counts you as one of its own. I'll still share my cup with you. Just don't ask me near the drains.",
+      "Word is the dark under the town is fond of you. {god_name}, they mean. More than one mouth says it, and I wish fewer did.",
+      "They say {god_name} would sit up all night under the grate for you. Folk mean it as praise. It gives me a chill."
+    ]
+  }
+}

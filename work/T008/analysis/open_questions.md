@@ -1,0 +1,1 @@
+- [x] dragon: do we need this at all? an exact 35% opacity check | the lead (his 10:51 AM ruling: he decides whether a check is worth doing) | No. He already said "35% precise opacity is not important here." A screenshot that shows the fire is see-through is enough.

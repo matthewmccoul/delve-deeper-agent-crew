@@ -1,0 +1,7 @@
+n1.md web ok 4 turns 41782 tokens $0.0170
+n3.md web ok 6 turns 49864 tokens $0.0155
+n2.md web ok 7 turns 75322 tokens $0.0291
+n4.md data ok 14 turns 223321 tokens $0.0116
+report.md data FAILED I used all 12 tool calls before writing the file, so the report is below instead of in `report.md`. The file was not written.
+
+**Answer:** No group has an approved choice. Every pick is a PROPOSAL. The team's proposed leanings are in the game copy of `talk_rules.json` (lines 12–13). The GDD only giv 13 turns 83676 tokens $0.0090

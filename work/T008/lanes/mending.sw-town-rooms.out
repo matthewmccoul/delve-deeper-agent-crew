@@ -1,0 +1,14 @@
+[T008-sw-town-rooms] agent=development-software-engineer exit=0 error=False turns=25 cost_usd=0.12344775000000004 staged=False permission_denials=1
+ open. Two stray PNGs (`manual_town_rooms_check_10-56-05.png`, `manual_town_rooms_check_2_10-56-46.png`) sit in `work/unreal_logs/shots/test_t008_sound_run_test_20261225T155456Z/`. They are mine; I did not delete them, and they should be removed by the Producer or with its OK.
+
+**Next step (for the Producer):** run `Tests/t008_town_rooms_test.py` once when the editor has no other play run. Then read the four `town_room_*.png` pictures and the COMP/ACTOR rows, and act on steps 2 to 4 as the brief says.
+
+FACT-FINDERS: development systems analyst - Which component draws the round green and blue discs at the shoulders of the first-person view (T007 picture `Saved/Screenshots/T007/arms_town_knife_shield_TownLevel.png`)? The static candidates are the `TorchHand` mesh (DDDemoCharacter.cpp:68) and the arm hand meshes (DDViewArms.cpp); I need an answer before step 4 can be judged, and it is needed before a fix is made.
+
+OUTPUTS: `Tests/t008_town_rooms_test.py` (exists; read this session); no room pictures and no results file exist yet, so nothing else to list.
+
+ISSUES:
+- Editor contention (owner: Producer): one editor is shared by four or more T008 play runs. The town-rooms test needs a free window slot.
+- Stray screenshots (owner: Producer, with the lead's OK to delete): the two files above are mine.
+- Duplicate starts (owner: Software Engineer, self): both logs are empty; `bkugwv7s3` has finished.
+- Disc identification (owner: Systems Analyst, via the FACT-FINDERS line): see step 4.

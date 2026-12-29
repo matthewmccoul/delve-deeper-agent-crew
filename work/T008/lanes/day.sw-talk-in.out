@@ -1,0 +1,10 @@
+T008-sw-talk-in is waiting its turn. This hour (11:03 PM to 12:03 AM Eastern): $12.94 of $15.00. 5-hour window: $28.47 of $75.00 (38%), resets 3:03 AM. CRAWLING until 12:03 AM, 2 minutes between steps.
+[T008-sw-talk-in] agent=development-software-engineer exit=0 error=False turns=6 cost_usd=0.18659372 staged=False permission_denials=0
+talk-in.md; Tests/t008_sw_talk_in_test.py (game project); Saved/Screenshots/T008/t008_sw_talk_in_results.txt; Saved/Screenshots/T008/t008_sw_talk_in.png; work/unreal_logs/build_20261227T051217Z.log; work/unreal_logs/build_20261227T051546Z.log; work/unreal_logs/test_t008_sw_talk_in_test_20261227T052131Z.log; work/unreal_logs/test_t008_sw_talk_in_test_20261227T052641Z.log
+
+ISSUES:
+- Blocker (Producer, to route to the Systems Designer): monsters start hostile (score 10), and the talk box only shows at stage 1 or more, so no monster in a fresh game can be talked to. Decide the starting score or whether a gift at hostile opens the box.
+- Design items for the Systems Designer, UI/UX and Narrative: gift category mapping; buy item source; hint source for Ask about the dungeon; the peace-failure rule at hostile; the E/R talk key and "Something else" key in screens.md; creature mood words; Leave by E/Esc not built; reason and log text are plain English with no talk.* keys in words.json.
+- Software Engineer, next run: compile of DDSceneLayout.cpp and DDGameStore.h not shown in the build log; monster talkers appear twice per id in the test list, not yet checked.
+
+FACT-FINDERS: Systems Analyst or Systems Designer - Monsters start at hostile (score 10) and the talk box only shows at stage 1 or more, so no monster in a fresh game can be talked to. What should a monster group's starting score be, or should a gift at hostile open the box? The answer changes the gate in DDTalker.cpp GetPrompt.

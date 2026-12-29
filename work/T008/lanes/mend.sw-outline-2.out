@@ -1,0 +1,10 @@
+[T008-sw-outline-2] agent=development-software-engineer exit=0 error=False turns=87 cost_usd=0.14272210999999996 staged=False permission_denials=3
+or the Producer are in the report's ISSUES section: creatures between eye and target will block sight (to confirm); E on a noticed plate behind a wall is now refused (intended, to confirm); and minimap footprint overlap warnings for the World Designer.
+
+**Evidence:** build logs `work/unreal_logs/build_20261225T181224Z.log` and `build_20261225T180113Z.log` (Succeeded); test log `work/unreal_logs/test_dd_outline_20261225T184618Z.log`; results `Saved/Screenshots/T008/dd_outline_results.txt`; pictures in `Saved/Screenshots/T008/` and `work/unreal_logs/shots/test_dd_outline_20261225T184618Z/`. Nothing here is "tested" or "seen working".
+
+FACT-FINDERS: Development Systems Analyst - The HUD outline draws only when all eight bounds corners project to the screen, and on the T008 test the chest and the Hobb talker show no line while a door marker shows one edge only. The cause is not yet measured (bounds size, a far or hidden component, or a corner near the camera). We need a second opinion on how to measure bounds and projection for these actors before a diagnostic run is approved, and on whether the focus rule (in-cone first, then nearest) is the right one for the test placements.
+
+STATUS: needs-revision
+OUTPUTS: work/T008/software_report_sw-outline-2.md
+ISSUES: Producer - approve a diagnostic run and a second test run; fix the door and "none" placements; the outline needs a closed frame; confirm creature sight blocking and the plate change. The Producer must not mark "seen working".

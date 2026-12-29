@@ -1,0 +1,4 @@
+task: T007
+agents: development-software-engineer
+---
+Your room is small: after the GDD and your role file you can hold about 45,000 tokens of reading, thinking and writing before your memory is squeezed and you forget the files you read. Four long runs of this task were stopped at 1:20 AM because they read the same headers again and again and wrote almost nothing. So this work now comes in small jobs, each made to fit. Read only the files your brief names, each once, and only the lines you need. Then write your file at once, in pieces of at most 250 lines (Write the first piece, Edit the next ones on). Do not plan at length, do not read a file again that you have just read or written, and do not go looking around the project. If you find that a job does not fit, write what you have, say what is missing, and stop. Ends with T007.

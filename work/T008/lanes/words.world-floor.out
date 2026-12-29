@@ -1,0 +1,16 @@
+[T008-world-floor] agent=development-world-designer exit=0 error=False turns=54 cost_usd=0.12294774500000002 staged=False permission_denials=2
+design/floor.json, work/T008/tests/floor_check.py, work/T008/tests/floor_check.log, work/T007/packets/unfinished.md (one row added)
+ISSUES:
+1. Pick is Thief-only and rolls are repeatable: no cannot-pick flag in rules.json; both are assumptions in the check. Owner: Systems Designer.
+2. Trap effects, notice and disarm numbers are placeholders. Owner: Systems Designer.
+3. Boss toll amounts and whether talking past the boss is allowed: TBD. Owner: Systems Designer.
+4. Search formula is TBD in the GDD; rules.json has only a placeholder. Owner: Systems Designer.
+5. XP for the puzzle solve or bypass is not specified. Owner: Systems Designer.
+6. new_room is a bandit camp in the layout, but floor1 says "no encounters". Owner: World Designer and Systems Designer.
+7. Secrets e54, e131, e133 and e148 have no content. Owner: World Designer.
+8. Door e04 sits 200 cm off its grid line. Owner: Software Engineer.
+9. Trap footprints (700 cm corridors) and way-round cells are reasoned, not seen in Unreal. Owner: World Designer, after the map is built.
+10. Chest positions use room_X_Y names that need confirming against the floor data. Owner: World Designer.
+11. The puzzle lever mapping is my proposal and is not in the data. Owner: World Designer and Systems Designer.
+12. Door model names (door_plain, door_secret, door_locked, door_stuck) must match the Unreal assets. Owner: Software Engineer.
+13. Unreal map building is NOT RUN: the access method is undecided. Owner: Producer, to name who runs it.

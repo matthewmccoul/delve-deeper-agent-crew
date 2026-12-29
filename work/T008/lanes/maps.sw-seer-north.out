@@ -1,0 +1,10 @@
+[T008-sw-seer-north] agent=development-software-engineer exit=0 error=False turns=46 cost_usd=0.06849799999999999 staged=False permission_denials=2
+efore do not vary the seer's readings. The fix touches shared `DDGameStore`, so I did not make it.
+- **Minimap screenshot:** not taken. The seer's screenshot shows the HUD with the map closed, and a second editor run would break "run once".
+- **Four NOT RUN rows:** same-day authored line, chest position (not a DDChest actor in TownLevel), dead-body hint (no body in the world), and the summary row that depends on them.
+
+FACT-FINDERS: Systems Analyst - decide how the seer's readings should vary with the test seed. The seer ignores the store's seed, so the test's 1000-apart seeds do not change its readings; the fix means a new accessor on the shared `DDGameStore`, which is shared, so it is not done yet. Needed before the seer test can be trusted to cover different readings.
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-seer-north.md; Source/DelveDeeperTest/DDSeer.cpp; Tests/t008_seer_test.py; work/unreal_logs/build_20261227T001416Z.log; work/unreal_logs/test_t008_seer_test_20261227T001515Z.log; work/unreal_logs/shots/test_t008_seer_test_20261227T001515Z/
+ISSUES: (1) seeding does not reach the seer's dice, decision by Producer with Systems Analyst, touches shared DDGameStore; (2) kind weights, Systems Designer review; (3) minimap screenshot not taken, Producer to decide on an extra editor run; (4) DDViewArms.cpp build failure from attempt 1, owned by the engineer editing it; (5) test distance ambiguity on the monster hint, optional, AI/test author. Not QA-tested: QA tests.

@@ -1,0 +1,14 @@
+[T008-sw-package-data] agent=development-software-engineer exit=0 error=False turns=74 cost_usd=0.10708796000000001 staged=False permission_denials=5
+ctoriesToAlwaysCook` path format is right for 5.8.
+
+Report: `work/T008/software_report_sw-package.md`. Both existence checks passed with `ls`. The security token in `DefaultEngine.ini` was not read or printed.
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-package.md; work/unreal_logs/build_20261227T074326Z.log; work/unreal_logs/build_20261227T074413Z.log; game project (outside this folder): DelveDeeperTest/Plugins/DelveDeeperContent/Source/DelveDeeperContent/DelveDeeperContent.Build.cs, DelveDeeperTest/Config/DefaultGame.ini (new)
+ISSUES:
+- FACT-FINDERS: research - verify (a) that UE 5.8 stages a whole plugin folder listed by `RuntimeDependencies.Add("$(PluginDir)/Content/Data")` in a packaged PC build, and (b) that `+DirectoriesToAlwaysCook=(Path="/Game/...")` is the correct 5.8 format. Packaging is untested. Owner: Producer to send.
+- Producer: the first packaging run closes the staging and cook gaps. If staging is wrong, the first sign is `LoadFileToString` returning false for the rules and chest JSON (DDRules.cpp:265, DDChest.cpp:761). Owner: Producer, then Software Engineer.
+- Menu icons missing from the plugin (`/DelveDeeperContent/Icons/icon_<id>`). Owner: Asset Curator / UI/UX Designer.
+- Save location: a package installed in a protected folder will fail to save. Owner: Producer and user (install location).
+- Developer buttons in `DDMenuCreate.cpp` belong to item 18 (sw-ship-code).
+- Research cites `DDText.cpp`, which is not in the source tree. Owner: Producer.

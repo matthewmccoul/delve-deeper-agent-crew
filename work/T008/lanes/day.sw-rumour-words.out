@@ -1,0 +1,12 @@
+[T008-sw-rumour-words] agent=development-software-engineer exit=0 error=False turns=71 cost_usd=0.09236346999999999 staged=False permission_denials=0
+er - review the applied Hobb rumour wording in watcher_lines.json hobb_bands and the new seer noun and distance blocks, and say whether npc_dialogue.json hobb_rumour lines and hobb_lines.json need the same change, because the words changed in game text and the reviewer's proposal is now in play.
+
+OUTPUTS: work/T008/software_report_sw-hobb-rumour-words.md; Plugins/DelveDeeperContent/Content/Data/watcher_lines.json; Plugins/DelveDeeperContent/Content/Data/seer_lines.json; Source/DelveDeeperTest/DDSeer.cpp; Source/DelveDeeperTest/DDSeer.h; Tests/t008_day_play_test.py (all under /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/); work/unreal_logs/build_20261227T032934Z.log; work/unreal_logs/shots/test_t008_day_play_test_20261227T033636Z/t008_day_play_test_results.txt
+
+ISSUES:
+- Narrative Designer: check the applied wording and "someone's body" for dead characters; decide whether npc_dialogue.json and hobb_lines.json need the same wording.
+- Systems Designer: neutral useful line (never reached now); blur split for friendly and allied; whether rumours cost coin; whether asks are capped.
+- Systems Analyst or Producer: whether `rumours_by_stage` and `rumour_by_band` should be removed (both unread).
+- Producer: the `_status` line at watcher_lines.json line 329 is out of date; more rumour lines changed than it names.
+- Producer: DDMenuCreate.cpp (missing `Widgets/Layout/SBoxPanel.h`, not my file) must be fixed before the next full build.
+- Producer: allied useful-line test row is NOT RUN.

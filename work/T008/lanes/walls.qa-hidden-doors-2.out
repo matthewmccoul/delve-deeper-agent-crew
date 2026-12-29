@@ -1,0 +1,13 @@
+[T008-qa-hidden-doors-2] agent=development-qa-tester exit=0 error=False turns=70 cost_usd=3.8263441999999994 staged=False permission_denials=1
+ck. On the map the hall runs from y 400 to 2000, so its far wall would be near y 2000, and the hit is not a door. My guess is that a leftover mesh from task T006 cuts the hall in half, but I have not tested whether the rest of the hall can be reached another way.
+
+The "Second run" section is appended to the review; the first-run section is unchanged.
+
+STATUS: built
+OUTPUTS: work/T008/reviews/qa-hidden-doors.md; /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Tests/t008_qa_hidden_doors_test.py (run logs and pictures: `work/unreal_logs/shots/test_t008_qa_hidden_doors_test_20261228T030243Z/`, `Saved/Screenshots/T008/t008_qa_hidden_doors_test_001…018_*.png`)
+ISSUES:
+- (Producer → Software Engineer / World Designer) The entry hall is blocked at world (5600, 1382) by `DDSceneLayout_0` "T006_DungeonLayout" `StaticMeshComponent_2`, about 600 cm short of the hall's far wall and not a door. This is a likely route blocker, separate from the hidden-door piece.
+- (Producer, minor, mine) My script uses the deprecated TRACE_TYPE_QUERY enums. They only cause warnings; change them if the script is reused.
+- FACT-FINDERS: reader squad - Read the T006 scene-layout code and assets (DDSceneLayout and the "T006_DungeonLayout" actor's StaticMeshComponent_2) and say what that mesh is and why it stands across the middle of the entry hall at y 1382. The hero has stopped there in four walks now, and nobody has named it, so it may cut off the main route from the mine mouth into the floor.
+
+REVIEW: approve

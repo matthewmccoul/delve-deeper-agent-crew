@@ -1,0 +1,261 @@
+{
+  "status": "PROPOSAL",
+  "npcs": [
+    {
+      "id": "hobb",
+      "name": "Hobb Teague",
+      "subjects": [
+        {
+          "speaker": "hobb",
+          "label": "Talk to Hobb",
+          "action": "hobb_greet",
+          "lines": [
+            "Well now. Mind the crutch, it's no friend to puddles. Sit a spell.",
+            "Folk walk past me like I'm a gatepost. Suits me. Gateposts hear everything.",
+            "Lost my leg to a beam I squared myself. Wood don't care who set it.",
+            "The town paid me once, in scrip. Scrip don't buy back a leg, nor a bed.",
+            "I don't care who goes down the mine. I care how they treat the ones who stay up top.",
+            "Spare a coin for a lame old man? Keep your ears open, though. That's worth more round here."
+          ],
+          "unfinished": ""
+        },
+        {
+          "speaker": "hobb",
+          "label": "Give him a coin",
+          "action": "hobb_coin",
+          "lines": [
+            "Let's have it, then, friend.",
+            "A coin. Let's see it.",
+            "Hand it over, friend, and let's see what it buys."
+          ],
+          "unfinished": ""
+        },
+        {
+          "speaker": "hobb",
+          "label": "Ask for a rumor",
+          "action": "hobb_rumour",
+          "order": "random",
+          "lines": [
+            "Word is the bandits camp behind a wall of the smelter hall. Their boss sits at the stair and wants a toll.",
+            "Stuck doors don't open for politeness. Word is you have to break them down.",
+            "Some walls hide doors that aren't doors yet, they say. Search the wall and you may find one.",
+            "They say something down in the smelter hall has a say over the old storeroom. What, nobody'll tell me.",
+            "Down in the dark, word is, the torch holders stand empty. Bring your own light."
+          ],
+          "unfinished": ""
+        }
+      ]
+    },
+    {
+      "id": "shopkeeper",
+      "name": "Shopkeeper",
+      "subjects": [
+        {
+          "speaker": "shopkeeper",
+          "label": "Talk to the shopkeeper",
+          "lines": [
+            "Shop's open. Look all you like, but don't touch until you've paid.",
+            "Gold in, goods out. Simple, and I like simple.",
+            "Mind the crates by the door. They're heavy and I don't stack them for sport.",
+            "Dungeon mud ruins good boots. Come in dry, and leave dry if you can.",
+            "Come back alive and I'll still be here, with more on the shelves."
+          ],
+          "unfinished": ""
+        },
+        {
+          "speaker": "shopkeeper",
+          "label": "Buy and sell",
+          "action": "shop_open",
+          "lines": [
+            "Shop's open. Show me what you're carrying, or pick up what you want and pay at the counter."
+          ],
+          "unfinished": ""
+        },
+        {
+          "speaker": "shopkeeper",
+          "label": "Ask about the torches",
+          "lines": [
+            "The barrel beside me holds unlit torches. Take up to three. Each burns for an hour.",
+            "Press T to light one, and T again to put it away. Only one burns in your hand at a time."
+          ],
+          "unfinished": ""
+        }
+      ]
+    },
+    {
+      "id": "innkeeper",
+      "name": "Innkeeper",
+      "subjects": [
+        {
+          "speaker": "innkeeper",
+          "label": "Talk to the innkeeper",
+          "lines": [
+            "Good day to you. The fire's lit anyway, and the kettle's warm.",
+            "Mud on your boots? Leave them by the door and I'll have them dry by supper.",
+            "Stew's on. Bread's from this morning, so it's still good.",
+            "The beds upstairs are plain, and nobody has complained yet.",
+            "Be careful on the mine road. It's a long way to anyone who can mend your bones."
+          ],
+          "unfinished": ""
+        },
+        {
+          "speaker": "innkeeper",
+          "label": "Rent a room",
+          "action": "inn_rest",
+          "lines": [
+            "Room's yours tonight, and it's free. Sleep well. You'll wake up on day {day}, with the sun already on the boards."
+          ],
+          "unfinished": ""
+        }
+      ]
+    },
+    {
+      "id": "healer_npc",
+      "name": "Healer",
+      "subjects": [
+        {
+          "speaker": "healer_npc",
+          "label": "Talk to the healer",
+          "lines": [
+            "Sit down. Let me see the damage before you tell me how it happened.",
+            "Bandages, salve and a steady hand. That's most of my trade.",
+            "I'm not picky about who I help. Blood is blood.",
+            "You're pale. Drink some water, then we'll talk about the rest.",
+            "The mine has taken enough from this town. Don't let it take you too."
+          ],
+          "unfinished": ""
+        },
+        {
+          "speaker": "healer_npc",
+          "label": "Ask for healing",
+          "action": "healer_heal",
+          "lines": [
+            "Hurt, are you? Sit down. I'll set you right for gold, and the price goes up with your level."
+          ]
+        },
+        {
+          "speaker": "healer_npc",
+          "label": "Bring back a body",
+          "action": "healer_revive",
+          "lines": [
+            "Somebody carried you in dead, and I can bring you back for {revive_cost} gold. Pay up and breathe again. I'm sorry it came to this."
+          ],
+          "unfinished": ""
+        }
+      ]
+    },
+    {
+      "id": "seer_npc",
+      "name": "Seer",
+      "subjects": [
+        {
+          "speaker": "seer_npc",
+          "label": "Talk to the seer",
+          "lines": [
+            "Shh. The cards are restless today. Sit where the lamp can see you.",
+            "I don't promise true answers, only near ones. Give or take, as the cards allow.",
+            "Things in the dark move about. For gold, I can tell you roughly where they are.",
+            "You carry more than you think, and less than you fear.",
+            "Come back when the cards settle. They always do, eventually."
+          ],
+          "unfinished": ""
+        },
+        {
+          "speaker": "seer_npc",
+          "label": "Pay for a reading",
+          "action": "seer_read",
+          "lines": [
+            "The cards want gold before they speak."
+          ],
+          "unfinished": ""
+        }
+      ]
+    },
+    {
+      "id": "hall_desk",
+      "name": "Adventurers' Hall",
+      "subjects": [
+        {
+          "speaker": "hall_desk",
+          "label": "Make a new character",
+          "action": "hall_create",
+          "lines": [
+            "Name, race, alignment, then your points. Someone has to go down after the last one. Let's get you started."
+          ],
+          "unfinished": ""
+        }
+      ]
+    },
+    {
+      "id": "mysterious_figure",
+      "name": "Mysterious Figure",
+      "subjects": [
+        {
+          "speaker": "mysterious_figure",
+          "label": "Talk to the figure",
+          "lines": [
+            "Still here. Still watching through the bars.",
+            "There is much work left. Much.",
+            "Do not ask what it is for. You would not like the answer.",
+            "Go on. The dark does not mind waiting, and neither do I."
+          ],
+          "unfinished": ""
+        }
+      ]
+    },
+    {
+      "id": "bandit",
+      "name": "Bandits",
+      "subjects": [
+        {
+          "speaker": "bandit",
+          "label": "Talk to the bandit",
+          "lines": [
+            "Keep walking, friend. Nobody needs to get hurt today.",
+            "The toll is the boss's business, not mine. Talk to him at the stair.",
+            "Business is business. Pay the crew and the road stays quiet.",
+            "You look like you've been down there a while. Dirty work, that.",
+            "We're not murderers. We're just not running a charity either.",
+            "Got a spare coin? Good. Fancy a bit of luck? Better still.",
+            "The crew's watching the stair. Keep your hands where we can see them.",
+            "Bring us something shiny and we'll remember your face kindly."
+          ],
+          "unfinished": ""
+        }
+      ]
+    },
+    {
+      "id": "bandit_boss",
+      "name": "Bandit Boss",
+      "subjects": [
+        {
+          "speaker": "bandit_boss",
+          "label": "Talk to the boss",
+          "lines": [
+            "Somebody has to keep order at this stair. Might as well be me.",
+            "The crew's loyal. Loyal's cheaper than kind, and I'm a practical man.",
+            "Prove useful and I'll remember it. Cross me and I'll remember that too."
+          ],
+          "unfinished": ""
+        }
+      ]
+    },
+    {
+      "id": "dragon",
+      "name": "Dragon",
+      "subjects": [],
+      "jokes": [
+        {"setup": "Scales", "punchline": "Scales who? No, scales WHAT. I'm a dragon, I have scales! Look at them!"},
+        {"setup": "Ember", "punchline": "Ember-ber when you could just walk past a dragon? Neither do I!"},
+        {"setup": "Lettuce", "punchline": "Lettuce in the dungeon, it's cold out here! Well, not for me."},
+        {"setup": "Hoard", "punchline": "Hoard you knocking, so I thought I'd say hello!"},
+        {"setup": "Wyrm", "punchline": "Wyrm-ly welcome to the mine, adventurer! Mind the arch."},
+        {"setup": "Smoke", "punchline": "Smoke-ing is bad for you. Fire-breathing, though? Very healthy!"},
+        {"setup": "Claws", "punchline": "Claws the door, you're letting the heat out!"},
+        {"setup": "Cave", "punchline": "Cave me a minute, I'm still warming up!"},
+        {"setup": "Gold", "punchline": "Gold on, I'll check my pile. Nope, you can't have any!"},
+        {"setup": "Interrupting dragon", "punchline": "ROOOAAAR! Sorry. Can't help it."}
+      ]
+    }
+  ]
+}

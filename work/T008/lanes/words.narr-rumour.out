@@ -1,0 +1,18 @@
+T008-narr-rumour is waiting its turn. This hour (9:03 PM to 10:03 PM Eastern): $12.24 of $15.00. 5-hour window: $55.16 of $75.00 (74%), resets 10:03 PM. CRAWLING until 10:03 PM, 2 minutes between steps.
+[T008-narr-rumour] agent=development-narrative-designer exit=0 error=False turns=12 cost_usd=0.6519294 staged=False permission_denials=0
+".
+- **Friendly lines hedge more** ("Or near enough"). **Allied lines sound surer but are still hearsay** ("someone who'd know", "swore").
+
+**Not mine to decide:**
+- **Software Engineer:** if this is adopted, the rumour fill has to read the new noun and distance lists instead of the seer's, and the test row that checks rumour text needs the new wording.
+- **Systems Designer:** whether neutral Hobb gets useful rumours (that line is never said now), the friendly-blurred / allied-exact split, whether rumours cost coin, and whether repeated asks are capped. The fact-finders found no cap, so a friendly player could keep asking until the direction comes out right.
+- **Owner of the older Hobb rumour block** in `watcher_lines.json` (lines 232–320): it uses the same awkward "{what} lies {direction}". The game doesn't seem to read it; whoever owns it should say whether it is still in use.
+
+REVIEW: reject - the current useful-rumour sentence misreads, the seer's distance words break after a comma, and two lines state places as fact against Hobb's hearsay rule.
+
+STATUS: built
+OUTPUTS: work/T008/reviews/narrative-designer-rumour.md (checked with ls)
+ISSUES:
+- Producer / user: approve or reject the PROPOSAL wording. "Someone's body" is a one-word swap if a gentler noun is wanted.
+- Software Engineer: point the rumour fill at the new rumour-only noun and distance lists, and update the `rumour useful filled` test row.
+- Systems Designer: neutral useful tier, blur split, rumour cost, ask cap.

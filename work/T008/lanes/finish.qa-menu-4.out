@@ -1,0 +1,20 @@
+[T008-qa-menu-4] agent=development-qa-tester exit=0 error=False turns=233 cost_usd=13.247191200000003 staged=False permission_denials=4
+can see. Only the log says "No Game is loaded; nothing to back up."
+- **debugSAVE** fails silently; only the log says so.
+- **debugLOAD** only redraws the page.
+- **New Character** works.
+
+**Smaller things:**
+- The Character page has no HP line; HP 12 / 12 shows only on the HUD behind the menu.
+- On the creation page, the "Needs: DEX 12 …" line and the Begin refusal are cut off at the panel edge.
+- An earning class picked on the rest page stays picked after you press No. No rule covers this, so it goes to the Systems Designer to decide.
+
+To open the inn and rest pages and to give gold and healing, I called the game directly instead of walking there. Nothing in the game was changed and no saved games were moved. Two test games are left on disk, "Game 446" and "Game 447". The editor log has only the same three warnings as before, none from this piece.
+
+STATUS: built
+OUTPUTS: work/T008/qa_report_qa-menu-4.md, /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Tests/t008_qa_menu_4_test.py
+ISSUES:
+- Backup, debugSAVE and debugLOAD with no game loaded: Software Engineer and UI/UX Designer.
+- No HP line on the Character page, and the cut-off text on the creation page: UI/UX Designer.
+- Whether an earning class picked on the rest or inn page should stay picked after No: Systems Designer.
+- The test click finds buttons by part of their text, so it can hit the editor's own buttons ("No" hit "Diagnostics"). Whoever owns `dd_moves.py` and `DDTestInput.cpp` should match the whole text instead.

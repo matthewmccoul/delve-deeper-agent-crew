@@ -1,0 +1,1 @@
+note: the check of the agent files found something, and the run went on with .claude/agents: cross-set duplicate name 'development-producer': .claude/agents/development-producer.md and agent_design/development_candidates/development-producer.md differ

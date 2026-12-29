@@ -1,0 +1,16 @@
+note: the check of the agent files found something, and the run went on with .claude/agents: cross-set duplicate name 'development-style-guide': .claude/agents/development-style-guide.md and agent_design/development_candidates/development-style-guide.md differ
+[T008-qa-shop-line] agent=development-qa-tester exit=0 error=False turns=17 cost_usd=0.6177266000000001 staged=False permission_denials=1
+alker.cpp` lines 45–114 and 380–397). The new line is a plain string with nothing for the game to fill in, so it would show as written. | EXECUTED and STATIC |
+| Approved line there word for word | Pass. It is the 6th line of "Talk to the shopkeeper" and matches `shop_line_test.json` exactly. | EXECUTED |
+| The only difference from the game's file | Pass, byte for byte. Adding the comma and the new line to the game's file gives the copy exactly. | EXECUTED |
+| Game's own file does not have the line | Pass. The game's file still has 5 lines and no trace of the new text. | EXECUTED |
+
+This also closes the Software Engineer's open item. Their tools were refused on the game folder, so they could not check the copy byte for byte. Python could read the file, so I did that check.
+
+**One design point, not a fault in the file:** the design file says the line goes in a "random pool", but the game says these lines in turn, one per talk. So the new line would come up on every 6th talk, not at random. The Software Engineer raised this too, and was right not to add the setting that makes them random, because that would be a second change. The Narrative Designer and Systems Designer should settle this before the line goes into the game.
+
+STATUS: built
+OUTPUTS: work/T008/reviews/qa-shop-line.md
+ISSUES: The "random pool" wording against the in-turn order needs deciding before the line is put into the game. Owners: Narrative Designer and Systems Designer, through the Producer.
+
+REVIEW: approve

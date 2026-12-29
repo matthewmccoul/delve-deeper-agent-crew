@@ -1,0 +1,14 @@
+[T008-qa-win-save] agent=development-qa-tester exit=0 error=False turns=86 cost_usd=3.4542474000000007 staged=False permission_denials=1
+hird one taught something: E did nothing after loading because the save keeps which way she faces but not how far she looks up or down. Looking level from 150 cm, the descent was not selected, so I moved her back to 170 cm. I did not change the game.
+
+STATUS: built
+OUTPUTS: work/T008/reviews/qa-win-save.md, /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Tests/t008_qa_win_save_test.py
+
+ISSUES:
+- **Producer / package check:** the packaged game reads its own `Saved` folder, so the folder `20261227-122410-3DA3BD` has to be copied into the packaged game's `Saved/SaveGames/DD/`. I have not tried it in the packaged build; that is the package check's job.
+- **Producer:** `Saved/WinSave/DD/20261227-121743-0EB719` is left over from run 3 and does not work (E does nothing after loading). Don't use it. Runs 1–3 also left three test games in `Saved/SaveGames/DD`, which will show in the list. I did not delete them, because the brief does not name those paths.
+- **Software Engineer / UI-UX:** a save keeps which way the hero faces but not how far she looks up or down. A player saved while looking down at something low loses that target when the game loads. This is a design observation, not something I fixed.
+- **Editor log:** the only warning was the old NVIDIA "TSR 16-bit VALU is disabled" note. There were no new warnings and no popups in the pictures.
+- The on-screen debug lines for the storeroom puzzle and the quest show in the pictures and do not count, per the temp note.
+
+REVIEW: approve

@@ -1,0 +1,15 @@
+[T008-sw-toll] agent=development-software-engineer exit=0 error=False turns=88 cost_usd=0.11021145999999998 staged=False permission_denials=3
+et,win}.png and hostile_meet.png
+ISSUES:
+- Charisma: the brief says it "only bends" the toll, but the approved talk_rules.json removed it, so the toll follows the stage alone. Owner: the user (rules decision).
+- Boss balance: a level-1 warrior with 13 HP and a sword, mail and iron helm loses to the boss in 8 swings. Owner: Systems Designer.
+- A hostile or allied boss still shows "E Speak to the bandit boss". Owner: Systems Designer, to decide whether he should offer talk.
+- `robbed:bandit` has no robbery code path and was not added. Owner: Systems Designer.
+- The win page text is PROPOSAL. Owner: Narrative Designer.
+- The faint "E Open door" prompt under the paid win page. Owner: UI/UX Designer.
+- Watchers data: bandits start at 30 while the other watchers start at 45. Owner: Systems Designer, to confirm 30 is intended.
+- A duplicate paid test launch: its kill was refused ("requires approval") and not retried. Owner: the user, if the process still runs.
+- `LogTemp: Error test: UE::UnifiedErrorTest` lines in the editor log, origin unknown and not from this piece. Owner: Producer, to trace.
+- Editor-log map footprint overlap warnings (foreman_office and puzzle_clue_site; smelter_hall and puzzle_controls_site). Owner: World Designer.
+- No title screen: the win returns to `/Game/Maps/TownLevel`. Owner: Producer (FACT-FINDERS in the report).
+- `dd_moves.py` has no moves for the boss toll, talk, Descent, win, gift or attack-for-stage. Owner: test owner (FACT-FINDERS in the report).

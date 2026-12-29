@@ -1,0 +1,15 @@
+[T008-sw-rest-ambush] agent=development-software-engineer exit=0 error=False turns=302 cost_usd=0.4562585199999999 staged=False permission_denials=5
+tion, controller yaw) and possibly one extra diagnostic shot.
+- NOT RUN: fight to the end, XP, loot, reload rule.
+
+**For the Producer**
+- A rest outside every room (corridor, mine mouth) gives no ambush. Keep this rule, or add a nearest-room fallback?
+- "Nearby" is read as the same area of the floor. Please confirm.
+- 25% chance, 4 to 6 m ring, 150 cm spacing and the 3-creature cap are PROPOSAL values that need your approval.
+- `Tests/t008_rest_test.py` did not exist, so I created it rather than extending it.
+
+FACT-FINDERS: research - Unreal: does a first-person camera keep a controller yaw set by SetControlRotation right after a teleport, and what usually makes a spawned skeletal creature missing from a first-person frame at 4 to 6 m? Needed to fix the picture.
+
+OUTPUTS: work/T008/software_report_sw-rest-ambush.md; work/T007/packets/unfinished.md; Source/DelveDeeperTest/DDAmbush.cpp, DDSceneLayout.cpp/.h, DDSceneCreature.h, DDDemoDirector.cpp/.h (in /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/); Tests/t008_rest_test.py; Saved/Screenshots/T008/ambush.png; Saved/Screenshots/T008/t008_rest_test_results.txt; work/unreal_logs/test_t008_rest_test_20261225T205325Z.log
+
+ISSUES: distance check and picture, owner development-software-engineer; corridor rule, "nearby" rule and PROPOSAL values, owner Producer; build failures in DDTalk.h and DDDemoHUD.cpp and minimap overlap warnings, owners other agents (not mine). The editor log was read from the run output, not with `editor_log.py`.

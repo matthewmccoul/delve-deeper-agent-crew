@@ -1,0 +1,10 @@
+[T008-sw-trap-looks] agent=development-software-engineer exit=0 error=False turns=70 cost_usd=0.10824995000000005 staged=False permission_denials=3
+beyond the brief for the same reason; please confirm it is wanted.
+
+Editor-log warnings: the minimap footprint overlaps (foreman_office/puzzle_clue_site, smelter_hall/puzzle_controls_site) belong to World and UI, not to this piece. I did not read the T008 rows in the ledger.
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-trap-looks.md; Source/DelveDeeperTest/DDTraps.cpp (header comment only); work/unreal_logs/test_t008_disarm_test_20261227T001103Z.log; work/unreal_logs/shots/test_t008_disarm_test_20261227T001103Z/; Saved/Screenshots/T008/sprung_trap_pit_01.png, sprung_trap_dart_01.png
+ISSUES: (1) Tests/t008_disarm_test.py part_thief lacks m.go_down(); thief path NOT RUN; owner Producer. (2) Wall piece orientation and height NOT SEEN; owner Producer, then Software Engineer. (3) Torch on resisted gust is an undecided rule; owner Producer. (4) Torch state NOT VERIFIED; owner QA Tester. (5) Non-resisted pit dip and broken-pit cover NOT SEEN; owner QA Tester. (6) Extra GameSerial reset in debug load (DDGameStore.cpp 1117); owner Producer to confirm. (7) Minimap footprint overlap warnings; owner World Designer and UI/UX. (8) T008 ledger rows not read; owner Producer or QA.
+
+FACT-FINDERS: development systems analyst - Check whether the trap-finding formula (RollTrapSearch, notice_base 15, darts difficulty 2) fits a dart trap that took 45 search presses without a notice in the earlier Dec 25 run (Saved/Screenshots/T008/dd_traps_test_results.txt), before a re-run tests it again.

@@ -1,0 +1,18 @@
+[T008-sw-outline-5] agent=development-software-engineer exit=0 error=False turns=86 cost_usd=0.10325890000000003 staged=False permission_denials=3
+urce and in the confirm run's editor.log. The Camera include is removed.
+- **Editor log:** four warnings, none from this piece. The minimap footprint overlap at 5,2 and 6,4 belongs to the world or content side.
+
+I have not changed code since the confirm run, because a fix I cannot test would be a guess.
+
+OUTPUTS:
+- `work/T008/software_report_sw-outline-5.md`
+- `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/DDDemoHUD.cpp` (edited)
+- `work/unreal_logs/build_20261227T020421Z.log`
+- `work/unreal_logs/shots/test_dd_outline_20261227T021921Z/` (results, editor.log, shot)
+- `Saved/Screenshots/T008/outline_person.png`, `outline_chest.png`, `outline_door.png`, `outline_none.png`
+
+ISSUES:
+- Need permission from the Producer for one more test run, under a new stop limit. The run would add one temporary log line in the talker draw path to show the box corners and bone positions, then fix the top and floor and remove the line. Owner: Producer.
+- Scope question for the user, through the Producer: should Hobb's frame hold him alone (current) or include his props (crate, crutch, sack, tin cup)? Owner: user.
+- FACT-FINDERS: the Analyst's question on UE 5.8 skeletal `Bounds` (physics bodies or mesh bounds, and whether they follow the pose) is still open. It would explain why the figure's own bounds are 166 cm wide. Owner: Producer, to send to the research team.
+- The picture review by the lead or the critic is still needed. QA tests; I have not claimed anything is tested.

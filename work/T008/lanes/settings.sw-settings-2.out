@@ -1,0 +1,11 @@
+[T008-sw-settings-2] agent=development-software-engineer exit=0 error=False turns=120 cost_usd=0.17553145999999994 staged=False permission_denials=5
+st.py`
+- Report: `work/T008/software_report_sw-settings.md`
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-settings.md; Source/DelveDeeperTest/DDMenu.h; Source/DelveDeeperTest/DDMenu.cpp; Source/DelveDeeperTest/DDMenuCreate.cpp; Source/DelveDeeperTest/DDMenuStyle.h; Source/DelveDeeperTest/DDMenuStyle.cpp; Tests/t008_settings_resume_test.py; Saved/Screenshots/T008/t008_settings_resume_results.txt; Saved/Screenshots/T008/t008_settings_resume_001_settings_page_no_limit.png; Saved/Screenshots/T008/t008_settings_resume_002_creation_after_resume.png; work/unreal_logs/build_20261227T232650Z.log; work/unreal_logs/build_20261227T234326Z.log; work/unreal_logs/test_t008_settings_resume_test_20261227T234713Z.log
+ISSUES:
+- Producer: round-one issues on the window default and on Resume from creation with a hero are closed by this round, pending the packaged checks, which are yours.
+- Preview actor on reuse: whether `ADDCreatePreview::Ensure` returns the same actor on rebuild is not verified. FACT-FINDERS: Development Systems Analyst - please check whether `ADDCreatePreview::Ensure` returns the same actor on a rebuild, and whether `ShowLooks` on reuse is harmless. The picture after Resume shows one figure, but no actor count was logged.
+- Compile warnings from my files: not verified for this round. Owner: whoever reads the full UBT log for the 234326 build.
+- DDPerfView.cpp (`GWorld` ambiguity, not my file): caused build attempt 1 to fail; the later build succeeded. No action from me.

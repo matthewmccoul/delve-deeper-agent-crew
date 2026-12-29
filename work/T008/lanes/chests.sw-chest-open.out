@@ -1,0 +1,16 @@
+[T008-sw-chest-open] agent=development-software-engineer exit=0 error=False turns=60 cost_usd=0.08188351000000003 staged=False permission_denials=1
+, which is the right size.
+  - `chest_look_open.png`: the lid is rising, gold already shows 25, and the prompt reads "(open)".
+  - `chest_look_empty.png`: the lid is fully open about five seconds after the press. The hero's hand and blade cover most of the interior, so this picture does not confirm that the heap has gone.
+
+Two limits to know:
+- The hoard line only prints when the chest holds gold or contents. This chest had both, so the pass is valid. An empty chest would fail this rule even though it opened.
+- The runner's own log `test_t008_chest_look_20261225T231431Z.log` is 0 bytes again. The results file and editor log copy hold the full output.
+
+The editor log also shows two minimap footprint overlap warnings (foreman_office with puzzle_clue_site, and smelter_hall with puzzle_controls_site). They are outside this job.
+
+Report: `work/T008/software_report_sw-chest-open.md`
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-chest-open.md; work/unreal_logs/shots/test_t008_chest_look_20261225T231431Z/t008_chest_look_results.txt; work/unreal_logs/shots/test_t008_chest_look_20261225T231431Z/editor.log; Saved/Screenshots/T008/chest_look_shut.png; Saved/Screenshots/T008/chest_look_open.png; Saved/Screenshots/T008/chest_look_empty.png
+ISSUES: the runner `unreal_test.sh` wrote a 0-byte runner log (owner: its maintainer, not fixed here); the minimap footprint overlap warnings belong to the World Designer (not fixed here). No FACT-FINDERS request is needed, since the chest opened.

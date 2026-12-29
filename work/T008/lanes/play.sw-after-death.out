@@ -1,0 +1,9 @@
+note: the check of the agent files found something, and the run went on with .claude/agents: cross-set duplicate name 'development-producer': .claude/agents/development-producer.md and agent_design/development_candidates/development-producer.md differ
+[T008-sw-after-death] agent=development-software-engineer exit=0 error=False turns=102 cost_usd=0.150505475 staged=False permission_denials=3
+-death.md`. I did not commit anything.
+
+FACT-FINDERS: CTP - Please look once at the after-death mend and the menu route. Two things: (a) New Game and Load menu buttons are only checked by reading the code, because the test calls start_hero/load_game, which call apply_active, so the menu hooks in DDMenu.cpp were not run; (b) Back from creation after a death closes the page without clearing the held state, and the developer has not said whether it should return to the death page. Also ask whether the town pictures count as daylight (they show a door and no sky).
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-after-death.md; Source/DelveDeeperTest/DDDemoGameMode.cpp; Source/DelveDeeperTest/DDMenu.cpp; Tests/t008_after_death_test.py; Saved/Screenshots/T008/t008_after_death_test_results.txt; work/unreal_logs/build_20261226T115718Z.log
+ISSUES: (1) Back from creation after death: design question for the developer (return to the death page or close it); owner Producer and developer. (2) Menu New Game, Load and death-page buttons not exercised by the test; owner software engineer on the next brief. (3) Town daylight not confirmed by the picture (no sky in frame); owner Producer or lead to look. (4) `Tests/t008_whole_game.py` `_start_hero` and `_dead_probe` defects; owner its author. (5) No before-fix run; owner software engineer if the Producer wants proof the test fails on the old code. (6) `DyingCharacterId` not cleared in `ClearFallenState`; owner software engineer, low risk.

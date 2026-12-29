@@ -1,0 +1,14 @@
+[T008-style-chests-3] agent=development-style-guide exit=0 error=False turns=67 cost_usd=1.4144809999999999 staged=False permission_denials=1
+ in too bright.
+
+What can wait: stronger lid dust if the final chest wants it, a duller rim on the gold disc, and the round-2 list (lid shape, hinges, grain, chips, how the lid moves).
+
+STATUS: built
+OUTPUTS: work/T008/reviews/style-chests-3.md
+ISSUES:
+- The report doesn't match the pictures. `software_report_sw-chest-open.md` says the chest paid 5 gold (20 to 25). The pictures show "You find 3 gold." and "You find Healing potion." with gold at 23. So the pictures come from a different run than the one the report describes. I couldn't read the screenshots' file times because listing outside the crew folder is blocked. Owner: the Software Engineer, through the Producer.
+- Turning the chest so the open lid doesn't hide the hoard. Owner: whoever places the chests and whoever owns the chest-open code, through the Producer.
+- Finding where the in-game orange comes from and darkening the chest below the floor round it. Owner: the Software Engineer for the light and import, the Asset Curator for the material. One new picture from the lock side would let me judge both fixes at once.
+- The brief and the file names call the chests placeholders, but `work/placeholders.csv` has no row for them, so they got no placeholder allowances. If they are meant to be placeholders, they need an open row, and then they have to be listed in every brief and packet. With the allowances the score would be 95.3 and the verdict would not change. Owner: the Asset Curator, then the Producer.
+
+REVIEW: approve

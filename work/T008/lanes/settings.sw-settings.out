@@ -1,0 +1,12 @@
+[T008-sw-settings] agent=development-software-engineer exit=0 error=False turns=134 cost_usd=0.20002916000000007 staged=False permission_denials=2
+fault in the brief. Migration leaves the engine's current value, which is fullscreen window in this folder. Please decide the default.
+- With a character already created, Resume from Settings opened from creation closes the menu rather than returning to creation. Please confirm that is wanted.
+- The editor log shows a new renderer warning: TSR 16-bit VALU is disabled on NVIDIA drivers older than 610.00. It is not from my code, and I have not judged whether it matters.
+
+The report is at `work/T008/software_report_sw-settings.md`.
+
+FACT-FINDERS: QA Tester - needs a packaged build test plan for VSync and the quality keys, and the Medium-versus-Epic dungeon and town comparison; the editor run cannot prove either, and the lead asked whether Medium loses anything a player needs.
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-settings.md; Source/DelveDeeperTest/DDMenu.h; Source/DelveDeeperTest/DDMenu.cpp; Config/DefaultEngine.ini; Tests/t008_settings_test.py; Saved/Screenshots/T008/t008_settings_test_results.txt; work/unreal_logs/build_20261227T230044Z.log; work/unreal_logs/test_t008_settings_test_20261227T231244Z.log
+ISSUES: window-mode default (Producer); creation-page Resume when a character already exists (Producer, confirm); packaged-build checks for VSync and the quality keys (QA Tester); Medium-versus-Epic comparison not run (QA Tester, lead's question); restart, migration and new-player paths not run (QA Tester); TSR driver advisory in the editor log (rendering owner).

@@ -1,0 +1,9 @@
+[T008-sys-look] agent=development-systems-designer exit=0 error=False turns=27 cost_usd=1.4510089999999998 staged=False permission_denials=0
+ right starting values? Only play will tell. Owner: Producer, to take to the lead.
+- Lead: keep or retire the rule that a torch holder gives way to anything else, once QA case 4 is tested? Owner: Producer, to take to the lead.
+- Lead: should a noticed trap plate become something you can focus, instead of the "nothing in focus, plate nearby" rule? Owner: Producer, to take to the lead.
+- Lead: E on the Descent ends the demo at once. Keep that (it is the GDD's win) or ask first? Owner: Producer, to take to the lead.
+- sw-look: the storeroom door (e08) and secret door (e09) markers are not linked to their doors. They aim at a 5 cm cube that may sit inside a wall slab, the same fault the stuck door (e13) had. Link them the way e13 was linked, or confirm they can be seen. Owner: Software Engineer.
+- sw-look: decide whether a 2 s Pick or 3 s Search stops when the aim drifts. My proposal is that it keeps its target until it finishes or the hero walks out of reach. Owner: Software Engineer.
+- sw-look: write down which part of a talker the aim point uses, and whether the drain bars, the house wall around a town door, and a torch holder's wall block the view. Owner: Software Engineer.
+- qa-look: the outline test (`Tests/dd_outline.py`) aims dead level at each object's origin. Under an 11° rule, the Hobb Teague and door pictures may fail because of the test, not the game. Add a test-callable `GetLookAimPoint` and have the test aim up or down at it. Owner: Software Engineer and QA Tester.

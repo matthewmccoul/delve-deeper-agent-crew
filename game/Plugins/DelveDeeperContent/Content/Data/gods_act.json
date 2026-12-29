@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "task": "T008-des-gods",
+  "status": "PROPOSAL - team decision (lead-team-decides note), not the lead's words",
+  "spec": "work/T008/design/gods-act-rules.md",
+  "god_index": {"good": 0, "neutral": 1, "evil": 2},
+  "pick": {
+    "favour_bands": [3, 4],
+    "disfavour_bands": [0, 1],
+    "favour_list": ["loot_bias_up", "check_bonus_up", "stat_bonus_up", "give_item"],
+    "disfavour_list": ["loot_bias_down", "check_bonus_down", "stat_bonus_down", "place_enemy"],
+    "action_index": "(Day + god_index) % len(enabled list)",
+    "check_name": "checks[(Day / 4 + god_index) % 3]",
+    "checks": ["haggling", "negotiation", "searching"],
+    "if_cannot": "take the next action in the list, once; if that also cannot, no action tonight"
+  },
+  "allowed_actions_changes": {
+    "loot_bias_up":    {"enabled": true, "kind": "loot_bias",  "min": 0,   "max": 10, "stand_in": 5,  "applies_to": ["item_pct", "gold_pct"], "lasts": "until the next day advance"},
+    "loot_bias_down":  {"enabled": true, "kind": "loot_bias",  "min": -10, "max": 0,  "stand_in": -5, "applies_to": ["item_pct", "gold_pct"], "lasts": "until the next day advance"},
+    "check_bonus_up":  {"enabled": true, "note": "unchanged: +1 to one check, about +5 percentage points"},
+    "check_bonus_down":{"enabled": true, "note": "unchanged: -1 to one check"},
+    "stat_bonus_up":   {"enabled": true, "kind": "stat_bonus", "min": 0,  "max": 1, "stand_in": 1,  "target": "the god's stat", "lasts": "until the next day advance", "NEW": true},
+    "stat_bonus_down": {"enabled": true, "kind": "stat_bonus", "min": -1, "max": 0, "stand_in": -1, "target": "the god's stat", "lasts": "until the next day advance", "NEW": true},
+    "give_item":       {"enabled": true, "note": "unchanged (PlaceGift)"},
+    "place_enemy":     {"enabled": true, "kind": "place_enemy", "count": 1, "lasts": "until killed or the next day advance"}
+  },
+  "gods": {
+    "brannoc": {"alignment": "good",    "stat": "str", "drop_table_kind": "mon_2", "place_enemy_kind": "mon_2"},
+    "quill":   {"alignment": "neutral", "stat": "int", "drop_table_kind": "mon_1", "place_enemy_kind": "mon_1"},
+    "vauthe":  {"alignment": "evil",    "stat": "dex", "drop_table_kind": "mon_3", "place_enemy_kind": "mon_3"}
+  },
+  "place_enemy_nodes": ["mess_hall", "collapsed_gallery", "slag_passage", "ore_lift", "smelter_hall", "storeroom"],
+  "place_enemy_node_pick": "nodes[(Day + god_index) % 6]; skip the node the hero is in, and a node another god used tonight (take the next)",
+  "drop_tables": {
+    "_columns": "item weight at the tied god's band for this hero: [hostile, threatening, neutral, friendly, allied]",
+    "mon_1": {"god": "quill", "gold_pct": 33, "gold": [1, 4], "item_pct": 10, "items": {
+      "torch_dark": [6, 4, 2, 2, 1],
+      "wpn_knife":  [3, 3, 3, 3, 2],
+      "con_potion": [1, 3, 5, 5, 5],
+      "con_key":    [0, 0, 0, 2, 4]}},
+    "mon_2": {"god": "brannoc", "gold_pct": 33, "gold": [1, 4], "item_pct": 10, "items": {
+      "wpn_hatchet": [6, 5, 4, 3, 2],
+      "arm_leather": [2, 3, 3, 3, 3],
+      "hlm_iron":    [1, 2, 3, 3, 3],
+      "shd_round":   [0, 0, 0, 2, 4]}},
+    "mon_3": {"god": "vauthe", "gold_pct": 33, "gold": [1, 4], "item_pct": 10, "items": {
+      "shd_plank":   [6, 4, 3, 3, 2],
+      "hlm_cap":     [3, 3, 3, 3, 3],
+      "con_crystal": [1, 3, 4, 4, 4],
+      "wpn_sword":   [0, 0, 0, 2, 4]}}
+  }
+}

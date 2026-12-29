@@ -1,0 +1,16 @@
+T008-sw-night-2 is waiting its turn. This hour (7:03 PM to 8:03 PM Eastern): $12.44 of $15.00. 5-hour window: $28.50 of $75.00 (38%), resets 10:03 PM. CRAWLING until 8:03 PM, 2 minutes between steps.
+[T008-sw-night-2] agent=development-software-engineer exit=0 error=False turns=188 cost_usd=0.29392345 staged=False permission_denials=2
+pages:** not built.
+
+Report: `work/T008/software_report_sw-night-2.md`.
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-night-2.md; Tests/t008_town_talks_test.py (Unreal project, test only); work/unreal_logs/test_t008_town_talks_test_20261227T022107Z.log; work/unreal_logs/shots/test_t008_town_talks_test_20261227T022107Z/t008_town_talks_test_results.txt; work/unreal_logs/shots/test_t008_town_talks_test_20261227T022107Z/shot_21-23-04.png
+ISSUES:
+- Band gate: one blow on one bandit (30 → 24) crosses no band and shows only the fallback. Options are in the analyst's answer (`work/T008/fact_finding/sw-night.1-analyst.md`). Owner: Producer, then Systems Designer or the user.
+- The warrior has 13 HP, and two bandit counter-hits of 4–5 can kill him in the dungeon. The test never uses the healing potion. Owner: Systems Designer.
+- The HealCharacter top-up is test setup only, not a game rule. Owner: QA Tester.
+- Minimap footprints overlap at 5,2 and 6,4 (foreman_office / puzzle_clue_site, smelter_hall / puzzle_controls_site). Owner: World Designer / UI.
+- Movement iteration-cap warning on `DDDemoCharacter_0` (Walking). Owner: Software Engineer, later.
+- Same-bandit-once rule: NOT RUN, STATIC only.
+- FACT-FINDERS: Systems Analyst - confirm whether the same-bandit-once rule needs a live run before QA, since the score cannot show it while max_per_night is 2; and whether the Producer should take the band-gate option to the user now that the bandit night shows a line on a band crossing.

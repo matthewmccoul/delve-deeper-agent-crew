@@ -1,0 +1,4 @@
+task: T008
+agents: development-software-engineer
+---
+Several engineers are adding small pieces to the same files (`DDGameTypes.h`, `DDGameStore.cpp` and `.h`, `DDDemoDirector.cpp`, `DDTalker.cpp`, `words.json`). To keep each other's work safe: change those files only with small Edits, never by writing the whole file; if an Edit says the file has changed, read those few lines again and do it once more; leave lines you did not write. A finished file waiting in `parts_in/` is copied into the project by the Producer; if one is missing, say so in ISSUES. Half-finished code stops everybody's build, so build as soon as your first piece can compile, and mend your own errors before you add more. If the build fails in a file that is not yours, wait two minutes and build again. If your second build shows the very same error, mend it yourself with a small Edit and say so in your reply: we rely on each other. This note ends with T008.

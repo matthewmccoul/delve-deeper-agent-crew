@@ -1,0 +1,20 @@
+[T008-sw-hobb-rumor] agent=development-software-engineer exit=0 error=False turns=47 cost_usd=0.0749994 staged=False permission_denials=3
+one from `npc_dialogue.json`. The only other one left is the healer's, which is not this brief's.
+
+**Gap:** `FillUsefulRumour` always returns false, so friendly's useful lines are skipped and allied's pool is empty. Filling `{what}`, `{direction}` and `{distance}` needs `DDSeer.cpp/.h` and `seer_lines.json`, which this brief does not name, so I did not edit them. I have proposed a design in the report and left the scope decision to the Producer.
+
+**Things to know:**
+- I made no code changes in this stretch. The two test rows were already in the file when I resumed, and I cannot confirm who wrote them.
+- The screenshot `hobb_talking.png` shows coin and greeting lines, not a rumour, so it is not evidence for the rumour rows.
+- The report file already existed and was overwritten with this version.
+
+Report: `work/T008/software_report_sw-hobb-rumor.md`. STATUS: needs-revision.
+
+FACT-FINDERS: research - Which seer data already names the hobb rumour blanks ({what}/{direction}/{distance}) and how the seer fills them, so the useful-rumour fill reuses it rather than duplicating it. Needed before the scope decision on `DDSeer` and `seer_lines.json`.
+
+Sources:
+- `work/T008/software_report_sw-hobb-rumor.md`
+- `work/unreal_logs/build_20261227T000610Z.log`
+- `work/unreal_logs/test_t008_day_play_test_20261227T000927Z.log`
+- `work/unreal_logs/shots/test_t008_day_play_test_20261227T000927Z/`
+- `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Saved/Screenshots/T008/t008_day_play_test_results.txt`

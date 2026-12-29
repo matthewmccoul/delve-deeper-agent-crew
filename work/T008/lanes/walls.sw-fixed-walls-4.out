@@ -1,0 +1,12 @@
+[T008-sw-fixed-walls-4] agent=development-software-engineer exit=0 error=False turns=41 cost_usd=0.04943398999999999 staged=False permission_denials=2
+/build_20261228T011613Z.log`. Exit 0, `Result: Succeeded`, `DDPerfView.cpp` compiled, DLL relinked, no `warning C` or `error C` lines. This is compile and link only.
+- **Not run:** the `-game -DDPerfView` view. Please run it and check that the pick line shows `torches` > 0 and that no `perf_view_error` appears.
+- **Known limits:** a torch near a room boundary can count for both neighbouring rooms, and the tie-break then goes by name order. `pieces=` is still the mesh-component count in the room box, not walls, floor or ceiling. The pick is a proxy count, not a sightline test.
+- **Report:** a "Round 4" section is in `work/T008/software_report_sw-fixed-walls.md`, before `## ISSUES`, with ISSUES lines added at the top of that list.
+
+STATUS: built
+OUTPUTS: `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/DDPerfView.cpp`; `work/T008/software_report_sw-fixed-walls.md` (crew folder, relative); `work/unreal_logs/build_20261228T011613Z.log`
+ISSUES:
+- Owner: Producer. Run `-game -DDPerfView` once and read the pick line: pass is `torches` > 0 with no `perf_view_error`. If `no_torch_in_view` appears, the level has no torch within 150 cm of any room view, and that should be reported as is.
+- Owner: Producer / QA Tester. The view and picture are unverified until that run; the room pick is a proxy count, not a sightline test.
+- Owner: development-software-engineer. Boundary torches can count for two rooms (name-order tie-break); accepted as a known limit for this round.

@@ -1,0 +1,16 @@
+[T008-narr-rumour-2] agent=development-narrative-designer exit=0 error=False turns=15 cost_usd=0.5528664 staged=False permission_denials=0
+oesn't need the new wording. Those lines have no blanks and already sound like hearsay. One line trips the reader ("the bandits camp" first reads as "the bandits' camp"). I proposed "have made camp" for it. I couldn't tell whether the game still plays this list, so that needs confirming before anyone fixes it.
+- **`hobb_lines.json`:** the game doesn't read it. Its note saying rumours "use the same words as the seer's lines" is now wrong. I suggest marking the file as replaced by `hobb_bands`, so there is only one live copy, or else copying the new lines into it.
+
+The task said to confirm the file with `ls`; I checked it with Python instead, because my role only allows Python in Bash. The file is there (5,003 bytes).
+
+STATUS: built
+OUTPUTS: work/T008/reviews/narrative-designer-rumour-2.md
+ISSUES:
+- **Producer:** ask the lead whether Hobb should name bodies at all, and if he does, whether to use "a fallen adventurer" (PROPOSAL).
+- **Producer:** confirm whether the game still plays the `npc_dialogue.json` `hobb_rumour` lines; if it does, the "have made camp" fix (PROPOSAL).
+- **Producer:** choose whether to mark `hobb_lines.json` as replaced or update it.
+- **Producer:** the `_status` note at `watcher_lines.json` line 329 still says only three rumour lines changed; it is out of date.
+- **Systems Designer:** still open: useful rumours at neutral (never reached now), how the friendly and allied blur is split, whether rumours cost coin, and whether asks are capped.
+
+REVIEW: approve

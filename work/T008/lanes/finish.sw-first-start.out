@@ -1,0 +1,14 @@
+[T008-sw-first-start] agent=development-software-engineer exit=0 error=False turns=298 cost_usd=0.5648659100000002 staged=False permission_denials=5
+_test.py`, `t008_sw_first_start_2_reload_test.py` (new)
+- `DelveDeeperTest/Saved/Screenshots/T008/t008_sw_first_start_results.txt`, `_reload_results.txt`, `_restore_results.txt`, `_manifest.json`, `_run1.json`
+- Logs: `work/unreal_logs/build_20261227T110532Z.log`, `test_t008_sw_first_start_1_make_test_20261227T115845Z.log`, `test_t008_sw_first_start_2_reload_test_20261227T121418Z.log`
+
+ISSUES:
+- **Producer / team:** the first-start route. The test reaches a valid form by raising STR to 12 and choosing Warrior. Whether a real first player should need that is a design question, not decided here.
+- **Producer:** the save-count mismatch in report section 4 (12 names listed against an arithmetic count of 8).
+- **Owners of DDGameStore.cpp, DDSceneCarry.cpp, DDTorchBag.cpp:** these are newer than my DLL and were not edited by me. Rebuild before QA.
+- **Software Engineer (next job):** Back on the creation page with no hero closes to an empty town (existing behaviour, not changed). The Esc path on the save page is not separately tested.
+- **Test tooling owner:** `dd_moves._log_since` cuts lines at 160 characters (my test uses a local reader). `dd.click "+"` takes the first match in tree order.
+- **Producer:** `run_ledger.csv` has no rows for this label.
+
+FACT-FINDERS: CTP - Should a real first player with no saved game be expected to raise a stat to 12 to get a valid creation form? The test uses one route (STR 12, then Warrior). A check of the design before QA relies on it would help.

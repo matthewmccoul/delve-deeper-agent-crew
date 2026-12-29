@@ -1,0 +1,18 @@
+[T008-sw-gods-act] agent=development-software-engineer exit=0 error=False turns=211 cost_usd=0.27387709 staged=False permission_denials=2
+n pick an action that does nothing.
+- **Per-kind weight columns by favour band** (the rare key, round shield and sword) are not built. The additive bias above is in place instead.
+
+**Records written**
+- `work/T008/software_report_sw-gods-act.md`
+- `work/T008/design/gods-act-rules.md` (section 7 appended; the designer's text is unchanged)
+- `work/T008/design/decisions-gods-act.md` (D3 built, D4 deferred, D5 fixed; recorded as the team's decisions)
+- `work/T007/packets/unfinished.md` (one row added at the end)
+
+Outputs confirmed with `ls`.
+
+**Not run:** no editor test of the loot, stat or check effects.
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-gods-act.md; work/T008/design/gods-act-rules.md; work/T008/design/decisions-gods-act.md; work/T007/packets/unfinished.md; game source in /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/ (DDGameTypes.h, DDRules.h/.cpp, DDWatchers.h/.cpp, DDWatchersAll.cpp, DDGameStore_Play.cpp); data Plugins/DelveDeeperContent/Content/Data/watchers.json
+ISSUES: place_enemy not built (Software Engineer, next pass once shared files are free). Per-kind weight columns by favour band not built (Systems Designer to say if wanted). No editor test yet (QA Tester).
+FACT-FINDERS: Systems team - does a god-placed creature persist across a reload or reset each day, and which nodes may the stand-in use for place_enemy? Needed to build it. Systems Analyst - is deferring place_enemy acceptable against done-list item 3 ("places an enemy")?

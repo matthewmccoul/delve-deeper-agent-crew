@@ -1,0 +1,3 @@
+- [x] reach: Does a big box that holds a smaller interactable (stall, door frame, trigger volume) steal focus from it? | qa-tester (qa-reach) | No: with giant Hobb right behind the shopkeeper and the dot on her, E went to her (QA, 2:29 PM).
+- [x] reach: When does QA stop mending its own big-talker setup (stops 5 and 6) and report them as not seen? | Producer / qa-tester | It worked in the fifth run, so nothing is left unseen there. The engineer's contract goes into QA's brief from now on.
+- [x] reach: Is QA's own multi-thing script meant to override the "use walk_up_test.py" note for this job? | Producer |

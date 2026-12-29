@@ -1,0 +1,15 @@
+[T008-qa-hid-1] agent=development-qa-tester exit=0 error=False turns=90 cost_usd=3.5999069999999986 staged=False permission_denials=1
+e is stretches all the way from there to the stone.
+- **The rest of the take works:** calling the store's take directly gives the 2 gold. Only the focus is broken.
+- **Owner:** the Software Engineer, through the Producer. Once it is fixed, running my script again is the check, and only check 4 needs to pass again.
+
+**Two launches, not one.** My first run had two mistakes in my script. It expected 10 XP when two finds gave 20, and it had no aim check before pressing E. The temp note t008-test-scripts lets me mend my own script and run again. Nothing in the game was changed, and there was no walking through the floor.
+
+The editor log shows no errors. It shows the same three warnings in both runs, and none of them is about searching: TSR 16-bit VALU off on NVIDIA, and two overlapping footprints on the minimap.
+
+The piece is not "seen working" until D-HID-1 is fixed.
+
+STATUS: needs-revision
+OUTPUTS: work/T008/qa_report_qa-hid-1.md; /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Tests/t008_qa_hid_1_test.py
+ISSUES: D-HID-1 goes to the Software Engineer through the Producer: the found stone can't be focused or taken because its aim point is about (2296, 93, 145), roughly 23 m from the stone. I used a second launch under the t008-test-scripts note.
+FACT-FINDERS: reader squad - Do any other classes built on ADDDemoInteractable replace its root part the way ADDSearchStone does? If so, they may be just as impossible to focus and use, and the Software Engineer should fix them all at once.

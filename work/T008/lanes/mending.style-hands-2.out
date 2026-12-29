@@ -1,0 +1,20 @@
+T008-style-hands-2 is waiting its turn. This hour (4:50 PM to 5:50 PM Eastern): 48.2 of 58.1 million tokens (83% of the hour's budget). 5-hour window: 125.7 of about 291 million (43%), resets 8:50 PM. CRAWLING until 5:50 PM, 2 minutes between steps.
+[T008-style-hands-2] agent=development-style-guide exit=0 error=False turns=128 cost_usd=0.13662312999999998 staged=False permission_denials=1
+ills.
+
+I corrected one reference claim before finishing. `ui_refs_04.jpg` is a dim stone room with a grey sword whose edge still catches light, so it is not a model of dull steel. I had described `ui_refs_05.jpg` as a blade reference, and it is a party panel. The report now says so.
+
+ISSUES:
+- Producer: confirm that `light` and `dark` in the file names are the Ada and Dara skin variants, not lighting. The report assumes they are.
+- Producer: confirm the timestamps of the three pictures. My `ls` was refused, so the post-10:10 reading is an inference from the open sky.
+- Producer: the brief calls the held item a "knife". In all three pictures it is sword-length.
+- Producer: no open placeholder row covers the hero's hands, sleeves or blade, so nothing is waived.
+- Producer: decide whether P2 (colours per screen) applies to town screens. The daylight-town note exempts dim-light rules, not P2.
+- Producer: P1 (HARD) needs pixel readings of the HUD text and the paler hands before it can be scored.
+- Asset Curator, via Producer: retake `mine_light_hero.png` after the 10:10 build, record the time, and say whether the orange wash is gone.
+
+STATUS: built (review report written; no content made or changed)
+OUTPUTS: work/T008/reviews/style-hands-2.md
+ISSUES: see the list above.
+
+REVIEW: reject - Ada's hands are still a cold near-white glove (P5, M5), the blade has a bright polished edge (M3), the hands are unweathered (M4), and the mine light cannot yet be judged (M2); score 71.9, revise.

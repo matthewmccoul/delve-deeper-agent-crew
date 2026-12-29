@@ -1,0 +1,8 @@
+[T008-sys-disarm] agent=development-systems-designer exit=0 error=False turns=22 cost_usd=1.2417633999999997 staged=False permission_denials=0
+ The lead: rule on the failed-disarm rule (leave it armed, spring with a resist roll, the margin variant, or keep as built), on whether disarming should be a Thief strength, and on the target chance for the pit. Owner: Producer, to carry to the lead.
+- Software Engineer: the trap log should record the chance, the Dex modifier and the class for every disarm and resist roll. Right now nobody can check the rate.
+- QA: the pit test reused seeds, so it holds only about 4 distinct draws, and it assumed a chance of "35 percent and a bit" when the formula gives 20% at an average Dex modifier. Rerun it with a separate seed per game and the expected chance taken from the formula.
+- Still open from the software report (item 3): no rule says whether a pit gets a resist roll, and the pit's 60 cm drop is clamped to the floor, so no fall shows.
+- FACT-FINDERS: research team - how do the reference games (Mordor: The Depths of Dejenol, Shining in the Darkness) and similar dungeon crawlers handle a failed trap disarm (does it spring, can you retry) and how high are their thief disarm rates? The lead's ruling on Q1 to Q3 in work/T008/reviews/systems-designer-disarm.md should rest on documented comparisons, not only my proposal.
+
+REVIEW: reject - the code springs a trap on every failed disarm with no resist roll, a rule no record approves that makes disarming a found trap riskier than walking onto it, and the pit chance (20-34%, no class term) has no approved target; both need the lead's ruling.

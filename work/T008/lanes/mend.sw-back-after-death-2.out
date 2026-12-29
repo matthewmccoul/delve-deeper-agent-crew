@@ -1,0 +1,18 @@
+T008-sw-back-after-death-2 is waiting its turn. This hour (9:03 PM to 10:03 PM Eastern): $12.29 of $15.00. 5-hour window: $55.21 of $75.00 (74%), resets 10:03 PM. CRAWLING until 10:03 PM, 2 minutes between steps.
+[T008-sw-back-after-death-2] agent=development-software-engineer exit=0 error=False turns=152 cost_usd=0.24632348000000004 staged=False permission_denials=3
+er.
+- (d) Press-by-id not added. Owner: lead.
+- (e) Begin reads "Begin" when the store would refuse (looks and colour are not checked in `FirstProblem`). Owner: Producer to approve, then Software Engineer for a rebuild and test.
+- (f) Confirm `"cloth"` as the intended part name. Owner: Systems Designer or Asset Curator.
+- (g) Confirm the body-look contract (no `files` block in `looks.json` bodies). Owner: Asset Curator with Systems Designer.
+- (h) `dd.shot` truncates labels at a space. Owner: Software Engineer, optional console fix.
+- (i) Pre-existing C4996 warning at DDTestInput.cpp ~174. Owner: Software Engineer, later.
+- (j) Minimap footprint overlaps (DDEVENT). Owner: World Designer.
+- (k) Brightness check not run. Owner: QA Tester.
+- (l) Label fix not yet run; `new_hero_town.png` not confirmed. Owner: Producer or lead, to decide if a rerun is allowed past the two-cycle limit.
+
+FACT-FINDERS: Systems Analyst - please review run 2 of T008 (creation Back, Begin and second death all pass; the label FAIL is a test-side space in the shot name; the clothes part-name fix; the Begin/store mismatch in issue (e)), and say whether the label fix needs a run before the job is called done.
+
+FACT-FINDERS: UI/UX Designer - please look at `Saved/Screenshots/T008/creation_filled.png` (the pinned Buttons row works; check the Race and Class text and the faint "Drafts" line under the title at the viewport used) and say whether the creation page layout is acceptable for the demo.
+
+STATUS: built

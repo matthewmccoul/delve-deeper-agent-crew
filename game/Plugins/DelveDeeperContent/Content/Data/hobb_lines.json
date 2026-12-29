@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "version": "0.1",
+    "task": "T007-narrative-seer-hobb",
+    "author": "development-narrative-designer",
+    "status": "PROPOSAL, not approved by the user",
+    "inputs_read": "work/T007/briefs/T007-narrative-seer-hobb.md; work/lore.md (Hobb Teague); npc_dialogue.json (hobb); work/T007/design/watchers.md; watchers.json (hobb entry); GDD Watchers and Town Characters, Assessment Consequences, Runtime AI: Daily Relationships",
+    "evidence": "STATIC",
+    "speaker": "hobb",
+    "internal_id": "beggar (kept in data files; the game and text say Hobb Teague)",
+    "band_key": "The game maps Hobb's relationship score to one of five bands (GDD bands of 20). The score is never shown and no number appears in any line. The band names below are keys only.",
+    "band_rule": "morning_after.up is said the morning after Hobb rises INTO this band. morning_after.down is said the morning after he falls INTO this band. The hostile band can only be entered by falling and the allied band only by rising, so hostile.up and allied.down are unreached unless the score rules allow such a move. They are kept to match the brief's counts (see ISSUES).",
+    "rumor_tiers": "rumor lines carry a tier: none (no real word), vague (a mood or hearsay, no place), useful (a place, using {what}, {direction}, {distance}). Which line the game plays is for the game to choose from the band; the tier tag is for the engine and QA.",
+    "voice": "Wheedling and folksy, short sentences. Rumours are 'they say' or 'word is', never promised as true. Exclamation marks only in threats. Hurt and guarded at the lowest band, never cruel. A friend at the highest.",
+    "blanks": "{what}, {direction}, {distance} are filled by the game from current state. Useful rumours use the same words as the seer's lines."
+  },
+  "bands": {
+    "hostile": {
+      "greeting": [
+        "Keep your distance, friend. I've had my fill of folk today.",
+        "Hm. It's you. I'm not up to talk, so talk quick.",
+        "Stand where I can see your hands. Old habits.",
+        "My leg aches and my cup's empty. Say what you need, then go."
+      ],
+      "coin_given": [
+        "Coin's coin. I'll take it, but don't think it buys you a kind word.",
+        "Hm. Fine. Into the cup. That's all it buys.",
+        "Thanks, I suppose. Next time, don't make me ask twice."
+      ],
+      "refused": [
+        "Keep it, then. Your purse, your business. I won't ask again.",
+        "Right. Walk on by. Folk always do.",
+        "Hm. Mind the gate on your way out."
+      ],
+      "farewell": [
+        "Off with you. Mind the road.",
+        "Go on, then. Don't come back with blood on you."
+      ],
+      "rumor": [
+        { "tier": "none", "text": "I've got nothing for you today." },
+        { "tier": "none", "text": "Ask me again when you've earned it." },
+        { "tier": "none", "text": "Not a word. I'm keeping my mouth shut." }
+      ],
+      "morning_after": {
+        "up": [
+          "Something's eased a little since yesterday. Don't get used to it.",
+          "Hm. You kept your hands off me yesterday. I noticed."
+        ],
+        "down": [
+          "I remember how you walked past me yesterday. I haven't forgotten.",
+          "Things have gone sour between us. You know why."
+        ]
+      }
+    },
+    "threatening": {
+      "greeting": [
+        "Well now. Mind the crutch, it's no friend to puddles. Keep to your side.",
+        "Hm. Here's the adventurer. Make it quick.",
+        "Don't scare me, friend. I'm sixty years old and half a leg short.",
+        "Oh. You again. Careful where you put your feet."
+      ],
+      "coin_given": [
+        "That's something. Not much, but something.",
+        "Thanks. Don't make a habit of it. Or do.",
+        "Coin's welcome. The cup's been light for days."
+      ],
+      "refused": [
+        "No? Fair enough. Folk have their reasons.",
+        "Well. Mind your purse, then.",
+        "Pass me by, then. I won't chase you."
+      ],
+      "farewell": [
+        "Go on. Watch the road.",
+        "Take care out there, and come back the same way you came."
+      ],
+      "rumor": [
+        { "tier": "vague", "text": "Word is the mine has more bandits than it should." },
+        { "tier": "vague", "text": "They say the bottom of the mine is no place for a short night." },
+        { "tier": "vague", "text": "Word is something is wrong in the old smelter hall." }
+      ],
+      "morning_after": {
+        "up": [
+          "You've been civil lately. I notice that.",
+          "Something's loosened up between us. I'll let it stay that way."
+        ],
+        "down": [
+          "You've been cold to me lately. I notice that too.",
+          "Something's soured. Don't ask me what."
+        ]
+      }
+    },
+    "neutral": {
+      "greeting": [
+        "Morning, friend. Got a coin for an old man?",
+        "Hello, hello. Good to see a face that doesn't flinch.",
+        "Afternoon. The gate's busy today. Mind the carts.",
+        "There you are. Come sit by the cup a minute."
+      ],
+      "coin_given": [
+        "Thank you kindly. That'll buy me bread tonight.",
+        "Well now, that's good of you. I won't forget it.",
+        "A coin in the cup. The town's not all bad, then."
+      ],
+      "refused": [
+        "Ah, no? All right. Times are hard for everyone.",
+        "No coin? That's your choice. I won't hold it against you much.",
+        "Fair enough. Keep your purse close, then."
+      ],
+      "farewell": [
+        "Take care down there, friend.",
+        "Off you go. Come back safe."
+      ],
+      "rumor": [
+        { "tier": "vague", "text": "They say the old storeroom is locked tight for a reason." },
+        { "tier": "vague", "text": "Word is the bandits don't like being watched." },
+        { "tier": "useful", "text": "Word is {what} lies to the {direction}, {distance}. Don't tell the bandits I said so." }
+      ],
+      "morning_after": {
+        "up": [
+          "Things are looking up between us. I like that.",
+          "You've been kind. I won't forget it."
+        ],
+        "down": [
+          "You've been less kind lately. I've noticed.",
+          "Hm. Things have cooled between us."
+        ]
+      }
+    },
+    "friendly": {
+      "greeting": [
+        "There's my friend! Come close, and mind the crutch.",
+        "Ah, the one who doesn't walk past. Sit, sit.",
+        "Good to see you, friend. The cup's been waiting.",
+        "Hello, friend. I was hoping you'd come by today."
+      ],
+      "coin_given": [
+        "Bless you. That's a kindness I'll not forget.",
+        "A coin from a friend is worth two from anyone else.",
+        "Thank you, friend. Here, let me pay you back with a word."
+      ],
+      "refused": [
+        "That's all right, friend. I know you've got your reasons.",
+        "No coin today? I'll still be glad to see you tomorrow.",
+        "Maybe next time. You're still welcome here."
+      ],
+      "farewell": [
+        "Go careful, friend. Come back and tell me how it went.",
+        "Take care down there. I'll be here when you're back."
+      ],
+      "rumor": [
+        { "tier": "vague", "text": "Word is the bandits are counting their coin more than usual." },
+        { "tier": "useful", "text": "I'll tell you true: {what} is to the {direction}, {distance}." },
+        { "tier": "useful", "text": "Keep this to yourself. {what} lies to the {direction}, {distance}." }
+      ],
+      "morning_after": {
+        "up": [
+          "Look at you, coming back to see me. I'm glad of it.",
+          "The town's been talking about you, and it's kind talk."
+        ],
+        "down": [
+          "I've felt a chill from you lately. I hope it's only the weather.",
+          "You've let me down a little. We can mend it."
+        ]
+      }
+    },
+    "allied": {
+      "greeting": [
+        "My friend! Sit by me, the gate can mind itself.",
+        "Here's the one I've been hoping to see. How's the mine treating you?",
+        "Come in out of the wind, friend. I saved you the good spot.",
+        "There you are. Tell me all about it."
+      ],
+      "coin_given": [
+        "You don't need to pay me. But thank you, truly.",
+        "Friends share, and so do I. Here, a bit back.",
+        "That's generous. I'll put it to good use for the whole gate."
+      ],
+      "refused": [
+        "Keep it, friend. Your need's bigger than mine today.",
+        "Never mind. I'd never think less of you for it.",
+        "All right. You'll get it back in other ways."
+      ],
+      "farewell": [
+        "Go safe. The gate's always open for you.",
+        "Come back soon. I'll keep your spot warm."
+      ],
+      "rumor": [
+        { "tier": "useful", "text": "Here's a true one. {what} lies to the {direction}, {distance}." },
+        { "tier": "useful", "text": "Listen close: {what} is to the {direction}, {distance}. You didn't hear it from me." },
+        { "tier": "useful", "text": "Take this one as a gift. {what} sits to the {direction}, {distance}." }
+      ],
+      "morning_after": {
+        "up": [
+          "Friend, you've come all the way to me. I'll remember it.",
+          "I can't believe how far we've come. Good on you."
+        ],
+        "down": [
+          "You've slipped a little, friend. I'll still call you friend.",
+          "A bad day's a bad day. You're still my friend."
+        ]
+      }
+    }
+  }
+}

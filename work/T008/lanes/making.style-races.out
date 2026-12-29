@@ -1,0 +1,15 @@
+T008-style-races is waiting its turn. This hour (7:50 AM to 8:50 AM Eastern): 55.8 of 52.7 million tokens (106% of the hour's budget). 5-hour window: 161.0 of about 263 million (61%), resets 10:50 AM. CRAWLING until 8:50 AM, 4 minutes between steps.
+[T008-style-races] agent=development-style-guide exit=0 error=False turns=67 cost_usd=0.058975630000000015 staged=False permission_denials=1
+blue dress. The healer is a grey-haired figure in a tattered grey-blue robe. The bandit is a grey-brown tunic with a flat, dark look. None of the three shares a common filter, so they do not yet show the one look the guide asks for. The Yeti's blue-grey face sits near the healer's cold blue-grey.
+
+**ISSUES:**
+1. **Output path (blocking).** The brief names no report path, so I cannot write the report. Please name the path (for example, `work/T008/reviews/style-races.md`) in a new brief. Once it is named, I will write the full report and the rule table.
+2. **Scope of the Yeti.** The brief says the four-up sheet's Yeti is out of date. Should only `yeti_3.png` be reviewed for the Yeti, with the four-up Yeti left out?
+3. **Wrong file citation in the temporary note.** `t008-town-daylight` cites `work/inputs_pictures/eq1_gallery_23.jpg` as the Claw of the Dragon cover. In the file numbering, that cover is `eq1_gallery_19.jpg`; `eq1_gallery_23.jpg` is Blade of the Young Samurai. The note should be corrected, or I will cite the cover by title.
+4. **Hobb not yet compared.** Hobb's renders (`work/T006/assets/hobb/views/`) are still unopened. They are needed for the "beside the people already in the game" check.
+
+STATUS: blocked
+OUTPUTS: none (no report written; the brief names no output path)
+ISSUES: See the four items above. Item 1 blocks the report. Owner: Producer.
+
+REVIEW: reject - blocked: the brief names no output report path, so no review was written and no approval can be given.

@@ -1,0 +1,8 @@
+[T008-curator-races-5] agent=development-asset-curator exit=0 error=False turns=51 cost_usd=0.08567069000000001 staged=False permission_denials=0
+ps_5/human_hem_sleeves.png/closeup.png, work/T008/assets/races/closeups_5/elf_chest.png/closeup.png, work/T008/assets/races/build_races.py, work/T008/assets/races/compose_look.py, work/T008/assets/races/look/human_look.glb, work/T008/assets/races/look/dwarf_look.glb, work/T008/assets/races/look/elf_look.glb, work/T008/assets/races/look/yeti_look.glb, work/T008/assets/human/clothes_1.glb, work/T008/assets/human/body.glb, work/T008/assets/dwarf/clothes_1.glb, work/T008/assets/dwarf/body.glb, work/T008/assets/elf/clothes_1.glb, work/T008/assets/elf/body.glb, work/T008/register/T008-curator-races-5.md
+ISSUES:
+- Sleeve specks on human, dwarf (and elf sleeves): not fixed; cause not confirmed (cloth picture or arm through the sleeve). Owner: reviewers to judge; curator to test with body hidden if the Producer wants it settled.
+- Skin patches at the human and dwarf hips, between shirt hem and trousers: not in the brief's list; not fixed. Owner: Producer to decide whether to add to the list.
+- Elf legs and boots come from the base body parts (not checked which part); elf coat's dark lower-front patches not identified. Owner: Producer or reviewers.
+- Register rows for work/asset_sources.md and work/placeholders.csv are in the register file for the chat session to join (t008-register); not edited here. Yeti placeholders unchanged and open.
+- FACT-FINDERS: REVIEW TEAM - review `four_races_5.png` and the three close-ups; the sleeve-speck cause and whether the belt, elf shirt and hem pass.

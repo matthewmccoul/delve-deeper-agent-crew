@@ -1,0 +1,12 @@
+[T008-sw-locks] agent=development-software-engineer exit=0 error=False turns=172 cost_usd=0.29582657000000007 staged=False permission_denials=2
+ 2 is the one after the last edit, which is the one reported.
+- Static findings in the game code are listed in the report for Systems/Software to review. I did not change any game code.
+- The screenshot tool saved two runs' pictures into the wrong folder. The shared editor log also mixes runs. Both belong to the Producer or the tool owner.
+
+The report is at `work/T008/software_report_sw-locks.md`; I confirmed it exists with `ls`. The test is at `Tests/t008_locks_test.py` in the Unreal project, outside `work/` as the brief names it.
+
+FACT-FINDERS: Software/Systems - why E at 150-200 cm reaches locked door e45 (rows 3a and 3b pass) but not locked chest_03 (rows 1 and 2) or stuck door e13 (row 4): no interaction prompt is visible at the target in the row 1 and row 4 pictures, and no refusal or break line appears. Needs a focus/sight readout at runtime (focus actor name, sight-trace hit, hero position at each E press) to tell apart a blocked sight line, a wrong side of a wall, and another object holding focus. If the blocking solid is a wall, read it at full height per the walls note.
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-locks.md
+ISSUES: rows 1, 2 and 4 FAIL in run 2 (game faults; cause unproven, owner Software/Systems, see FACT-FINDERS line); screenshot-folder and shared-log tool issues (Producer / tool owner); static findings (a)-(d) (Systems/Software); minimap overlap and from_town warnings (Producer); the chest size judgement and the focus readout are NOT RUN.

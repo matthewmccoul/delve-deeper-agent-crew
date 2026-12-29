@@ -1,0 +1,8 @@
+[T008-sw-chest-looks] agent=development-software-engineer exit=0 error=False turns=140 cost_usd=0.19538124 staged=False permission_denials=5
+and 211819Z by accident). The rule is to start the same test once. Both exited 0. The second run overwrote `Saved/Screenshots/T008/t008_chest_look_results.txt` and the shut/open PNGs. Also, two listing runs overlapped earlier (190356Z and 205202Z). All read-only; all in report section 6.
+- The new chests are at the game's first-lookup paths (`/Game/T007/<name>/<name>/StaticMeshes/<name>`), confirmed by the listing (EXECUTED). The old `_PLACEHOLDER` assets are kept. Removing them is the Producer's call.
+- The shut and open pictures show a normal-sized chest, not the giant one. The lid opens away from the camera. The gold hoard is not visible inside the open chest. Owner: QA Tester / World Designer.
+- Not run: the in-play check that the actors load the new meshes; the Glint flash; the open sound. Owner: QA Tester.
+- Editor-log warnings for the Producer: a new `LogObjectTools` reference-gathering warning (import run; not from my code), and the `DDEVENT minimap footprints overlap` warnings at 5,2 and 6,4 (World Designer).
+- No C++ changed (`DDChest.cpp`: `kModelScale`, `kModelTurn`, `kLidOpenRoll` untouched), so no build was run.
+FACT-FINDERS: QA Tester - check the new open-chest picture (`Saved/Screenshots/T008/chest_look_open.png`) for whether the gold hoard shows inside, and check in play that the chest actors use the new `/Game/T007/<name>/<name>` meshes and that the Glint flash and the open sound work. The import and the listing are done (EXECUTED); the in-play check is not.

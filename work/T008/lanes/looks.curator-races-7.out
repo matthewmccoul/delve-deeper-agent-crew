@@ -1,0 +1,18 @@
+T008-curator-races-7 is waiting its turn. This hour (11:50 AM to 12:50 PM Eastern): 55.8 of 65.9 million tokens (85% of the hour's budget). 5-hour window: 126.1 of about 329 million (38%), resets 3:50 PM. CRAWLING until 12:50 PM, 2 minutes between steps.
+[T008-curator-races-7] agent=development-asset-curator exit=0 error=False turns=48 cost_usd=0.07406138999999999 staged=False permission_denials=1
+ck.
+- **Elf and Yeti:** not rebuilt, so unchanged.
+
+Outputs (all confirmed with `ls`):
+- `work/T008/assets/races/four_races_7.png`
+- `work/T008/assets/races/look/human_look.glb` and `look/dwarf_look.glb`
+- `work/T008/assets/races/closeups_7/human_hips/`, `human_chest/`, `dwarf_hips/`, `dwarf_chest/` (each has `torch_closeup.png`)
+- `work/T008/register/T008-curator-races-7.md`
+
+No new third-party assets were used this run. `work/placeholders.csv` and `work/asset_sources.md` were not touched; the yeti placeholders stay open.
+
+FACT-FINDERS: research - Is the thin orange edge line on the Human chest close-up a texture seam speck or torch rim light, and what is the cleanest way to tell them apart without Unreal? It matters because the speck fix is judged on this.
+
+STATUS: built
+OUTPUTS: work/T008/assets/races/four_races_7.png; work/T008/assets/races/look/human_look.glb; work/T008/assets/races/look/dwarf_look.glb; work/T008/assets/races/closeups_7/human_hips/torch_closeup.png; work/T008/assets/races/closeups_7/human_chest/torch_closeup.png; work/T008/assets/races/closeups_7/dwarf_hips/torch_closeup.png; work/T008/assets/races/closeups_7/dwarf_chest/torch_closeup.png; work/T008/register/T008-curator-races-7.md
+ISSUES: (1) Seam specks not confirmed gone on the Human chest close-up; owner: Producer and reviewers. (2) Dwarf chest close-up framed high; owner: curator, next run. (3) No Unreal lighting check; owner: Software Engineer / QA. (4) Yeti placeholders stay open; owner: Producer.

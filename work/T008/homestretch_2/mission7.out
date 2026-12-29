@@ -1,0 +1,217 @@
+Run folder: C:/src/Rep-One/fact_finders/critical_thinking_pipeline/runs/2026-12-27_10-56-AM_ET
+Who picking: ok 7 turns 28732 tokens $0.0028
+How picking: ok 5 turns 28837 tokens $0.0027
+Where picking: ok 7 turns 29376 tokens $0.0030
+Why picking: ok 7 turns 29811 tokens $0.0030
+What picking: ok 13 turns 110310 tokens $0.0118
+When picking: ok 14 turns 138539 tokens $0.0141
+Why answer 1: ok 5 turns 61329 tokens $0.0068
+What answer 3: ok 7 turns 108355 tokens $0.0110
+Who answer 2: ok 10 turns 84249 tokens $0.0149
+Who answer 3: ok 12 turns 196681 tokens $0.0137
+Where answer 2: ok 7 turns 115137 tokens $0.0101
+Why answer 2: ok 7 turns 56562 tokens $0.0065
+When answer 1: ok 6 turns 104513 tokens $0.0096
+Why answer 3: ok 9 turns 62733 tokens $0.0126
+Who answer 1: ok 9 turns 99039 tokens $0.0130
+What answer 2: ok 10 turns 159294 tokens $0.0158
+Where answer 1: ok 9 turns 100403 tokens $0.0130
+What answer 1: ok 11 turns 169371 tokens $0.0178
+How answer 1: ok 10 turns 90779 tokens $0.0172
+When answer 3: ok 10 turns 154019 tokens $0.0188
+How answer 2: ok 10 turns 84395 tokens $0.0182
+Where answer 3: ok 10 turns 153343 tokens $0.0165
+When answer 2: ok 10 turns 85968 tokens $0.0191
+How answer 3: ok 10 turns 162687 tokens $0.0219
+Manager: ok 181 turns 1308796 tokens $0.2232
+
+# Critical Thinking Pipeline: manager's report on the Delve Deeper demo gap brief
+
+## The answers
+
+**Process.** All 18 answers (six agents, three questions each) were read in full. Each is complete, none is cut off, and each addresses its own question. Nothing was sent back with askagain. Six answers ask whether another agent can see what they cannot, and one says its question does not apply. Those seven are covered below. I did not re-read the game source, the producer check or the mission reports in full. Where an answer cites them, I say so. I did grep-check three citations: the CanAct lines in mission3.out, the purse evidence in mission6.out, and the boss-attack lines in mission 3 and mission 5.
+
+### Who
+
+**Who/1: "Who is this harmful to?"** (picked; lowest score, 1)
+Harm falls first on the engineers and designers who would be given work, and through them on the demo. The answer checks the reports against the producer check and lists the fixes that would waste time or double behaviour: a second kill-XP award, a second favour wiring, a second spend control, a bandit edit that conflicts with an existing mechanism, a chest fix for chests that may work, and an inn change that would reverse the lead's decision. Key lines: "Following the proposal would likely double-award." and "The result would be two spend paths." Its "about half of the reviews' claims are wrong" is a loose figure, not a count.
+Unsure: "So I cannot confirm the exact effect of each duplicate without opening the source. If I'm missing something, is there another agent who might see something I don't?"
+
+**Who/2: "Who is most directly affected?"** (picked; 5 to 6)
+The player, "but only by absence": "The game gives no sign that a rule is missing." The designer and engineer are the people who have to act. Its smallest version is one poison flag, and it says: "CanAct returns false only while stunned or paralyzed. That leaves paralysis and stun to later." That version does not make the flee rule true, which the brief asks the smallest version to do.
+Unsure: the NPC-to-healer route and where the character record lives. "The file that settles the healer's route is not in the files given."
+
+**Who/3: "Who would be the best person to consult?"** (picked; 3 to 4)
+"The Systems Designer should be consulted first, and the human coordinator (the lead, in these reports) has to approve the result." The material names roles, not people.
+Unsure: "The material doesn't say whether a Systems Designer has been assigned, or who the Software Engineer or World Designer is." Question: "If I'm missing something, is there another agent who might see something I don't?"
+
+### What
+
+**What/1: "What is most/least important?"** (picked; 1 to 2)
+It ranks eight items: afflictions first ("This is the largest gap."); then a trap whose successful avoid still springs, which is not on the producer's list ("Both reviews missed it."); then magic on secret doors; then the Help text and key line; then minimap marks; then secret-door XP; then trap-kill XP; then chest favour last. Its afflictions fix is "one poison flag on the character record, set by one existing trap or monster hit, cleared by HealAtHealer for the same gold price," plus "one stun flag that CanAct checks, set by one trap," which is two flags. On negotiation XP: "I'd agree the numbers are balancing, but the direction is written in the GDD." It cites mission 4 for the NOT MET row.
+Question nobody has asked: "Has anyone walked a player from the first screen to the descent in the built package?"
+
+**What/2: "What is getting in the way of our action?"** (picked; 1 to 2)
+"Nothing has been run." That is the first blocker. The others: decisions with no owner (talk during a fight, the failed-disarm outcome, backups, the death spot, point-buy cap 27 or 31, the revival fee payer, values still marked PROPOSAL or TBD, and the afflictions size); build state unknown ("I cannot tell which is right from what I was given."); code not in the files given; reports that contradict each other on the boss, bandits and negotiation XP; and a failed reader run ("I used all 12 tool calls... n3.md data FAILED."). It also lists the purse respawn, which mission 6 calls "the top problem," as a defect that would block a balance test. On the inn heal: "Only the user can settle which one stands."
+Unsure: whether the "not built" code runs, and which bandit report is right.
+
+**What/3: "What is another alternative?"** (picked; 3 to 4)
+It proposes one timed "cannot act" status, stunned or paralysed, in place of a poison flag: "Poison alone does not satisfy the flee rule." It says: "One flag then makes both rules true, and it is the smallest set that does." It says the material does not settle which trap or monster sets the status.
+Unsure: whether any current trap or monster applies a status, and whether the healer should clear every status or only stun.
+Citation slip: line 13 says "Flee is blocked by `CanAct` at DDDemoCharacter.cpp:667–669." Line 22 puts CanAct at 742–745. The mission3.out:16 grep shows that 667–669 is the refusal message, so line 13 is wrong.
+
+### Where
+
+**Where/1: "Where is there the most need for this?"** (picked; 0 to 1)
+The need is concentrated in DDGameStore_World.cpp and DDDemoDirector.cpp. The unknown in front of it is the route into the dungeon: "This is the lead's own test ("Does this door open?"), and neither review asked it." Its order: "A single traced run from the first screen to the dungeon door would settle it, and it should come before any fix." It flags the purse conflict ("Both cannot be fully true.") and calls negotiation XP "a rule question as much as a number question." Missed question: "has any run of any room been made? The answer, from the material, is no."
+
+**Where/2: "Where in the world would this be a problem?"** (picked; 1 to 2)
+"The problem is real, but in the current build it is almost invisible." It proposes a timed stunned status from one source, either the dart-volley trap or one monster hit. "While stunned, the flee key (X) is refused with a message on the HUD." It says that today "A player who is stunned in a fight would press X and succeed, which contradicts the document." It also says a town healer test covers cure, revive and HP in one visit.
+Unsure: whether the dart volley can carry a status without changing its damage; the healer screen's layout; and "The GDD gives no rates or durations for afflictions." Question: "If I'm missing something, is there another agent who might see something I don't?"
+
+**Where/3: "Where will this idea take us?"** (picked; 1 to 2)
+"The reach is set by the afflictions fix (gap 7)." Its key point is duration: "If the flag lasts until the healer, a stunned hero in the dungeon cannot flee until they walk to town." On persistence: "A new field that is not added to the save and load code will vanish on reload." It sets owners by file: one owner for DDGameStore_World.cpp, working in the order trap avoid and XP, then secret-door XP, then afflictions; one owner for DDDemoDirector.cpp. It also gives two walks as test runs. Walk 1 "cannot pass until e09 matches the GDD." Missed question: "The question nobody has asked is what the player can do when they cannot escape."
+Unsure: whether monsters can stun or poison, and whether chests are compiled. On bandits it says: "If the producer is right, nothing is needed."
+
+### When
+
+**When/1: "When will we know we've succeeded?"** (picked; 0 to 1)
+It argues success is a dated play-through, not a review: "A row passed only by reading the code counts as not yet tested." It proposes a pass table with seven rows: fresh start, every room, every door type, every trap, monster and town service, death, boss, and descent. Its afflictions test: "get paralyzed in a room, press flee and see "cannot flee" in the log, then pay the healer, confirm the status is gone, and confirm the gold dropped." Caveat: "the GDD says 'all afflictions,' so one affliction satisfies the rule only in its smallest form."
+Unsure: the due date, and whether the test scripts run against the packaged build.
+
+**When/2: "When is the best time to take action?"** (picked; 1 to 2)
+Four steps. Step 0 is a play-through from first screen to descent, settling the Figure route names, fixing stale headers ("This is comment-only and risk-free, so do it first."), and four rulings (afflictions, point-buy cap, revival payer, bandit hostility on a blow). Step 1 splits the builds by file lane, with the purse fix in the Director lane. Step 2 is one integrated walkthrough, with "Test save and reload at every new flag, not just once." Step 3 is balance last: negotiation XP "belong here, after the demo plays." It also lists what should come off the list. Missed by both reviews: "Nobody has asked whether each new or changed state survives a save and reload."
+Question: "If I'm missing something, is there another agent who might see something I don't? Specifically, someone who can read DDWatchers, DDTalker and DDSpell, which the reports did not have, to settle the bandit hostility and afflictions questions."
+
+**When/3: "When should we ask for help with this?"** (picked; 1 to 2)
+Ask now, once, for the few decisions that block play or change a rule: the revive fee payer; talk during a fight ("Owner: Systems Designer, with your approval."); the afflictions scope ("This is a scope call, so ask you before building."); and whether the town door opens ("This is an engineering trace, not a decision."). Ask before each feature's test: the point-buy cap, the body or loot pile, Hobb's rumour to a hostile hero, the seer's fail gold, and the failed disarm. Then, under "Don't ask. The answer is already set or can be checked:", it lists the inn heal, bandit hostility ("Check it in play with QA rather than asking."), the allied boss passage ("No question needed."), negotiation XP numbers ("Ask only for the numbers at the first balance test."), and the Figure node name ("Engineering, no question.").
+It has no "missing something" question.
+
+### Why
+
+**Why/1: "Why are people influenced by this?"** (picked; 1 to 2). This is the "does not apply" answer.
+It reads the question as "why do players get influenced by the game's systems?" It says the question about human psychology cannot be answered from the material: "Neither the producer check nor the GDD says anything about why people respond to anything, and the material has no playtest data on player behavior." It then answers its reframed question about the game's designed channels: favour, demeanour and dialogue, hostility stages, and hidden information. Its verdict on the question as written: "I don't think the question applies to the material as written, except as a question about the game's designed influence channels."
+Unsure: whether players are influenced at all, and whether they can work out the hidden favour system. The GDD leaves favour magnitudes "TBD in development and testing."
+Question, in its own words: "If I'm missing something, is there another agent who might see something I don't?"
+I did not send this answer back. The question concerns people, the material is design documents, and a second ask would likely get the same reply. The gap stays open in this report.
+
+**Why/2: "Why is this the best/worst scenario?"** (picked; 5 to 6)
+The answer says it is reading the question from its pick reason: "I'm reading the question from my pick reason, since the question text on its own is terse." Verdict: "No-affliction is not the worst case, but it is the weakest one that can be called complete." It argues: "Without any status, the flee rule is not broken in play. "Fails only if" is a limit, and an always-successful flee does not contradict it." Its smallest version is one "paralyzed" state: "The GDD gives "paralyzed or stunned" as examples, so one status is enough to be honest."
+Unsure: it did not read the healer code, the flee code, traps.json or the trap effects.
+Question: "If I'm missing something, is there another agent who might see something I don't?"
+
+**Why/3: "Why have we allowed this to happen?"** (picked; 6 to 7)
+A process diagnosis: the reviewers checked whether things were present in the files they had, not whether the game did them. Four causes: they lacked the whole source; "The reviews checked presence, not play."; they trusted stale headers; and "The reviews did not check each other." Its one clear miss is the producer's item 8, the key line at the top of the screen. It warns: "If the file set, the presence-only test and the reliance on headers stay the same, a third review will probably repeat the same mistakes."
+Unsure: it did not open the game source, and the producer check was a single pass.
+
+### How
+
+**How/1: "How does this benefit us/others?"** (picked; 0 to 1)
+It judges benefit by "what a player would meet in play." It ranks the Help text and key line first ("Highest benefit for the effort."), then the affliction pair, then secret-door magic, secret-door XP, minimap marks, trap-kill XP and chest favour. It raises the avoid-still-springs bug and says: "I could not verify it from the material I have." Its open point: "the healer's code comment says "fatigue is built and the healer leaves it untouched." If fatigue counts as an affliction, part of gap 7 is a one-line change." It does not discuss negotiation XP.
+Unsure: whether fatigue counts, since "The GDD does not define "afflictions,"".
+
+**How/2: "How will we approach this safely?"** (picked; 1 to 2)
+"In short: get a recorded baseline from play first, merge the duplicate edits, give each file one owner, land each lane separately, and replay the same run after each merge." It sets lanes A to E: "A, B, D and E can run side by side without sharing a file. C waits." One scripted run could check gaps 1, 3, 4, 5, 6, 7 and 8. It warns about tests that pass for the wrong reason: "In t008_locks_test.py the hero is placed at Z 0 and falls to Z -49," and "The seer test hook (DDSeer.cpp:21-24) must be guarded before shipping." It notes build conflicts: "DDSearch.cpp:1 says "not compiled, not run," but DDSearch.h:4 says "Compiled in the T008 build."" Question nobody has asked: "Which source tree do playtests run, and who merges the lanes?"
+Unsure: which source tree is the one built.
+
+**How/3: "How do we know the truth about this?"** (picked; 2 to 3)
+A check of which claims hold: "I did not open any source file." It accepts where two sources agree: secret-door XP, trap-kill XP, chest favour, magic on secret doors, healer restores HP only, and Help missing Z and X. On the boss: "The boss attacks at hostile. The producer is right here." It lists the conflicts and unverified claims: bandits, the purse, favour and drops, negotiation XP ("Mission 3, row 8, marks it NOT MET."), the allied boss passage, "built and runs," the inn heal, the traps, Hobb, the Figure and the seer. On the purse: "Either QA ran an older build or the mend is not on this path. I cannot tell which." Verdict: "None of this shows any of it running." It adds: "A static read can say a door has a prompt, but not that it opens."
+
+## The answers together
+
+**1. Nothing has been run.** Seven answers say so: What/1, What/2, Where/1, When/1, When/2, How/2 and How/3. The producer check is a static read ("Read in the code; nothing here was run."). No answer reports any of the eight gaps being seen in play. Every fix is argued from source reads that nobody has tested.
+
+**2. The first test is the route into the dungeon.** Where/1, When/2 (Step 0), When/3 (item 4) and What/2 (item 4) all put the route from first screen to dungeon door first. The answers report that mission 1 found the first-screen route "not in the files given" and the mine door unconfirmed. If the door does not open, no gap can be reached.
+
+**3. The brief's door sentence reads two ways, and the answers split on it.** The brief reads: "'Does this door open?' Is a real show of whether something has been added to the game "can we run through each room of the entire dungeon", is not." Read as written, the door check is the real show and the full run is not. Four answers read it the other way round: Why/2 ("a door opening is not a real test"), How/1 ("a door opening does not show that a rule is in the game"), How/2 ("The lead said "does this door open" is not a real check.") and Why/3 ("The lead wrote, "'Does this door open?' ... is not" a real show of progress."). Four treat the full run as the real test: When/1, When/2, Where/2 ("'can we run through each room of the entire dungeon' is the test of whether something works.") and How/3. Only Where/1 and When/3 call the door check the lead's own test. The lead should confirm the sentence before the acceptance test is written.
+
+**4. Afflictions: the smallest version is disputed.** The brief asks for the smallest version that makes both rules true. The answers split three ways:
+- **Poison first.** Who/2 proposes poison and leaves the flee rule "to later." What/1, How/1 and Where/1 each use two flags (poison plus a separate stun flag for flee). How/2's test uses a poisoned hero while also saying "Choose one."
+- **One timed "cannot act" status.** What/3, Where/2 and Where/3 use one stunned status that both blocks flight and is cured by the healer.
+- **Paralysis.** When/1, When/2 ("one timed "paralysed" flag"), When/3 and Why/2 use one paralysis state.
+
+Where the answers agree: the source is unsettled. The dart volley is the only candidate trap named (Where/1, Where/2, Where/3, How/1), monster effects are unknown, and HealAtHealer should clear the status for gold.
+
+A related disagreement is over the flee rule itself. Why/2 says the rule "is not broken in play" because "fails only if" is only a limit. The brief describes a flight that fails when the hero cannot act, and Where/2 says the current X key "always works" and "contradicts the document." Why/2's reading sets the flee gap aside and needs defending.
+
+**5. Duration and saving: missed by both reviews.** Where/3 says a status that lasts until the healer means "a stunned hero in the dungeon cannot flee until they walk to town." How/1 raises fatigue as a possible affliction. On saving, Where/3 says a new field "will vanish on reload," When/2 says to test save and reload at every new flag, and Where/1 notes mission 6's "not saved or loaded" for the purse.
+
+**6. Bandit hostility: contested, and treated differently.** The GDD, as What/2 and When/3 quote it, has two layers: an individual bandit "become[s] hostile, because they have been attacked" (line 388), and the faction "decides ... during its next daily assessment" (line 389). The producer says bandits turn on the hero at once through AlertNearby. The reports, as the answers quote them, say a blow sets a deed and the faction decides at the next check. Who/1, What/1, What/2 and How/3 treat this as unresolved. When/2 says "One engineer should read AlertNearby before anyone edits DDTalk.cpp:735" and lists it as a ruling needed before code. When/3 files it under "Don't ask," and Where/3 says "If the producer is right, nothing is needed." When/3 and Where/3 set the question aside on the producer's word, while When/2 wants it settled first. Both cannot be right, and no play check has run.
+
+**7. The purse: a blocker in most answers, on thin evidence.** The producer says the purse was "mended earlier (IsPurseTaken)" and cites no line (Where/1). Mission 6 says it respawns on every dungeon load, citing DDDemoDirector.cpp:441 and "no taken check." What/2 reports mission 6 calling it "the top problem," When/2 says to fix it "before any balance test," and How/3 says the QA run may be on an older build. The respawn evidence is a QA file, qa-road-purse.1-ctp.md, cited at lines 99 and 101. Mission 6's own notes say the line was matched in the reports (mission6.out:7) and that the file's contents were not checked (mission6.out:133). Who/1 and Who/2 do not mention the purse.
+
+**8. Build state and stale headers.** When/2 says to fix the stale "not built" headers first, because they are "comment-only and risk-free." That is true for the code, but the header edit writes the producer's unverified claim into the files. The producer says the headers are old and "the package was built from them and runs," and cites no build log or playtest (How/3). How/2 points to DDSearch.cpp:1 ("not compiled, not run") against DDSearch.h:4 ("Compiled in the T008 build") and asks for the build tree to be confirmed first. What/2 says it "cannot tell which is right." Who/1 accepts the producer's claim without comment.
+
+**9. Negotiation XP: a rule or a number.** What/1, Where/1 and How/3 say the direction is in the GDD ("The negotiation path is meant to yield more XP than combat," lines 281–282), so it is a rule. The steps pay 10–40 against combat's 25–90 (What/1). The producer files it under balancing. When/2 puts it in Step 3 (balance last), and When/3 puts the numbers under "Don't ask." Whether this waits or is fixed now depends on which reading holds.
+
+**10. The producer's "come off the list" items.** The answers mostly accept these, but they differ on how firmly:
+- Boss at hostile: How/3 says the producer is right and that mission 5's "Missing" came from a grep of one file. What/2 says the producer is "more likely right." Accepted.
+- Favour reaches drops: How/1 trusts the producer's search. How/3 calls it unverified. Who/1 warns a second wiring would apply it twice.
+- Allied boss passage at DDDemoDirector.cpp:1245: When/2 and When/3 accept it ("No question needed."). What/1 and How/3 call it plausible but unverified.
+- Inn heal: When/3, Who/1, How/3 and Where/3 treat it as settled by rules.json:441. What/2 says "Only the user can settle which one stands." How/3 notes the GDD still says "heals 10 + Constitution HP" (lines 162–163, 222–223).
+
+No answer opened the source. These verdicts are the producer's, and should be treated as provisional until a play-through confirms them.
+
+**11. A contradiction in When/2 on skill points.** When/2 lists "Skill points can be spent" among the claims to take off the list, and then puts "a skill-point spend control on the rest and inn pages" in the UI lane. Who/1 says a second control would create "two spend paths" next to the existing code path at DDMenuPack.cpp:263. A new control is either needed or a duplicate. The two answers cannot both be right.
+
+**12. Traps and the Figure route.** The three trap kinds (gust, pit, dart volley) are in the data, and What/1, Where/2, Where/3 and Who/3 use them. The answers disagree on whether a player can meet gust. How/3 says gust "appears only in traps.json with no room." Why/3 says mission 1 found the gust trap unplaced and needle_lock "not in traps.json," which conflicts with How/3's attribution to mission 5. For the Figure, the reports name sewer_drain and sewer_grate, and DDTownFigure.cpp:182 hard-codes one name. When/2 says to test it on the first walk. When/3 calls it "Engineering, no question." How/3 notes that the producer does not mention the mismatch.
+
+**13. The avoid-still-springs bug.** Not on the producer's list. What/1, Where/1, Where/3, How/1 and How/2 all raise it as a miss, citing mission 2 row 10 and DDTraps.cpp:431–432. How/1 says it could not verify it, and no answer checked it in source. It shares a code path with trap-kill XP, so it should be checked on the first walk.
+
+**14. What both reviews missed, collected.**
+- Whether the route from first screen to dungeon door works (Where/1, When/3).
+- Whether new state survives save and reload (When/2, Where/3).
+- The avoid-still-springs bug (above).
+- Fatigue as a possible affliction (How/1).
+- The key line at the top of the screen (producer item 8; Why/3).
+- Which source tree playtests run on (How/2).
+- Whether e09 can be locked or stuck; mission 3 says "NOT SHOWN," which Where/3 says neither review lists.
+- The failed reader run for pictures and the player feedback list (What/2).
+
+**15. Questions nobody has asked.** The brief asks for one. The answers offer several:
+- What/1: "Has anyone walked a player from the first screen to the descent in the built package?"
+- Where/1: "has any run of any room been made?"
+- Where/3: "what the player can do when they cannot escape."
+- How/2: "Which source tree do playtests run, and who merges the lanes?"
+- When/2: "Nobody has asked whether each new or changed state survives a save and reload."
+
+**16. Parallel work and file owners.** The answers agree that DDGameStore_World.cpp needs one owner, because gaps 1, 6 and 7 all touch it (Where/3, How/2, When/2, Why/2: "this work should not run in parallel with the other world-store edits"). They agree the Help text is a safe, data-only lane. They differ on the rest. Where/3 says the CanAct change in DDDemoCharacter.cpp can start once the flag is named. How/2 puts it in lane A with the world store. When/2 uses five lanes, and How/2 uses five lanes with a different split. All of them agree that one walk should cover several gaps (How/2, Where/3, When/1, When/2).
+
+**17. Citation slips and mission numbering.** Several answers attribute the same finding to different missions. The NOT MET negotiation row is cited to mission 4 (What/1) and to mission 3 (Where/1, How/3). Bandits "no code" is cited to mission 5 (How/3) and to mission 6 (Where/1, Why/3). The "talk during a fight" rule is cited to mission 4 (When/3) and to mission 6 (What/2, When/3). Two answers also cite CanAct at 667–669 for the flee check: What/3 (line 13) and When/3 (line 15). The grep of mission3.out:16 shows 667–669 is the refusal message, and CanAct is at 742–745. These need correcting before anyone uses the reports.
+
+**18. Claims that set something aside.** The brief requires a claim that something does not matter to be defended. Four answers do this, and none fully defends it:
+- Why/1 sets its question aside as written. The reason is stated, but the as-written question is left unanswered.
+- Why/2 says the flee rule "is not broken in play," which sets aside the flee gap.
+- When/3 says "Don't ask" on bandit hostility and says "No question needed" for the allied boss passage. Both rest on producer claims, one contested and one unverified.
+- When/2's list of items to come off rests on the producer's word.
+
+Until one walk from the first screen to the descent has been run, these should stay open.
+
+## Points
+
+All points are correct: the picks match picks.json, every from and to value matches the question files and the run's copies, and the Why file (lowest score reached 2) was reset with its scores added to CTPquestions.md.
+
+## Conclusion
+
+All 18 answers are complete and address their own questions, so none was sent back. The points are right. The agents agree on the shape of the work: nothing has been run, the route from the first screen to the dungeon door must be tested first, DDGameStore_World.cpp needs one owner, one walk through the dungeon can cover most gaps, and the Help text and key line are the cheapest fixes. They disagree on what decides the work. These are the smallest affliction and whether the flee fix must come with it; whether bandits turn hostile at once; whether the purse bug is still live, on thin evidence; whether negotiation XP is a rule or a number; and whether the build contains the code the producer says runs. The brief's door sentence reads two ways, and the lead should confirm it before the acceptance test is written. The producer's come-off-the-list items and three answers that set questions aside (Why/1, Why/2, When/3) rely on the producer's word or on claims that need defending, so they stay open until a single walk from the first screen to the descent has been run.
+
+## Afterword
+
+C:/src/Rep-One/fact_finders/critical_thinking_pipeline/runs/2026-12-27_10-56-AM_ET/Who/1_who_is_this_harmful_to.md
+C:/src/Rep-One/fact_finders/critical_thinking_pipeline/runs/2026-12-27_10-56-AM_ET/Who/2_who_is_most_directly_affected.md
+C:/src/Rep-One/fact_finders/critical_thinking_pipeline/runs/2026-12-27_10-56-AM_ET/Who/3_who_would_be_the_best_person_to_consult.md
+C:/src/Rep-One/fact_finders/critical_thinking_pipeline/runs/2026-12-27_10-56-AM_ET/What/1_what_is_most_least_important.md
+C:/src/Rep-One/fact_finders/critical_thinking_pipeline/runs/2026-12-27_10-56-AM_ET/What/2_what_is_getting_in_the_way_of_our_action.md
+C:/src/Rep-One/fact_finders/critical_thinking_pipeline/runs/2026-12-27_10-56-AM_ET/What/3_what_is_another_alternative.md
+C:/src/Rep-One/fact_finders/critical_thinking_pipeline/runs/2026-12-27_10-56-AM_ET/Where/1_where_is_there_the_most_need_for_this.md
+C:/src/Rep-One/fact_finders/critical_thinking_pipeline/runs/2026-12-27_10-56-AM_ET/Where/2_where_in_the_world_would_this_be_a_problem.md
+C:/src/Rep-One/fact_finders/critical_thinking_pipeline/runs/2026-12-27_10-56-AM_ET/Where/3_where_will_this_idea_take_us.md
+C:/src/Rep-One/fact_finders/critical_thinking_pipeline/runs/2026-12-27_10-56-AM_ET/When/1_when_will_we_know_we_ve_succeeded.md
+C:/src/Rep-One/fact_finders/critical_thinking_pipeline/runs/2026-12-27_10-56-AM_ET/When/2_when_is_the_best_time_to_take_action.md
+C:/src/Rep-One/fact_finders/critical_thinking_pipeline/runs/2026-12-27_10-56-AM_ET/When/3_when_should_we_ask_for_help_with_this.md
+C:/src/Rep-One/fact_finders/critical_thinking_pipeline/runs/2026-12-27_10-56-AM_ET/Why/1_why_are_people_influenced_by_this.md
+C:/src/Rep-One/fact_finders/critical_thinking_pipeline/runs/2026-12-27_10-56-AM_ET/Why/2_why_is_this_the_best_worst_scenario.md
+C:/src/Rep-One/fact_finders/critical_thinking_pipeline/runs/2026-12-27_10-56-AM_ET/Why/3_why_have_we_allowed_this_to_happen.md
+C:/src/Rep-One/fact_finders/critical_thinking_pipeline/runs/2026-12-27_10-56-AM_ET/How/1_how_does_this_benefit_us_others.md
+C:/src/Rep-One/fact_finders/critical_thinking_pipeline/runs/2026-12-27_10-56-AM_ET/How/2_how_will_we_approach_this_safely.md
+C:/src/Rep-One/fact_finders/critical_thinking_pipeline/runs/2026-12-27_10-56-AM_ET/How/3_how_do_we_know_the_truth_about_this.md

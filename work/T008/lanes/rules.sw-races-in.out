@@ -1,0 +1,12 @@
+T008-sw-races-in is waiting its turn. This hour (11:03 PM to 12:03 AM Eastern): $12.94 of $15.00. 5-hour window: $28.47 of $75.00 (38%), resets 3:03 AM. CRAWLING until 12:03 AM, 2 minutes between steps.
+[T008-sw-races-in] agent=development-software-engineer exit=0 error=False turns=67 cost_usd=0.08812098000000002 staged=False permission_denials=2
+-in.md; Tests/t008_races_hero_test.py (Windows project, `C:\src\a8_freeform_unreal\DelveDeeperTest\Tests\`); work/unreal_logs/build_20261227T050357Z.log; work/unreal_logs/test_t008_races_hero_test_20261227T051226Z.log; work/unreal_logs/shots/test_t008_races_hero_test_20261227T051226Z/t008_races_hero_test_results.txt; Saved/Screenshots/T008/creation_human.png, creation_elf.png, creation_dwarf.png, creation_yeti.png
+ISSUES:
+- Asset Curator: `work/T008/assets/races/build_races.py` still writes bare race body keys, so a re-run reverts the looks.json fix.
+- Producer: the elf coat `clothes_2.glb` is missing, and the Dec 25 decision to leave it out is not in a decision log.
+- Systems Designer / Producer: no approved race body or eye heights exist (Yeti 2.2 m vs 2.10 m, Human 1.6 m vs 1.75 m). Any value is PROPOSAL only. The body size on the creation page is UNVERIFIED.
+- Systems Designer / Software Engineer: the elf creation page shows "Points left: 21" where the other three show 27. Cause unknown; left for when the stat test is taken up.
+- Race blurbs and resistances on the creation page are PROPOSAL text, not approved rules (Systems Designer / Narrative Designer).
+- Cosmetic, for polish later: race button labels are cut short ("Dwa"), and the preview backdrop is flat purple.
+- Producer: a `take_ui_picture` helper in the shared `dd_moves.py` was proposed and not built.
+- Nothing here is tested. Walk-through tests and extra checks are left for later per the gdd-first note. QA tests.

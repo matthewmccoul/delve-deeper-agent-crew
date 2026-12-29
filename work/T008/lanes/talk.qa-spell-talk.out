@@ -1,0 +1,18 @@
+[T008-qa-spell-talk] agent=development-qa-tester exit=0 error=False turns=71 cost_usd=3.2953404 staged=False permission_denials=1
+ethod=magic result=opened`) | pass |
+| C1 | Gives a healing potion to the cave crawler group, which likes potions | standing 10 → 25 (hostile → threatening), XP 0 → 120 | pass |
+| C2 | Standing set back to 10, rest at the inn for a new day, same gift again | standing 10 → 25, XP 120 → 120 (no second payment) | pass |
+
+**Pictures:** I looked at both cast pictures in `Saved/Screenshots/T008/`. They were taken as the key went down, so the bars still show the numbers from before the cast (Mana 4/4 and 3/3). The numbers after the cast come from the results file.
+
+**Editor log:** one warning, an NVIDIA graphics-driver notice that has nothing to do with the game. No errors, and no popups in the timed screenshot.
+
+STATUS: built
+OUTPUTS: work/T008/reviews/qa-spell-talk.md (confirmed with ls). Also the test script /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Tests/t008_qa_spell_talk_test.py (the "one script" the brief asked for).
+ISSUES:
+- The test script sits in the Unreal project's Tests folder, which the brief does not name as an output path. Owner: Producer, to accept or move it.
+- One test-side quirk: the helper that places the hero (`apply_active`) returned None, but the hero was placed and both casts worked. Owner: the Software Engineer, low priority.
+- I did not test an Unlock that fails, so the rule "mana is spent whether the door opens or not" was only checked on a success. The brief did not require the failing case. Owner: Producer, if wanted.
+- No defects.
+
+REVIEW: approve

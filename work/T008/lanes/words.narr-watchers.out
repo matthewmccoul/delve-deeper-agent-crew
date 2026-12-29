@@ -1,0 +1,19 @@
+[T008-narr-watchers] agent=development-narrative-designer exit=0 error=False turns=32 cost_usd=0.05304151 staged=False permission_denials=1
+N's `meta.blank_list`.
+
+I have not seen any line in game, and I did not write the CSV string table, which should follow once the wording is approved.
+
+Checks: the JSON parses with `python3 -I` (STATIC). I wrote one row at the end of `work/T007/packets/unfinished.md`.
+
+Open items:
+- Gods' names and natures need your approval (you).
+- How watchers learn of events is still open under GDD NC-F3. The Hobb and Figure lines assume he hears the square and she watches the grate (Producer, Systems Designer).
+- The errand set, reward chances and when offers appear are for the Systems Designer. The rare-item chance is not set here.
+- Hobb's hostile and allied lines are only partly reachable under the T007 band rules (Systems Designer).
+- The intervention lines describe authored options only. The Systems Designer must confirm each option exists.
+
+FACT-FINDERS: CTP - question whether watchers can plausibly know the events each line claims (Hobb hears the square; Figure watches the grate), since GDD NC-F3 leaves this open and the lines assume it.
+
+STATUS: built
+OUTPUTS: work/T008/design/watcher_lines.json, work/T008/design/watcher_lines.md, work/T007/packets/unfinished.md (one row appended)
+ISSUES: gods' names and natures need your approval (you); event-knowledge question NC-F3 (Producer, Systems Designer); errand set and reward chances (Systems Designer); Hobb band reach (Systems Designer); CSV string table not written, after approval (Narrative Designer); no in-game check yet (QA Tester).

@@ -1,0 +1,18 @@
+T008-sw-traps is waiting its turn. This hour (7:50 AM to 8:50 AM Eastern): 54.7 of 52.7 million tokens (104% of the hour's budget). 5-hour window: 159.9 of about 263 million (61%), resets 10:50 AM. CRAWLING until 8:50 AM, 4 minutes between steps.
+[T008-sw-traps] agent=development-software-engineer exit=0 error=False turns=289 cost_usd=0.54331664 staged=False permission_denials=3
+ is clamped to the floor, so no fall shows.
+4. A dart always puts the torch out, because darts skip the pre-resist. Design choice to report.
+5. Thief disarm is about 34% per try at average Dex; a failed disarm springs the trap. The other engineer's dart FAILs fit this. Not confirmed as a bug.
+6. `dd_moves.py` has no trap, search, disarm or pick moves. Owner: Producer or Tests owner.
+7. `hidden.json` top-level task and author still say T007; found lines are placeholders. Owner: Narrative Designer.
+8. The editor log had no trap or search DDEVENT lines for this run, so it is not used as evidence.
+9. The dart footprint (x 4450–5150, y 2050–2750) is an assumption in places.md. Owner: World Designer.
+10. Stray file in the Unreal project's `work/T008/` (see above). Owner: Producer, please delete.
+
+**NOT RUN**: lock pick with Warrior and Thief; the other five pictures are not looked at; the four secret doors are not walked; the director's door-pick sentence.
+
+FACT-FINDERS: Systems Designer - the brief gives no resist rule for the pit, and DropCm 60 is clamped to the floor so no fall is visible. What should the pit do, and how far should it drop?
+
+STATUS: needs-revision
+OUTPUTS: work/T008/software_report-sw-traps.md; Tests/dd_traps_test.py; Saved/Screenshots/T008/dd_traps_test_results.txt; work/unreal_logs/build_20261225T170647Z.log; Saved/Screenshots/T008/{sprung,found,disarmed}_trap_*.png
+ISSUES: open items 1–10 above, each with its owner. Stray report to be deleted by the Producer.

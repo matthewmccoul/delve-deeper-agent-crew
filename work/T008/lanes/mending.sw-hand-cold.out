@@ -1,0 +1,10 @@
+[T008-sw-hand-cold] agent=development-software-engineer exit=0 error=False turns=26 cost_usd=0.03961899000000001 staged=False permission_denials=4
+ely cause (not confirmed):** the hand's colour is nearly white at the sun-lit patch, which fits an un-tinted specular or a neutral/cool sky term adding white on top of the warm base. This is outside the tint maths. I need to see the hand material's specular, roughness and lighting terms before saying so, and a fix there would also change the look of the whole town, so it is for the Producer to decide.
+
+**Not done:** the four `Saved/Screenshots/T008/hand_town_*.png` pictures (no `dd_moves` script written yet); no build; no code changed; no report file (the brief names no report path, so I have not written one).
+
+**Next run should:** write a short `dd_moves` script to take the four pictures, read the hand material's specular and roughness parameters, and measure the same patch in each new picture.
+
+OUTPUTS: none written. Measurements are in this reply only.
+ISSUES: Brief has no report path, so I need the Producer to name one. Whether the grey comes from specular or lighting is unproven (owner: next hands run, then the Producer for any change that alters the whole town). The 0.45 dim and the linear-vs-byte ratio are in the hand code (owner: Software Engineer, after new pictures).
+FACT-FINDERS: CTP - Why does a warm skin base read near-neutral grey in town sun but still warm in the dungeon torchlight? Ask whether a white specular or cool sky term is the cause, and whether the 0.45 hand dim was chosen to stop blown-out highlights, before any change that would alter the whole town.

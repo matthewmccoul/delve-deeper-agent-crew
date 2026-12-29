@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "version": "0.1",
+    "task": "T007-narrative-seer-hobb",
+    "author": "development-narrative-designer",
+    "status": "PROPOSAL, not approved by the user",
+    "inputs_read": "work/T007/briefs/T007-narrative-seer-hobb.md; work/lore.md; npc_dialogue.json (seer_npc); work/T007/design/places.md; work/T007/design/chests.md; hidden.json; figure_ore_lift_quest.json; GDD Watchers and Town Characters (Seer)",
+    "evidence": "STATIC",
+    "speaker": "seer_npc",
+    "rules": "Lines are spoken aloud, short, eighth-grade reading level. Blanks {price}, {direction}, {distance} are filled by the game from current state. The game never hard-codes them. The seer reads the real map and blurs the answer: a hint is rough, never exact. No money is named in the text except {price}."
+  },
+  "offer": [
+    "The cards want {price} gold before they speak. Pay, and I'll tell you one thing.",
+    "For {price} gold, I'll read the dark for you. Rough, mind. Never exact.",
+    "{price} gold, and I'll point you at one thing. Don't expect it to sit still."
+  ],
+  "no_money": [
+    "The cards want gold before they speak. Not today. Your purse is empty.",
+    "No gold, no reading. The cards don't take promises."
+  ],
+  "already_read_today": [
+    "The cards have spoken to you once today. Rest, let the day turn, and come back.",
+    "I've read you already today. The cards are tired of your face."
+  ],
+  "vision_fail": [
+    "The cards are muddy today. I can't make the picture out.",
+    "Nothing comes clear. The dark keeps its secrets today.",
+    "I see only smoke, and smoke tells no tales."
+  ],
+  "hints": {
+    "ore_lift": [
+      "The ore lift lies to the {direction}, {distance}. Don't hold me to the mile.",
+      "I see the ore lift, dim as a candle. It's {distance}, out to the {direction}.",
+      "The cards put the ore lift to the {direction}, {distance}. Trust your feet more than me."
+    ],
+    "chest": [
+      "A chest sits to the {direction}, {distance}. Shut or open, I can't tell.",
+      "I see a chest glinting {distance}, toward the {direction}.",
+      "The cards show a chest somewhere to the {direction}, {distance}. Only roughly."
+    ],
+    "hidden": [
+      "Something hides in the walls to the {direction}, {distance}. Search close.",
+      "A hidden thing lies to the {direction}, {distance}. Keep your eyes low.",
+      "The cards show a thing hidden to the {direction}, {distance}. Seek with care."
+    ],
+    "boss": [
+      "The bandit boss keeps his post to the {direction}, {distance}.",
+      "The boss waits to the {direction}, {distance}. He does not sleep.",
+      "The big man with the toll sits to the {direction}, {distance}. Go in with a plan."
+    ],
+    "stairs_up": [
+      "The way back up lies to the {direction}, {distance}.",
+      "The stair up sits to the {direction}, {distance}, if the cards aren't lying.",
+      "The climb back toward the light is to the {direction}, {distance}."
+    ],
+    "body": [
+      "A body lies to the {direction}, {distance}. Someone's, and not long cold.",
+      "The cards show a fallen one to the {direction}, {distance}. Their gear is still on them.",
+      "Something lies still to the {direction}, {distance}. The cards say it has been waiting for you."
+    ],
+    "monster": [
+      "Something with teeth prowls to the {direction}, {distance}. Keep your light low.",
+      "A monster stirs to the {direction}, {distance}. It is awake, and it is hungry.",
+      "The cards show a beast to the {direction}, {distance}, moving about. Don't walk in blind."
+    ],
+    "god_standing": {
+      "hostile": [
+        "The gods have turned their eyes from you, and not kindly. Walk careful.",
+        "Something above has marked you for trouble. I can feel the chill of it."
+      ],
+      "threatening": [
+        "The gods are watching you sideways, and not with a smile.",
+        "There is a frown on the gods' side of things. Mind your steps."
+      ],
+      "neutral": [
+        "The gods have not made up their minds about you. They are still looking.",
+        "Nothing above has taken a side in you yet. The cards shrug."
+      ],
+      "friendly": [
+        "A god has a soft spot for you. Don't waste it.",
+        "The gods are minded to help you, a little. The cards like your luck."
+      ],
+      "allied": [
+        "The gods stand near you. The cards have not shown me a clearer sky.",
+        "Something above has taken you under its wing. That is rare, and the cards are glad of it."
+      ]
+    },
+    "faction_standing": {
+      "hostile": [
+        "The toll crew has a knife out for you, and they have been waiting for you to walk by.",
+        "The bandits would rather see you in a ditch than at the toll. The cards are sure of it."
+      ],
+      "threatening": [
+        "The toll crew eyes you hard. They want their coin, and they want it now.",
+        "The bandits are sour toward you. Keep your purse close."
+      ],
+      "neutral": [
+        "The bandits don't know what to make of you yet. They are not sure whether you are prey.",
+        "The toll crew shrugs at you. You are just another face at the stair."
+      ],
+      "friendly": [
+        "The toll crew speaks well of you. That is rare, and it is worth something.",
+        "The bandits think you are worth a nod. Some of them, anyway."
+      ],
+      "allied": [
+        "The toll crew would lift the chain for you. Ask kindly, and they will let you through.",
+        "The bandits count you as one of their own. That is a rare thing, and they are proud of it."
+      ]
+    }
+  },
+  "distance_words": {
+    "very_near": "very near",
+    "not_far": "not far",
+    "good_walk": "a good walk",
+    "far": "far"
+  },
+  "hobb_rumour_distance": {
+    "very_near": "close by",
+    "not_far": "not far off",
+    "good_walk": "a fair walk off",
+    "far": "a long way off"
+  },
+  "hobb_rumour_nouns": {
+    "ore_lift": "the old ore lift",
+    "chest": "a chest someone left behind",
+    "hidden": "something hidden",
+    "boss": "the bandit boss",
+    "body": "someone's body",
+    "monster": "something with teeth"
+  },
+  "directions": {
+    "north": "north",
+    "north_east": "north-east",
+    "east": "east",
+    "south_east": "south-east",
+    "south": "south",
+    "south_west": "south-west",
+    "west": "west",
+    "north_west": "north-west"
+  },
+  "nothing_left": [
+    "The cards have nothing left to tell you here. You've turned every corner they can see."
+  ],
+  "notes": [
+    "PROPOSAL: the brief's distance list 'far, very far' is read as two words, 'far' and 'very far'. Confirm with the Producer.",
+    "PROPOSAL: stairs_up has no source in the files read (places.md names the town entrance and the descent only). The World Designer must confirm the up-stair exists before these lines ship. See ISSUES.",
+    "PROPOSAL: the seer's hint and vision-fail behaviour (whether gold is kept on a fail) is for the Systems Designer. These lines do not decide it.",
+    "PROPOSAL (T008, development-software-engineer): hobb_rumour_nouns gives the {what} phrase for Hobb's useful rumours, by the seer's hint kind; hobb_rumour_distance gives the {distance} phrase for them. Both are read only by the rumour (DDSeer::FillRumour), so the seer's own lines (distance_words) do not change. Lowercase; the game capitalises it at a sentence start. Wording is the Narrative Designer's PROPOSAL (work/T008/reviews/narrative-designer-rumour.md), for the lead to approve. Stairs_up and the standing kinds have no entry: no place to name, so no rumour."
+  ]
+}

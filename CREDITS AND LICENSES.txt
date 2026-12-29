@@ -1,0 +1,43 @@
+DELVE DEEPER - credits and licenses
+
+Made by Matthew McCoul with a crew of Claude agents, for the course Multi-Agent AI for Game Development.
+Uses Unreal Engine. Unreal and its third-party notices are in NOTICES.txt.
+
+1. PIECES USED UNDER CC BY (credit required)
+The people in the game are dressed from the MakeHuman community's asset packs, https://static.makehumancommunity.org/assets/assetpacks.html
+The pieces were fitted, recolored, joined to our models and changed in shape.
+
+punkduck_medieval_boots, by punkduck, CC BY 4.0 (pack shoes03)
+punkduck_medieval_dress, by punkduck, CC BY 4.0 (pack dress03)
+mindfront_knitted_hat_01, by Mindfront (Sweden), CC BY 4.0 (pack hats03)
+mindfront_cardigan_long_open_front, by Mindfront (Sweden), CC BY 4.0 (pack shirts02)
+mindfront_knitted_sweater_01, by Mindfront (Sweden), CC BY 4.0 (pack shirts02)
+o4saken_long01, by 04saken, CC BY 4.0 (hair pack hair01)
+elvs_ladies_apron, by Elvaerwyn, CC BY (pack dress02)
+elvs_male_shirt_untucked_bd1, by Elvaerwyn, CC BY (pack shirts02)
+elvs_braid_bun and its picture bunstex12.png, by Elvaerwyn, CC BY (pack hair02)
+elvs_reverse_french_braid_bun, by Elvaerwyn, CC BY (hair pack hair01)
+elvs_charity_veil1, by Elvaerwyn, CC BY (pack hats03)
+elvs_scruffy_beard1, by Elvaerwyn, CC BY (pack people4_extra)
+elvs_lady_hippy_hair, by Elvaerwyn, CC BY (pack people4_extra)
+Elvaerwyn's files say "CC-BY" and give no version number.
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+
+2. PIECES UNDER CC0 (no credit required; given with thanks)
+MakeHuman base body and skeleton.
+MakeHuman community: toigo_wool_pants; donitz_monk_robe and donitz_monk_robe_hood; toigo_blunt_bob; culturalibre_hair_06; mindfront_eyebrows_01.
+Skins, CC0 by the pack page, with no license line in the files themselves: mindfront_aksel_skin; toigo_light_skin_male_freckles and toigo_light_skin_male_ginger, by MargaretToigo; onlytheghosts_old_eurasian_male, _old_eurasian_female and _middle_aged_eurasian_female, by OnlyTheGhosts.
+ambientCG (https://ambientcg.com): Tiles084, Metal064, Metal041B, Planks023A, Fabric030, Grass004, Ground054, Rock030, Snow002.
+Poly Haven (https://polyhaven.com): cobblestone_color, by Rob Tuytel.
+OpenGameArt: n64-fire, by n64guy; 3D torch, by inog.
+
+3. PUBLIC DATA
+The shape of the land comes from Terrain Tiles; 3DEP data courtesy of the U.S. Geological Survey (https://www.usgs.gov/3dep).
+
+4. MADE BY THE PROJECT
+Everything else: the dragon, the monsters, the mine entrance, weapons, shields and armor, the race shapes, the sounds, the interface, and the walls, floors and doors that aren't listed above.
+
+5. AN OPEN LICENSE QUESTION
+Six pieces by Rehman Polanski are used on the bandits: rehmanpolanski_viking_tunic (bandit and bandit boss), and rehmanpolanski_viking_pants, _viking_boots, _beard_viking, _moustache_viking and _skin_viking_tattoos (bandit boss). Their download pages say CC0. A line inside the files themselves says AGPL3. We have not settled which is right. This build is shared by private link for a course and is not sold, and these pieces are to be replaced before any release.
+
+This is a student project, not for sale.

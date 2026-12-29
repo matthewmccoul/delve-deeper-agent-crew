@@ -1,0 +1,23 @@
+[T008-sys-gift] agent=development-systems-designer exit=0 error=False turns=18 cost_usd=0.704691 staged=False permission_denials=0
+the next comes only after the hero kills the creature carrying it. All three gods share that day count, so their gift nights fall together.
+
+**Findings (none blocking):**
+1. Gifts pay out only on a kill. A hero who talks their way through never gets one, even though the GDD means the negotiation path to pay more XP than combat. I suggest the gift also passes over when talk gets the creatures to hand over, trade or sell their loot.
+2. All three gods can place gifts on all three creature kinds. I suggest giving each god its own creature, for theme.
+3. The 2-gold torch is a weak gift from Quill.
+4. The gift action has a count setting, but the code always places one item. That is fine while the count is 1.
+5. The game should not announce a placed gift. The god's favour line that night and the "found" log line when the pile drops are enough.
+
+All values are PROPOSAL, not approved rules.
+
+STATUS: built
+OUTPUTS: work/T008/reviews/systems-designer-gift.md
+ISSUES:
+- (1) Negotiated loot should carry the gift. Owner: Software Engineer, once the negotiation-loot path exists.
+- (2) Each god's own creature list. Owner: Narrative Designer, then the user to approve.
+- (3) Quill's torch gift. Owner: Narrative Designer / Systems Designer.
+- (4) The gift count setting is not read. Owner: Software Engineer, to read it or note it.
+- (5) Hobb's rumours and the seer should name where a gift is. Owner: Narrative Designer / UI-UX.
+- None of these values is approved; the user decides.
+
+REVIEW: approve

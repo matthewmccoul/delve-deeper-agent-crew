@@ -1,0 +1,16 @@
+[T008-sw-healer] agent=development-software-engineer exit=0 error=False turns=55 cost_usd=0.06385350000000001 staged=False permission_denials=1
+
+- Source: `DDGameStore.h`, `DDGameStore_World.cpp`, `DDServiceTown.h`, `DDServiceTown.cpp`, `DDTalker.cpp` (all in `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/`)
+- Data: `Plugins/DelveDeeperContent/Content/Data/npc_dialogue.json`
+- Report: `work/T008/software_report_sw-healer.md`
+- Unfinished row: appended to `work/T007/packets/unfinished.md`
+
+**Build:** `orchestration/unreal_build.sh`, Result Succeeded, EXIT=0, log `work/unreal_logs/build_20261227T071355Z.log`. Compile and link only.
+
+**Evidence:** STATIC for the code; EXECUTED for the build only.
+
+OUTPUTS: `work/T008/software_report_sw-healer.md`; `work/T007/packets/unfinished.md` (one row added); `Source/DelveDeeperTest/DDGameStore.h`; `Source/DelveDeeperTest/DDGameStore_World.cpp`; `Source/DelveDeeperTest/DDServiceTown.h`; `Source/DelveDeeperTest/DDServiceTown.cpp`; `Source/DelveDeeperTest/DDTalker.cpp`; `Plugins/DelveDeeperContent/Content/Data/npc_dialogue.json`; `work/unreal_logs/build_20261227T071355Z.log`
+
+ISSUES: items 1 to 6 above. The price-from-data item (1) is SW's next pass. Items 2 and 5 need the systems designer's or the team's ruling.
+
+FACT-FINDERS: CTP - Should the healer restore mana, and which afflictions are built for it to clear? The team has not ruled on mana restore (healer-rules.md section 7), and the code has no affliction states, so the "heal all afflictions" rule has nothing to clear yet. The answer decides whether the next pass adds mana restore or a status-effect field.

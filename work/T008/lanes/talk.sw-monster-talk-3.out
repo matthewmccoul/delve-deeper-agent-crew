@@ -1,0 +1,21 @@
+[T008-sw-monster-talk-3] agent=development-software-engineer exit=0 error=False turns=41 cost_usd=0.06856425000000001 staged=False permission_denials=2
+he open issues.
+
+**What is still missing from the brief:**
+- The Trade subject in `DDTalker.cpp`, and the input clamp at line 442 widened to 0..5.
+- The gift and trade pick list, with "Gold (N)" at GiftBar[stage] and a plain "not enough gold" refusal.
+- Wiring of the lines from `monster_lines.json` and `bandit_trade_lines.json`.
+- Readable hint names, and an AskDungeon filter that keeps only hints with a place.
+- One build, and one talk test (gift and trade with a crawler).
+
+I left these undone on purpose. Editing the shared file without a build would leave it broken.
+
+**Open questions for the team (in the report's ISSUES):**
+- Systems Designer: which kinds a monster may hint at, and whether Trade reopens with the bandits after the hero kills a crew member.
+- Narrative Designer: a line for the "not enough gold for a gift" refusal. The boss name is also not set.
+
+FACT-FINDERS: Systems Designer - confirm which kinds a monster may hint at in the AskDungeon answer (room, monster area, secret door?), and whether Trade reopens with the bandits after the hero kills a crew member. Both are needed before the hint filter and the bandit trade gate are final.
+
+STATUS: blocked
+OUTPUTS: work/T008/software_report_sw-monster-talk-3.md
+ISSUES: Blocked on context budget, owner Producer. Give the next development-software-engineer run the report and its section 3 list. Systems Designer owns the hint-kind and bandit-reopen questions. Narrative Designer owns the gold-short line and the boss name.

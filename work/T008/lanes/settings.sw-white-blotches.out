@@ -1,0 +1,12 @@
+[T008-sw-white-blotches] agent=development-software-engineer exit=0 error=False turns=60 cost_usd=0.09019158000000002 staged=False permission_denials=2
+ dim. The creation preview is a separate image, so it is unaffected.
+- **Build:** `DDMenu.cpp` and `DDMenuCreate.cpp` compiled and linked with no warnings from my files (log: `work/unreal_logs/build_20261228T021209Z.log`).
+- **Editor test:** the launch state was confirmed as no hero. The creation page opened, then Settings was pressed from it and opened. I read both pictures (`Saved/Screenshots/T008/t008_sw_white_shots_test_001_creation_nohero_sw_white.png` and `..._002_settings_from_creation_sw_white.png`).
+- **Not run:** the pause menu with a hero, and pressing Settings with a hero present. The restart-after-press check is also still not run.
+- **Open issue:** the Settings page text still says the creation-page Settings button is at the "top right". It is now in the bottom row. I did not change this player-facing text; it needs a one-word fix from the UI/UX Designer.
+
+The report is at `work/T008/software_report_sw-white-blotches.md`. The test script is `Tests/t008_sw_white_shots_test.py`.
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-white-blotches.md; work/unreal_logs/build_20261228T021209Z.log; work/unreal_logs/test_t008_sw_white_shots_test_20261228T021320Z.log; work/unreal_logs/shots/test_t008_sw_white_shots_test_20261228T021320Z/; Tests/t008_sw_white_shots_test.py; DDMenu.cpp and DDMenuCreate.cpp (Source/DelveDeeperTest/)
+ISSUES: stale "top right" wording on the Settings page (UI/UX Designer, via Producer); pause menu with a hero not run (QA Tester, via Producer)

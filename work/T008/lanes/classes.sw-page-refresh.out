@@ -1,0 +1,13 @@
+[T008-sw-page-refresh] agent=development-software-engineer exit=0 error=False turns=49 cost_usd=0.057373880000000016 staged=False permission_denials=2
+ "Name". It is now `TEXT("spells.") + Pair.Key.ToString() + TEXT(".name")`. That is the only spell-name blank in the code. The rebuilt game shows "You have learned Unlock. The words come to you as if you always knew them." The editor log has no "missing word" warnings. Frost's message was not captured in a picture; it is STATIC for Frost.
+
+The build succeeded (`unreal_build.sh`, Result Succeeded, EXIT=0; log `work/unreal_logs/build_20261227T100951Z.log`). I could not read the DLL timestamp from the sandbox, so the build log's Link step is my evidence that the binary is fresh. The test (`dd_second_hero_two_class.py`) ran 67 rows, all PASS. That is EXECUTED, not tested; QA still tests it.
+
+OUTPUTS: `work/T008/software_report_sw-page-refresh.md`; `Source/DelveDeeperTest/DDGameStore_Play.cpp` (line 724, in the game project); `work/unreal_logs/build_20261227T100951Z.log`; `work/unreal_logs/test_dd_second_hero_two_class_20261227T101432Z.log`; `Saved/Screenshots/T008/t008_second_hero_two_class_final.png` (replaces the old picture that showed "Name")
+
+ISSUES:
+- QA Tester: confirm Frost's message reads "You have learned Frost." (not pictured in this run).
+- QA Tester: check close-and-reopen of the Character page (STATIC only so far).
+- Software Engineer (next piece): xp-button-3 open issues c (keyboard focus after store rebuild, `DDMenuPack.cpp` ~106-113) and d (red Diagnostics button) are still open.
+
+FACT-FINDERS: none requested; the fix is one line and the evidence above is direct.

@@ -1,0 +1,12 @@
+[T008-sw-plaque] agent=development-software-engineer exit=0 error=False turns=126 cost_usd=0.18897434999999999 staged=False permission_denials=2
+k-box names:** NOT RUN (no talk step in this run). The source fix is STATIC only.
+- **Debug notes box:** untouched, not judged.
+
+ISSUES:
+- **Owner: Producer, decide on the float timing.** The screenshot path takes about 2 s, so a half-second picture needs either a second short run with a different capture method or a decision that floats last longer, which is a game change. The team should decide this, not me.
+- **Owner: Producer, route to whoever owns the target box.** In the float picture the box shows "Cave crawler / Bruised" while no crawler is in view. The hero may have turned after the swing. This needs a second look, or a new brief if it is a fault.
+- **Owner: Producer.** The focus prompt (CY+60) may sit under the flee box when the message feed is 12 rows tall. Not seen in this run; not fixed, since the brief did not ask.
+- **Owner: whoever owns the minimap.** The editor log shows new footprint overlap warnings (foreman_office/puzzle_clue_site at 5,2; smelter_hall/puzzle_controls_site at 6,4). They are not from my edits.
+- **Evidence gap:** the wrapper log `test_t008_sw_plaque_test_20261227T115204Z.log` is 0 bytes. The evidence is in the run folder's `editor.log` and results file.
+
+FACT-FINDERS: CTP - Whether the hit float is shown long enough to read, and whether the half-second picture rule is achievable with the current screenshot path (about 2 s), and what the team should decide about it, because the choice changes either the test method or the game's float timing.

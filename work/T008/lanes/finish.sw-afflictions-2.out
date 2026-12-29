@@ -1,0 +1,12 @@
+[T008-sw-afflictions-2] agent=development-software-engineer exit=0 error=False turns=250 cost_usd=0.57550735 staged=False permission_denials=2
+ pit stun, the dart poison, the poison tick, the healer cure at 8 gold, the inn night and the save all behave as the brief asks.
+- **Weak checks:**
+  - K1 (no "Demo:" or "Log:") returned no text from the page read, so it rests on picture 003 alone.
+  - J3 (stun not kept after reload) does not read the stun state directly, and its 12135 cm detail is implausible. It is not evidence.
+- **Disclosure:** this was my fourth run in the job. The last one went beyond the brief's single re-run, under the "t008-test-scripts" note. The Producer should confirm that is accepted.
+- **Editor log:** five `GetSimulationTimeStep` warnings, each about a second before a night-close save. I have not verified the cause, and no game rule is affected. I asked the Development Systems Analyst whether this needs fixing before the demo.
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-afflictions-2.md; Tests/t008_sw_afflictions_test.py and Source/DelveDeeperTest/DDDemoHUD.cpp (in the DelveDeeperTest project, not the crew folder)
+ISSUES: QA - re-check J3 with a direct stun read and a real timing; Software Engineer - K1 needs a picture or log of the town message log; Producer - decide whether the frame hitch is fixed now or later; Producer - accept or reject the fourth run.
+FACT-FINDERS: development systems analyst - five GetSimulationTimeStep warnings (8 iterations, about 0.46 s frame) each land about 1 s before a night-close save; is this a save or rest hitch to fix now, or safe to leave for the demo?

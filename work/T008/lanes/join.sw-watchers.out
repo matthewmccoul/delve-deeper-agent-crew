@@ -1,0 +1,18 @@
+[T008-sw-watchers] agent=development-software-engineer exit=0 error=False turns=92 cost_usd=0.12448670000000005 staged=False permission_denials=2
+t nothing sets it each night, saves it, or reads it.
+- **give_item:** not built. I did not start the creature and loot investigation.
+- **Step 3:** the list of missing easy deeds is not written.
+
+**Next steps** are in `work/T008/software_report.md`, in order: wire `AssessAll` to the judge, then the check_bonus setting and save, then give_item, then the deeds list.
+
+**Note:** `work/T008/software_report.md` already existed, and I overwrote it with this report.
+
+**Open ISSUES**
+- Producer and AI Integration Engineer: stand-in numbers are PROPOSAL and must be logged as STAND-IN (CTP warning). Open decisions: all-fail handling, whether the Anthropic switch changes the fallback ladder, and who approves stand-in values.
+- Systems Designer: check_bonus has no consumer yet. Haggling rate changes and the search formula are TBD in the GDD, so wiring it in needs a decision.
+
+FACT-FINDERS: development-systems-analyst - check_bonus (±1 per night, applied to one check) has no consumer until the Systems Designer decides how haggling and searching use it. Is it safe to build the save field and the nightly setting before those rules exist, or should they wait?
+
+OUTPUTS: work/T008/software_report.md; `DDWatchersAll.h`, `DDWatchersAll.cpp`, `DDGameTypes.h` and `watchers.json` under `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/`; work/unreal_logs/build_20261225T165523Z.log
+
+ISSUES: the Producer picks up the open items above. Steps 2 and onward go to the next Software Engineer run on this piece.

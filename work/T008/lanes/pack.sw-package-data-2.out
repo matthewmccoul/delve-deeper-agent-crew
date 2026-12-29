@@ -1,0 +1,19 @@
+[T008-sw-package-data-2] agent=development-software-engineer exit=0 error=False turns=31 cost_usd=0.03231267 staged=False permission_denials=1
+ game loads data by path in two places, both under `Content/Data`: `DDRules.cpp:264` (every rule and text file) and `DDChest.cpp:759` (`chests.json`). Save files go to the saved-games folder, not the plugin, and are not meant to ship. No `DDText.cpp` reads by path, despite the old comment.
+
+**Evidence:**
+- EXECUTED: `orchestration/unreal_build.sh`, one run, EXIT=0, "Result: Succeeded", no error lines. Log: `work/unreal_logs/build_20261227T083254Z.log`.
+- STATIC: the read-path check above, and the UBT source for the wildcard rule.
+- NOT RUN: the packaging (for the Producer). Its log should show the 29 files staged under `Saved/StagedBuilds/Windows/DelveDeeperTest/Plugins/DelveDeeperContent/Content/Data`. I have not checked the exact wildcard expansion in the staging step; the packaging run will show it.
+- NOT RUN: the packaged game loading its rules and chests. Nobody has run it.
+
+Nothing under `C:\src\a8_package` was touched.
+
+OUTPUTS:
+- `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Plugins/DelveDeeperContent/Source/DelveDeeperContent/DelveDeeperContent.Build.cs` (edited)
+- `work/T008/software_report_sw-package-data-2.md` (report; confirmed present with ls)
+- `work/unreal_logs/build_20261227T083254Z.log` (build log; confirmed present with ls)
+
+ISSUES:
+- Producer: run the packaging again and check the new log for the staged Data folder. Owner: Producer.
+- QA: run the packaged game once it packages, to confirm the rules and chests load from the staged folder. Owner: QA Tester.

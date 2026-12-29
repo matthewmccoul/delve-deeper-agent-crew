@@ -1,0 +1,12 @@
+[T008-qa-look-3] agent=development-qa-tester exit=0 error=False turns=88 cost_usd=4.3335584 staged=False permission_denials=3
+t line is a debug note I'm told not to judge. I mention it only in case something later reads that value.
+
+The editor log has no errors and no popups. It does have one warning from my own script: line 156 uses an old name that Unreal plans to drop. It's harmless and mine to fix in a later script.
+
+STATUS: built
+OUTPUTS: work/T008/qa_report_qa-look-3.md; Tests/t008_look_qa3_test.py (in the Unreal project folder, DelveDeeperTest)
+ISSUES:
+- Content (minor), for the Narrative Designer or the Software Engineer, through the Producer. When the switched-in hero carries a body home, the message says "your body" and "bring you round", which reads as if the active hero had died. No approved text rule covers this line, so it is not filed as a defect. PROPOSAL: name the body's owner, e.g. "You carry Pip's body back to town…".
+- UI (minor), for the UI/UX Designer: the floating "Ore cart" label overlaps the HUD's controls line (`qa3_body_focus.png`, `qa3_body_after.png`). This is polish; under the gdd-first note it can wait.
+- For whoever owns the storeroom puzzle (information only, not a verdict): after the key opened e08, the debug line said "via pick_lock". This only matters if something reads how the door was opened, such as XP or a watcher's action counts.
+- The editor log shows the minimap footprint overlap warnings again: (5,2) foreman_office/puzzle_clue_site and (6,4) smelter_hall/puzzle_controls_site. They are not new to this work, and the World Designer can look at them if wanted.

@@ -1,0 +1,11 @@
+[T008-critic-talk-3] agent=development-critic exit=0 error=False turns=86 cost_usd=0.17597012999999995 staged=False permission_denials=3
+tion/verify_quotes.py` on the report. I could not run it, so every quote is STATIC.
+- Producer: `work/T008/briefs/T008-sys-talk-4.md` was not read. The briefs folder was access-denied in earlier runs, so the settlements it records are unchecked.
+- Narrative Designer: fix `work/T008/design/talk_lines.json:37` so the loot-failure line says "No fight starts", as `talk-rules.md:62` does.
+- Narrative Designer: correct the note at `work/T008/design/talk_lines.json:231`. It says the loot lines state no count, but lines 124 and 206 do.
+- Systems Designer, with the user: remove "and as he was" from `talk-rules.md:139`, `talk_rules.json:179` and `talk_lines.json:224`, so only the gap is named. The peace hostile-on-failure clause (`talk-rules.md:55`, `:138`) and the loot count (`talk-rules.md:65`) are for the user to decide, not the critic.
+- Not judged: `work/T008/design/talk_lines.md` (version 1) is outside the named paths.
+
+The round-2 boss turn-back MAJOR is resolved. The remaining items are MINOR. Finding A (the stale loot-failure line in `talk_lines.json:37`) is a close call: it conflicts with the piece's own rules files, not the GDD or lore, so I judged it MINOR. If the Producer reads the remit more strictly, that finding alone is enough for a reject.
+
+REVIEW: approve - the round-2 boss MAJOR is resolved and nothing contradicts the GDD or lore; three MINORs (a stale loot-failure line, an inaccurate open-items note and an over-stated "as he was") are recorded with fixes requested.

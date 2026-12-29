@@ -1,0 +1,17 @@
+T008-sys-talk is waiting its turn. This hour (6:50 AM to 7:50 AM Eastern): 29.1 of 35.6 million tokens (82% of the hour's budget). 5-hour window: 74.3 of about 178 million (42%), resets 10:50 AM. CRAWLING until 7:50 AM, 2 minutes between steps.
+[T008-sys-talk] agent=development-systems-designer exit=0 error=False turns=26 cost_usd=0.04968318 staged=False permission_denials=0
+anges in code:** the boss toll is now meant to come from the faction's standing by stage (threatening 100, neutral 50, friendly 20, allied 0, hostile attacks). Today TollNow works it out from CHA. I recommend keeping CHA only as a small adjustment on top. This is not yet wired.
+
+**Open items**
+- Level for the talk roll: highest class level or combined? Owner: Producer, with the Systems Designer.
+- Does the boss's own favor feed the faction score, as the GDD says? Not modelled. Owner: Systems Designer.
+- Gift types need mapping from items: Software Engineer.
+- Elf and Yeti resistances need matching effects: Software Engineer. Elf's is inert until a sleep or charm effect exists.
+- Talk and negotiate code does not exist yet: Software Engineer. The boss toll change is not wired.
+- Nothing has been playtested; the formula and tolls are stand-ins.
+
+FACT-FINDERS: CTP - look for loopholes in the talk rules before code is built, for example gift timing, the ask-for-loot path to full XP, and boss tolls that drop too low. Why: these are new formulas with no playtest, and the Systems Designer wants them questioned first.
+
+STATUS: built
+OUTPUTS: work/T008/design/talk-rules.md, work/T008/design/talk_rules.json, work/T007/packets/unfinished.md (one row appended)
+ISSUES: see the open items above. Owners: Producer (talk level source, and the approval of any rule), Systems Designer (boss favor in faction score), Software Engineer (gift mapping, resistance effects, talk code, boss toll wiring).

@@ -1,0 +1,20 @@
+T008-sw-seer-seed is waiting its turn. This hour (9:03 PM to 10:03 PM Eastern): $12.20 of $15.00. 5-hour window: $55.12 of $75.00 (73%), resets 10:03 PM. CRAWLING until 10:03 PM, 2 minutes between steps.
+[T008-sw-seer-seed] agent=development-software-engineer exit=0 error=False turns=83 cost_usd=0.12423884999999998 staged=False permission_denials=3
+o approve one more run.
+- **Build mistake:** I started the build twice (030554 and 030729). I disclosed it. The second failed on `DDMenuCreate.cpp`, which is not mine.
+
+Outputs:
+- `work/T008/software_report_sw-seer-seed.md`
+- `Source/DelveDeeperTest/DDSeer.cpp` (project, edited)
+- `Tests/t008_seer_test.py` (project, edited)
+- `work/unreal_logs/build_20261227T030554Z.log`
+- `work/unreal_logs/test_t008_seer_test_20261227T030800Z.log`
+- `work/unreal_logs/shots/test_t008_seer_test_20261227T030800Z/editor.log`
+
+ISSUES:
+1. Producer: ask the lead for permission for one re-run, after confirming the editor loads a DLL built after the console-variable edit. Expect the "Command not recognized" lines to be gone.
+2. Producer and lead: decide whether the store seed should drive all gameplay rolls (Analyst Proposal B, not done) and whether a seer reading should match after a backup reload on the same day (Analyst question 2).
+3. Lead: the seed-spread check is weak even when it works, because days also change the world. A same-state proof needs a second hero on the same day.
+4. Other engineers: unseeded rolls remain in DDChest, DDAmbush, DDTalker (~202), DDMenuShop, DDSceneCreature, DDDemoDirector (~1362) and DDTownFigure (~114). Not touched.
+
+FACT-FINDERS: systems-analyst - Is a seed-spread check that passed only because the world changed between days (while the console seed was never applied) acceptable evidence for the seer's replay rule? The lead needs this before deciding ISSUES item 2.

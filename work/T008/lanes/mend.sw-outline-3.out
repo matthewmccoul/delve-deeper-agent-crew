@@ -1,0 +1,10 @@
+[T008-sw-outline-3] agent=development-software-engineer exit=0 error=False turns=173 cost_usd=0.29756491499999993 staged=False permission_denials=4
+7Z.log; work/unreal_logs/test_dd_outline_20261225T215638Z.log; work/unreal_logs/shots/test_dd_outline_20261225T215638Z/; Saved/Screenshots/T008/dd_outline_results.txt; Saved/Screenshots/T008/outline_person.png, outline_chest.png, outline_door.png, outline_none.png
+ISSUES:
+- Producer: the Hobb fix is built but not verified, and no test run is left. Decide whether one more test is allowed, and whether the stand-distance change is allowed.
+- Producer: an accidental fourth editor run (ticket 269110, folder test_dd_outline_20261225T215819Z) exceeded the three-run limit. Two other sessions (21:59:20 UTC and 22:02–22:10 UTC) are unattributed.
+- Producer: the chest's "about 150 cm" stand cannot show a floor-level chest at pitch 0. Proposal 220–260 cm, not made.
+- Producer and Systems Analyst: canvas size alternates between 933×742 and 1280×720 in one session, and the door frame does not fit the door. Cause not found.
+- Developer: the DDOUTLINE diagnostic UE_LOG stays in DDDemoHUD.cpp until the frame works.
+- Producer: the monster, behind-wall and plate rules are NOT RUN.
+- FACT-FINDERS: Systems Analyst - Why does DrawHUD see two canvas sizes (933×742 and 1280×720) in one editor session, and does that explain the door frame drawn too large and clipped? Also, is a stand of about 220–260 cm (not 150 cm) for a floor-level chest at pitch 0 a sound test rule, given the Producer's "about 150 cm"? It matters because the outline must sit on the right thing in the picture before the next test.

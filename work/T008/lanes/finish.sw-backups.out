@@ -1,0 +1,15 @@
+[T008-sw-backups] agent=development-software-engineer exit=0 error=False turns=71 cost_usd=0.09784854000000001 staged=False permission_denials=2
+u.
+
+Design choices I made that the GDD does not settle (PROPOSALS, not approved):
+- One backup slot.
+- The "dead stay as they were" rule is read as a whole-game snapshot: restore does not revive anyone.
+- The backup sits under the Save & Load title, behind confirms, to keep it clunky.
+
+Report: `work/T008/software_report_backups.md`.
+
+STATUS: built
+OUTPUTS: work/T008/software_report_backups.md; game source `DDGameStore.h/.cpp`, `DDMenu.h/.cpp` (game folder); `Tests/dd_backup.py` (game folder); work/unreal_logs/build_20261227T071959Z.log; work/unreal_logs/test_dd_backup_20261227T073020Z.log; work/unreal_logs/shots/test_dd_backup_20261227T073020Z/dd_backup_results.txt
+ISSUES: Systems Designer to confirm the one-slot choice, the access route, the "dead stay as they were" reading, and whether restore is allowed during a daily update (no guard in the code). Systems Analyst to review restore also running an autosave. UI/UX to say whether the row belongs where it sits. The Producer routes these.
+
+FACT-FINDERS: Systems Designer (with the Systems Analyst) - Should a game have one backup slot, and is the clunky route (under the Save & Load title, two confirms on restore) right? And after a restore, does a dead character stay dead with the body where it was? The GDD says only "deliberately clunky" and "the dead stay as they were in it", with no count or detail. It matters because these are design calls I made as proposals, and they decide whether restore is a rescue tool or only a reset.

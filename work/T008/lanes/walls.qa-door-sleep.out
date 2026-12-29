@@ -1,0 +1,15 @@
+[T008-qa-door-sleep] agent=development-qa-tester exit=0 error=False turns=85 cost_usd=5.9411608000000005 staged=False permission_denials=1
+ a door when a try fails. Four failed blows on e13 did nothing visible. The only `Shake` call sits behind a function nothing calls (`DDDoors.cpp:158`). The shake on a failed try was only proposed in T006, never approved, so it can't fail.
+- **F2 (Software Engineer):** a plain door, or a found secret door, opened with E is probably not saved as open, so it would load shut. Only unlocked or broken doors are stored open. Not tested; check 5 should cover it.
+
+The new editor-log warning is the TSR "16-bit VALU" note about older NVIDIA drivers, which is harmless. The only popup in the screenshots was the death page.
+
+STATUS: built
+OUTPUTS: work/T008/reviews/qa-door-sleep.md; /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Tests/qa_door_sleep_test.py (the script, already read back with Read and Grep; `ls` outside the crew folder is blocked)
+ISSUES:
+- Producer: a follow-up QA run for check 3 (pick, then open), check 4 (the found door opens and the hero walks through) and check 5 (save/load). The hero must stay alive: heal before each step, avoid the hidden-cache encounter by e13, or use a hero who can't be hurt.
+- Systems Designer: F1, the missing shake on a failed try.
+- Software Engineer: F2, doors opened with E may not be saved as open.
+- FACT-FINDERS: Development Systems Analyst - how should QA door tests keep the hero alive? A thief with 9 HP died to the creature fig_enc_hidden_1 near stuck door e13 during a door-only test, and that voided three of the six checks.
+
+REVIEW: approve

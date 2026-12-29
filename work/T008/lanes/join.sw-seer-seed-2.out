@@ -1,0 +1,15 @@
+T008-sw-seer-seed-2 is waiting its turn. This hour (10:03 PM to 11:03 PM Eastern): $14.50 of $15.00. 5-hour window: $14.50 of $75.00 (19%), resets 3:03 AM. CRAWLING until 11:03 PM, 4 minutes between steps.
+[T008-sw-seer-seed-2] agent=development-software-engineer exit=0 error=False turns=58 cost_usd=0.08491784 staged=False permission_denials=2
+ not from this piece. Unseeded rolls in other files were not touched.
+
+**Changes.** I edited only `Tests/t008_seer_test.py`, adding the same-state check and a restore step. I changed no game code and ran no build. The store seed is unchanged.
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-seer-seed-2.md; Tests/t008_seer_test.py (in the project folder, `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/`); work/unreal_logs/test_t008_seer_test_20261227T041602Z.log; work/unreal_logs/shots/test_t008_seer_test_20261227T041602Z/t008_seer_test_results.txt; work/unreal_logs/shots/test_t008_seer_test_20261227T041602Z/editor.log
+ISSUES:
+- Producer: decide whether the literal second-hero row is also wanted. It cannot isolate the seed alone.
+- QA Tester: review the same-state rows. I have not marked anything tested.
+- Systems Analyst: confirm the save and load method is an acceptable stand-in for the second-hero comparison.
+- Owners of the other pieces: unseeded rolls remain in DDChest.cpp, DDAmbush.cpp, DDTalker.cpp, DDMenuShop.cpp, DDSceneCreature, DDDemoDirector and DDTownFigure.
+
+FACT-FINDERS: Development Systems Analyst - is a same-state check that reloads one saved game before each seed reading (hero, day, deed, hints and world held fixed; only dd.seer.testseed changes) an acceptable stand-in for the brief's second-hero comparison, given the seer hashes the hero id into its seed? Reason: the literal second-hero method cannot isolate the seed, and the proof depends on this choice.

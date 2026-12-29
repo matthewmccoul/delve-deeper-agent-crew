@@ -1,0 +1,3 @@
+# A fact for sw-settings-4.1, from the Producer (9:02 PM Eastern, December 27)
+
+Marker 1 was only ever written by the package finished at 8:53 PM on December 27. The Producer started that package once, at about 8:54 PM, and never opened its Settings page. That start wrote marker 1 with all `sg` lines at 3 and the limit at 60 (a copy was kept and compared line by line with the file from before it). The lead's own file, with no marker, was then put back. So as far as the Producer knows, no file with marker 1 is in use anywhere, unless somebody starts that package again before the next one replaces it.

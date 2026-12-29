@@ -1,0 +1,18 @@
+[T008-sys-haggle-look] agent=development-systems-designer exit=0 error=False turns=17 cost_usd=0.02212966 staged=False permission_denials=1
+ders; the real lines in `watcher_lines.json` need a picker.
+- **Stale stub.** The "Haggling is not finished yet" line in `npc_dialogue.json` would contradict the working haggle.
+- **Group sales.** The later group-sale path must use the same haggle price function, or the two paths will disagree.
+- **Numbers and the loss deed** (50 base, 5 per step, 10%, and the shopkeeper's -1 for a lost haggle) are PROPOSAL values, not user-approved. I did not reject for them.
+
+FACT-FINDERS: CTP - Does a won-state picture need to exist before haggling counts as done? The brief asks for one picture and it is not met; the answer decides whether another editor run is spent on it.
+
+REVIEW: approve
+
+STATUS: built
+OUTPUTS: work/T008/reviews/systems-haggle.md
+ISSUES:
+- Systems Designer: define "roles" for haggling, or confirm Charisma-only; approve or reject the numbers and the loss deed (PROPOSAL).
+- Software Engineer: test the price effect in play; confirm the displayed price equals the charged price; wire the shopkeeper's won and lost lines; use the same haggle price function in group sales.
+- Producer: decide whether the won-state picture is needed now; record the test script and rows file as outside the brief's paths (exception taken).
+- Narrative Designer / AI Integration Engineer: remove or replace the stale "Haggle" stub in `npc_dialogue.json`.
+- Known and queued (not new): shopkeeper stage is not joined to the watcher (always 0); the Haggle button gives a reason line instead of greying out.

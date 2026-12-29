@@ -1,0 +1,13 @@
+T008-sw-talk is waiting its turn. This hour (10:50 AM to 11:50 AM Eastern): 61.0 of 65.9 million tokens (93% of the hour's budget). 5-hour window: 61.0 of about 329 million (19%), resets 3:50 PM. CRAWLING until 11:50 AM, 2 minutes between steps.
+[T008-sw-talk] agent=development-software-engineer exit=0 error=False turns=63 cost_usd=0.12432036999999996 staged=False permission_denials=3
+egotiate.md; Plugins/DelveDeeperContent/Content/Data/talk_rules.json (project, unverified copy); edits to DDRules.h, DDRules.cpp, rules.json (project, unbuilt)
+
+ISSUES:
+- Bandit id and start score (Producer / Systems Designer): the design uses `bandit_faction` starting at 30 (threatening). The real watcher is `bandits` in `watchers.json` with `start_score` 45 (neutral). I did not change the watcher config. Which start is correct?
+- The brief says "version 2" but the design files are v4. I followed v4. Please confirm.
+- `talk_rules.json` contains a stray `bandit_boss_standing_source` key and a wrong note saying `TalkPassChancePct` was not found. Both need fixing. Its claims about comparing with version 2 and citing the Producer's choices are unverified.
+- Monster mapping (`mon_1`–`mon_3` to cave crawler, ore golem, mine wraith) and the gift category data need `monsters.json` and `items.json` read.
+- Open design questions (kill XP after talk loot, hostile after failed peace, gift value, judging stacking, walk-away route) are listed in the report. I have not recorded any approval.
+- Re-dispatch needed to finish the piece (the next steps are in the report).
+
+FACT-FINDERS: CTP - The talk design starts the bandit faction at threatening (score 30), but `watchers.json` starts the same faction at neutral (45), and the GDD says the bandits "begin threatening". Which value is right decides how the boss toll and the bandit watcher behave at the start of a game, and both files are in use.

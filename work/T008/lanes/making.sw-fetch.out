@@ -1,0 +1,16 @@
+[T008-sw-fetch] agent=development-software-engineer exit=0 error=False turns=122 cost_usd=0.17782708000000003 staged=False permission_denials=3
+rld` public or read the town state another way, then rebuild. I did not rebuild or run the test.
+
+**Open items:**
+- A dead hero with no gold at the healer has no action on the death page, because the page hides Switch and "New character". The old route was another living hero paying through the Switch list. The Producer or user needs to decide who may pay.
+- The GDD does not say whether a Switch fetch takes time or carries risk. I built it with neither. This is for the Producer or developer to decide.
+- The Systems Designer's review (item 1.1) says the body "can never be revived", which is wrong. The Systems Designer should correct it.
+
+**Files:**
+- `work/T008/software_report_sw-fetch.md`
+- `Tests/t008_fetch_test.py` (project folder)
+- `work/T007/packets/unfinished.md`: one row added for sw-fetch, last row
+
+STATUS: blocked
+OUTPUTS: work/T008/software_report_sw-fetch.md; Tests/t008_fetch_test.py (project folder); work/T007/packets/unfinished.md (row appended); project edits in DDGameStore_World.cpp, DDMenuShop.cpp, DDSeer.cpp and words.json
+ISSUES: DDViewArms.cpp line 314 calls private ADDDemoGameMode::IsTownWorld (DDDemoGameMode.h line 33); owner is the T008 hand-tint piece (sw-hand-cold-3); Producer to route, then rebuild and run t008_fetch_test.py. Producer or user to decide who may pay the revival fee when the hero is at the healer with no gold. Producer or developer to decide whether Switch fetches cost time or risk. Systems Designer to correct item 1.1 of systems-day.md.

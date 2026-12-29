@@ -1,0 +1,9 @@
+[T008-sw-hidden-door-look-2] agent=development-software-engineer exit=0 error=False turns=141 cost_usd=0.21904896000000001 staged=False permission_denials=5
+ion, with the NOT RUN list and both FACT-FINDERS lines (CTP on corridor joins, reader squad on the floor-walk stop), is appended to `work/T008/software_report_sw-hidden-door-look.md`.
+
+STATUS: needs-revision
+OUTPUTS: work/T008/software_report_sw-hidden-door-look.md; PLUG Private/Core/ddfloor_walls.cpp; PLUG Private/Core/ddfloor_doors.cpp; PLUG Private/DDFloorMapActor.cpp; PLUG Public/Core/dd/ddfloor_geom.h; DelveDeeperTest Source/DelveDeeperTest/DDDemoDirector.cpp; work/unreal_logs/build_20261228T022633Z.log; work/unreal_logs/shots/test_t008_qa_fixed_walls_test_20261228T022911Z/
+ISSUES: floor walk FAIL (QA); save and reload of all six secret doors not run (QA); frame protrusion, plug colour, placeholder line ~528 and both-room views not judged (QA; software engineer fixes if found); CTP corridor-join report not present (Producer).
+
+FACT-FINDERS: CTP - Is a plug flush with the room face the right fix for a secret door in a corridor join (bridge gap), where the face line is the bridge end and not the room wall? The answer decides whether the bridge-gap PlugId in DDFloorMapActor.cpp (~735-752) stays as built or moves.
+FACT-FINDERS: reader squad - Read `work/unreal_logs/shots/test_t008_qa_fixed_walls_test_20261228T022911Z/t008_qa_fixed_walls_test_results.txt` and `Saved/Logs/DelveDeeperTest.log`, and say why the 10 s floor walk in the test stopped in entry_hall at 648 cm in three runs (015611Z, 020257Z, 022911Z), so QA can separate a wall or route fault from a test-setting fault.

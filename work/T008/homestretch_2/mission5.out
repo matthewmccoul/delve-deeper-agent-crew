@@ -1,0 +1,71 @@
+== /mnt/c/Users/matth/AppData/Local/Temp/claude/s/200939127990/scratchpad/hs2_research
+n4.md data ok 14 turns 182899 tokens $0.0124
+n3.md data FAILED Note not written: I used all 12 tool calls, and the Write to n3.md would have been a 13th. The note text is below so it can be saved.
+
+**Note: GDD "Player Feedback" vs. the packaged game and T008 pictures**
+
+Sources: GDD = /home/matth/ELVTR-AI-Dev-Course/crew/a8_freeform/08_Final_GDD_Extracted.txt,  13 turns 73435 tokens $0.0101
+n1.md data ok 11 turns 116574 tokens $0.0307
+n9.md data ok 12 turns 303966 tokens $0.0153
+n5.md data ok 16 turns 284622 tokens $0.0175
+n7.md data ok 14 turns 320872 tokens $0.0192
+n6.md data ok 14 turns 188022 tokens $0.0126
+n8.md data ok 15 turns 298443 tokens $0.0171
+n2.md data ok 15 turns 283373 tokens $0.0114
+report.md data ok 27 turns 168812 tokens $0.0151
+# Report: what the GDD asks of the demo, versus the game
+
+Missing: n3.md is not in the folder. Its question (q3: pictures and the Player Feedback list) has no answer here. I did not cover it.
+Budget: 25 research calls used. This write is one more.
+
+## Short answers
+
+- Q1 Content counts (from n1, data not re-checked): all four door types are placed. Gust trap appears only in traps.json with no room. needle_lock is on the floor but not in traps.json. Monsters, bandits, boss, puzzle and seven chests are placed. The 20 hidden features carry no room id. Unsure whether secret door e09 has a piece.
+- Q2 Minimap: the data causes it. Each puzzle site sits on its host room's square (floor1_map_16.json 67-119). I read DDMinimap.cpp 297-310: the later node overwrites the owner at line 308, so the two cells show the puzzle's name, not the room's. No room is hidden; its name is replaced. Not seen on screen.
+- Q3: no answer (missing note).
+- Q4 Traps and loot: a two-look trap switch exists (DDTraps.cpp 178-185, 301-309), but no source shows the search path uses it. The screenshot does not prove the found state. No off-view trap indicator found. Chests show in 3D and on the minimap. Loot is 3D only.
+- Q5 Saves: every listed item is written (n5, DDGameStore.cpp 550-577, 683-783). Judgments save one by one (1198-1204). Autosave is a 20-second timer when dirty, plus a write on close (911-950). A crash can lose up to 20 seconds (not run).
+- Q6 Relationships are per hero (DDGameTypes.h 501; DDGameStore.cpp 574-575). Encounter cuts are per world (DDGameTypes.h 656-657; DDGameStore_World.cpp 421-496). The spawn roll that reads the cut was not traced.
+- Q7 Boss: standing-based tolls and the pay and cannot-pay paths work (DDDemoDirector.cpp 803-837, 1337-1353). Walking past has no trigger. The descent win and end screen work (1242-1268; DDDemoHUD.cpp 883-886). Hostile attack is missing: the only mention is a comment at DDDemoDirector.cpp:954. I found no code that makes bandits hostile after an attack.
+- Q8 Actions: each action has a key and code. Z (rest in dungeon) and X (flee) are not in Help (words.json 194-198, per n8, not re-checked). Skill points, equip and the H haggle key are not in Help.
+- Q9 First ten minutes: creation shows no mana or spell cost. A healing spell with too little mana fails silently (DDGameStore_Play.cpp 1079-1093). No all-dead message found.
+
+## Table
+
+| GDD thing (08_Final_GDD_Extracted.txt) | In / partly / missing | File and line | Smallest mend |
+|---|---|---|---|
+| Four door types (56) | In | floor1_map_16.json edges; dungeon_layout.json | None |
+| Three traps (56) | Partly: gust unplaced, needle_lock not in traps.json | floor1 90-96, 127-133, 177-183; traps.json | Put gust in a room; add needle_lock to traps.json |
+| Puzzle (56) | In | floor1 75-82, 107-119 | None |
+| Toll by standing, lower at neutral/friendly (385-386) | In | DDDemoDirector.cpp 803-837, 1337-1353 | None |
+| Hostile: boss attacks on sight (386-387) | Missing | DDDemoDirector.cpp 954 (comment only) | Hostile branch starts the boss fight; no code exists |
+| Bandits turn hostile when attacked (388) | Missing | none found (grep, n7) | Set bandit stage to hostile on attack |
+| Descent wins, any route (390) | In | DDDemoDirector.cpp 1242-1268; DDDemoHUD.cpp 883-886 | None |
+| "Struck down" route (198 in code) | Unreachable | DDDemoDirector.cpp 198; DDGameStore_World.cpp 1743 | Mark boss dead on kill, or drop the route |
+| Autosave keeps listed state (656-657) | In | DDGameStore.cpp 550-577, 683-783 | None |
+| Judgments kept and resumed (658-659) | Partly: five-model resume not checked | DDGameStore.cpp 1198-1204, 1219-1248 | Check watcher resume code |
+| Backup restore (660-662) | In | DDGameStore.cpp 1317-1345; DDMenu.cpp 702-745 | None |
+| Relationships per character (333-335) | In | DDGameTypes.h 501; DDWatchers.cpp 554-569 | None |
+| Encounter rates shared (336-338) | In for cuts; spawn read not traced | DDGameStore_World.cpp 421-496 | Trace spawn roll |
+| Gods' favor changes drops and checks (374-377) | Partly: LootBias and CheckBonus stored, unused per header | DDGameTypes.h 391-399 | Read the bonus fields in loot and haggle |
+| Visible trap indicators (398) | Missing off-view | DDMinimap.cpp (none in first 30 matches) | Add found traps to minimap like chests (382) |
+| Visible loot indicators (398) | Missing: 3D only | DDLoot.cpp 81-101 | Add loot cells to minimap |
+| Chests in 3D and on map (393, 398) | In | DDChest.cpp 79-100; DDMinimap.cpp 382, 633 | Confirm glint trigger |
+| Minimap room names at 5,2 and 6,4 | Partly: puzzle name replaces room | DDMinimap.cpp 297-310 (308) | Set owner only if empty (Owner[C] < 0) |
+| Z and X in Help (Player Actions) | Partly: in code, not in Help | words.json 194-198 | Add Z and X to keys page |
+| Skill points and levels explained (Player Actions) | Partly: hints only | words.json 130-131 | Add Help line |
+| Creation shows mana and spell costs (Menus, 409) | Missing | DDMenuCreate.cpp 561-576 | Show mana and spell cost |
+| Healing with too little mana gives a message | Missing | DDGameStore_Play.cpp 1079-1093 | Post a message on fail |
+
+## Looks and polish
+
+- Hardcoded "You are N gold short." (DDDemoDirector.cpp:1353) ignores the unused ui_shortfall_hint string.
+- Gold is not drawn on the HUD (DDDemoHUD.cpp:31 defines the colour only; per n9, not checked).
+- The win text says "however you got past him" with no way to fight (DDDemoDirector.cpp:168).
+- Dead-hero backup is unchecked (DDGameStore.cpp 1318-1330).
+
+## Not found and unsure
+
+- Not found: any all-dead screen (searched "game over", "all dead" in store files).
+- Unsure: the minimap draw code was not read (DDMinimap.cpp 580-600). Data files for Q1 were not re-opened by me.
+- Verified by me: DDMinimap.cpp 294-310; DDDemoDirector.cpp hostile and attack grep (954, 1025, 1325).

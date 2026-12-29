@@ -1,0 +1,5 @@
+piece: watchers
+
+Done-list item 22, second half, on top of sw-errands-2. Build the **bring** errand, the rare reward for all three kinds, the withdrawal after ten days, and the three new lines in section 5 of the rules. Test: a spare knife in the bag is taken and the errand is done, an equipped one is not taken; a forced low roll gives a rare item.
+
+Read `work/T008/design/errand-rules.md`, `work/T008/design/decisions-errands.md` and `work/T008/fact_finding/sw-errands.1-analyst.md`. Read only the lines you need, and write early. Another lane may be building: make your edits in one go, build, and run it once. The done-list is `demo_done_list.md` in the crew folder. Game: `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/`. Decisions are the team's to make; put nothing back to the lead. Rough is fine; the rule must work. When in doubt, lean on the fact-finders. Build it, have it looked at once by everyone who needs to look, and ask when you are unsure. Asking never means stopping. We are smarter together.

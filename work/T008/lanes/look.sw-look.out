@@ -1,0 +1,10 @@
+[T008-sw-look] agent=development-software-engineer exit=0 error=False turns=86 cost_usd=0.14147844 staged=False permission_denials=3
+t wall) have no `LinkedDoor` (`DDDemoDirector.cpp` ~505–513). Only e13 is linked. So they aim at a 5 cm cube that may sit inside a slab. Not checked in game. Fix is a Director or data change. Owner: Director / lead.
+- (d) Open question 4: a timed Pick or Search keeps its starting target (STATIC). The proposed stop when the hero leaves reach is not built. Owner: lead.
+- (e) `Tests/dd_outline.py` §5: outline_person and outline_door aim at pitch 0 and may FAIL under the 11° gate. `GetLookAimPoint` now exists for the fix. Not edited by me. Owner: QA (qa-look).
+- (f) Torch-holder give-way, the noticed plate as a focus kind, and the Descent-on-E question are lead decisions (open questions 2, 5, 6). Owner: lead, or the team under the lead's Dec 27 note.
+- FACT-FINDERS: systems-analyst - review of the look build against sheet §2 and open questions 3 and 4. Why: the gate, hold and tie values are untested, and the e08/e09 link gap may leave those doors unfocusable.
+
+STATUS: built
+OUTPUTS: `Source/DelveDeeperTest/DDDemoCharacter.cpp`, `Source/DelveDeeperTest/DDDemoCharacter.h`, `Source/DelveDeeperTest/DDDemoInteractable.cpp`, `Source/DelveDeeperTest/DDDemoInteractable.h` (all in `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/`); `work/T008/design/look-rules.md`; `work/unreal_logs/build_20261227T064109Z.log`; `work/unreal_logs/test_t008_chest_look_20261227T064612Z.log`; `work/unreal_logs/shots/test_t008_chest_look_20261227T064612Z/`
+ISSUES: see (a) to (f) above and the FACT-FINDERS line.

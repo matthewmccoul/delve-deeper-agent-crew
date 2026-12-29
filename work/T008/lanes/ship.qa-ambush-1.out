@@ -1,0 +1,15 @@
+[T008-qa-ambush-1] agent=development-qa-tester exit=0 error=False turns=45 cost_usd=2.4542704 staged=False permission_denials=1
+ight at it), so this is probably my test's fault, not the game's. A rerun with the camera pulled back or tilted down would settle it. If the creature still doesn't show up close, it goes to the Software Engineer.
+- **The rest after the fight:** the next rest was quiet. It said "You wake rested." HP came back from 7 to 13 (Con 9, so the full 10 + Con would have been 19 and it was capped at max). Fatigue went from 3 to 0, and the day went from 3 to 4. The ambushed night also moved the day forward (2 to 3), as the GDD requires.
+- **Not tested:** the uncapped HP case, because a level-1 warrior's max HP is too low to show it. No ambush in foreman_office was fought.
+- **Editor log and screenshots:** the log has no errors. It has 3 warnings and none are new: an NVIDIA rendering warning and two minimap overlap warnings. None of the four screenshots I looked at shows a popup.
+
+No game defects found.
+
+STATUS: built
+OUTPUTS: `Tests/t008_qa_ambush_1_test.py`, `work/T008/qa_report_qa-ambush-1.md`
+ISSUES:
+- The picture doesn't clearly show the creature at the hero. Owner: QA, in a rerun with the camera reframed. If it still doesn't show close up, it goes to the Software Engineer.
+- The uncapped HP case on a good rest is untested. Owner: QA, once there is a hero whose max HP is high enough to show it.
+- The old minimap overlap warnings, at cells 5,2 and 6,4. Owner: World Designer.
+- Nobody has seen a fight after an ambush in foreman_office. Owner: Producer, to decide whether it needs a run.

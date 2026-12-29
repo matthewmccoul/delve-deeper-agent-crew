@@ -1,0 +1,8 @@
+[T008-sw-races-2] agent=development-software-engineer exit=0 error=False turns=97 cost_usd=0.13577967999999999 staged=False permission_denials=3
+e is missing from `work/T008/assets/elf/`, the old coat is still in the project, and the Curator's register says it was rebuilt, which the disk does not show. The analyst's fallback drops the coat from the Elf look, which is a design decision. Please also check whether a STATIC open-edge comparison of `elf/clothes_2.glb` and `body.glb` against `work/T007/assets/body_m/body.glb` should run once the file exists.
+
+Report: `work/T008/software_report_sw-races-2.md` (exists, confirmed by grep).
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-races-2.md; Tests/t008_races_import_result.txt (Unreal project); work/unreal_logs/test_t008_races_import_20261225T211336Z.log, ...213313Z.log, ...220041Z.log, ...221350Z.log, ...222306Z.log, ...222653Z.log; work/unreal_logs/shots/test_t008_races_import_20261225T222653Z/
+ISSUES: (1) Elf clothes_2 coat: source missing, old coat still in project, Curator register and disk disagree; Curator coat fixes 2 and 3 still open; owner: lead or Producer, with Curator. (2) Parts do not share the body skeleton (0 of 30); owner: Job 2 and Software Engineer. (3) Bounds note bug (`get_bounding_box` on SkeletalMesh); owner: Software Engineer, later job. (4) Prior open items not for Job 1: eye heights (PROPOSAL needed), race resistances and good-at lines (PROPOSAL), clothes open edges, hip skin visible beside trousers (Curator). (5) The brief's section-9 pointer to talk-rules.md is wrong; the correct source is `work/T008/design/talk_rules.json` lines 211–217.

@@ -1,0 +1,13 @@
+[T008-sw-preview-2] agent=development-software-engineer exit=0 error=False turns=162 cost_usd=0.23584436000000003 staged=False permission_denials=2
+he render target reads green (our probe, EXECUTED)? Check channel swizzle, brush tint, premultiplied alpha, and the UTexture2D copy route (ConstructTexture2D). It matters for the lead's bright, true-colour requirement.
+FACT-FINDERS: systems-analyst - Three runs have each tried one guess (format, probe, trial) and the picture stayed magenta. Is this a process problem, and should we check at the Slate level instead of relying on screenshots? Please advise before the next build.
+FACT-FINDERS: research - The capture returns black and ignores the render target's ClearColor. What is the usual way in UE 5.8 to get a lighter backdrop in a SceneCapture2D picture?
+
+STATUS: needs-revision
+OUTPUTS: work/T008/software_report_sw-preview-2.md; work/unreal_logs/build_20261227T114509Z.log; work/unreal_logs/shots/test_t008_sw_preview_test_20261227T113202Z/
+ISSUES:
+- Software Engineer (next job): magenta on the page. Try the UTexture2D copy first, one change per build, and check each result with a screenshot.
+- Producer or user: delete `DDCreatePreviewProbe.cpp` by hand.
+- Producer: `DDTalker.cpp` fails to compile (`'ItemText'` identifier at lines 910, 916, 923). Another engineer's file; it passed on the third build attempt. The `UnifiedErrorTest` lines in the run 4 log also come from another engineer's code.
+- Software Engineer (next job): the capture backdrop stays black; the lighter backdrop is not achieved.
+- Software Engineer (next job): tint reads of 1.000 in `DDAssets.cpp` need checking.

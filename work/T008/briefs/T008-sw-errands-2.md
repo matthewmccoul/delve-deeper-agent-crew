@@ -1,0 +1,5 @@
+piece: watchers
+
+Done-list item 22, first half. Build the errand state on `FDDCharacter`, the turn of errands (report, slay, bring, round again), and the **slay** errand from offer to report. Fix the two bugs in `DDTownFigure.cpp`: the day (line 53) and the stage (98, 103, 114). Send the four `errand:*` deeds. Until the next job, the bring errand may be passed over. Test: after the ore lift is reported, the next day he asks for a crawler; a kill after accepting counts, one before does not.
+
+Read `work/T008/design/errand-rules.md`, `work/T008/design/decisions-errands.md` and `work/T008/fact_finding/sw-errands.1-analyst.md`. Read only the lines you need, and write early. Another lane may be building: make your edits in one go, build, and run it once. The done-list is `demo_done_list.md` in the crew folder. Game: `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/`. Decisions are the team's to make; put nothing back to the lead. Rough is fine; the rule must work. When in doubt, lean on the fact-finders. Build it, have it looked at once by everyone who needs to look, and ask when you are unsure. Asking never means stopping. We are smarter together.

@@ -1,0 +1,16 @@
+[T008-sw-fight-view-4] agent=development-software-engineer exit=0 error=False turns=56 cost_usd=0.08371542999999998 staged=False permission_denials=1
+re golem: the walk failed, so I teleported it to 110 cm (labelled). Focus was held at the tilt. The frame runs the full screen width and the golem fills the view. It fell after six swings with no focus.
+- Editor log: no errors. New warnings, not from these edits and not verified as new: an LogD3D12RHI TSR driver note and minimap footprint overlaps at 5,2 and 6,4.
+
+**Not tested.** This is EXECUTED build and run evidence only. QA has not verified it.
+
+Outputs (all confirmed present with Glob or ls):
+- `work/T008/software_report_sw-fight-view-4.md`
+- `Tests/t008_fight_view4_test.py`
+- `Saved/Screenshots/T008/t008_fight_view4_001_fv4_crawler.png`
+- `Saved/Screenshots/T008/t008_fight_view4_002_fv4_golem.png`
+- `work/unreal_logs/shots/test_t008_fight_view4_test_20261227T144652Z/` (editor.log, window_log.txt, results)
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-fight-view-4.md; Tests/t008_fight_view4_test.py; Saved/Screenshots/T008/t008_fight_view4_001_fv4_crawler.png; Saved/Screenshots/T008/t008_fight_view4_002_fv4_golem.png; work/unreal_logs/shots/test_t008_fight_view4_test_20261227T144652Z/
+ISSUES: golem focus lost on six swings, not diagnosed (Systems Analyst, fights); golem fills the view at 110 cm, so its size needs a look (lead / World Designer); FACT-FINDERS: Systems Analyst - why focus drops on the ore golem fight but once on the crawler, whether the aim or the frame cut is the cause, and whether the 11/13 degree keep-limit needs the posed centre for big creatures.

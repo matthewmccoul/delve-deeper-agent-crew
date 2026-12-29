@@ -1,0 +1,14 @@
+[T008-sw-shop-line] agent=development-software-engineer exit=0 error=False turns=31 cost_usd=0.04483153000000001 staged=False permission_denials=3
+ so its lines play in turn, and the new line would first appear on the 6th talk and then every 6 talks after. I did not change the subject's order. That is for the Narrative and Systems Designers to decide. The fact-finder question is in the report.
+- **Byte-level diff.** Someone with a shell that can reach the game folder should run `diff` against the game's file. The expected result is one added line.
+- **Review.** The line text and placement still need review by the Narrative Designer, and the Systems Designer should look at the random question. Routing goes through the Producer.
+
+STATUS: built
+OUTPUTS: work/T008/parts_in/npc_dialogue.json; work/T008/software_report_sw-shop-line.md
+ISSUES:
+- Byte-level diff of the parts copy against the game file: owner Producer or the user (needs a shell with access to the game folder).
+- Random versus in-order for the shopkeeper's talk subject: owner Narrative and Systems Designers, via the Producer.
+- Review of the line text and placement: owner Narrative Designer, via the Producer.
+- Copying the file into the game project waits for that review: owner Producer.
+
+FACT-FINDERS: Systems Analyst or Systems Designer - Does the shopkeeper's "Talk to the shopkeeper" subject (no `order: random`) cycle its lines in order, so a new 6th line appears only on the 6th talk, when the approved proposal says it sits in a random pool? Needed before the file goes into the game, because the answer decides whether `order: "random"` is added to that subject.

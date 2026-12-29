@@ -1,0 +1,4 @@
+piece: races
+Two reviews did not approve. The Style Guide Agent on the four races: `/home/matth/ELVTR-AI-Dev-Course/crew/a8_freeform/work/T008/reviews/style-races.md`; what was looked at is `/home/matth/ELVTR-AI-Dev-Course/crew/a8_freeform/work/T008/assets/races/four_races_side_by_side_2.png` and `/home/matth/ELVTR-AI-Dev-Course/crew/a8_freeform/work/T008/assets/races/yeti_3.png`. The Critic on the words for talking instead of fighting: `/home/matth/ELVTR-AI-Dev-Course/crew/a8_freeform/work/T008/critic/critic_report.md`; what was looked at is `/home/matth/ELVTR-AI-Dev-Course/crew/a8_freeform/work/T008/design/talk_lines.json`.
+
+Answer every question in `/home/matth/ELVTR-AI-Dev-Course/crew/a8_freeform/sys_analyst_failure_Qs.md`, in up to two paragraphs each, as that file asks. Where the two differ, say which you mean.

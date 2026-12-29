@@ -1,0 +1,16 @@
+T008-sw-switch is waiting its turn. This hour (7:50 AM to 8:50 AM Eastern): 49.8 of 52.7 million tokens (95% of the hour's budget). 5-hour window: 154.9 of about 263 million (59%), resets 10:50 AM. CRAWLING until 8:50 AM, 2 minutes between steps.
+[T008-sw-switch] agent=development-software-engineer exit=0 error=False turns=36 cost_usd=0.07452392000000001 staged=False permission_denials=0
+en UI-only overlay, and the rebuild is deferred.
+
+Nothing was changed in game code. Not yet checked: the BuildQuestion overlay, SDDMenuFrame hit-testing, the 03:51 log's four click lines, and dd_moves.py.
+
+OUTPUTS: work/T008/sw_switch_report.md (the brief's output path was not findable by search; the Producer should confirm it is the right one)
+
+ISSUES:
+- Confirm by picture (one run: unreal_test.sh in the background, unreal_shot.sh during the death page) that the Content Browser floats over the PIE view. Owner: Software Engineer, next run, after the one-editor wait.
+- Choose the way past the cover: a test-only move of the Content Browser (no known call; not verified), a separate-window or standalone run, or a hand test. Owner: Software Engineer with the lead's OK on the approach.
+- Hand test for the lead: in the editor, move the floating "Content Browser" aside, click Switch on the death page, pick Cole, and check Cole is now active. Owner: lead.
+- Keep the TEMP probe in DDMenuShop.cpp (~line 598) and the dd.click logs until the mouse works; guard them with UE_BUILD_SHIPPING before any shipping build. Owner: Software Engineer.
+- Run-budget conflict (CTP point 9, switch.md section 9 and the switch-4 brief) was not read in this run. Owner: Producer.
+
+FACT-FINDERS: CTP - Is a floating editor window over the PIE view a fair test of the death page, or does it hide a real player-side fault? Why it matters: the fix path depends on whether a player's build could ever show this cover.

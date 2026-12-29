@@ -1,0 +1,12 @@
+T008-sw-haggle is waiting its turn. This hour (6:50 AM to 7:50 AM Eastern): 44.1 of 45.6 million tokens (97% of the hour's budget). 5-hour window: 89.3 of about 228 million (39%), resets 10:50 AM. CRAWLING until 7:50 AM, 4 minutes between steps.
+[T008-sw-haggle] agent=development-software-engineer exit=0 error=False turns=225 cost_usd=0.3957716000000001 staged=False permission_denials=2
+aggle_test_results.txt`, game 20261225-110346-6D15AC, 13 rows, all PASS: a win, a same-day block, a win on the next day, and a loss. Row 9 is a note with no check of its own.
+- **Other agent's `DDMenuShop.cpp` edit:** my lines are present (7 matches), but I did not review the other agent's change. The last build (`build_20261225T155444Z.log`, 15:54Z) may predate it. Owner: whoever made that edit.
+- **Watcher and lines:** the shopkeeper has no `watchers.json` entry, so its stage is always 0. Its won/lost lines in `watcher_lines.json` are not wired, and the words are placeholders. Owner: Systems Designer, AI Integration Engineer, Narrative Designer.
+- **Greyed button:** Haggle shows a reason message instead of a greyed button. Owner: UI/UX Designer.
+- **Stale stub:** `npc_dialogue.json` lines 73–77 still hold the unfinished "Haggle" entry. Owner: Narrative Designer.
+- **Test script location:** `Tests/t008_haggle_test.py` sits outside the brief's named paths. Owner: Producer.
+- **Editor log:** `Saved/Logs/DelveDeeperTest_2.log` shows 3 warnings, none from haggle (TSR note, two minimap footprint overlaps). The torch-icon warning and the `generator` error are not in this log.
+- **Healer:** not started; haggling used the room.
+
+FACT-FINDERS: CTP - Is a won-state picture needed for the haggle piece to count as done, given the current picture shows only the town view? The brief asks for "one picture" and it is not met, and the answer decides whether another editor run is spent on it.

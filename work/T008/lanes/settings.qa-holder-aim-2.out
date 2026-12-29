@@ -1,0 +1,13 @@
+[T008-qa-holder-aim-2] agent=development-qa-tester exit=0 error=False turns=58 cost_usd=3.1972554000000004 staged=False permission_denials=2
+ (I looked at all five plus the timed shots):** in the empty-holder pictures the passage is very dark, so the bracket is hard to see, but the dot sits inside the yellow highlight box around it. The clearest proof is the picture with the torch lit: the light shows the cup, and the dot is on it, not on bare wall. There were no editor popups.
+- **How far up the player looks:** almost straight ahead from 140 cm (about 6–8°), a slight upward glance from 90 cm (about 10–12°), and a clear look up against the wall (about 25–33°).
+
+STATUS: built
+OUTPUTS: work/T008/reviews/qa-holder-aim.md; C:\src\a8_freeform_unreal\DelveDeeperTest\Tests\t008_qa_holder_aim_test.py (my QA script). The review was checked with `ls`. `ls` on the Unreal folder is blocked, so I confirmed the script exists with Glob.
+ISSUES:
+- My script's own line-of-sight check never worked (it returned None every time), and it uses a deprecated setting that caused a warning. Owner: development-qa-tester, to mend next time. The game's own sight test and the lit picture cover what it should have checked.
+- An empty holder in a dark passage is hard to see without the highlight box. This is a design note, not a defect: World or UI/UX Designer, through the Producer.
+- New editor-log warnings: one NVIDIA driver warning (from the machine, not the game) and one from my script. No new game errors.
+- The message log's last line was empty after both E presses. The brief didn't ask for a log line, so I didn't judge it.
+
+REVIEW: approve

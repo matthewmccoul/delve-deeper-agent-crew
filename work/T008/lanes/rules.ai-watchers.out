@@ -1,0 +1,13 @@
+[T008-ai-watchers] agent=development-ai-integration-engineer exit=0 error=False turns=47 cost_usd=0.10801523 staged=False permission_denials=1
+Systems Designer: stand-in values (deeds, points, caps, ±15 clamp, bands) need approval; boss standing source is open (0 until set); `big_purchase` and rare-item flags come from game state, not yet named.
+- Inconsistency to fix: `meta` says the alignment term is for gods only, but Hobb's `standing_terms` lists it. The code follows the list. Owner: Systems Designer.
+- Gods' identities and action limits: need the user's approval. Not approved by me.
+- Systems Designer / SE: the game must emit the deed tags listed in `watchers.md` (sold:low, bought:high, errand events, debt events, etc.).
+- Ladder: the five-model fallback and the all-five-fail owner are not decided here (development team). The Anthropic switch's effect on the seven-call rule is open.
+- Environment: a Bash `ls` on the game folder under `/mnt/c` was refused. Game file paths are assumed, not confirmed.
+
+FACT-FINDERS: research - Confirm the current Unreal Engine 5 API for FJsonSerializer and TJsonWriter (for `ParseAnswerJson` and `CallLogLine`) and whether `DEFINE_LOG_CATEGORY` is safe to repeat across two modules, because the crew needs this before the Software Engineer joins the code.
+
+STATUS: built (files written; NOT compiled, NOT joined, NOT tested in Unreal; evidence STATIC)
+OUTPUTS: work/T008/design/watchers.md, work/T008/design/watchers.json, work/T008/parts_in/DDWatchersAll.h, work/T008/parts_in/DDWatchersAll.cpp, work/T007/packets/unfinished.md (row added)
+ISSUES: see the list above, owners named per item.

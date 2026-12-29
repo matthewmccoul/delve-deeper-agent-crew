@@ -1,0 +1,29 @@
+{
+  "version": "1.0",
+  "task_id": "T008",
+  "piece": "shop-line-test",
+  "author_role": "development-narrative-designer",
+  "status": "PROPOSAL - awaiting review; not written into the game (lead: \"create but don't implement\")",
+  "inputs_read": [
+    "work/T008/briefs/T008-narr-shop-line.md",
+    "npc_dialogue.json: npcs[id=shopkeeper] only",
+    "watcher_lines.json: shopkeeper only",
+    "GDD: Watchers and Town Characters (Shopkeeper favour rises when sold new, rare or valuable items)"
+  ],
+  "evidence": "STATIC (inspection of the two shopkeeper entries); JSON parse check EXECUTED with python3 in this run",
+  "new_line": {
+    "string_id": "shopkeeper_talk_06",
+    "speaker": "shopkeeper",
+    "context": "Idle talk, any standing. One more line in the random pool for the 'Talk to the shopkeeper' subject.",
+    "text": "Bring me something I've never had on these shelves, and I'll pay you fair for it. Rare goods are the only kind that still surprise me.",
+    "placeholders": [],
+    "why": "Same short, practical, coin-minded voice as his other talk lines (no warmth, plain sentences). It also hints at the GDD rule that his favour rises when he is sold new, rare or valuable items, without giving any number away."
+  },
+  "placement": {
+    "file": "/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Plugins/DelveDeeperContent/Content/Data/npc_dialogue.json",
+    "path": "npcs[id=shopkeeper].subjects[label='Talk to the shopkeeper'].lines",
+    "position": "append as the 6th entry (index 5), after \"Come back alive and I'll still be here, with more on the shelves.\"",
+    "format_note": "The existing talk lines are plain strings with no placeholders; this line matches that, so no new code is needed to show it. Insert it as a plain string."
+  },
+  "not_done": "Nothing in the game project was changed, per the brief and the lead's words."
+}

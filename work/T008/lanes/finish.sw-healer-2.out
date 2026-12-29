@@ -1,0 +1,16 @@
+[T008-sw-healer-2] agent=development-software-engineer exit=0 error=False turns=70 cost_usd=0.09207419000000001 staged=False permission_denials=4
+on` (`healer.heal_all_afflictions_gold`: base plus per-level times the highest held class level). A level-1 warrior pays 8 gold. If the data is missing, it falls back to 5 and 3 and logs a warning. The log showed no such warning.
+- **Rules:** a full-HP hero is not charged. A hero short of gold gets nothing done. A paid heal restores HP only; mana, fatigue, levels and the day are untouched.
+- **Text:** the four result lines now live in `words.json`.
+- **Evidence:** build succeeded (`work/unreal_logs/build_20261227T073703Z.log`). Test results are in `Saved/Screenshots/T008/t008_healer_heal_test_results.txt`, and the editor log showed only an unrelated driver warning.
+
+Open items:
+1. **Afflictions:** no poison, disease, paralysis, curse or similar exists in the game yet, so "heals all afflictions" is only the HP part. Owner: Systems Designer.
+2. **Mana restore:** left out, since the design proposes none. Owner: the team, in `work/T008/design/decisions-*.md`.
+3. **QA:** no QA pass yet. Owner: QA Tester.
+
+Report: `work/T008/software_report_sw-healer.md`.
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-healer.md; DDGameStore_World.cpp; DDTalker.h; words.json; Tests/t008_healer_heal_test.py; work/unreal_logs/build_20261227T073703Z.log; Saved/Screenshots/T008/t008_healer_heal_test_results.txt
+ISSUES: affliction clearing has no content yet (owner: Systems Designer); mana restore at the healer is a team decision (owner: the team, decisions-*.md); no QA pass yet (owner: QA Tester).

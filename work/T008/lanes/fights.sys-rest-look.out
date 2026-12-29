@@ -1,0 +1,19 @@
+note: the check of the agent files found something, and the run went on with .claude/agents: cross-set duplicate name 'development-ai-integration-engineer': .claude/agents/development-ai-integration-engineer.md and agent_design/development_candidates/development-ai-integration-engineer.md differ; cross-set duplicate name 'development-asset-curator': .claude/agents/development-asset-curator.md and agent_design/development_candidates/development-asset-curator.md differ; cross-set duplicate name 'development-narrative-designer': .claude/agents/development-narrative-designer.md and agent_de
+[T008-sys-rest-look] agent=development-systems-designer exit=0 error=False turns=14 cost_usd=0.583448 staged=False permission_denials=0
+ure per hero level, at least 1 and at most 3, so a level-1 hero meets one crawler. One crawler from full HP has left heroes at 4 and 7 HP in the fight tests: hard, but survivable. That change hasn't been played in an ambush yet.
+- The real risk is that heroes rest in the mine because they are hurt, and a broken rest heals nothing. A hero at 4 HP will likely die even fleeing, since each enemy gets one free hit. That is the trade the GDD intends, and the inn is free and safe, so I'd only revisit it if playtests show new heroes dying to ambushes a lot.
+- The test logged the first hit at 0.0 s. That doesn't prove the creature struck before the player could act, but QA should check it.
+
+Still not played in the game: an ambush fought to the end, XP and loot from the ambushers, and the creatures disappearing on reload.
+
+I used Python to confirm the file exists, because my role allows Bash only for Python.
+
+STATUS: built
+OUTPUTS: work/T008/reviews/systems-rest.md
+ISSUES:
+- Corridor rest breaks the rest but brings no fight. Owner: Producer decides; Software Engineer changes it if asked.
+- The level-scaled ambush count is not yet played in game. Owner: QA Tester.
+- Check that the hero can act before the first ambush hit. Owner: QA Tester.
+- Still open from day-rules.md section 7: whether "10 + Constitution" means the stat or its modifier (the code uses the stat), what fatigue is and its value, and whether the ambush strikes first. Owner: the user, through the Producer.
+
+REVIEW: approve

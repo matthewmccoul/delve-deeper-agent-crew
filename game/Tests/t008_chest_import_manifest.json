@@ -1,0 +1,52 @@
+{
+ "/Game/T007": {
+  "chest_base": {
+   "mtime": 1798221216,
+   "size": 320000
+  },
+  "chest_hoard": {
+   "mtime": 1798221216,
+   "size": 1039872
+  },
+  "chest_lid": {
+   "mtime": 1798221216,
+   "size": 341588
+  }
+ },
+ "/Game/T007/chest_base": {
+  "chest_base": {
+   "mtime": 1798221216,
+   "size": 320000
+  }
+ },
+ "/Game/T007/chest_hoard": {
+  "chest_hoard": {
+   "mtime": 1798221216,
+   "size": 1039872
+  }
+ },
+ "/Game/T007/chest_lid": {
+  "chest_lid": {
+   "mtime": 1798221216,
+   "size": 341588
+  }
+ },
+ "T008-v2 /Game/T007/chest_base": {
+  "chest_base": {
+   "mtime": 1798230328,
+   "size": 320000
+  }
+ },
+ "T008-v2 /Game/T007/chest_hoard": {
+  "chest_hoard": {
+   "mtime": 1798230328,
+   "size": 1110612
+  }
+ },
+ "T008-v2 /Game/T007/chest_lid": {
+  "chest_lid": {
+   "mtime": 1798230328,
+   "size": 347156
+  }
+ }
+}

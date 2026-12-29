@@ -1,0 +1,536 @@
+{
+ "status": "PROPOSAL",
+ "version": 1,
+ "task": "T007",
+ "author": "development-systems-designer",
+ "note": "Numbers for the demo. Mod(stat) = floor((stat - 10) / 2). Keys are short; arrays index level 1 to 10 at [0] to [9].",
+ "stats": {
+  "keys": [
+   "str",
+   "dex",
+   "con",
+   "int",
+   "wis",
+   "cha"
+  ],
+  "human": {
+   "start_min": 6,
+   "start_max": 15,
+   "final_max": 18
+  },
+  "races": {
+   "status": "PROPOSAL (from work/T008/design/talk_rules.json lines 211-217; T008 sw-races). Stat ranges are one min and one max for all six stats. Resistances are inert until the effects exist.",
+   "human": {
+    "start_min": 6, "start_max": 15, "final_max": 18,
+    "classes": ["warrior", "thief", "mage"],
+    "resistance": "none",
+    "good_at": "No special gift. Warrior, Thief or Mage."
+   },
+   "elf": {
+    "start_min": 5, "start_max": 14, "final_max": 18,
+    "classes": ["thief", "mage"],
+    "resistance": "PROPOSAL: +25% resist to sleep and charm. Inert until such effects exist.",
+    "good_at": "Quick and clever. Thief or Mage. Resists sleep and charm."
+   },
+   "dwarf": {
+    "start_min": 7, "start_max": 15, "final_max": 18,
+    "classes": ["warrior", "thief"],
+    "resistance": "PROPOSAL: trap damage taken -25%.",
+    "good_at": "Sturdy. Warrior or Thief. Takes less damage from traps."
+   },
+   "yeti": {
+    "start_min": 8, "start_max": 16, "final_max": 18,
+    "classes": ["warrior", "thief"],
+    "resistance": "PROPOSAL: cold damage taken -25%. The Software Engineer checks the damage type.",
+    "good_at": "Big and tough. Warrior or Thief. Takes less cold damage."
+   }
+  },
+  "creation_points": 27,
+  "buy_cost_per_point": 1
+ },
+ "charisma": {
+   "status": "PROPOSAL",
+   "note": "T007 rules-2. mod = mod(CHA) = floor((CHA-10)/2). adj = clamp(2 x mod, -10, +10) percent for shop; toll_adj = clamp(5 x mod, -25, +25) percent. Talk is governed by talk_rules.json (T008 negotiate), not by this file.",
+   "shop_pct_per_mod": 2,
+   "shop_max_pct": 10,
+   "toll_pct_per_mod": 5,
+   "toll_max_pct": 25
+ },
+ "seer": { "price": 8, "chance": 75 },
+ "classes": {
+  "warrior": {
+   "can_pick": false,
+   "req": {
+    "str": 12
+   },
+   "align": [
+    "good",
+    "neutral"
+   ],
+   "hp": [
+    14,
+    20,
+    26,
+    32,
+    38,
+    44,
+    50,
+    56,
+    62,
+    68
+   ],
+   "hp_stat": "con",
+   "mp": [
+    6,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "mp_stat": "wis",
+   "melee_bonus": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    3,
+    3
+   ],
+   "spell_bonus": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "start_spell": "spell_mend",
+   "pick_bonus": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "search_bonus": 0,
+   "proficient": {
+    "weapon": [
+     "wpn_knife",
+     "wpn_hatchet",
+     "wpn_sword"
+    ],
+    "shield": [
+     "shd_plank",
+     "shd_round",
+     "shd_dwarf"
+    ],
+    "helmet": [
+     "hlm_cap",
+     "hlm_iron",
+     "hlm_dwarf"
+    ],
+    "armor": [
+     "arm_padded",
+     "arm_leather",
+     "arm_mail"
+    ]
+   }
+  },
+  "thief": {
+   "can_pick": true,
+   "req": {
+    "dex": 12
+   },
+   "align": [
+    "neutral",
+    "evil"
+   ],
+   "hp": [
+    10,
+    14,
+    18,
+    22,
+    26,
+    30,
+    34,
+    38,
+    42,
+    46
+   ],
+   "hp_stat": "con",
+   "mp": [
+    6,
+    6,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "mp_stat": "wis",
+   "melee_bonus": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "spell_bonus": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "start_spell": "spell_unlock",
+   "pick_bonus": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32,
+    36
+   ],
+   "search_bonus": 10,
+   "melee_stat_r2": "dex",
+   "proficient": {
+    "weapon": [
+     "wpn_knife",
+     "wpn_hatchet"
+    ],
+    "shield": [],
+    "helmet": [
+     "hlm_cap",
+     "hlm_iron"
+    ],
+    "armor": [
+     "arm_padded",
+     "arm_leather"
+    ]
+   }
+  },
+  "mage": {
+   "can_pick": false,
+   "req": {
+    "int": 12
+   },
+   "align": [
+    "good",
+    "neutral",
+    "evil"
+   ],
+   "hp": [
+    10,
+    13,
+    16,
+    19,
+    22,
+    25,
+    28,
+    31,
+    34,
+    37
+   ],
+   "hp_stat": "con",
+   "mp": [
+    12,
+    16,
+    20,
+    24,
+    28,
+    32,
+    36,
+    40,
+    44,
+    48
+   ],
+   "mp_stat": "int",
+   "melee_bonus": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "spell_bonus": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2
+   ],
+   "start_spell": "spell_firebolt",
+   "pick_bonus": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "search_bonus": 0,
+   "proficient": {
+    "weapon": [
+     "wpn_knife",
+     "wpn_staff"
+    ],
+    "shield": [],
+    "helmet": [
+     "hlm_cap"
+    ],
+    "armor": [
+     "arm_padded"
+    ]
+   }
+  }
+ },
+ "levels": {
+  "max": 10,
+  "xp_need": [
+   0,
+   150,
+   500,
+   1100,
+   2000,
+   3200,
+   4800,
+   7000,
+   10000,
+   14000,
+   20000
+  ],
+  "note": "xp_need[i] is the total XP for level i+1. The 11th value is only used for the cap.",
+  "skill_points_per_level": 1,
+  "cap_rule": "xp of the selected class stops at xp_need[level+1] - 1 until a successful rest (inn rest) applies the pending level"
+ },
+ "xp_events": {
+  "flee": 5,
+  "trap_triggered": 5,
+  "trap_avoided": 10,
+  "trap_disarmed": 15,
+  "door_picked": 15,
+  "door_broken": 10,
+  "door_magic": 10,
+  "secret_found": 20,
+  "search_found": 10
+ },
+ "hit": {
+  "min_pct": 5,
+  "max_pct": 95,
+  "base": 60,
+  "per_atk_mod": 4,
+  "per_level": 2,
+  "evade_per_dex_mod": 4,
+  "evade_per_armor": 3
+ },
+ "damage": {
+  "armor_divisor": 2,
+  "min_after_armor": 1,
+  "block_base_per_dex_mod": 2,
+  "block_max_pct": 75,
+  "block_damage_factor": 0.5
+ },
+ "spell": {
+  "hit_base": 75,
+  "hit_per_int_mod": 4,
+  "ignores_armor": true
+ },
+ "doors": {
+  "pick_base": 20,
+  "pick_per_dex_mod": 8,
+  "pick_per_class_bonus": 1,
+  "break_base": 30,
+  "break_per_str_mod": 10,
+  "magic_base": 50,
+  "magic_per_int_mod": 5,
+  "min_pct": 5,
+  "max_pct": 95,
+  "pick_attempt_s": 3.0,
+  "break_strike_s": 1.0,
+  "magic_cast_s": 0.8
+ },
+ "search": {
+  "base": 35,
+  "per_wis_mod": 5,
+  "per_int_mod": 4,
+  "per_level_above_1": 2,
+  "difficulty_penalty": 5,
+  "min_pct": 5,
+  "max_pct": 95,
+  "time_s": 3.0,
+  "notice_base": 15,
+  "notice_per_wis_mod": 4,
+  "notice_max_pct": 40,
+  "notice_per_level_above_1": 2
+ },
+ "trap_torch": {
+  "avoid_base": 20,
+  "avoid_per_dex_mod": 6,
+  "disarm_base": 35,
+  "disarm_per_dex_mod": 7,
+  "min_pct": 5,
+  "max_pct": 90,
+  "fail_damage": 0,
+  "effect": "gust puts out the equipped torch"
+ },
+ "torch": {
+  "seconds": 3600,
+  "carry_max": 3,
+  "equipped_max": 1,
+  "drains_when": "equipped or placed, while the game is being played (not paused)",
+  "note": "The user's 1 hour timer read as real play time; in-game clock is TBD."
+ },
+ "pack": {
+  "slots": 12,
+  "stack_max": 9
+ },
+ "inn": {
+  "cost_gold": 0,
+  "heal": "full",
+  "days": 1,
+  "lifts_xp_cap": true,
+  "note": "User override of GDD 10 + CON heal, 2026-12-23 (plan.md)."
+ },
+ "death": {
+  "wait_days_base": 6,
+  "wait_days_roll": 6,
+  "wait_floor_growth_pct": 100,
+  "revive_fee_gold": 10,
+  "con_loss_pct": 5,
+  "perm_death_pct": 1,
+  "switch_retrieve": "another character of the same Game walks to the body",
+  "gear_and_gold": "stay with the body",
+  "revive_payer": "the dead character's own purse; if it is short, the body waits at the healer until a character of the same Game pays"
+ },
+ "dungeon_rest": {
+  "_status": "PROPOSAL (work/T008/design/day-rules.md section 2)",
+  "days": 1,
+  "ambush_chance_pct": 25,
+  "heal_base": 10,
+  "heal_plus": "the Constitution stat itself (not its modifier), up to maximum hit points",
+  "fatigue_restored": "all",
+  "ambush_group": "one group of a kind that lives nearby, a few steps away; fight starts the usual way"
+ },
+ "fatigue": {
+  "_status": "PROPOSAL, team decision (work/T008/design/fatigue-rules.md); numbers can be tuned",
+  "max": 100,
+  "per_seconds_in_dungeon": 30,
+  "per_fight_end": 3,
+  "weary_at": 60,
+  "weary_timer_mult": 1.25,
+  "cleared_by": ["successful inn rest", "successful dungeon rest", "revival"]
+ },
+ "flee": {
+  "_status": "PROPOSAL, team decision (work/T008/design/flee-rules.md part 2); key X; xp_events.flee is the XP",
+  "key": "X",
+  "ignore_after_s": 10,
+  "free_attack_blockable": false
+ },
+ "fight": {
+  "_status": "PROPOSAL, team decision (work/T008/design/flee-rules.md part 1); holding position, fight ends",
+  "no_reach_failsafe_s": 15
+ },
+ "afflictions": {
+  "_status": "PROPOSAL, team decision (work/T008/design/afflictions.md section 6); numbers can be tuned",
+  "stun_immune_s": 6,
+  "poison_days": 3,
+  "poison_tick_s": 15,
+  "poison_hp_per_tick": 1,
+  "poison_floor_hp": 1,
+  "con_resist_per_mod_pct": 5
+ },
+ "suppression": {
+  "_status": "PROPOSAL (work/T008/design/day-rules.md section 4)",
+  "per_kill_pct": 10,
+  "per_type_interval_cap_pct": 30,
+  "total_cap_pct": 60,
+  "recovery_pct_of_remaining_per_day": 20,
+  "visit_alone_changes_nothing": true
+ },
+ "respawn": {
+  "pct_per_day": 20,
+  "returns_at": "original spot, full hit points"
+ },
+ "shop": {
+  "restock": false,
+  "sell_rate": 0.5,
+  "sold_price_cap": 24,
+  "stock_qty_cheap": 3,
+  "stock_qty_mid": 2,
+  "stock_qty_dear": 1,
+  "cheap_price_max": 5,
+  "mid_price_max": 9,
+  "haggle": "TBD (GDD)"
+ },
+ "start": {
+  "gold": 20,
+  "gear": {
+   "warrior": {
+    "weapon": "wpn_knife",
+    "shield": "shd_plank"
+   },
+   "thief": {
+    "weapon": "wpn_knife",
+    "helmet": "hlm_cap"
+   },
+   "mage": {
+    "weapon": "wpn_staff"
+   }
+  },
+  "pack": [
+   {
+    "id": "con_potion",
+    "n": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+note: the check of the agent files found something, and the run went on with .claude/agents: cross-set duplicate name 'development-producer': .claude/agents/development-producer.md and agent_design/development_candidates/development-producer.md differ; cross-set duplicate name 'development-qa-test-runner': .claude/agents/development-qa-test-runner.md and agent_design/development_candidates/development-qa-test-runner.md differ; cross-set duplicate name 'development-qa-test-writer': .claude/agents/development-qa-test-writer.md and agent_design/development_candidates/development-qa-test-wr
+[T009-sw-dragon-in] agent=development-software-engineer exit=0 error=False turns=50 cost_usd=1.5654531999999997 staged=False permission_denials=1
+ cm east of the arch and facing the road. He is solid: the walk stopped at 300 cm.
+
+What changed, all written by the Haiku coders:
+- The 10 jokes went into `npc_dialogue.json`, and the dragon's entry went into `town_layout.json`.
+- The punchline now starts the fire clip directly, with no code delay, since the 2 s wait is inside the clip.
+- The import script now accepts both "fire" and "flame" in material names.
+
+The first coder on the code piece refused, doubting the game folder was the right one. A second try with the folder confirmed in the brief finished it.
+
+The project built, the model imported, and the test ran, each with exit code 0. The editor log had only the old NVIDIA warning, nothing new. For the test I pointed `Tests/walk_up.json` at the dragon (five E presses); it's a settings file, not a new script.
+
+STATUS: built
+OUTPUTS:
+- work/T009/software_report_sw-dragon-in.md
+- work/T009/briefs/piece-in-code.md
+- work/T009/briefs/piece-in-data.md
+- C:\src\a7_submission: DelveDeeperTest/Content/Data/npc_dialogue.json, DelveDeeperTest/Content/Data/town_layout.json, Source/DelveDeeperTest/DDDragonJoker.cpp and .h, Tests/t009_dragon_import.py, Tests/walk_up.json (settings)
+
+ISSUES:
+- QA Tester: check that the 35% fire shows after the punchline, from a few metres back with the view tilted up, and that he stands clear of the arch. Neither shows in this run's pictures.
+- Ledger rows: `agent_design/tests/run_ledger.csv`, label prefixes T009-sw-dragon-in and T009-coder-dragon-in.

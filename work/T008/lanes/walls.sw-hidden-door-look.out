@@ -1,0 +1,15 @@
+[T008-sw-hidden-door-look] agent=development-software-engineer exit=0 error=False turns=74 cost_usd=0.14632741999999996 staged=False permission_denials=2
+. That needs a build and an editor log count.
+
+**Edit (a): hidden door (not done)**
+I ran short of working room before I could start it, so I wrote no code for it. The design is in the report: a `PlugId` on `FDDGap`, a wall-style plug spawned in `DDSpawnWalls`, the frame and door hidden until `Reveal()`, and the plug removed there. Two things are still open: whether e09 is a corridor join, and whether the floor is built before the e09 load call runs.
+
+**Not run:** the build, `t008_qa_fixed_walls_test.py`, the editor log count, the before and after pictures of e09, and QA's FW-4b walk.
+
+Report: `work/T008/software_report_sw-hidden-door-look.md`
+
+FACT-FINDERS: CTP - Is a plug flush with the room face the right fix for a secret door in a corridor join (bridge gap), where the face line is the bridge end and not the room wall? The answer decides whether `PlugId` goes into the bridge gap code or only the edge loop.
+
+STATUS: needs-revision
+OUTPUTS: work/T008/software_report_sw-hidden-door-look.md; Plugins/DelveDeeperContent/Source/DelveDeeperContent/Private/Core/ddfloor_walls.cpp; .../Private/Core/ddfloor_floors.cpp; .../Private/DDFloorMapActor.cpp
+ISSUES: (1) Edit (a), hidden door, not written. Owner: development-software-engineer, next run. (2) Build and test not run. Owner: next engineer, then QA. (3) Corridor-join and save-order questions open. Owner: next engineer, with the CTP line above. (4) Secret doors beyond e09 have no load path (existing gap). Owner: Producer, for scope.

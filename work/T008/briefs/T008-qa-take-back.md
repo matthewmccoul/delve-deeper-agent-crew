@@ -1,0 +1,8 @@
+piece: whole-game
+
+Two small things have not been seen in the game yet. One run, one script, short.
+
+1. **A dropped item can be taken back.** In the last run (`/home/matth/ELVTR-AI-Dev-Course/crew/a8_freeform/work/T008/software_report_sw-drop-feet.md`) the hero could not pick the torch up. That was the test and not the game: the loot piles are destroyed and drawn again at every change in the store (`UDDLootSubsystem::Redraw`, `DDLoot.cpp`), and the trap going off was such a change. The test still held the old pile, whose place reads as 0,0,0, so it moved the hero to the corner of the map (the log shows the hero at 117.7, 23.4, which is 120 cm from 0,0). In `Tests/t008_sw_mapmarks_test.py`, `part_take`, find the pile again near the drop point just before taking it. Then press E as a player does: the pile is gone, the torch is in the pack, and the loot mark is gone from the map (one picture of the large map).
+2. **A hero killed by a trap gets no XP for setting it off** (`DDGameStore_World.cpp`, `SpringTrap`). With 1 HP left, set a trap off: the hero is dead and the XP has not changed. A hero who lives gets the 5 XP as before; the last run already showed that.
+
+Test scripts are yours to change; do not mend the game. `unreal_test.sh` waits its own turn. If a row fails, say what you saw and whether it is the test or the game. Write `/home/matth/ELVTR-AI-Dev-Course/crew/a8_freeform/work/T008/reviews/qa-take-back.md`, at most 12 lines, and end with `REVIEW: approve` or `REVIEW: reject - <why>`. When in doubt, lean on the fact-finders. Asking never means stopping. We are smarter together.

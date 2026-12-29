@@ -1,0 +1,14 @@
+[T008-sw-second-class] agent=development-software-engineer exit=0 error=False turns=121 cost_usd=0.17509886 staged=False permission_denials=2
+ unchanged. Needs a rule decision from the Producer and Systems Designer.
+- The class can be added only from the Character page (my proposal). The starting spell on an added class is granted (my proposal, same as at creation).
+- The per-class requirement numbers are still TBD in the GDD.
+- The dungeon rest page still has its own copy of the class buttons. It works, but it could be replaced with a call to the shared helper.
+
+**Files:**
+- Report: `work/T008/software_report_sw-second-class.md`
+- Packet row: added at the end of `work/T007/packets/unfinished.md`
+- Game source, under `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/`: `DDGameStore.h`, `DDGameStore_Play.cpp`, `DDGameStore_World.cpp`, `DDMenuPack.cpp`, `DDMenuShop.cpp`
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-second-class.md; work/T007/packets/unfinished.md; Source/DelveDeeperTest/DDGameStore.h; Source/DelveDeeperTest/DDGameStore_Play.cpp; Source/DelveDeeperTest/DDGameStore_World.cpp; Source/DelveDeeperTest/DDMenuPack.cpp; Source/DelveDeeperTest/DDMenuShop.cpp (game source paths are under /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/)
+ISSUES: melee attack stat and to-hit level use the selected class, not the best one (Producer, Systems Designer, rule decision); class add place is the Character page only (Producer, UI/UX); starting spell on an added class is granted (Systems Designer); per-class requirement numbers are TBD (Systems Designer); feature not run in the editor (QA Tester).

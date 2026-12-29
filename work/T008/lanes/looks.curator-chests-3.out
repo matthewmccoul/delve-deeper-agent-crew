@@ -1,0 +1,12 @@
+[T008-curator-chests-3] agent=development-asset-curator exit=0 error=False turns=20 cost_usd=0.031066680000000006 staged=False permission_denials=0
+r/T008-curator-chests-3.md` (rows for the chat session to join; I did not edit `work/asset_sources.md` or `work/placeholders.csv`, per the register note)
+
+All paths were confirmed with `ls`. The chests remain PLACEHOLDER, so no `replaced` or `kept` status is claimed.
+
+**Checks not run:** no engine (Unreal) shot, so the outline and the in-game look are untested. I did not run the style reviewer; that is for the Producer to send.
+
+**Open item:** if the lead meant the small cup on the left of the heap (x = -0.22) rather than the goblet on the right, say so and I will move the tarnish.
+
+STATUS: built
+OUTPUTS: work/T008/assets/chests/build_chests.py, work/T008/assets/chests/build_log.txt, work/T008/assets/chests/chest_base_PLACEHOLDER.glb, work/T008/assets/chests/chest_lid_PLACEHOLDER.glb, work/T008/assets/chests/chest_hoard_PLACEHOLDER.glb, work/T008/assets/chests/chests.png, work/T008/assets/chests/scenes/scene_closed.glb, work/T008/assets/chests/scenes/scene_open_hoard.glb, work/T008/register/T008-curator-chests-3.md
+ISSUES: (1) Style reviewer to look at `chests.png` once for the three fixes (Producer to send). (2) Which gold piece is the "knob": I took the right-hand goblet; lead or Producer to confirm if it was the left cup. (3) Material name `gem_blue` now holds a teal colour; rename only if the engineer agrees. (4) Engine check of the lid outline not run (needs the user's Unreal machine; Software Engineer or QA). (5) The build log header still says "round 2"; cosmetic only.

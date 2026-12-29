@@ -1,0 +1,12 @@
+[T008-curator-races-8] agent=development-asset-curator exit=0 error=False turns=66 cost_usd=0.10857085999999999 staged=False permission_denials=1
+nd (b) whether the elf placket reads as a coat placket or as a gap. Why: the seam cause is in the T007 source, and a human look is the only check that the fix is visible.
+
+STATUS: built
+OUTPUTS: work/T008/assets/races/build_races.py; work/T008/assets/races/look/human_look.glb; work/T008/assets/races/look/dwarf_look.glb; work/T008/assets/races/look/elf_look.glb; work/T008/assets/races/four_races_8.png; work/T008/assets/races/closeups_8/human_chest/closeup.png; work/T008/assets/races/closeups_8/dwarf_chest/closeup.png; work/T008/assets/races/closeups_8/elf_coat/closeup.png; work/T008/register/T008-curator-races-8.md
+ISSUES:
+- Source fault, owner T007 (MakeHuman base shirt): `clothes_1.glb` has 2,598 exact open edges. The build closes only facing pairs within 4 mm; the rest stays open at collar, cuffs and hem by design. A source fix belongs to T007.
+- Elf shirt under the coat (`elf_cloth_worn`, mesh 2): 2,598 open edges, unchanged. Not in this brief's scope; owner Producer to decide whether a follow-up brief should cover it.
+- Elf coat before/after not measured (no per-mesh baseline). Owner: development-asset-curator, next run, if wanted.
+- Elf placket: lighter than the coat, with a dark band beside it. Owner: reviewers, for a look.
+- Human and dwarf close-ups were judged by one agent only. The brief asks for a look from everyone who needs to look. Owner: reviewers (see FACT-FINDERS line).
+- Torch-lit views are stand-in lighting, not Unreal. Unreal import untested by this agent.

@@ -1,0 +1,20 @@
+[T008-des-errands] agent=development-systems-designer exit=0 error=False turns=31 cost_usd=1.3884314 staged=False permission_denials=0
+nd refused, also move the Evil god's opinion.
+- **Lines:** the spec reuses his existing voice lines and adds three short new ones, for the handover, the withdrawal and a refused equipped item.
+- **Test criteria:** 9 checks for QA, in section 7.
+
+I confirmed the file exists and that every code and data line number it cites is correct.
+
+STATUS: built
+OUTPUTS: work/T008/design/errand-rules.md
+ISSUES:
+- Software Engineer:
+  - Build the errand rotation. The quest core handles only one quest, so each errand needs its own record, or a reset when the next one starts.
+  - Send the four errand events, call `SetRewardConfig(0.10, [arm_mail, hlm_dwarf, shd_dwarf])`, add the 5-day and 10-day checks to the daily update, and remove the item from the bag on handover.
+  - Fix two bugs in `DDTownFigure.cpp`:
+    - Line 53: `++Day` runs on every quest step, so "Day" counts steps, not calendar days. The 5-day and 10-day rules cannot work until the real calendar day is passed.
+    - Lines 98, 103 and 114: the stage is fixed at 0. Pass his real stage from his score, or the warm and hostile wording never shows.
+- Narrative Designer: confirm or reword the three new lines in section 5.
+- World Designer: decide whether later report rounds name new places. The default is the ore lift again.
+- The team (lead's note `lead-team-decides.md`): settle the values (10% chance, 5 and 10 days, the rotation lists).
+- I did not add a row to `work/T007/packets/unfinished.md`, because the brief names only this file.

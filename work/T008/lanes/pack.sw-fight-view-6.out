@@ -1,0 +1,16 @@
+[T008-sw-fight-view-6] agent=development-software-engineer exit=0 error=False turns=131 cost_usd=0.1821763400000001 staged=False permission_denials=2
+ test's folder (`test_t008_qa_menu_4_test_...`). I did not use it.
+- **Navigation (STATIC, from layout data, nothing walked):** the route to the golem room is five plain doors, but the layout has no door piece for e29 or the c_5_3 piece, so on-foot access is not confirmed.
+
+The full report, in ten lines, is at `work/T008/software_report_sw-fight-view-6.md`.
+
+OUTPUTS: `work/T008/software_report_sw-fight-view-6.md`; `Tests/t008_sw_fight_view5_test.py` (mended); `Saved/Screenshots/T008/t008_sw_fight_view5_results.txt` (run 2 results); `work/unreal_logs/test_t008_sw_fight_view5_test_20261227T153314Z.log` (run 2); `work/unreal_logs/test_t008_sw_fight_view5_test_20261227T152253Z.log` (run 1)
+
+ISSUES:
+- Producer: the analyst's Proposal A (a store guard on `HealCharacter` and `UseItem` for `bDead`, `DDGameStore_Play.cpp` lines 500 and 823) is game code outside this brief and needs its own brief.
+- Minimap owner: footprint overlaps at 5,2 and 6,4 (LogTemp warnings). The judgement is theirs.
+- Producer: the "Error" lines at 15.33.30 in run 2's editor log come from UE's own error test, not from this script.
+- Pre-existing driver warning (TSR 16-bit VALU); not related to this work.
+- Next fight gate is blocked until the golem's focus-on-teleport behaviour is understood.
+
+FACT-FINDERS: Systems Analyst - why `dungeon_layout.json` has no door piece for e29 or c_5_3 (or e26 and c_3_0), and whether a wandering golem drops focus on a teleported hero; both are needed before the next fight gate.

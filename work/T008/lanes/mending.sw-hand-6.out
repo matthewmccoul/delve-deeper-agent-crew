@@ -1,0 +1,15 @@
+[T008-sw-hand-6] agent=development-software-engineer exit=0 error=False turns=58 cost_usd=0.08578265000000002 staged=False permission_denials=2
+ is an incomplete script rather than a wrong one. The next script should use `TraceTypeQuery.ECC_VISIBILITY`.
+- The shopkeeper face and dress boxes may be off their targets in the open-sun picture, so those two readings are weak.
+- The automatic editor shot `shot_21-20-47.png` was not opened, so editor popups were not looked for.
+
+Ledger: `agent_design/tests/run_ledger.csv` has no row with prefix `T008-sw-hand-6` at the time of my check (grep). I did not add one by hand.
+
+FACT-FINDERS: Development Systems Analyst - sw-hand-6 found that a sun trace from the hand says it is not in shade, which contradicts the sw-hand-5.1 analyst's shade inference; the trace has no control run yet. Please say whether a control run (one trace that must be blocked under a roof, one straight down that must hit the ground) is worth one more editor run before the shade question is closed.
+
+ISSUES:
+- Producer: decide whether to run the control trace and a DirectionalLight colour check (one editor run, cheap). Until then the shade question stays open; I have not recorded it as answered.
+- Producer: decide which of options a, b, c to build next. Not built in this job, as the brief said.
+- Owner: software engineer (me) for the next script: change the trace channel to `ECC_VISIBILITY` to clear the deprecation warning.
+- Producer/QA: open `shot_21-20-47.png` for editor popups, which this job did not check.
+- Producer: the ledger row for `T008-sw-hand-6` is missing; the Producer or launcher should write it.

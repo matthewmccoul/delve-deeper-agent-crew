@@ -1,0 +1,14 @@
+[T008-sys-talk-4] agent=development-systems-designer exit=0 error=False turns=45 cost_usd=0.04579842999999999 staged=False permission_denials=0
+y item in `talk-rules.md` had been reworded by mistake, and I restored it to its version 3 wording. Section 13 records the change.
+
+**ISSUES**
+- **Narrative Designer:** `work/T008/design/talk_lines.json` still says "Or turn back, and nobody follows." (about line 215) and "Nobody follows you down the road." (about line 218). These contradict the removal. I did not edit that file because the brief said nothing else.
+- **User (human coordinator):** decide the walk-away at the gate (cost and pursuit), and decide the loot-once count. Both are PROPOSAL until then.
+- **Software Engineer:** confirm the old talk function name (`TalkPassChancePct`), which is still not found in the copies searched.
+- **Critic:** the round-2 reject (`work/T008/critic/talk_round2.md`) needs a fresh look at version 4. Its boss turn-back finding is addressed, and so are the hostile clauses and the loot count.
+
+FACT-FINDERS: critic - Please check talk-rules.md version 4 against talk_round2.md. Is the walk-away removal complete, and do the hostile clauses now match the GDD (lines 264 and 275)? Why it matters: the round-2 reject blocks the talk rules from going forward.
+
+OUTPUTS: work/T008/design/talk-rules.md, work/T008/design/talk_rules.json, work/T008/design/talk-rules_v3.md, work/T008/design/talk_rules_v3.json, work/T008/design/day-rules.md
+
+ISSUES: see the list above (Narrative Designer: talk_lines.json; user: walk-away and loot count; Software Engineer: TalkPassChancePct; critic: re-review of version 4).

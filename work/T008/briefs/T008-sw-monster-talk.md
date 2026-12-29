@@ -1,0 +1,5 @@
+piece: negotiate
+
+Build `work/T008/design/negotiate-rules.md` and wire in `work/T008/design/monster_lines.json` (done-list items 5 and 6). Add the gods' negotiation bonus through `DDWatchers::CheckBonusFor`. The lines file has wiring notes (`how_to_wire`): follow them. Two things its writer found missing: the player must be able to choose which gift to give, gold included (today `FirstPackItem` gives the first thing in the pack, so the golem, who likes only gold, can never be pleased), and a hint needs a readable name in place of its raw id. Another lane may be building: make your edits in one go, build, and run it once.
+
+The done-list is `demo_done_list.md` in the crew folder. Decisions are the team's to make; put nothing back to the lead. Game: `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/`. Reference (study only): `/mnt/c/Users/matth/DelveDeeperTest_bake`. Rough is fine; the rule must work and no game rule is left out. When in doubt, lean on the fact-finders. Build it, have it looked at once by everyone who needs to look, and ask when you are unsure. Asking never means stopping. We are smarter together.

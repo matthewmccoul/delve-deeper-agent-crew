@@ -1,0 +1,14 @@
+[T008-style-shop-line] agent=development-style-guide exit=0 error=False turns=57 cost_usd=1.4100365999999998 staged=False permission_denials=0
+ds are the only kind that still surprise me."
+
+- **What works:** It is short, plain and a little wry. No sentence is over 20 words and the whole line is 26 words, with no modern slang and no exclamation mark. It sounds like a shopkeeper who cares about trade, and it is warm about rare goods, which is what the style guide asks for. It hints that he likes rare goods without giving away any number, standing or hidden rule, so all three of the guide's hard rules on hidden information pass.
+- **The only half-point lost:** The guide wants specific physical detail. "Something" and "rare goods" are abstract, and "shelves" is the only real object in the line. I listed two optional fixes in the report: name a concrete example of a rare item, and make "pay you fair" a little oilier. Neither is needed to approve it.
+- **How the score works out:** The colour, font, layout, material and animation categories don't apply to a line of text, so I dropped them. The two that remain were rescaled to 100: tone and voice scored 62.50 of 71.43, and hidden information scored 28.57 of 28.57.
+
+I didn't read the first review (`critic-shop-line.md`), since my role limits what I may read. I opened all 40 reference pictures as required, ran nothing in the editor and changed nothing in the game project.
+
+STATUS: built
+OUTPUTS: work/T008/reviews/style-shop-line.md
+ISSUES: None blocking. The polish suggestions are optional and belong to the narrative designer (development-narrative-designer).
+
+REVIEW: approve

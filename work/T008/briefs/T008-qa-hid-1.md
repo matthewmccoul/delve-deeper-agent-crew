@@ -1,0 +1,7 @@
+piece: hidden
+
+Show that a hidden place can be found by searching and says its own written line. The earlier runs used a warrior with WIS 9 and INT 9 (6% for each search) and pressed F every 2 seconds, while a search takes 3 seconds and presses during it do nothing: about 60 real searches, no find.
+
+Use `Tests/t008_hid_lines_test.py` as the start for a short test of this one thing. Make a thief with WIS and INT as high as the point buy allows (the chance is 20 + 5 for each WIS bonus + 4 for each INT bonus + 10 for a thief - 5 for hid_01, `rules.json` "search"). Write the chance in the results. Stand by hid_01 as that test does, press F once every 4 seconds, and stop at the first find or after 25 searches. PASS: the log says `hidden=hid_01 found=true`, the message box shows "A loose stone. A few coins rattle behind it." (one picture), the hero gets the search XP, and taking the stone gives 2 gold. If 25 searches at that chance find nothing, that is a fault: say so, with the log lines.
+
+One launch. No walking through the floor. Mend nothing in the game. Game: `/mnt/c/src/a8_freeform_unreal/DelveDeeperTest/`. Report: `work/T008/qa_report_qa-hid-1.md`; the test script goes in `Tests/t008_qa_hid_1_test.py`. When in doubt, lean on the fact-finders. Build it, have it looked at once by everyone who needs to look, and ask when you are unsure. Asking never means stopping. We are smarter together.

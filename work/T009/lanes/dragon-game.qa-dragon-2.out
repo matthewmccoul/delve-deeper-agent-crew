@@ -1,0 +1,17 @@
+note: the check of the agent files found something, and the run went on with .claude/agents: cross-set duplicate name 'development-producer': .claude/agents/development-producer.md and agent_design/development_candidates/development-producer.md differ; cross-set duplicate name 'development-qa-test-runner': .claude/agents/development-qa-test-runner.md and agent_design/development_candidates/development-qa-test-runner.md differ; cross-set duplicate name 'development-qa-test-writer': .claude/agents/development-qa-test-writer.md and agent_design/development_candidates/development-qa-test-wr
+[T009-qa-dragon-2] agent=development-qa-tester exit=0 error=False turns=8 cost_usd=0.5008576 staged=False permission_denials=0
+/film_006_09.jpg` a tall, thin orange-red plume rises from his open mouth, and you can see the rock through its edges. It starts in `film_006_08.jpg`, the frame before. It's easy to notice from a few metres back.
+- **The new run, played like a player** (`work/unreal_logs/hands/20261229T065911Z/`): the runner stood 250 cm away, within E reach, and told the joke through to the punchline without walking. Looking up 35 degrees from there showed only his wing, his back and the rock (`look_006.jpg`, `look_007.jpg`), so no fire was in view. A player that close has to look up further or step back to see it.
+- **Log:** no new errors, only the two known warnings.
+- **Answer:** yes, this is what we wanted. The dragon, the jokes and his place were passed in version 1.
+- **Best pictures of the fire, for the Style Guide Agent:** `work/unreal_logs/hands/20261229T065410Z/film_006_09.jpg`, then `film_006_08.jpg`.
+
+No test tools were changed.
+
+STATUS: built
+OUTPUTS: work/T009/reviews/qa-dragon.md, work/T009/briefs/qa-run-dragon-fire-look.md
+ISSUES:
+- Software Engineer, optional: a player standing close beside the dragon can't see his head, so the fire happens out of view. Having him turn toward the player while he talks, or a slightly longer E reach, would put the fire in front of them. This is not a defect.
+- Producer: version 1 wrongly said there was no fire. The fire was in `film_006_09.jpg` from that run, and the version 2 entry at the top of the review file corrects this.
+
+REVIEW: approve

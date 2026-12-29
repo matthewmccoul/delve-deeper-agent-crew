@@ -1,0 +1,12 @@
+[T008-sw-outline] agent=development-software-engineer exit=0 error=False turns=88 cost_usd=0.11158538 staged=False permission_denials=4
+ uses `DDSceneDoor`.
+
+**Needed from the Producer:** approval for `orchestration/turns.sh`, `unreal_build.sh` and `unreal_test.sh` in this session. Reviewers for style guide U2 and QA are requested in the report.
+
+FACT-FINDERS: CTP - Should the Torch amber target outline (style guide U2) also cover monsters in reach and a target seen through a wall, and which of those is a rule rather than an implementation choice? The current build covers only the focus, which excludes monsters and sees through walls.
+
+Report: `work/T008/software_report_sw-outline.md`. Outputs, confirmed with `ls`/Glob: that report, `Tests/dd_outline.py`, and the edited `DDDemoHUD.cpp`, `DDTraps.cpp`, `DDTraps.h`.
+
+STATUS: blocked
+OUTPUTS: work/T008/software_report_sw-outline.md; /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Tests/dd_outline.py; /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/DDDemoHUD.cpp; /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/DDTraps.cpp; /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/DDTraps.h
+ISSUES: Build and test blocked: `orchestration/turns.sh` refused with "requires approval" (Producer, to approve the three Unreal scripts for this session). Monsters in reach not covered (Producer, for the user's decision on U2). Focus sees through walls (Producer, for a Systems Designer rule). ADDFloorDoor not declared in Source; door test uses DDSceneDoor (World Designer/Producer). Reviewers for U2 and QA requested (Producer).

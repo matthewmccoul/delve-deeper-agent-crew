@@ -1,0 +1,15 @@
+[T008-sw-small-gaps] agent=development-software-engineer exit=0 error=False turns=173 cost_usd=0.26545385000000016 staged=False permission_denials=2
+d twice by mistake; both finished and nothing compiled twice.
+- Run: finished, exit 0, 28 result rows. The editor log has one old driver warning and no new errors.
+- I did not touch the combat or spell files, the mana numbers, or the debug god-act file.
+- I added a test-only hook to set a god's loot bias. It is not in shipping builds and is not a player feature.
+
+**Open items**
+- Creation labels clip in the picture ("Neutra", "Female"). Polish; left for later per the lead's note.
+- Item 2's design and item 3's test are still open. The full report is in `work/T008/software_report_sw-small-gaps.md`.
+
+FACT-FINDERS: design team - Please check the chest bias rule for item 2. Positive bias raises gold by bias percent and gives a bias percent chance of one extra draw; negative bias lowers the same way; neutral (0) skips the extra roll, so neutral matches the old code. I chose this myself, and it changes how often a chest gives an extra item, so it should be reviewed.
+
+STATUS: built
+OUTPUTS: `Tests/t008_sw_small_gaps_test.py`; `work/T008/software_report_sw-small-gaps.md`; `work/unreal_logs/build_20261227T162656Z.log`; `work/unreal_logs/test_t008_sw_small_gaps_test_20261227T163130Z.log`; `Saved/Screenshots/T008/t008_sw_small_gaps_test_results.txt`
+ISSUES: item 3 (trap-kill XP) not tested, owner Producer to schedule; item 2 chest bias design needs the design team's review (FACT-FINDERS line above); creation label clipping is polish for later, owner Software Engineer; nothing committed.

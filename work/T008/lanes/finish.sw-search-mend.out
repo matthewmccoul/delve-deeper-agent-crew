@@ -1,0 +1,12 @@
+[T008-sw-search-mend] agent=development-software-engineer exit=0 error=False turns=122 cost_usd=0.16572712000000003 staged=False permission_denials=4
+us 0), so the non-zero case is not run.
+- **Roll log line:** I added `via=` and `character=` to the `DDEVENT search` line. The brief's example format did not have them.
+
+**Issues:**
+- **Director feed after load:** the "Demo: Floor 1..." line survives a load. The brief leaves the Director's feed alone, so this is a design question for the team, not a change I made. I have filed a FACT-FINDERS line for the Critical Thinking Pipeline.
+- **Minimap warnings:** the editor log shows two "minimap footprints overlap" warnings (foreman_office / puzzle_clue_site and smelter_hall / puzzle_controls_site). They come from minimap code I did not change, and I did not check whether they predate this run. Owner: World Designer or the minimap owner.
+- **Test script:** the search-2 row repeats search-1 log lines and cuts one line short. The chance check still holds; the script's log offset needs a fix before a later run.
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-search-mend.md; work/unreal_logs/shots/test_t008_sw_search_mend_test_20261227T123634Z/t008_sw_search_mend_results.txt; work/unreal_logs/test_t008_sw_search_mend_test_20261227T123634Z.log; work/unreal_logs/build_20261227T122813Z.log
+ISSUES: Director feed clear-on-load decision (Producer, to take to the lead; FACT-FINDERS line in the report). Minimap footprint overlap warnings (World Designer or minimap owner). No loot pile in this level, so loot pickup is untested (QA). Test script log-offset fix (software engineer, later run).

@@ -1,0 +1,8 @@
+n5.md web ok 5 turns 33175 tokens $0.0278
+n6.md web ok 6 turns 42197 tokens $0.0273
+n7.md web ok 6 turns 44049 tokens $0.0273
+n4.md web ok 5 turns 39975 tokens $0.0274
+n2.md data ok 10 turns 178020 tokens $0.0133
+n3.md data ok 10 turns 148258 tokens $0.0112
+n1.md data ok 14 turns 262829 tokens $0.0134
+report.md data ok 14 turns 98425 tokens $0.0093

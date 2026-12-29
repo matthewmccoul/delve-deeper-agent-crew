@@ -1,0 +1,14 @@
+[T008-qa-hidden-doors] agent=development-qa-tester exit=0 error=False turns=117 cost_usd=5.574186399999999 staged=False permission_denials=2
+e the wall, so I am not reporting this as a "black gap" in the game.
+- **The doors after finding and loading:** in the e54 and e09 pictures you can see the selection box and the prompt, but the camera is too close to see a frame or door.
+
+The run didn't crash, so the brief doesn't allow a second run, and I didn't do one. The review has the door table and full details.
+
+STATUS: needs-revision
+OUTPUTS: work/T008/reviews/qa-hidden-doors.md; /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Tests/t008_qa_hidden_doors_test.py (the run's log, results and pictures are listed in the review)
+ISSUES:
+- (Producer → next QA brief) Allow one more run of the same script with the placement fixed: put the hero in the open middle of the room or corridor first, then move him toward the door, instead of teleporting him to 120 cm. Still owed: the hero being stopped by W, walking through after opening, the 250 cm pictures (including the seven black ones), and a frame visible after finding and after loading.
+- (Producer → Software Engineer, low priority) If the views near e54 side B, e131, e133 side B and e148 are still black at 250 cm with the torch lit, it is a lighting question for those corridors.
+- (Producer) Running the Python compile check may have left a harmless `Tests/__pycache__` folder.
+
+REVIEW: reject - find, open and save/load pass, but my test pinned the hero inside the wall's collision, so "stops the hero", "walk through" and the plain-wall pictures from 250 cm were never really tested

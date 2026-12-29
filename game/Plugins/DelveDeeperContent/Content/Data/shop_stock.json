@@ -1,0 +1,26 @@
+{
+  "status": "PROPOSAL",
+  "version": 1,
+  "task": "T007",
+  "author": "development-systems-designer",
+  "note": "Stock at the start of each Game, one entry per item id. Quantity: 3 for prices up to 5 gold, 2 for 6 to 9 gold, 1 for 10 and up. No restock. Items the player sells join this stock at the sell price, capped at 24 gold (see rules.json shop). The unlit torch barrel is the one exception: 12 torches, which a player may take but which does not run out in this demo (PROPOSAL, to confirm).",
+  "stock": [
+    {"id": "wpn_knife", "qty": 3, "price": 3},
+    {"id": "wpn_hatchet", "qty": 2, "price": 6},
+    {"id": "wpn_sword", "qty": 1, "price": 14},
+    {"id": "wpn_staff", "qty": 1, "price": 10},
+    {"id": "torch_dark", "qty": 12, "price": 2},
+    {"id": "shd_plank", "qty": 3, "price": 4},
+    {"id": "shd_round", "qty": 2, "price": 9},
+    {"id": "shd_dwarf", "qty": 1, "price": 22},
+    {"id": "hlm_cap", "qty": 3, "price": 2},
+    {"id": "hlm_iron", "qty": 2, "price": 8},
+    {"id": "hlm_dwarf", "qty": 1, "price": 20},
+    {"id": "arm_padded", "qty": 3, "price": 5},
+    {"id": "arm_leather", "qty": 1, "price": 10},
+    {"id": "arm_mail", "qty": 1, "price": 18},
+    {"id": "con_potion", "qty": 3, "price": 3},
+    {"id": "con_crystal", "qty": 3, "price": 4},
+    {"id": "con_key", "qty": 2, "price": 6}
+  ]
+}

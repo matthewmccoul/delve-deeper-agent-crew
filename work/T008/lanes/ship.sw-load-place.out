@@ -1,0 +1,19 @@
+[T008-sw-load-place] agent=development-software-engineer exit=0 error=False turns=183 cost_usd=0.30060751000000013 staged=False permission_denials=7
+rt_sw-load-place.md`, status `needs-revision`.
+
+**Not done**
+- Steps 2 and 4 have not been run.
+- The dungeon picture after load does not exist yet; the one saved shows the town.
+- The packaged pictures in `/mnt/c/src/a8_package/shots/load_fault_1231/` have not been viewed.
+- I did not edit `DDTestInput.cpp`; it belongs to the test-tools task.
+
+**Next**
+- Decide on the list-row click fix: a small scoped edit to the size check in `DDTestInput.cpp`, or a test-side route. Then rerun step 1 and read the editor log for "took the button" versus "rejected".
+
+FACT-FINDERS: CTP - Why does the first start-page arrival leave its timer pending, so the stale arrival can overwrite a loaded hero? The mend stops the symptom; the cause should be understood before the fix is relied on.
+
+FACT-FINDERS: test-tools owner (not a fact-finder) - `DDTestInput.cpp:362` rejects all save-list "Load autosave" buttons as zero tick geometry. This blocks every list-row click on the start page, so it needs a fix before the load can be proven.
+
+STATUS: needs-revision
+OUTPUTS: work/T008/software_report_sw-load-place.md; Source/DelveDeeperTest/DDDemoGameMode.cpp; Tests/t008_qa_start_fixtures.py; Tests/t008_qa_start_load_dungeon_test.py; Tests/t008_qa_start_load_town_test.py; Tests/t008_qa_start_newgame_test.py
+ISSUES: (1) FACT-FINDERS: CTP, as above. (2) Test-tools owner: `DDTestInput.cpp:362` zero-size rejection of list-row buttons. (3) Producer: the mend is unproven until (2) is fixed and steps 1, 2 and 4 run.

@@ -1,0 +1,11 @@
+{
+  "systems_runs": 1,
+  "failure_runs": 0,
+  "work_rows_at_systems": 2,
+  "failures_at_systems": 0,
+  "failures_at_failure": 0,
+  "stalls_reported": [],
+  "last_activity": 30113748,
+  "last_activity_ts": 1798486067.920585,
+  "quiet_checks": 0
+}

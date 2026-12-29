@@ -1,0 +1,6 @@
+[T008-sw-map-marks] agent=development-software-engineer exit=0 error=False turns=1 cost_usd=0.27354644 staged=False permission_denials=0
+The four-minute wait I started has finished, and nothing in my piece changed. The map-marks status stays as reported: needs-revision, with one more run needed after the `DropItem` fix.
+
+STATUS: needs-revision
+OUTPUTS: work/T008/software_report_sw-map-marks.md
+ISSUES: Producer: the decision on a second run after the store owner fixes `DropItem` (`DDGameStore_Play.cpp:902`) is still open, as reported above.

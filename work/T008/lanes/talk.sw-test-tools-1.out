@@ -1,0 +1,17 @@
+[T008-sw-test-tools-1] agent=development-software-engineer exit=0 error=False turns=108 cost_usd=0.2525183999999999 staged=False permission_denials=5
+141932Z.log` (EXECUTED).
+- Test: `work/unreal_logs/test_t008_qa_menu_4_test_20261227T142323Z.log`, with results in `work/unreal_logs/shots/test_t008_qa_menu_4_test_20261227T142323Z/` (EXECUTED).
+- Editor log: three warnings read (a TSR 16-bit VALU warning and two minimap footprint overlap warnings). None looks new from my code.
+
+**Not run:** the `beside:` and `nth:` selectors, and the old tests whose part-only click words now have several matches. Those tests are listed in the report.
+
+**ISSUES:**
+- Producer: ask sw-create-tidy-1 whether it changed the save page's backup or no-game text.
+- QA: decide whether the on-screen rows need a longer wait before they read the page.
+- Software Engineer (optional): the `GDdClickCommand` help string does not yet mention `beside:` and `nth:`.
+
+FACT-FINDERS: Systems Analyst - why the "no game, nothing to back up" text shows on screen in run 142323Z but not in the three earlier runs, though the game logs it in all of them. The answer decides whether the menu edits or this test-tools change moved the E1 and E2 on-screen rows.
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-test-tools-1.md; Source/DelveDeeperTest/DDTestInput.cpp; Tests/dd_moves.py (in /mnt/c/src/a8_freeform_unreal/DelveDeeperTest); work/unreal_logs/build_20261227T141932Z.log; work/unreal_logs/test_t008_qa_menu_4_test_20261227T142323Z.log; work/unreal_logs/shots/test_t008_qa_menu_4_test_20261227T142323Z/
+ISSUES: see the list above (owners: Producer, QA, Software Engineer).

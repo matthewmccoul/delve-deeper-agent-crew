@@ -1,0 +1,37 @@
+piece: hands
+
+# Systems Analyst - The light hero's hand (flat white texture times a factor) still reads cool beside the shopkeeper's pai
+
+Every time here is US Eastern. The names of run files use UTC, which is five hours ahead of Eastern.
+
+## What the crew needs to know, in its own words
+
+Systems Analyst - The light hero's hand (flat white texture times a factor) still reads cool beside the shopkeeper's painted skin in the same town light, after the 0.96 cap was removed and the code writes the correct colour. Please weigh the three options in section 6 of the report (give the hand the body skin texture, try roughness 0.9 on the skin, or accept) before anyone builds one. Evidence: the section 2 table and the section 4 pixel boxes.
+
+It was asked by the software engineer of a small team building Delve Deeper, a first-person dungeon game in Unreal Engine 5.8, when the job sw-hand-5 ended at Dec 26, 9:05 PM.
+
+## What it is for
+
+The answer goes into the next brief for this piece of the game. Say what is known and from where, what is only likely, and what nobody could find out.
+
+## Files to read
+
+- The brief of the job that asked: /home/matth/ELVTR-AI-Dev-Course/crew/a8_freeform/work/T008/briefs/T008-sw-hand-5.md
+- Its whole reply: /home/matth/ELVTR-AI-Dev-Course/crew/a8_freeform/agent_design/tests/logs/T008-sw-hand-5__20261227T000127Z.json
+- The game design document: /home/matth/ELVTR-AI-Dev-Course/crew/a8_freeform/08_Final_GDD_Extracted.txt
+- The game's code: /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/
+
+## What has been tried on this piece (hands)
+
+- Dec 25, 11:50 AM, sw-town-rooms: blocked. Its reply: /home/matth/ELVTR-AI-Dev-Course/crew/a8_freeform/agent_design/tests/logs/T008-sw-town-rooms__20261225T155326Z.json
+- Dec 25, 1:50 PM, sw-hand-cold-2: blocked. Its reply: /home/matth/ELVTR-AI-Dev-Course/crew/a8_freeform/agent_design/tests/logs/T008-sw-hand-cold-2__20261225T165011Z.json
+- Dec 25, 1:52 PM, inquiry-systems-sw-hand-cold-2-1: done. Its reply: /home/matth/ELVTR-AI-Dev-Course/crew/a8_freeform/agent_design/tests/logs/T008-inquiry-systems-sw-hand-cold-2-1__20261225T185025Z.json
+- Dec 25, 3:53 PM, sw-hand-cold-3: needs-revision. Its reply: /home/matth/ELVTR-AI-Dev-Course/crew/a8_freeform/agent_design/tests/logs/T008-sw-hand-cold-3__20261225T185458Z.json
+- Dec 25, 3:56 PM, inquiry-systems-sw-hand-cold-3-1: done. Its reply: /home/matth/ELVTR-AI-Dev-Course/crew/a8_freeform/agent_design/tests/logs/T008-inquiry-systems-sw-hand-cold-3-1__20261225T205422Z.json
+- Dec 25, 5:02 PM, sw-hand-cold-4: built. Its reply: /home/matth/ELVTR-AI-Dev-Course/crew/a8_freeform/agent_design/tests/logs/T008-sw-hand-cold-4__20261225T205647Z.json
+- Dec 25, 5:50 PM, style-hands-2: rejected: Ada's hands are still a cold near-white glove (P5, M5), the blade has a bright polished edge (M3), the hands are unweathered (M4), and the mine light cannot yet be judged (M2); score 71.9, revise.. Its reply: /home/matth/ELVTR-AI-Dev-Course/crew/a8_freeform/agent_design/tests/logs/T008-style-hands-2__20261225T220959Z.json
+- Dec 25, 5:51 PM, inquiry-systems-sendback-8: done. Its reply: /home/matth/ELVTR-AI-Dev-Course/crew/a8_freeform/agent_design/tests/logs/T008-inquiry-systems-sendback-8__20261225T225003Z.json
+- Dec 25, 6:58 PM, sw-hand-5: stopped with no closing reply: the Producer: the week's tokens are at 98 percent; to be picked up on Wednesday, December 30, 6 PM Eastern. Its reply: /home/matth/ELVTR-AI-Dev-Course/crew/a8_freeform/agent_design/tests/logs/T008-sw-hand-5__20261225T225304Z.json
+- Dec 26, 8:22 AM, sw-hand-5: stopped with no closing reply. Its reply: /home/matth/ELVTR-AI-Dev-Course/crew/a8_freeform/agent_design/tests/logs/T008-sw-hand-5__20261226T131803Z.json
+- Dec 26, 5:16 PM, sw-hand-5: stopped with no closing reply. Its reply: /home/matth/ELVTR-AI-Dev-Course/crew/a8_freeform/agent_design/tests/logs/T008-sw-hand-5__20261226T220427Z.json
+- Dec 26, 9:05 PM, sw-hand-5: needs-revision. Its reply: /home/matth/ELVTR-AI-Dev-Course/crew/a8_freeform/agent_design/tests/logs/T008-sw-hand-5__20261227T000127Z.json

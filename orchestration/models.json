@@ -1,0 +1,51 @@
+{
+  "_comment": "Model per agent, read by orchestration/invoke_agent.sh for every run (passed as --model). Only the model differs between roles: the briefs, role files, allowed tools, effort level and caps are the same for all.",
+  "_default": "haiku",
+  "_efforts_comment": "Effort per agent, read by orchestration/invoke_agent.sh (exported as CLAUDE_CODE_EFFORT_LEVEL for that agent's run). A consultation always runs at medium, and an inquiry at DD_INQUIRY_EFFORT (default medium).",
+  "_efforts": {
+    "development-producer": "high",
+    "development-qa-tester": "high",
+    "development-critic": "high",
+    "development-software-engineer": "high",
+    "development-style-guide": "high",
+    "development-systems-designer": "medium",
+    "development-world-designer": "medium",
+    "development-narrative-designer": "medium",
+    "development-ui-ux-designer": "medium",
+    "development-coder": "medium",
+    "development-qa-test-writer": "medium",
+    "development-qa-test-runner": "medium",
+    "development-ai-integration-engineer": "medium",
+    "development-asset-curator": "medium",
+    "development-asset-scout": "medium"
+  },
+  "development-producer": "haiku",
+  "development-qa-tester": "opus",
+  "development-qa-test-writer": "haiku",
+  "development-qa-test-runner": "haiku",
+  "development-critic": "opus",
+  "development-development-systems-analyst": "opus",
+  "development-systems-designer": "opus",
+  "development-world-designer": "opus",
+  "development-narrative-designer": "opus",
+  "development-ui-ux-designer": "opus",
+  "development-software-engineer": "opus",
+  "development-coder": "haiku",
+  "development-inquiry-helper": "haiku",
+  "development-ai-integration-engineer": "opus",
+  "development-asset-curator": "opus",
+  "development-asset-scout": "opus",
+  "_price_lookup": {
+    "sonnet": {
+      "anthropic": "Claude Sonnet 5.5",
+      "vercel": "anthropic/claude-sonnet-5.5"
+    },
+    "haiku": {
+      "anthropic": "Claude Haiku 5.5",
+      "vercel": "anthropic/claude-haiku-5.5"
+    }
+  },
+  "development-style-guide": "opus",
+  "development-failure-analyst": "opus",
+  "development-status-checker": "haiku"
+}

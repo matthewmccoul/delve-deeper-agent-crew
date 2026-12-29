@@ -1,0 +1,6 @@
+Demo_Homestretch_review #2, mission 1: Town, from first screen to the dungeon door
+team: squad
+Find out: for every GDD element of town, whether it is in the code and data **and reachable by the player**, with file:line for each. The elements are character creation (4 races with minimums and maximums, 3 alignments, point-buy, class requirements, one class at creation), shop buy and sell, haggle once a day, healer for afflictions, revival with its Constitution-loss and permadeath chances, seer, Hobb Teague's coin and rumours, and the Mysterious Figure's tasks and rare reward. Report each as present, partial (with what is missing) or absent. Also check whether a first player with no saved game can make a valid character without knowing a hidden rule.
+Make: a table of element → status → evidence → the smallest piece of work that would put it in.
+
+"In" means that a player can do it or meet it from the game's own screens and keys, not only that the code exists. Follow a rule through every file you are given before you call it absent. If you think that its code lies in a file you were not given, say "not in the files given" and name the file; do not say absent. Rough is fine, a rule left out is not. Leave looks and polish out of the table: one short list at the end. Times in records are US Eastern unless marked UTC, which is five hours ahead.

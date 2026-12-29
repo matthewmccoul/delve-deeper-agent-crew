@@ -1,0 +1,11 @@
+[T008-curator-torch-tone] agent=development-asset-curator exit=0 error=False turns=19 cost_usd=0.641688 staged=False permission_denials=3
+mmand requires approval", both in the background and in the foreground. This is a setup issue, not a fault in the sound. The importer `Tests/t008_import_torch_tone.py` is written and ready. It imports this one file into `/Game/T008/Sounds`, turns looping on, writes `t008_import_torch_tone_result.txt` and tags its log lines `[T008TORCH]`.
+- No game code and no gain were changed.
+- Nobody has listened to the result. That is a review step for the lead.
+
+STATUS: built
+OUTPUTS: work/T008/assets/sounds/original_snd_torch_crackle_loop.wav, work/T008/assets/sounds/snd_torch_crackle_loop.wav, work/T008/assets/sounds/soften_torch.py, work/T008/assets/sounds/soften_torch.log, work/T008/assets/sounds/sounds.md, C:\src\a8_freeform_unreal\DelveDeeperTest\Tests\t008_import_torch_tone.py (all checked: the five sound-folder files with ls, the importer with Glob)
+ISSUES:
+- Producer: please run `orchestration/unreal_test.sh t008_import_torch_tone.py`, or have the Software Engineer run it. The Asset Curator role isn't allowed to run that command. Until the import runs, the game keeps playing the old, harsher torch sound.
+- Producer / lead: running `make_sounds.py` again rewrites the torch sound at its old brightness. Run `soften_torch.py` after it, and delete the `original_` copy first if the torch sound itself was changed. This is noted in `sounds.md`.
+- Lead: the change is 2.5 dB from 4 kHz up and is waiting to be heard. If it still sounds too harsh, a `CUT_GAIN` of 0.5 would give about -6 dB.

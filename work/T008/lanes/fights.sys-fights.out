@@ -1,0 +1,13 @@
+T008-sys-fights is waiting its turn. This hour (1:50 PM to 2:50 PM Eastern): 47.3 of 58.1 million tokens (81% of the hour's budget). 5-hour window: 268.5 of about 291 million (92%), resets 3:50 PM. PAST 90%: 81.0 minutes between steps and 81 between checks, worked out again all the time to end at 99% at 3:50 PM. Since 90%: the chat 3.3 million, the crew 3.5.
+[T008-sys-fights] agent=development-systems-designer exit=0 error=False turns=38 cost_usd=0.08263180000000002 staged=False permission_denials=1
+g them into a "dangerous" band would make a single crawler too easy. The choice between keeping them lethal, placing them differently, or raising starting HP is for the user. I have not recorded a decision.
+- **Golem and boss:** no number change. A level-3 warrior with hatchet and leather beats one golem about 93% of the time. Two golems are about 6%. The boss is about 1% for that hero, so it stays a later-level fight.
+- **Rooms near the entrance:** the entry hall is empty. Two doors out are the mess hall (two crawlers) and the collapsed gallery (two golems). The golem pair is at the same depth as the crawler pair, so I recommend moving it deeper, to a room four or more doors in, or leaving one golem at the gallery.
+
+**Assumptions**
+- The test warrior is modelled as STR 12, DEX 10, CON 9 (13 HP), since the brief does not give its stats.
+- The sims use the DDRules.cpp formulas, with monsters counted as level 1 and the hero standing still with no block.
+
+STATUS: built
+OUTPUTS: work/T008/design/fights.md
+ISSUES: (1) The two-crawler target is not reached by numbers. The user must choose between keeping them lethal, placing them differently, or raising starting HP. Owner: Producer, to ask the user. (2) Move the golem pair out of collapsed_gallery, or keep one golem there. Owner: World Designer (dungeon_layout.json), with the Systems Designer confirming. (3) Mage firebolt odds depend on the 3-cast mana pool; check in Unreal. Owner: QA Tester. Unreal check: NOT RUN - Unreal missing.

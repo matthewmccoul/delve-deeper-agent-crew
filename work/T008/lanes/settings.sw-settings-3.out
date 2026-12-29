@@ -1,0 +1,13 @@
+[T008-sw-settings-3] agent=development-software-engineer exit=0 error=False turns=55 cost_usd=0.05671719000000001 staged=False permission_denials=1
+ed (`work/unreal_logs/build_20261227T235600Z.log`, EXIT=0). It recompiled `DDMenuCreate.cpp` and linked the DLL. The log has no `warning C` lines and no C4458. I could not list the DLL timestamp, because the sandbox blocks paths outside the crew folder. The link step in this run is my evidence that the DLL is fresh.
+
+**Report:** I appended a Round 3 section to `work/T008/software_report_sw-settings.md`. I ran no editor test, as the brief asked.
+
+**Files confirmed with `ls`:** `work/T008/software_report_sw-settings.md` and `work/unreal_logs/build_20261227T235600Z.log`. The project file is outside what the sandbox lets me list, so I could not confirm it that way. The build compiled it.
+
+STATUS: built (round 3 of T008-sw-settings; no editor test, so not seen-working)
+OUTPUTS: work/T008/software_report_sw-settings.md; work/unreal_logs/build_20261227T235600Z.log; Source/DelveDeeperTest/DDMenuCreate.cpp (project copy at C:\src\a8_freeform_unreal\DelveDeeperTest)
+ISSUES:
+- Producer: package the Shipping build with `orchestration/unreal_package.sh` to confirm the link. The editor build is Development and cannot show a Shipping link failure.
+- Producer: a live creation page (not parked) closed through `Close()` without `CloseCreation` still leaves its preview in the world. The brief covers parked forms only, so I did not change this. Decide whether it needs a brief.
+- Round 2 items still open: Medium vs Epic comparison; packaged-build checks for VSync and sg keys; TSR driver advisory.

@@ -1,0 +1,13 @@
+T008-sw-locks-2 is waiting its turn. This hour (9:03 PM to 10:03 PM Eastern): $13.55 of $15.00. 5-hour window: $56.47 of $75.00 (75%), resets 10:03 PM. CRAWLING until 10:03 PM, 2 minutes between steps.
+[T008-sw-locks-2] agent=development-software-engineer exit=0 error=False turns=81 cost_usd=0.13234075000000003 staged=False permission_denials=3
+DOUT hits remain). The build succeeded, with `DDDemoCharacter.cpp` and `DDDemoDirector.cpp` recompiled and no error lines.
+
+Evidence is EXECUTED for the build and run 2, STATIC for the code edits, and SIMULATED for the diagnoses. Nothing is QA-tested.
+
+Fixing the two remaining faults needs another readout run, which the brief does not allow. That is a decision for the Producer.
+
+FACT-FINDERS: Development Systems Analyst - sw-locks-2 used both allowed test runs. The e13 link fix did not make the stuck door break, and E at chest_03 gives no refusal or pick message even with the hero inside room_1_7 (901, 5307). Please advise what to check next within one more run's budget: the chest focus path (DDDemoInteractable/DDChest focus gating) and whether e13 focuses after the link fix.
+
+STATUS: needs-revision
+OUTPUTS: work/T008/software_report_sw-locks-2.md; Source/DelveDeeperTest/DDDemoDirector.cpp (e13 LinkedDoor link, STATIC); Source/DelveDeeperTest/DDDemoCharacter.cpp (readout removed); Tests/t008_locks_test.py (stand_inside_room added)
+ISSUES: (1) e13 stuck door still does not break after the link fix; owner: development-software-engineer with the Systems Analyst. (2) chest_03 E gives no refusal or pick message with the hero inside the room; cause unknown; owner: development-software-engineer with the Systems Analyst. (3) Both need a readout run beyond this brief's two-run limit; the Producer to decide a new brief. (4) Build and test results are run evidence only, not QA-verified.

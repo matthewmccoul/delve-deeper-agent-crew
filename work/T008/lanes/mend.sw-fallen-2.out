@@ -1,0 +1,14 @@
+[T008-sw-fallen-2] agent=development-software-engineer exit=0 error=False turns=223 cost_usd=0.35433757999999976 staged=False permission_denials=8
+/Content/Data/words.json; Tests/t008_fallen_test.py
+
+ISSUES:
+- Death-page buttons not verified and `death_page.png` not replaced. Owner: Producer (approve one focused shot run), then software engineer.
+- The Wait click missed the button (editor log 17:28:55). Owner: software engineer, after the shot.
+- After a Wait whose page is not closed, the hero is in town but the map stays in the dungeon. Escape closes the page without placing the hero. Owner: software engineer, with the Producer's decision on the close path (`DDMenu.cpp` is shared).
+- Partial payment: the brief and the user's ruling conflict. Owner: Producer.
+- Stranded case: a dead, broke hero's body waits until a living character with gold exists. Owner: Producer and game designer.
+- Door check not in the fallen test: NOT RUN. Owner: Producer.
+- Temporary T007 probes still in `DDMenuShop.cpp`. Owner: software engineer, after verification.
+
+FACT-FINDERS: research - Why can a button found in the widget tree be missing from the hit-test path under the pointer, for a widget added with `AddViewportWidgetContent` during PIE? The test's click helper reports "clicked" even when the button is not in the path, so we need the causes to check.
+FACT-FINDERS: critical-thinking - Is it acceptable that a Wait whose page never closes leaves the map and the hero's place out of step? Who sees it, what happens on Escape, and what happens if the player never clicks Continue? We need the question nobody has asked yet before choosing a fix.

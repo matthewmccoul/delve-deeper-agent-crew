@@ -1,0 +1,12 @@
+T008-sw-map-marks-3 is waiting its turn. This hour (8:03 PM to 9:03 PM Eastern): $10.13 of $15.00. 5-hour window: $40.52 of $75.00 (54%), resets 10:03 PM. CRAWLING until 9:03 PM, 2 minutes between steps.
+[T008-sw-map-marks-3] agent=development-software-engineer exit=0 error=False turns=5 cost_usd=0.08329107000000002 staged=False permission_denials=0
+rm_unreal/DelveDeeperTest/Tests/t008_minimap_test.py` (beside_chest step; two-squares positioning still broken)
+- `/home/matth/ELVTR-AI-Dev-Course/crew/a8_freeform/work/T008/software_report_sw-map-marks-3.md`
+- `/home/matth/ELVTR-AI-Dev-Course/crew/a8_freeform/work/unreal_logs/shots/test_t008_minimap_test_20261227T022557Z/` (pictures and result)
+
+ISSUES:
+- Producer - re-task a new Software Engineer piece with: (a) the fallback, drawing known chests after `DrawArrow` so the chest shows over the hero on its square, or a stronger test of the arrow size; (b) fix the squares-2 step (a direction with floor at 1 and 2 squares, and a 1.5 s settle check); (c) one more build and run, with the chest picture read by eye. This is a new run beyond this job's two-run limit, so it needs your decision.
+- FACT-FINDERS: Development Systems Analyst - the arrow was shrunk (0.7 to 0.4) and the chest still looks hidden on the hero's square. Should the chest be drawn over the arrow instead (which changes the draw order the DrawArrow comment sets on purpose), and does the small-map arrow shrink matter? The sw-map-marks-2 Analyst answer is not on disk.
+- UX Designer - confirm ColPanel alpha (1.0 vs 0.92) and the small-map fog colour.
+- Narrative Designer - confirm "Way down".
+- Producer - run 1 and run 2 editor-log warnings (TSR 16-bit VALU, two minimap footprint overlaps, CharacterMovement max iterations) are new to the record; the footprint overlaps concern other glyphs and are not from this change.

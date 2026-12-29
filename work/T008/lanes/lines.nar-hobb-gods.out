@@ -1,0 +1,16 @@
+[T008-nar-hobb-gods] agent=development-narrative-designer exit=0 error=False turns=18 cost_usd=0.8565714000000001 staged=False permission_denials=0
+very line is talk he has heard ("Word is", "They say", "Folk say"). He never reads cards or claims to have seen a god.
+- The lines carry no numbers, no stage names and no exclamation marks.
+- Both of the GDD's example phrasings are used: "I'll bet Brannoc curses your name", and the line about checking under the bed, given to Vauthe at hostile.
+- Brannoc is "he", Vauthe is "it", and Quill gets no pronoun, as in the gods' own descriptions.
+- Hobb is loosely Good, so he is uneasy when Vauthe likes the hero.
+- No line links Vauthe to the Mysterious Figure.
+
+**What I checked.** A Python script confirmed that every list has three lines, `{god_name}` is the only blank, no line opens with a blank, and no line holds a digit, an exclamation mark or a stage word. I printed the first line of each list with the name filled in and read them; the other 30 I only read in the file, without the name filled.
+
+STATUS: built
+OUTPUTS: work/T008/design/hobb_god_lines.json
+ISSUES:
+- Software Engineer (through the Producer): no game code fills `{god_name}` yet. Wire it from the file's list of short names, or add a `short_name` to `gods.*` in `watcher_lines.json`. It should be the short name, not `gods.*.name`.
+- Systems Designer: how often Hobb gives a god rumour instead of a place one, and whether a wrong rumour borrows a line from another standing, belong to the rumour rule. The file only suggests borrowing; it doesn't decide it.
+- Human review: the lines are a proposal, and so are the gods' names.

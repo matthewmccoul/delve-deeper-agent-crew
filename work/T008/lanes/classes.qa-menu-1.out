@@ -1,0 +1,17 @@
+[T008-qa-menu-1] agent=development-qa-tester exit=0 error=False turns=97 cost_usd=5.061931 staged=False permission_denials=1
+).
+
+**Findings in the report**
+- **F1: there is no healer page.** The GDD asks for a healer, not a page, so this is a design question rather than a broken rule.
+- **F2: after death there is no way to the restore button.** The GDD says backups are mainly for recovering from catastrophic glitches, and being stuck after a glitch death is exactly that case. I did not try whether switching to another character gets you to the page.
+
+The editor log had one graphics driver warning and nothing from the game. I looked at the pictures and saw no popups. I mended nothing in the game.
+
+STATUS: built
+OUTPUTS: work/T008/qa_report_qa-menu-1.md; /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Tests/t008_qa_menu_1_test.py (my test script; the brief named no path for it, so I put it in Tests/ beside the others)
+ISSUES:
+- F1, no healer page: UI/UX Designer, via the Producer.
+- F2, no restore route from the death page: UI/UX Designer, then Software Engineer, via the Producer.
+- The test script's path was not named in the brief (Producer).
+- The pictures are in the shared folder `Saved/Screenshots/T008/`, where a later run can overwrite them. Copy them into the run folder if they are to be kept (Producer).
+- FACT-FINDERS: CTP - should a dead hero be able to reach "Restore backup" from the death page? The GDD says backups are for recovering from catastrophic glitches but are "deliberately clunky to access", and right now the death page offers only Wait and Switch, which matters for done-list row 10.

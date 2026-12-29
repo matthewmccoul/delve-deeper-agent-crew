@@ -1,0 +1,16 @@
+[T008-sw-talk-box-2] agent=development-software-engineer exit=0 error=False turns=90 cost_usd=0.1493994600000001 staged=False permission_denials=3
+p` compiled and linked, `Result: Succeeded`, EXIT=0 (`work/unreal_logs/build_20261227T100233Z.log`). The log has no C4458 or warning lines. I also started a second build by mistake while the first was running; it recompiled four unrelated files and also succeeded (`build_20261227T100601Z.log`). That was my error, and it did no harm, but I should have waited.
+- **Not done:** `bandit_trade_lines.json` is not in the game's Data folder, because the sandbox refused the copy. The code loads it once it is there. Please copy it byte for byte.
+- **Not filled:** `{gold_need}` is not exposed by `FDDTalkResult`, so the trade-short lines fall back to the plain words.
+- **Not wired:** the gold-gift path still passes 0 gold, so the no-gold sentence only appears on buy-type refusals.
+
+Report: `work/T008/software_report_sw-talk-box-2.md`
+
+OUTPUTS: `work/T008/software_report_sw-talk-box-2.md`; `Source/DelveDeeperTest/DDTalker.cpp` in the game project.
+
+ISSUES:
+- Producer: copy `work/T008/design/bandit_trade_lines.json` into the game's `Plugins/DelveDeeperContent/Content/Data/` (byte copy; the sandbox refused it).
+- Software Engineer, next piece: expose `GoldNeed` on `FDDTalkResult` so `{gold_need}` can fill, and wire the gift gold path.
+- FACT-FINDERS: narrative - confirm the blanks and spoken lines in `monster_lines.json` and `bandit_trade_lines.json`, especially the trade-short wording still missing `{gold_need}`, and whether the plain fallback words are acceptable until then.
+
+STATUS: built

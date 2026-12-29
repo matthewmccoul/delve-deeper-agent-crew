@@ -1,0 +1,17 @@
+[T008-sw-monster-talk-2] agent=development-software-engineer exit=0 error=False turns=129 cost_usd=0.24460476000000003 staged=False permission_denials=4
+ whether the binding drops the out parameters or the call failed.
+- Criterion 1 (1,000 tries with two heroes) was not run.
+
+I did not re-run, because the brief says run once. The fixes are listed in the report.
+
+**Not mine / for the Producer:** DDTalker should choose `trade_plus_gold` or `trade` from `GoldPaid`, since the store returns "trade" for both. The trade balance numbers are PROPOSAL values. The out-parameter question in defect C may affect DDTalker too.
+
+The editor log for this run shows only the known TSR 16-bit VALU warning. No new errors.
+
+STATUS: needs-revision (store code built; test script needs defects A–C fixed before a further run)
+OUTPUTS: work/T008/software_report_sw-monster-talk-2.md; Tests/t008_trade_rules_test.py (game project, DelveDeeperTest); DDTalk.cpp, DDTalk.h, DDGameStore.h (game project Source/DelveDeeperTest); results `Saved/Screenshots/T008/t008_trade_rules_test_results.txt`
+ISSUES:
+- Producer: send the DDTalker piece to pick `trade_plus_gold` or `trade` from `GoldPaid`, and to show `trade_short`.
+- Producer: one more editor run is needed after the script fixes (A, B, C); the brief said run once, so I stopped.
+- FACT-FINDERS: Systems Designer or Narrative - confirm the trade balance numbers (TradePay, Taste, incline +10) are playable once the talk box shows them; they are PROPOSAL values, not approved.
+- FACT-FINDERS: Systems Analyst - check how Python and Blueprint see the `TalkOffer` out parameters before DDTalker or the test relies on them.

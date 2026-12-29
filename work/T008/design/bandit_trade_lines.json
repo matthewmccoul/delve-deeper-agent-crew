@@ -1,0 +1,93 @@
+{
+  "file": "bandit_trade_lines.json",
+  "version": 1,
+  "task": "T008",
+  "piece": "negotiate",
+  "author_role": "development-narrative-designer",
+  "status": "PROPOSAL (team decision under the lead's Dec 27 note; awaiting review)",
+  "evidence": "STATIC (design files read). Parse, length and blank check EXECUTED with python3 (see report). NOT seen in game.",
+  "inputs_read": [
+    "work/T008/briefs/T008-nar-bandit-trade.md",
+    "work/T008/design/negotiate-rules.md v1 (inclinations: bandits inclined to trade/buy, not inclined to dungeon; bad failures; Trade)",
+    "work/T008/design/monster_lines.json v1 (key names, blanks, wiring notes; copied here)",
+    "work/T008/design/talk_lines.json v3 (bandit and boss voices)",
+    "work/T008/design/watcher_lines.json (bandit crew voice, deed phrases)",
+    "work/T008/design/talk_rules.json (bandit_faction likes gold, dislikes weapon; boss standing from the faction)",
+    "GDD: The faction, Boss Encounter, Negotiate, Negotiated loot"
+  ],
+  "how_to_wire": {
+    "for": "Software Engineer",
+    "lookup": "groups['bandit'] for any bandit crew member; groups['bandit_boss'] when the talker is the boss. These are the same group keys talk_lines.json v3 uses. If the code keys the crew another way, rename here; the lines do not change.",
+    "result_lines": "After TalkDo, look up result[Did.LineKind] with the same names as monster_lines.json: peace_no_bad, dungeon_no_bad, loot_no_bad, trade, trade_plus_gold, trade_short. trade_plus_gold is for W < P with gold paid; if no such kind is wired, use 'trade'.",
+    "refusal_lines": "When Trade is not possible, look up refuse[Why] with the same keys as monster_lines.json: not_in_stage, closed, nothing_to_sell, nothing_to_trade, pack_full, killed_by_you. Unknown key: fall back to TalkReasonText.",
+    "everything_else": "Greetings, peace/gift/dungeon/buy/loot mild lines and the boss's toll speech stay in talk_lines.json v3 (bandit, boss). This file only adds what negotiate-rules.md v1 adds.",
+    "choice_label": "The Trade button uses monster_lines.json choice_labels.trade ('Offer a trade'), shared by all talkers.",
+    "blanks": "Fill every {blank} from game state before showing. No line holds a number, price, item or place of its own.",
+    "detail_line": "Keep the existing plain detail line (standing, roll, xp, gold, item) under the spoken line.",
+    "length": "Every line is at most 110 characters before blanks are filled."
+  },
+  "blanks": {
+    "{hero}": "active adventurer's name (same blank as monster_lines.json; talk_lines.json v3 calls it {adventurer_name})",
+    "{item}": "item the crew offers (Did.ItemId display name)",
+    "{given_item}": "the pack item the hero offers in a trade (GivenItemId display name)",
+    "{gold_paid}": "gold the hero added in a trade (FDDTalkResult.GoldPaid, P - W)",
+    "{gold_need}": "gold a trade still needs on top of the item (P - W), for trade_short"
+  },
+  "groups": {
+    "bandit": {
+      "name": "Bandit crew",
+      "voice": "Crew talk: plain, quick, greedy, a little rough ('ye'). Grey, not cruel. Everything is business and the boss's book.",
+      "likes": ["gold"],
+      "dislikes": ["weapon"],
+      "tastes_text": "Loves gold, always. Has steel enough: weapons are worth little to the crew.",
+      "inclined_text": "Inclined to trade: the crew always has something to sell. Not inclined to talk about the mine.",
+      "result": {
+        "peace_no_bad": "\"Ye think we're soft, {hero}? That one goes in the book, and the boss reads the book.\"",
+        "dungeon_no_bad": "\"Sniffing after the crew's secrets? Get off our road, {hero}, before somebody bleeds.\"",
+        "loot_no_bad": "\"Our loot? Hand off it, {hero}.\" A knife comes out. \"The boss hears about this.\"",
+        "trade": "\"{given_item} for {item}. Done. No change given, mind; the crew doesn't make change.\"",
+        "trade_plus_gold": "\"{given_item} and {gold_paid} gold, and {item} is yours. Pleasure doing business.\"",
+        "trade_short": "\"{given_item}'s not enough. {gold_need} gold more, and ye haven't got it. No deal.\""
+      },
+      "refuse": {
+        "not_in_stage": "\"Trade? With you? Pay your respects first, {hero}, then we'll talk.\"",
+        "closed": "\"Not today, {hero}. Ye've spent your last word with the crew. Come back sweeter.\"",
+        "nothing_to_sell": "\"Stash is bare today. Nothing left to sell ye.\"",
+        "nothing_to_trade": "\"Turn out your pack all ye like. Nothing in there the crew wants.\"",
+        "pack_full": "\"Ye've no room for {item}, {hero}. Lighten up and come back.\"",
+        "killed_by_you": "\"Ye've crew blood on your boots, {hero}. Wipe it off before ye talk trade.\""
+      }
+    },
+    "bandit_boss": {
+      "name": "Bandit boss",
+      "voice": "Calm, dry, a merchant with a knife. 'Business is business.' Speaks for the crew; keeps the book.",
+      "likes": ["gold"],
+      "dislikes": ["weapon"],
+      "tastes_text": "Loves gold. Weapons he has plenty of, and he will tell you so.",
+      "inclined_text": "Inclined to trade: he would rather sell than fight. Not inclined to share what lies below.",
+      "result": {
+        "peace_no_bad": "\"You mistake me for a fool, {hero}. That costs. It goes in the book, in ink.\"",
+        "dungeon_no_bad": "\"What's below is mine to know. Ask again and you'll learn it the short way.\"",
+        "loot_no_bad": "\"Ask for my share again, {hero}, and the toll becomes your hand.\"",
+        "trade": "\"{given_item} for {item}. A fair swap. See? We can be civil.\"",
+        "trade_plus_gold": "\"{given_item}, and {gold_paid} gold to square it. {item} is yours. Business is business.\"",
+        "trade_short": "\"{given_item} falls {gold_need} gold short, and your purse can't close it. Come back richer.\""
+      },
+      "refuse": {
+        "not_in_stage": "\"I don't trade with strangers, {hero}. Earn the crew's good word first.\"",
+        "closed": "\"We're done talking for now, {hero}. My patience comes back slower than my coin.\"",
+        "nothing_to_sell": "\"Nothing for sale today. The crew's eaten through the stash.\"",
+        "nothing_to_trade": "\"I've looked at your pack, {hero}. There's nothing in it I'd swap for.\"",
+        "pack_full": "\"You can't carry {item}. Make room, then we'll deal.\"",
+        "killed_by_you": "\"You killed my people, {hero}. Prove you're worth more alive before we trade.\""
+      }
+    }
+  },
+  "notes": [
+    "Likes and dislikes are copied unchanged from talk_rules.json (bandit_faction gold/weapon). The boss's standing comes from the faction (bandit_boss_standing_source), so he shares its tastes.",
+    "Inclinations are from negotiate-rules.md v1 section 2: bandits (incl. boss) inclined to trade/buy, not inclined to dungeon.",
+    "Lines on a bad failure name the 'book' and the boss: negotiate-rules.md v1 records the deed offended:bandit on a bad failure, so the faction's daily assessment sees it.",
+    "killed_by_you lines are written so the door is not shut for good: the GDD says killing a few of the crew is not necessarily permanent if the hero later proves a useful partner. Whether Trade reopens after a bandit kill is a rule question (ISSUES).",
+    "The boss's name is still not set; no line here uses {boss_name}."
+  ]
+}

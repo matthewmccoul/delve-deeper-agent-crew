@@ -1,0 +1,13 @@
+[T008-nar-bandit-trade] agent=development-narrative-designer exit=0 error=False turns=15 cost_usd=0.6245588 staged=False permission_denials=0
+n and the crew's daily judgement sees it.
+- **No hard-coded values:** every item, price and gold amount is a blank the game fills in. The greetings, the ordinary failure lines and the boss's toll speech stay in `talk_lines.json` v3, as before.
+
+STATUS: built
+OUTPUTS: work/T008/design/bandit_trade_lines.json
+ISSUES:
+- Software Engineer: I keyed the groups `bandit` and `bandit_boss`, the same as `talk_lines.json` v3. I couldn't find the code that uses them, so I haven't confirmed these names; rename them in the file if the code uses others. The new refusal names `nothing_to_trade` and `killed_by_you` are also still proposals, as in `monster_lines.json`.
+- Systems Designer: under `negotiate-rules.md` §4, once a hero kills a group, that group won't trade with them again. For the bandits this goes against the GDD: killing a few of the crew "is not necessarily permanent if the adventurer later proves a useful partner." The bandits' "you killed us" lines are written to leave room for that, but the rule needs a way for trade to open again.
+- Systems Designer: the GDD says the boss's own favor counts in the crew's judgement, but the boss shares the crew's standing for now. Whether the boss gets a favor of his own is still open.
+- Producer and lead: the boss still has no name, so no line uses one.
+- `{hero}` here and `{adventurer_name}` in `talk_lines.json` mean the same thing. The engineer should fill both the same way.
+- QA: once these are wired in, check they appear in the talk box.

@@ -1,0 +1,311 @@
+{
+  "_format_version": 2,
+  "meta": {
+    "piece": "watchers",
+    "task": "T008",
+    "author": "development-ai-integration-engineer",
+    "status": "PROPOSAL",
+    "evidence": "STATIC",
+    "approval": "Not approved. Every number here is a PROPOSAL for the Systems Designer to confirm. Gods' identities and their action limits await the user's approval. The bandit boss's standing source is OPEN (see faction.open).",
+    "supersedes_for_hobb": "T007 work/T007/parts_in/DDWatchers.cpp stand-in uses the same rule for hobb; this file is the one table for all seven.",
+    "mind_setting": "stand_in",
+    "mind_setting_note": "'stand_in' uses DDJudgeStandIn (no key, no network). 'anthropic' is reserved for the Anthropic slot the user integrates later; until it is set up, the stand-in answers.",
+    "daily_rule_in_words": [
+      "Each watcher gets one report per day advance: its own deed counts for the active character since its last report, plus any standing terms listed for it.",
+      "Each deed adds its points times the count taken that night, with the count capped at max_per_night.",
+      "Standing terms (absence, alignment, linked NPC, boss standing) are added the same way, once per night.",
+      "The night's total move is clamped to -max_move_per_night .. +max_move_per_night (15).",
+      "New score = clamp(yesterday score + move, 0, 100). A failed or invalid answer keeps yesterday's score (day_rules.json)."
+    ],
+    "score": {
+      "start": 45,
+      "min": 0,
+      "max": 100,
+      "max_move_per_night": 15,
+      "bands": [
+        {"stage": "hostile",     "min": 0,  "max": 19,  "value": -2, "mood": "wary"},
+        {"stage": "threatening", "min": 20, "max": 39,  "value": -1, "mood": "cool"},
+        {"stage": "neutral",     "min": 40, "max": 59,  "value":  0, "mood": "neutral"},
+        {"stage": "friendly",    "min": 60, "max": 79,  "value":  1, "mood": "warm"},
+        {"stage": "allied",      "min": 80, "max": 100, "value":  2, "mood": "glad"}
+      ],
+      "mood_note": "PROPOSAL. Replaces the four-word choice list in T007 (warm, neutral, cool, wary) with five moods, one per band. The SE joins one list. Narrative confirms the words."
+    },
+    "absence_standing_term": {
+      "rule_in_words": "For each full 3 days since the watcher last saw the hero, the watcher loses 1 point, to at most 3 points in one night. A watcher that has seen the hero today has no absence term. Being away only fades good will back to the watcher's starting score, never below it (Producer, December 25).",
+      "per_days": 3,
+      "points_per_block": -1,
+      "cap_points": -3,
+      "status": "PROPOSAL (GDD: a one-day absence and a 30-day absence are both reported; magnitudes TBD)"
+    },
+    "alignment_standing_term": {
+      "rule_in_words": "A god gets its alignment term once a night: +1 when the hero's alignment matches the god's, -1 when it is opposed, 0 otherwise. Good opposes Evil; Neutral matches only Neutral.",
+      "status": "PROPOSAL (GDD: alignment affects the gods' opinions; magnitude TBD)"
+    },
+    "linked_npc_standing_term": {
+      "rule_in_words": "A god gets one term once a night from the NPC of its alignment: +1 when that NPC is friendly or allied to the hero, -1 when threatening or hostile, 0 at neutral. Brannoc follows Hobb Teague (Good), Quill follows the shopkeeper (Neutral), Vauthe follows the Mysterious Figure (Evil).",
+      "status": "PROPOSAL (GDD: standing with an NPC affects, but does not define, its god's opinion)"
+    },
+    "ask_and_answer_shape": {
+      "request_fields": ["entity", "day", "yesterday_score", "yesterday_day", "deeds[id,count]", "days_since_seen", "alignment (Good|Neutral|Evil)", "linked_npc_band (gods only)", "boss_standing (faction only, may be absent)"],
+      "answer_fields": ["entity", "day", "score", "mood", "line_key", "action (gods only; may be none)", "reason (log only, <=120 chars)"],
+      "validation": "Entity and day must match the request; score integer 0-100; mood in the list above; line_key in the watcher's line_keys; action id in allowed_actions and amounts within limits. Anything else counts as a failed call."
+    }
+  },
+
+  "watchers": [
+    {
+      "id": "hobb",
+      "name": "Hobb Teague",
+      "kind": "npc",
+      "group": "npc",
+      "alignment": "Good",
+      "sees": "The town gate and the square: who passes him, what they give him, what they refuse. Hears town talk only (lore: knows town talk and hearsay only).",
+      "profile": "Hobb Teague, about sixty, thin and stooped, sits by the town gate on the mine road with a tin cup on a string and a pale ash crutch. Cut timber for the town until a shoring beam crushed his leg; the town paid him once and forgot him. Wants the town to look after its own; shares what he knows with those he likes. Judges how people treat others. Wheedling, folksy, short sentences; rumours as 'they say'.",
+      "start_score": 45,
+      "max_move_per_night": 15,
+      "deeds": [
+        {"id": "gave:coin",     "points": 3,  "max_per_night": 3, "rule": "Each coin the hero puts in his cup, up to 3 coins a night, gives +3 each."},
+        {"id": "refused:coin",  "points": -2, "max_per_night": 2, "rule": "Each time he asks for coin and the hero says no (turned him down), -2 each, up to 2 a night."},
+        {"id": "greeted:hobb",  "points": 1,  "max_per_night": 1, "rule": "Speaking to him at the gate, once a day, +1."},
+        {"id": "passed:hobb",   "points": -1, "max_per_night": 1, "rule": "Walking past him within 3 m without a word, once a day, -1. (Walk-past counter FDDWalkPast, radius 300 cm.)"}
+      ],
+      "standing_terms": ["absence", "alignment"],
+      "line_keys": {
+        "band_up": "hobb.morning_after.up",
+        "band_down": "hobb.morning_after.down",
+        "rumour_by_band": "hobb_teague.rumours_by_stage",
+        "greeting_by_band": "hobb.greeting_by_stage",
+        "gift_thanks": "hobb.gave_coin"
+      },
+      "actions": [],
+      "open": "Hurting townsfolk has no deed in the code; left out and logged as not in code."
+    },
+    {
+      "id": "shopkeeper",
+      "name": "the shopkeeper",
+      "kind": "npc",
+      "group": "npc",
+      "alignment": "Neutral",
+      "sees": "Only the shop: every sale, purchase, and haggle at the counter.",
+      "profile": "The shopkeeper runs the shop in broad daylight. Loosely Neutral: he cares about fair prices, the stock, and whether the hero pays. Short, dry, not warm; warms slowly. Gives the shop's greeting by standing (watcher_lines.json shopkeeper.greeting_by_stage).",
+      "start_score": 45,
+      "max_move_per_night": 15,
+      "deeds": [
+        {"id": "sold:low",     "points": 2, "max_per_night": 2, "rule": "The hero sells an item to him for less than its base value, +2 each, up to 2 a night. (Needs the store to tag a sale as low.)"},
+        {"id": "bought:high",  "points": 1, "max_per_night": 2, "rule": "The hero buys an item at full price or more, +1 each, up to 2 a night. (Needs the store to tag a purchase as full price.)"},
+        {"id": "sold:rare",    "points": 2, "max_per_night": 1, "rule": "The hero sells him a rare or valuable item (item table flag), +2, once a night."},
+        {"id": "bought:big",   "points": 2, "max_per_night": 1, "rule": "One purchase at or above {big_purchase} gold, +2, once a night. {big_purchase} is set from game state (Systems Designer)."},
+        {"id": "haggle:won",   "points": 1, "max_per_night": 1, "rule": "The hero wins a haggle at his shop, +1, once a night."},
+        {"id": "haggle:lost",  "points": -1, "max_per_night": 1, "rule": "The hero loses a haggle at his shop, -1, once a night. PROPOSAL: not in the GDD."}
+      ],
+      "standing_terms": ["absence"],
+      "line_keys": {
+        "band_up": "shopkeeper.morning_after.up",
+        "band_down": "shopkeeper.morning_after.down",
+        "greeting_by_band": "shopkeeper.greeting_by_stage",
+        "haggle_won": "shopkeeper.haggle_won",
+        "haggle_lost": "shopkeeper.haggle_lost"
+      },
+      "actions": [],
+      "haggle_link": "The shopkeeper's latest band sets the haggling rate band (GDD: haggling uses the shopkeeper's latest assessment). Rates TBD (Systems Designer)."
+    },
+    {
+      "id": "mysterious_figure",
+      "name": "the Mysterious Figure",
+      "kind": "npc",
+      "group": "npc",
+      "alignment": "Evil",
+      "sees": "Only his own errands: the offers he made at the grate and what the hero did with them.",
+      "profile": "Glowing eyes behind the bars of a sewer drain, long green arms, pointed fingers. Asks for errands and never says why. Patient, dry, not cruel. Rarely rewards.",
+      "start_score": 45,
+      "max_move_per_night": 15,
+      "deeds": [
+        {"id": "errand:accepted", "points": 1,  "max_per_night": 1, "rule": "The hero takes an errand from the grate, +1, once a night."},
+        {"id": "errand:done",     "points": 3,  "max_per_night": 2, "rule": "The hero finishes an errand he gave, +3 each, up to 2 a night."},
+        {"id": "errand:dropped",  "points": -2, "max_per_night": 1, "rule": "The hero accepts an errand and then abandons it, -2, once a night. PROPOSAL: GDD gives no consequence for refusal."},
+        {"id": "errand:refused",  "points": -1, "max_per_night": 1, "rule": "The hero turns an offer down at the grate, -1, once a night. PROPOSAL."}
+      ],
+      "standing_terms": ["absence"],
+      "line_keys": {
+        "band_up": "mysterious_figure.morning_after.up",
+        "band_down": "mysterious_figure.morning_after.down",
+        "offer_by_band": "mysterious_figure.offer (cold below neutral, warm from neutral up)",
+        "done": "mysterious_figure.errands.<errand_id>.done",
+        "reward": "mysterious_figure.reward_lines"
+      },
+      "actions": [],
+      "open": "Reward rarity is TBD; the reward line appears only when the game rolls one (Systems Designer)."
+    },
+    {
+      "id": "god_good",
+      "name": "Brannoc, the Hearth-Keeper",
+      "kind": "god",
+      "group": "god",
+      "alignment": "Good",
+      "linked_npc": "hobb",
+      "sees": "What the town sees and what the hero gives: help at the gate, coin shared, oaths in the square, and loot or wounds left behind.",
+      "profile": "God of the lit window and the shared loaf; patron of those who look after their own. Cares how the hero treats the people left behind, not where they go. Quiet favour; slow to anger, slower to forgive. Values: care for the vulnerable, sharing, keeping promises to neighbours.",
+      "start_score": 45,
+      "max_move_per_night": 15,
+      "deeds": [
+        {"id": "gave:coin",        "points": 2,  "max_per_night": 3, "rule": "The hero gives coin to someone who has none (the gate, Hobb), +2 each, up to 3 a night. Counted from the same gift event as Hobb's gave:coin."},
+        {"id": "helped:injured",   "points": 3,  "max_per_night": 2, "rule": "The hero stops to help a wounded or weak person or creature (a rescue event), +3 each, up to 2 a night. (Event needs a store tag; PROPOSAL.)"},
+        {"id": "left:injured",     "points": -3, "max_per_night": 2, "rule": "The hero leaves a wounded townsperson or ally behind in the dungeon, -3 each, up to 2 a night. (Event needs a store tag; PROPOSAL.)"},
+        {"id": "broke:oath",       "points": -4, "max_per_night": 1, "rule": "The hero breaks a promise made in the square (for example an errand given and not kept by a town NPC), -4, once a night. PROPOSAL."},
+        {"id": "returned:loan",    "points": 2,  "max_per_night": 1, "rule": "The hero returns something borrowed or owed to a town watcher, +2, once a night. PROPOSAL."}
+      ],
+      "standing_terms": ["absence", "alignment", "linked_npc"],
+      "line_keys": {
+        "band_up": "god_good.favour_line",
+        "band_down": "god_good.disfavour_line",
+        "check_check": "{check} is the check named in the intervention"
+      },
+      "actions": ["loot_bias_up", "check_bonus_up", "give_item", "loot_bias_down", "check_bonus_down", "place_enemy"],
+      "action_mode": {
+        "favour": ["loot_bias_up", "check_bonus_up", "give_item"],
+        "disfavour": ["loot_bias_down", "check_bonus_down", "place_enemy"],
+        "rule_in_words": "Brannoc acts by how he stands toward the hero that night, whether or not it has just moved: friendly or allied gives one favour action; threatening or hostile gives one disfavour action. Neutral gives none. At most one action a night. The action is picked from the band's list by day number (see the stand-in), so the same day gives the same result."
+      },
+      "text_source": "watcher_lines.json gods.good (names, lines and intervention_lines, PROPOSAL)"
+    },
+    {
+      "id": "god_neutral",
+      "name": "Quill, the Tally-Keeper",
+      "kind": "god",
+      "group": "god",
+      "alignment": "Neutral",
+      "linked_npc": "shopkeeper",
+      "sees": "Trades, debts, haggles, and what the hero takes that was not offered.",
+      "profile": "Keeper of the ledger of the world. Fair, or claims to be. Takes sides in a deal, not in a fight. Favours the honest trader and the one who settles accounts; dislikes cheats and debtors. Values: fair dealing, settled debts, balance without sentiment.",
+      "start_score": 45,
+      "max_move_per_night": 15,
+      "deeds": [
+        {"id": "haggle:won",     "points": 2,  "max_per_night": 1, "rule": "The hero wins a haggle cleanly (any shop), +2, once a night."},
+        {"id": "sold:low",       "points": -1, "max_per_night": 2, "rule": "The hero sells to a shop for less than base value (cheating the ledger), -1 each, up to 2 a night. PROPOSAL (not a cheat in the GDD; flagged as a fair-dealing signal)."},
+        {"id": "paid:debt",      "points": 3,  "max_per_night": 2, "rule": "The hero pays a debt owed to a watcher or a shop, +3 each, up to 2 a night. (Needs a debt event; PROPOSAL.)"},
+        {"id": "unpaid:debt",    "points": -3, "max_per_night": 1, "rule": "A debt the hero owes is still unpaid at the day's end, -3, once a night. PROPOSAL."},
+        {"id": "took:unoffered", "points": -2, "max_per_night": 2, "rule": "The hero takes loot from a town-owned or offered place without paying or asking, -2 each, up to 2 a night. PROPOSAL."}
+      ],
+      "standing_terms": ["absence", "alignment", "linked_npc"],
+      "line_keys": {
+        "band_up": "god_neutral.favour_line",
+        "band_down": "god_neutral.disfavour_line"
+      },
+      "actions": ["loot_bias_up", "check_bonus_up", "give_item", "loot_bias_down", "check_bonus_down", "place_enemy"],
+      "action_mode": {
+        "favour": ["loot_bias_up", "check_bonus_up", "give_item"],
+        "disfavour": ["loot_bias_down", "check_bonus_down", "place_enemy"],
+        "rule_in_words": "Same as Brannoc: one action at most a night, while the band that night is not neutral, whether or not it has just moved; the pick is by day number."
+      },
+      "text_source": "watcher_lines.json gods.neutral (PROPOSAL)"
+    },
+    {
+      "id": "god_evil",
+      "name": "Vauthe, the Hollow Eye",
+      "kind": "god",
+      "group": "god",
+      "alignment": "Evil",
+      "linked_npc": "mysterious_figure",
+      "sees": "The dark: dungeon rests, errands at the grate, and quiet work in the drains. Does not see the open square.",
+      "profile": "Watches from under things: the drain, the cellar, the grate. Wants attention, not worship. Favours the sly and the ones who go down quietly, who do what they must without asking why. Disfavours open show and being counted. Values: watchful patience, usefulness, secrets kept.",
+      "start_score": 45,
+      "max_move_per_night": 15,
+      "deeds": [
+        {"id": "errand:done",    "points": 2,  "max_per_night": 2, "rule": "The hero finishes a Figure errand with no questions asked, +2 each, up to 2 a night. Same event as the Figure's errand:done (counted for Vauthe too)."},
+        {"id": "errand:refused", "points": -2, "max_per_night": 1, "rule": "The hero refuses a useful task at the grate, -2, once a night. Same event as the Figure's errand:refused, counted at a higher weight."},
+        {"id": "rest:dungeon",   "points": 1,  "max_per_night": 1, "rule": "The hero rests in the dungeon (ambush risk taken), +1, once a night. Counted on the rest attempt, ambushed or not."},
+        {"id": "seen:show",      "points": -2, "max_per_night": 1, "rule": "The hero is seen acting openly good in the square (a helped:injured or gave:coin in town, same day), -2, once a night. PROPOSAL: needs a rule for 'seen'."}
+      ],
+      "standing_terms": ["absence", "alignment", "linked_npc"],
+      "line_keys": {
+        "band_up": "god_evil.favour_line",
+        "band_down": "god_evil.disfavour_line"
+      },
+      "actions": ["loot_bias_up", "check_bonus_up", "give_item", "loot_bias_down", "check_bonus_down", "place_enemy"],
+      "action_mode": {
+        "favour": ["loot_bias_up", "check_bonus_up", "give_item"],
+        "disfavour": ["loot_bias_down", "check_bonus_down", "place_enemy"],
+        "rule_in_words": "Same as Brannoc. Vauthe's favour actions favour the dark; its disfavour is the cold of being counted."
+      },
+      "text_source": "watcher_lines.json gods.evil (PROPOSAL)"
+    },
+    {
+      "id": "bandits",
+      "name": "The bandit crew",
+      "kind": "faction",
+      "group": "faction",
+      "alignment": "Neutral (morally grey; no alignment term)",
+      "sees": "The mine road and the crew: attacks, robberies, gifts, quests, and individual bandits' favour. The boss's standing is a separate input (see open).",
+      "profile": "A crew of bandits led by the boss, who guards the descent. Extort people going in and out of the mine. Morally grey and self-serving, not murderous. Begin threatening; turn hostile if attacked, robbed, or repeatedly offended. Respond well to gifts and quests. Greedy; a killed member is not permanent if the hero later proves useful.",
+      "start_score": 30,
+      "max_move_per_night": 15,
+      "deeds": [
+        {"id": "attacked:bandit", "points": -6, "max_per_night": 2, "rule": "The hero attacks a bandit (combat starts with a bandit present), -6 each, up to 2 a night. GDD: attacked bandits turn the faction hostile."},
+        {"id": "robbed:bandit",   "points": -4, "max_per_night": 1, "rule": "The hero robs a bandit or the crew's stash, -4, once a night. PROPOSAL: GDD says robbed."},
+        {"id": "gave:gift",       "points": 3,  "max_per_night": 2, "rule": "The hero gives a gift (item or gold) to a bandit, +3 each, up to 2 a night. GDD: responds especially well to gifts."},
+        {"id": "quest:done",      "points": 3,  "max_per_night": 1, "rule": "The hero completes a quest for the crew, +3, once a night. PROPOSAL (GDD: responds well to quests; quests TBD)."},
+        {"id": "befriended:bandit", "points": 2, "max_per_night": 1, "rule": "One bandit's personal favour reaches friendly or better this night, +2, once a night. GDD: befriending individuals influences the faction."},
+        {"id": "offended:bandit", "points": -2, "max_per_night": 1, "rule": "The hero insults or refuses a bandit's demand in a way the crew sees, -2, once a night. PROPOSAL: GDD says repeatedly offended."}
+      ],
+      "standing_terms": ["absence", "boss_standing"],
+      "boss_standing": {
+        "rule_in_words": "The boss's standing adds +1 to the faction when the boss is friendly or allied to the hero, -1 when threatening or hostile, 0 at neutral. Absent input counts as 0.",
+        "status": "PROPOSAL"
+      },
+      "line_keys": {
+        "band_up": "bandits.morning_after.up",
+        "band_down": "bandits.morning_after.down",
+        "behaviour_by_band": "allied: lets the hero pass; friendly/neutral: lower toll; threatening: demands the toll; hostile: attacks on sight (GDD Boss Encounter)"
+      },
+      "actions": [],
+      "open": "Boss standing source is OPEN. The GDD says the boss's favour factors in, but the boss is not an assessed entity (no eighth assessor). The Systems Designer/Narrative Designer must say where boss standing is kept. Until then, boss_standing is 0."
+    }
+  ],
+
+  "allowed_actions": {
+    "_rule": "The gods' full list of permitted effects: the four kinds the brief names, each in an up (favour) and down (disfavour) form. The stand-in and the LLM may pick only these. Each is authored data applied by ordinary game code. Limits are PROPOSAL.",
+    "loot_bias_up": {
+      "kind": "loot_bias",
+      "rule_in_words": "The god raises the drop rate of one loot tag (for example coin or armour) for the hero's next interval, by up to 10 percentage points.",
+      "min": 0, "max": 10, "stand_in_amount": 5, "unit": "percentage points", "lasts": "until the next day advance", "target": "one loot tag from the authored list",
+      "intervention_line_key": "loot_for (Quill wording: the drop rate only, no item named)"
+    },
+    "loot_bias_down": {
+      "kind": "loot_bias",
+      "rule_in_words": "The god lowers the drop rate of one loot tag for the hero's next interval, by up to 10 percentage points.",
+      "min": -10, "max": 0, "stand_in_amount": -5, "unit": "percentage points", "lasts": "until the next day advance", "target": "one loot tag from the authored list",
+      "intervention_line_key": "loot_against"
+    },
+    "check_bonus_up": {
+      "kind": "check_bonus",
+      "rule_in_words": "The god gives the hero +1 on one named check (haggling, negotiation, or searching) until the next day advance.",
+      "min": 0, "max": 1, "stand_in_amount": 1, "unit": "points", "lasts": "until the next day advance", "target": "one check from {check}",
+      "intervention_line_key": "check_for"
+    },
+    "check_bonus_down": {
+      "kind": "check_bonus",
+      "rule_in_words": "The god gives the hero -1 on one named check until the next day advance.",
+      "min": -1, "max": 0, "stand_in_amount": -1, "unit": "points", "lasts": "until the next day advance", "target": "one check from {check}",
+      "intervention_line_key": "check_against"
+    },
+    "give_item": {
+      "kind": "give_item",
+      "rule_in_words": "The god places one authored item in the possession of one creature in the dungeon; the creature carries it until killed. Count 1, once.",
+      "count": 1, "target": "one {item} from the god's authored item list, given to one creature from the authored list; never a boss",
+      "intervention_line_key": "loot_for (give_item wording: a creature carries the item until it is killed; the item never lies on the floor)"
+    },
+    "place_enemy": {
+      "kind": "place_enemy",
+      "rule_in_words": "The god places one creature from the authored list at one place from the authored list, to meet the hero there. One creature, once, until it is killed or the next day advance. Dungeon only; never the boss.",
+      "count": 1, "target": "one {creature} at one {node_name} from the authored list",
+      "intervention_line_key": "placement_against"
+    }
+  },
+
+  "_notes": [
+    "Each god's action list names the six ids above. The Narrative intervention_lines keys map: loot_for -> give_item (Brannoc and Vauthe wording: a creature carries the item) or loot_bias_up (Quill wording: drop rate only, no item named); check_for -> check_bonus_up; placement_against -> place_enemy; loot_against -> loot_bias_down; check_against -> check_bonus_down.",
+    "No watcher invents an event. Deed ids the store does not yet write are marked 'needs store tag' in their rule; the Software Engineer owns that change.",
+    "Blanks such as {big_purchase}, {creature}, {node_name}, {item}, {check} are filled by game state. No value is hard-coded where a blank is shown."
+  ]
+}

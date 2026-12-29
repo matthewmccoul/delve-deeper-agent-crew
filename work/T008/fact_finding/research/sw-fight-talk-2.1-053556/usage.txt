@@ -1,0 +1,5 @@
+n3.md web ok 4 turns 26097 tokens $0.0266
+n2.md web ok 7 turns 57381 tokens $0.0525
+n4.md data ok 14 turns 185436 tokens $0.0128
+n1.md web ok 11 turns 128946 tokens $0.0664
+report.md data FAILED **Answer (proposal, not a team decision):** Nothing in the GDD or design notes forbids aiming at the creature's body centre or ignoring the talker's own body in the sight test, and nothing requires it. The code already does both. The GDD has no aim or sight rule, so the question is a design call for 13 turns 115779 tokens $0.0086

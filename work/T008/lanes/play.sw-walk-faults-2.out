@@ -1,0 +1,13 @@
+[T008-sw-walk-faults-2] agent=development-software-engineer exit=0 error=False turns=172 cost_usd=0.27827245000000017 staged=False permission_denials=3
+pp` on C4458 shadowing errors from another agent's in-progress edit. They had already been fixed by the time of the retry, which succeeded. I could not confirm from my logs that my diagnostic is in the built DLL.
+
+**Open items:**
+- Software Engineer, next run: decide the fault 3 rule question, re-test the clerk path, and run the fault 4 yaw test.
+- Producer: say whether the loot pile item (WG3-1) is mine. The brief does not list it.
+- World Designer: two minimap footprint overlaps appear in this run's log (foreman_office and puzzle_clue_site at 5,2; smelter_hall and puzzle_controls_site at 6,4). I have not checked whether they are new.
+
+FACT-FINDERS: Systems Analyst - whether a character's death spot should be recorded as the room where they fell, which would be a rule change to where the body is found, or a data fix, because it decides how fault 3 is built.
+
+STATUS: needs-revision
+OUTPUTS: work/T008/software_report_sw-walk-faults-2.md; Source/DelveDeeperTest/DDTestInput.cpp (diagnostic only); work/unreal_logs/build_20261227T052110Z.log; work/unreal_logs/test_t008_back_after_death_test_20261227T052735Z.log; work/unreal_logs/shots/test_t008_back_after_death_test_20261227T052735Z/
+ISSUES: fault 3 rule question (Systems Analyst / Producer); fault 2 clerk path re-test and keep-or-remove of the diagnostic (Software Engineer); fault 4 yaw test (Software Engineer); fault 1 check should read the message count (QA Tester); minimap overlaps (World Designer); WG3-1 ownership (Producer).

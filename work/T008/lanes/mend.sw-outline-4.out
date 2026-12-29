@@ -1,0 +1,14 @@
+[T008-sw-outline-4] agent=development-software-engineer exit=0 error=False turns=100 cost_usd=0.13835803 staged=False permission_denials=7
+sw-outline-4.md`
+
+Evidence: EXECUTED for the build and test logs; STATIC for the code read and the picture judgements; SIMULATED for the width estimate.
+
+FACT-FINDERS: Systems Analyst (or CTP) - Hobb Teague's outline frame in Saved/Screenshots/T008/outline_person.png is about 1028 px wide and off-centre at 150 cm, and it is the same after the change to figure-first order in DDOutlineBounds. Need to know: which box the talker's figure gives (its Bounds, which may include a large extended or fixed bounds), whether a corner of that box is near the camera, and whether the 20 cm person fallback should also run when the figure box is much wider than a person. Matters because the brief requires the frame to sit on Hobb, and the fix needs a measurement that the current single run does not give.
+
+STATUS: needs-revision
+OUTPUTS: work/T008/software_report_sw-outline-4.md
+ISSUES:
+1. Hobb Teague's outline frame is about four times too wide and off-centre (outline_person.png); the brief's acceptance is not met. Owner: Producer, via a new brief or the Systems Analyst.
+2. The FACT-FINDERS request above. Owner: Producer.
+3. Editor-log minimap footprint overlap warnings (foreman_office/puzzle_clue_site at 5,2; smelter_hall/puzzle_controls_site at 6,4). Outside this piece and not investigated. Owner: Producer, to route to the World Designer if it matters.
+4. Door outline is judged by picture only; a look from a farther stand would confirm the leaf. Owner: Producer, if the lead wants it checked.

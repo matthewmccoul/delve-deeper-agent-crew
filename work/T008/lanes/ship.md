@@ -1,0 +1,21 @@
+# Lane: ship
+
+- [x] software-engineer sw-package-data | timeout: 3000 -> 2:47 AM, built
+- [x] systems-designer des-errands | timeout: 1800 -> 2:51 AM, built
+- [x] software-engineer sw-errands | timeout: 3600 -> 2:53 AM, blocked
+- [x] software-engineer sw-errands-2 | timeout: 3600 -> 3:32 AM, built
+- [x] software-engineer sw-errands-3 | timeout: 3600 -> 3:55 AM, blocked
+- [x] software-engineer sw-errands-4 | timeout: 3600 -> 4:30 AM, built
+- [x] qa-tester qa-town | timeout: 6000 -> 4:56 AM, built
+- [x] software-engineer sw-errands-5 | timeout: 6000 -> 5:14 AM, needs-revision
+- [x] software-engineer sw-hid-lines | timeout: 6000 -> 6:03 AM, built
+- [x] qa-tester qa-hid-1 | timeout: 6000 -> 6:22 AM, needs-revision
+- [x] qa-tester qa-ambush-1 | timeout: 6000 -> 6:32 AM, built
+- [x] software-engineer sw-old-door | timeout: 6000 -> 6:54 AM, needs-revision
+- [x] qa-tester qa-old-door-1 | timeout: 6000 -> 7:14 AM, needs-revision
+- [x] software-engineer sw-new-game-1 | timeout: 6000 -> 7:30 AM, needs-revision
+- [x] software-engineer sw-new-game-2 | timeout: 6000 -> 7:50 AM, built
+- [x] software-engineer sw-secret-magic | timeout: 6000 -> 11:44 AM, built
+- [x] qa-tester qa-secret-magic | timeout: 4500 -> 11:56 AM, approved
+- [x] software-engineer sw-load-place | timeout: 6000 -> 1:05 PM, needs-revision
+- [x] software-engineer sw-dungeon-in-package | timeout: 3600 -> 1:33 PM, built

@@ -1,0 +1,413 @@
+{
+  "version": "0.1",
+  "task": "T007-world-places",
+  "status": "PROPOSAL",
+  "author": "development-world-designer",
+  "units": "cm, Unreal axes, pos [x,y,z]",
+  "hidden": [
+    {
+      "id": "hid_01",
+      "kind": "loose_stone",
+      "pos": [
+        4575,
+        175,
+        120
+      ],
+      "yaw": 0,
+      "reach_cell": [
+        4625,
+        175,
+        0
+      ],
+      "contents": {
+        "gold": 2
+      },
+      "difficulty": 1,
+      "found_line": "A loose stone. A few coins rattle behind it."
+    },
+    {
+      "id": "hid_02",
+      "kind": "rubble_heap",
+      "pos": [
+        4825,
+        275,
+        0
+      ],
+      "yaw": 0,
+      "reach_cell": [
+        4825,
+        275,
+        0
+      ],
+      "contents": {
+        "item": "con_potion"
+      },
+      "difficulty": 1,
+      "found_line": "Rubble heaped against the wall. Something glass glints underneath."
+    },
+    {
+      "id": "hid_03",
+      "kind": "loose_stone",
+      "pos": [
+        5575,
+        3675,
+        120
+      ],
+      "yaw": 90,
+      "reach_cell": [
+        5575,
+        3725,
+        0
+      ],
+      "contents": {
+        "item": "wpn_knife"
+      },
+      "difficulty": 2,
+      "found_line": "A stone in the wall gives way. A knife, its grip wrapped in cord."
+    },
+    {
+      "id": "hid_04",
+      "kind": "floor_gap",
+      "pos": [
+        4775,
+        3925,
+        0
+      ],
+      "yaw": 0,
+      "reach_cell": [
+        4775,
+        3925,
+        0
+      ],
+      "contents": {
+        "gold": 4
+      },
+      "difficulty": 3,
+      "found_line": "A gap in the floor, wide as a hand. A purse is wedged in the dark."
+    },
+    {
+      "id": "hid_05",
+      "kind": "loose_stone",
+      "pos": [
+        6525,
+        1625,
+        120
+      ],
+      "yaw": 180,
+      "reach_cell": [
+        6475,
+        1625,
+        0
+      ],
+      "contents": {
+        "item": "con_crystal"
+      },
+      "difficulty": 2,
+      "found_line": "Behind a loose stone, a mana crystal, cold to the touch."
+    },
+    {
+      "id": "hid_06",
+      "kind": "rubble_heap",
+      "pos": [
+        6575,
+        2425,
+        0
+      ],
+      "yaw": 0,
+      "reach_cell": [
+        6575,
+        2425,
+        0
+      ],
+      "contents": {
+        "gold": 3
+      },
+      "difficulty": 2,
+      "found_line": "Under the rubble, three coins stamped with a dwarf mark."
+    },
+    {
+      "id": "hid_07",
+      "kind": "loose_stone",
+      "pos": [
+        6275,
+        2975,
+        120
+      ],
+      "yaw": 90,
+      "reach_cell": [
+        6275,
+        3025,
+        0
+      ],
+      "contents": {
+        "item": "arm_padded"
+      },
+      "difficulty": 3,
+      "found_line": "A stone shifts in the wall. Padded leather, rotten at the seams."
+    },
+    {
+      "id": "hid_08",
+      "kind": "floor_gap",
+      "pos": [
+        6375,
+        4025,
+        0
+      ],
+      "yaw": 0,
+      "reach_cell": [
+        6375,
+        4025,
+        0
+      ],
+      "contents": {
+        "gold": 5
+      },
+      "difficulty": 4,
+      "found_line": "A crack in the floor, and a purse caught on a splinter."
+    },
+    {
+      "id": "hid_09",
+      "kind": "loose_stone",
+      "pos": [
+        7075,
+        4075,
+        120
+      ],
+      "yaw": 0,
+      "reach_cell": [
+        7125,
+        4075,
+        0
+      ],
+      "contents": {
+        "item": "hlm_cap"
+      },
+      "difficulty": 3,
+      "found_line": "A loose stone. Inside, a dented cap."
+    },
+    {
+      "id": "hid_10",
+      "kind": "rubble_heap",
+      "pos": [
+        8775,
+        4775,
+        0
+      ],
+      "yaw": 0,
+      "reach_cell": [
+        8775,
+        4775,
+        0
+      ],
+      "contents": {
+        "gold": 6
+      },
+      "difficulty": 4,
+      "found_line": "Rubble, and under it a small coin sack."
+    },
+    {
+      "id": "hid_11",
+      "kind": "loose_stone",
+      "pos": [
+        7975,
+        675,
+        120
+      ],
+      "yaw": 90,
+      "reach_cell": [
+        7975,
+        725,
+        0
+      ],
+      "contents": {
+        "item": "con_potion"
+      },
+      "difficulty": 2,
+      "found_line": "The stone gives under your thumb. A corked potion."
+    },
+    {
+      "id": "hid_12",
+      "kind": "floor_gap",
+      "pos": [
+        8775,
+        825,
+        0
+      ],
+      "yaw": 0,
+      "reach_cell": [
+        8775,
+        825,
+        0
+      ],
+      "contents": {
+        "gold": 2
+      },
+      "difficulty": 3,
+      "found_line": "A gap in the floor. Two coins, dull with age."
+    },
+    {
+      "id": "hid_13",
+      "kind": "loose_stone",
+      "pos": [
+        10375,
+        3075,
+        120
+      ],
+      "yaw": 90,
+      "reach_cell": [
+        10375,
+        3125,
+        0
+      ],
+      "contents": {
+        "item": "wpn_hatchet"
+      },
+      "difficulty": 4,
+      "found_line": "Behind the stone, a hatchet with a dwarf-cut haft."
+    },
+    {
+      "id": "hid_14",
+      "kind": "floor_gap",
+      "pos": [
+        10375,
+        5625,
+        0
+      ],
+      "yaw": 0,
+      "reach_cell": [
+        10375,
+        5625,
+        0
+      ],
+      "contents": {
+        "item": "con_key"
+      },
+      "difficulty": 5,
+      "found_line": "A slot in the floor. A brass key lies at the bottom."
+    },
+    {
+      "id": "hid_15",
+      "kind": "rubble_heap",
+      "pos": [
+        8825,
+        5525,
+        0
+      ],
+      "yaw": 0,
+      "reach_cell": [
+        8825,
+        5525,
+        0
+      ],
+      "contents": {
+        "gold": 4
+      },
+      "difficulty": 3,
+      "found_line": "Rubble piled in a corner. Coins among the stones."
+    },
+    {
+      "id": "hid_16",
+      "kind": "loose_stone",
+      "pos": [
+        8125,
+        2375,
+        120
+      ],
+      "yaw": 180,
+      "reach_cell": [
+        8075,
+        2375,
+        0
+      ],
+      "contents": {
+        "item": "shd_round"
+      },
+      "difficulty": 3,
+      "found_line": "A stone in the wall. A round shield, hidden for years."
+    },
+    {
+      "id": "hid_17",
+      "door": "e54",
+      "kind": "loose_stone",
+      "pos": [
+        1600,
+        800,
+        120
+      ],
+      "yaw": 0,
+      "reach_cell": [
+        1650,
+        800,
+        0
+      ],
+      "contents": {
+        "gold": 3
+      },
+      "difficulty": 2,
+      "found_line": "A loose stone. Coins someone meant to come back for."
+    },
+    {
+      "id": "hid_18",
+      "door": "e131",
+      "kind": "rubble_heap",
+      "pos": [
+        9600,
+        9600,
+        0
+      ],
+      "yaw": 0,
+      "reach_cell": [
+        9600,
+        9600,
+        0
+      ],
+      "contents": {
+        "item": "con_potion"
+      },
+      "difficulty": 3,
+      "found_line": "Under the fallen rubble, a potion, its wax seal unbroken."
+    },
+    {
+      "id": "hid_19",
+      "door": "e133",
+      "kind": "floor_gap",
+      "pos": [
+        3200,
+        8800,
+        0
+      ],
+      "yaw": 0,
+      "reach_cell": [
+        3200,
+        8800,
+        0
+      ],
+      "contents": {
+        "gold": 5
+      },
+      "difficulty": 3,
+      "found_line": "A gap between the flagstones. Coins have slipped down into it."
+    },
+    {
+      "id": "hid_20",
+      "door": "e148",
+      "kind": "loose_stone",
+      "pos": [
+        8800,
+        4000,
+        120
+      ],
+      "yaw": 0,
+      "reach_cell": [
+        8850,
+        4000,
+        0
+      ],
+      "contents": {
+        "item": "wpn_knife"
+      },
+      "difficulty": 2,
+      "found_line": "The stone pulls free. Behind it, a knife wrapped in oiled cloth."
+    }
+  ]
+}

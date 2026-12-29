@@ -1,0 +1,20 @@
+[T008-sw-talk-core] agent=development-software-engineer exit=0 error=False turns=60 cost_usd=0.10134314000000003 staged=False permission_denials=1
+esult struct, the `DDTalk` namespace declarations, and the monster start score of 10.
+
+**Not done:**
+- `DDTalk.cpp` is missing. `DDGameStore.cpp` already calls `TalkToJson` and `TalkFromJson`, so a build will fail at link. Do not run `unreal_build.sh` until that file exists.
+- The five talk functions are not declared in `DDGameStore.h`.
+- The per-group score and stage logic, the day cap, closed options, gifts, the talk roll, XP, and loot are not written.
+- The `dd.talk <choice> <group>` console command is not written.
+- No build, test, save or load check has been run. There is no ledger row.
+
+The report with the full list and the next steps is at `work/T008/software_report_sw-talk-core.md`.
+
+OUTPUTS: `Source/DelveDeeperTest/DDTalk.h`; `Source/DelveDeeperTest/DDGameTypes.h` (talk structs); `Source/DelveDeeperTest/DDGameStore.cpp` (include, save, load); `work/T008/software_report_sw-talk-core.md`
+
+ISSUES:
+- Owner: Producer. The next engineer should write `DDTalk.cpp`, declare the store functions, add `dd.talk`, then build and test. The report lists the order.
+- Owner: Producer, for the designer. Four points need a decision: the gift category mapping, where the buy item comes from, where the ask-about-dungeon hints come from, and whether a failed peace attempt at hostile means attacks on sight. The last one is my proposal, not an approved rule.
+- Bandit start score: `talk_rules.json` says 30 and `watchers.json` may say 45. Not yet checked.
+
+FACT-FINDERS: none requested this run.

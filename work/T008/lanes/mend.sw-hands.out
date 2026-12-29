@@ -1,0 +1,14 @@
+[T008-sw-hands] agent=development-software-engineer exit=0 error=False turns=87 cost_usd=0.16621014500000006 staged=False permission_denials=1
+ one test run were overwritten in the main editor log by another session (`t008_chest_test`, 13:06). The evidence is from that session's lines and the pictures.
+
+**NOT RUN:** a test run after the flame mend; a colour measurement of Brin's hands; a tint check on the left (no mesh); a non-editor check of the flame.
+
+OUTPUTS: `Source/DelveDeeperTest/DDViewArms.cpp` (project, edited); `work/T007/tests/hands.md` (section 13 added); `work/unreal_logs/build_20261225T125124Z.log` and `build_20261225T131750Z.log` (both EXIT=0); `work/unreal_logs/test_t007_hands_test_20261225T125930Z.log`; `work/unreal_logs/shots/test_t007_hands_test_20261225T125930Z/`.
+
+ISSUES:
+- Software Engineer: one test run after the flame mend, if the Producer allows it, then check `hands_torch.png` for the flame on the stick top. Owner: Producer decides.
+- Software Engineer: dark skin on the hands. Log Brin's `SkinTone` index and tone value. Owner: Software Engineer, with the FACT-FINDERS line below.
+- Asset Curator or Producer: a left bare-hand mesh, or leave the left hidden when unarmed. Owner: Producer decides.
+- Producer: keep each test run's logs separate; `t008_chest_test` overwrote the `hand_tint` lines.
+
+FACT-FINDERS: CTP - why do the hands stay light tan when the dark skin tone is applied? The tint maths now match DDBodies, but `hands_brin_knife_dark_skin.png` shows no change, and the mesh's skin slot and Brin's tone index are not yet confirmed; it matters because dark skin is a stated character choice.

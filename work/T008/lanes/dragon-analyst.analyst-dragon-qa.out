@@ -1,0 +1,16 @@
+note: the check of the agent files found something, and the run went on with .claude/agents: cross-set duplicate name 'development-style-guide': .claude/agents/development-style-guide.md and agent_design/development_candidates/development-style-guide.md differ
+[T008-analyst-dragon-qa] agent=development-development-systems-analyst exit=0 error=False turns=23 cost_usd=0.8328328 staged=False permission_denials=0
+ One log line in `PlayFigureClip`, with no change to behaviour, would make the timing easy to measure (DQ-2). The QA re-run should also state a tolerance, such as ± 0.25 seconds, so a 2.1-second result doesn't start another round.
+- **Recommendation:** solve it. Let sw-dragon-show finish, then one QA re-run; the remaining cost is cents. If measuring the timing gets stuck, fall back to the code itself: it says 2.0 seconds and 0.35.
+
+I wrote the report from the records and the code only. No helpers or web searches were used.
+
+STATUS: built
+OUTPUTS: work/T008/analysis/dragon_qa_send_back.md
+ISSUES:
+- Producer: DQ-1. Ask sw-dragon-show, or the QA re-run brief, for both timings: punchline to clip start, and punchline to the flame first showing. The team then decides what the lead's "2 s" means, under the lead-team-decides note.
+- Producer / Software Engineer: DQ-2. Allow one log line in `ADDTalker::PlayFigureClip` naming the clip it plays. It changes no behaviour.
+- Producer: give the QA re-run a stated tolerance (2 s ± 0.25 s) and mark the punchline's "?" out of scope.
+- Producer: DQ-3. Each builder's test brief lists the lead's measurable words and the previous stage's not-run items as checks the test must print.
+- User, through the Producer: DQ-4. A third review verdict short of reject. This changes the approve/reject line in CLAUDE.md, so it is the user's decision.
+- Producer: the failure log does not record reviewer rejects. Decide whether the failure analyst should see them.

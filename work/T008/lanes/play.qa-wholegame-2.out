@@ -1,0 +1,10 @@
+[T008-qa-wholegame-2] agent=development-qa-tester exit=0 error=False turns=26 cost_usd=0.6809653300000003 staged=False permission_denials=0
+n is the results rows and pictures.
+
+I did not run the editor again. A rerun would start from the same death state, so it would show the same faults.
+
+FACT-FINDERS: critical thinking pipeline - In one whole-game run, the hero Pip died in a script setup; every later hero (Ysolde, Ada) then played on a black screen with "The dark takes you" still on the HUD, and the world stopped answering: no doorway to the dungeon, 55 swings without a kill, doors and talkers not responding. Before the death the same steps worked. Is a death state kept across a new hero, and what else would stop the world answering a hero? Needed before the next whole-game run.
+
+STATUS: needs-revision
+OUTPUTS: `Saved/Screenshots/T008/t008_whole_game_results.txt`; `Tests/t008_whole_game.py`; pictures in `Saved/Screenshots/T008/`
+ISSUES: (1) Software Engineer: death state across heroes and the no-doorway fault (rows 15–20, 45, 73). (2) Software Engineer and AI Integration Engineer: talker naming (27–38, 69). (3) Software Engineer: door, chest and E response (48–97). (4) Software Engineer: combat hits (21–23, 52–54); Systems Designer for first-fight balance. (5) Software Engineer and Director: boss toll and descent (105–114). (6) QA (me): script mends listed above, then one rerun once cause (1) is fixed. (7) Producer: the Systems Analyst should read the cause (1) hypothesis; the user should decide whether black pictures after a death are expected. (8) User's machine: NVIDIA driver older than 610.00 (TSR warning).

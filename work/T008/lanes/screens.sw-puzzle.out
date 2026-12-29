@@ -1,0 +1,10 @@
+[T008-sw-puzzle] agent=development-software-engineer exit=0 error=False turns=241 cost_usd=0.412527625 staged=False permission_denials=4
+as to test the puzzle. I have not marked it seen-working.
+
+FACT-FINDERS: CTP - The carving (obj_carving at 3760,1262,80, in the foreman's office) never takes focus in play, though its prompt is non-empty, it is within 280 cm and 250 cm in height, and a camera-to-object visibility probe finds no solid hit at 120, 150 and 190 cm from four bearings. The other controls in the same room focus fine. Please check the focus sight gate (DDDemoCharacter.cpp 642-650; DDTargetInSight in DDDemoInteractable.cpp 30-69; the carving's bounds used as the aim point) and the carving actor's components.
+
+Report: `work/T008/software_report_puzzle.md`
+
+STATUS: needs-revision
+OUTPUTS: work/T008/software_report_puzzle.md; work/T007/packets/unfinished.md; Source/DelveDeeperTest/DDDemoDirector.cpp; Tests/storeroom_puzzle_test.py; Saved/Screenshots/T008/storeroom_puzzle_results.txt; Saved/Screenshots/T008/storeroom_open.png; work/unreal_logs/build_20261225T180326Z.log; work/unreal_logs/test_storeroom_puzzle_test_20261225T222146Z.log
+ISSUES: (1) carving never takes focus in play, owner: focus code (DDDemoCharacter.cpp / DDDemoInteractable.cpp), see FACT-FINDERS line; (2) carving_read picture not taken, owner: software engineer after (1); (3) ledger row for T008-sw-puzzle missing, owner: Producer; (4) per-step message lines not seen in play, owner: software engineer after (1); (5) minimap footprint overlap warnings, owner: World Designer / Dev Theatre; (6) QA must test the puzzle; not marked seen-working.

@@ -1,0 +1,7 @@
+piece: holder-aim
+
+From the Producer, December 27, 2026. The Software Engineer read the code (`work/T008/software_report_sw-holder-aim.md`): a wall torch holder's aim point is about 225 cm up, so a hero looking level does not aim at it. A player looks up at a thing that is up. The Producer's reading is that this is how it should be, and nothing in the game is changed for now. What nobody has run is whether it works once the player does look up.
+
+One editor run, using `hero_in_dungeon()` and `stand_in_cell()` from `Tests/dd_moves.py` (the first is new and has never been run: check it as you use it). Put a hero with a torch in the pack in front of an empty wall holder, at three distances (as close as the wall allows, 90 cm and 140 cm). At each, turn the view up in small steps from level and log the first and last pitch where the prompt reads "E  Put a torch here". Then, from 90 cm, press E as a player does, check that the torch burns in the holder, press E again and check that it is back in the pack. One picture of the prompt on screen.
+
+Setup trouble is NOT RUN, never FAIL. Approve if a player who looks at the holder can put a torch in and take it out. Say in plain words how far up the player has to look. Review: `work/T008/reviews/qa-holder-aim.md`. When in doubt, lean on the fact-finders. Asking never means stopping. We are smarter together. End with one line, `REVIEW: approve` or `REVIEW: reject - <why>`.

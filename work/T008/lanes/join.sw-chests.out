@@ -1,0 +1,16 @@
+[T008-sw-chests] agent=development-software-engineer exit=0 error=False turns=42 cost_usd=0.06974024000000002 staged=False permission_denials=3
+100, 5164) is still open.
+
+**Game-side issue (PROPOSAL, a game code change):** `SafeLocation` is not updated on a doorway or store arrival, so a fall after an arrival resets the hero to the town entrance. Fixing it changes game code, so it needs the lead's approval under the scope rule.
+
+**What is NOT RUN:** the floor probe at (1100, 5164) and at the chest_03 front; the chest run (open, take, empty, save/load, magic key); the shut and open pictures in `Saved/Screenshots/T008/`; the words move into `words.json`; the build; the test run; the editor log read.
+
+**Next step needed:** a short editor probe that traces down from Z 500 at the chest front and at the chest and prints the hit Z. The result settles whether the floor is missing or the stand point is off it. Then the chest run can follow.
+
+OUTPUTS: `work/T008/chests/fall-finding.md`
+ISSUES:
+- Software Engineer (lead) and World Designer: the floor at chest_03's front (X≈1100, Y≈5164) is unproven; the probe is needed before a fix can be chosen.
+- Software Engineer (lead): proposal to update `SafeLocation` on arrivals, which needs the lead's approval as a game code change.
+- Software Engineer (this piece, next run): probe, chest run, pictures, `words.json`, build and test, all NOT RUN.
+
+FACT-FINDERS: research - Unreal floor collision: why a pawn placed at (1100, 5164, 100) in DemoLevel falls through, with the layout pieces named in the editor log ("shell: 0 floors"); and whether the chest's 150 cm front is inside a built room.

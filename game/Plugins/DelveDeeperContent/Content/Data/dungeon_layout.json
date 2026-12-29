@@ -1,0 +1,3640 @@
+{
+ "pieces": [
+  {
+   "id": "sewer_grate_rubble_1",
+   "model": "rubble",
+   "kind": "static",
+   "pos": [
+    4550,
+    250,
+    0
+   ],
+   "yaw": 270,
+   "size": [
+    100,
+    90,
+    50
+   ],
+   "solid": true,
+   "node": "sewer_grate"
+  },
+  {
+   "id": "entry_hall_bench_1",
+   "model": "bench",
+   "kind": "static",
+   "pos": [
+    5750,
+    1450,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    120,
+    40,
+    50
+   ],
+   "solid": true,
+   "node": "entry_hall"
+  },
+  {
+   "id": "entry_hall_shelf_2",
+   "model": "shelf",
+   "kind": "static",
+   "pos": [
+    5600,
+    1400,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    100,
+    35,
+    180
+   ],
+   "solid": true,
+   "node": "entry_hall"
+  },
+  {
+   "id": "fig_enc_mess_1_1",
+   "model": "mon_1",
+   "kind": "figure",
+   "pos": [
+    4950,
+    1750,
+    0
+   ],
+   "yaw": 135,
+   "size": [
+    60,
+    60,
+    180
+   ],
+   "solid": true,
+   "node": "mess_hall",
+   "slot": "enc_mess_1"
+  },
+  {
+   "id": "fig_enc_hidden_1",
+   "model": "mon_1",
+   "kind": "figure",
+   "pos": [
+    5750,
+    4250,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    60,
+    60,
+    180
+   ],
+   "solid": true,
+   "node": "hidden_cache",
+   "slot": "enc_hidden_cache"
+  },
+  {
+   "id": "mess_hall_table_1",
+   "model": "table",
+   "kind": "static",
+   "pos": [
+    4650,
+    1750,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    120,
+    80,
+    90
+   ],
+   "solid": true,
+   "node": "mess_hall"
+  },
+  {
+   "id": "foreman_office_desk_1",
+   "model": "desk",
+   "kind": "static",
+   "pos": [
+    4200,
+    1600,
+    0
+   ],
+   "yaw": 180,
+   "size": [
+    120,
+    70,
+    95
+   ],
+   "solid": true,
+   "node": "foreman_office"
+  },
+  {
+   "id": "foreman_office_shelf_2",
+   "model": "shelf",
+   "kind": "static",
+   "pos": [
+    4000,
+    1800,
+    0
+   ],
+   "yaw": 270,
+   "size": [
+    100,
+    35,
+    180
+   ],
+   "solid": true,
+   "node": "foreman_office"
+  },
+  {
+   "id": "foreman_office_carving_3",
+   "model": "carving",
+   "kind": "static",
+   "pos": [
+    3760,
+    1262,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    200,
+    20,
+    160
+   ],
+   "solid": true,
+   "node": "foreman_office"
+  },
+  {
+   "id": "slag_passage_ore_pile_1",
+   "model": "ore_pile",
+   "kind": "static",
+   "pos": [
+    5000,
+    2400,
+    0
+   ],
+   "yaw": 180,
+   "size": [
+    100,
+    100,
+    60
+   ],
+   "solid": true,
+   "node": "slag_passage"
+  },
+  {
+   "id": "smelter_hall_control_lever",
+   "model": "control_lever",
+   "kind": "static",
+   "pos": [
+    4800,
+    3200,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    30,
+    30,
+    120
+   ],
+   "solid": true,
+   "node": "smelter_hall"
+  },
+  {
+   "id": "smelter_hall_furnace_1",
+   "model": "furnace",
+   "scale": 0.5,
+   "kind": "static",
+   "pos": [
+    5000,
+    3450,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    200,
+    150,
+    160
+   ],
+   "solid": true,
+   "node": "smelter_hall"
+  },
+  {
+   "id": "smelter_hall_control_lever_2",
+   "model": "control_lever",
+   "kind": "static",
+   "pos": [
+    4600,
+    3200,
+    0
+   ],
+   "yaw": 270,
+   "size": [
+    30,
+    30,
+    120
+   ],
+   "solid": true,
+   "node": "smelter_hall"
+  },
+  {
+   "id": "smelter_hall_control_lever_3",
+   "model": "control_lever",
+   "kind": "static",
+   "pos": [
+    4550,
+    2950,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    30,
+    30,
+    120
+   ],
+   "solid": true,
+   "node": "smelter_hall"
+  },
+  {
+   "id": "storeroom_shelf_1",
+   "model": "shelf",
+   "kind": "static",
+   "pos": [
+    4200,
+    3200,
+    0
+   ],
+   "yaw": 270,
+   "size": [
+    100,
+    35,
+    180
+   ],
+   "solid": true,
+   "node": "storeroom"
+  },
+  {
+   "id": "storeroom_storeroom_seal_2",
+   "model": "storeroom_seal",
+   "kind": "static",
+   "pos": [
+    4250,
+    3450,
+    0
+   ],
+   "yaw": 270,
+   "size": [
+    110,
+    20,
+    210
+   ],
+   "solid": true,
+   "node": "storeroom"
+  },
+  {
+   "id": "loot_store_1_purse",
+   "model": "purse",
+   "kind": "static",
+   "pos": [
+    3800,
+    3200,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    25,
+    20,
+    15
+   ],
+   "solid": true,
+   "node": "storeroom",
+   "slot": "loot_store_1"
+  },
+  {
+   "id": "loot_store_2_purse",
+   "model": "purse",
+   "kind": "static",
+   "pos": [
+    3750,
+    3450,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    25,
+    20,
+    15
+   ],
+   "solid": true,
+   "node": "storeroom",
+   "slot": "loot_store_2"
+  },
+  {
+   "id": "hidden_cache_shelf_1",
+   "model": "shelf",
+   "kind": "static",
+   "pos": [
+    5400,
+    4000,
+    0
+   ],
+   "yaw": 270,
+   "size": [
+    100,
+    35,
+    180
+   ],
+   "solid": true,
+   "node": "hidden_cache"
+  },
+  {
+   "id": "loot_cache_1_purse",
+   "model": "purse",
+   "kind": "static",
+   "pos": [
+    5850,
+    3750,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    25,
+    20,
+    15
+   ],
+   "solid": true,
+   "node": "hidden_cache",
+   "slot": "loot_cache_1"
+  },
+  {
+   "id": "fig_enc_room_4_3_1",
+   "model": "mon_2",
+   "kind": "figure",
+   "pos": [
+    3150,
+    2400,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    60,
+    60,
+    180
+   ],
+   "solid": true,
+   "node": "room_4_3",
+   "slot": "enc_room_4_3"
+  },
+  {
+   "id": "fig_enc_room_3_2_1",
+   "model": "mon_2",
+   "kind": "figure",
+   "pos": [
+    2300,
+    1450,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    60,
+    60,
+    180
+   ],
+   "solid": true,
+   "node": "room_3_2",
+   "slot": "enc_room_3_2"
+  },
+  {
+   "id": "collapsed_gallery_rubble_1",
+   "model": "rubble",
+   "kind": "static",
+   "pos": [
+    6600,
+    1600,
+    0
+   ],
+   "yaw": 180,
+   "size": [
+    100,
+    90,
+    50
+   ],
+   "solid": true,
+   "node": "collapsed_gallery"
+  },
+  {
+   "id": "ore_lift_ore_lift",
+   "model": "ore_lift",
+   "kind": "static",
+   "pos": [
+    6400,
+    2400,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    240,
+    240,
+    380
+   ],
+   "solid": true,
+   "node": "ore_lift"
+  },
+  {
+   "id": "fig_enc_lift_1_1",
+   "model": "mon_3",
+   "kind": "figure",
+   "pos": [
+    6650,
+    2150,
+    0
+   ],
+   "yaw": 45,
+   "size": [
+    60,
+    60,
+    180
+   ],
+   "solid": true,
+   "node": "ore_lift",
+   "slot": "enc_lift_1"
+  },
+  {
+   "id": "fig_enc_lift_1_2",
+   "model": "mon_3",
+   "kind": "figure",
+   "pos": [
+    6650,
+    2650,
+    0
+   ],
+   "yaw": 135,
+   "size": [
+    60,
+    60,
+    180
+   ],
+   "solid": true,
+   "node": "ore_lift",
+   "slot": "enc_lift_1"
+  },
+  {
+   "id": "ore_lift_mine_cart_1",
+   "model": "mine_cart",
+   "kind": "static",
+   "pos": [
+    6200,
+    2400,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    120,
+    80,
+    90
+   ],
+   "solid": true,
+   "node": "ore_lift"
+  },
+  {
+   "id": "ore_lift_support_beam_2",
+   "model": "support_beam",
+   "kind": "static",
+   "pos": [
+    6400,
+    2200,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    30,
+    30,
+    300
+   ],
+   "solid": false,
+   "node": "ore_lift"
+  },
+  {
+   "id": "new_room_camp_table",
+   "model": "table",
+   "kind": "static",
+   "pos": [
+    4800,
+    4000,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    120,
+    80,
+    90
+   ],
+   "solid": true,
+   "node": "new_room"
+  },
+  {
+   "id": "new_room_camp_bench",
+   "model": "bench",
+   "kind": "static",
+   "pos": [
+    4575,
+    4000,
+    0
+   ],
+   "yaw": 270,
+   "size": [
+    120,
+    40,
+    50
+   ],
+   "solid": true,
+   "node": "new_room"
+  },
+  {
+   "id": "fig_enc_bandit_patrol_1",
+   "model": "bandit",
+   "kind": "figure",
+   "pos": [
+    6250,
+    3050,
+    0
+   ],
+   "yaw": 315,
+   "size": [
+    60,
+    60,
+    180
+   ],
+   "solid": true,
+   "node": "barracks",
+   "slot": "enc_bandit_patrol"
+  },
+  {
+   "id": "fig_camp_bandit_1",
+   "model": "bandit",
+   "kind": "figure",
+   "pos": [
+    4956,
+    3910,
+    0
+   ],
+   "yaw": 60,
+   "size": [
+    60,
+    60,
+    180
+   ],
+   "solid": true,
+   "node": "new_room",
+   "slot": "enc_camp"
+  },
+  {
+   "id": "barracks_bunk_1",
+   "model": "bunk",
+   "kind": "static",
+   "pos": [
+    6150,
+    2950,
+    0
+   ],
+   "yaw": 180,
+   "size": [
+    200,
+    90,
+    60
+   ],
+   "solid": true,
+   "node": "barracks"
+  },
+  {
+   "id": "fig_enc_bandit_toll_1",
+   "model": "bandit",
+   "kind": "figure",
+   "pos": [
+    6650,
+    4250,
+    0
+   ],
+   "yaw": 135,
+   "size": [
+    60,
+    60,
+    180
+   ],
+   "solid": true,
+   "node": "toll_hall",
+   "slot": "enc_bandit_toll"
+  },
+  {
+   "id": "fig_camp_bandit_2",
+   "model": "bandit",
+   "kind": "figure",
+   "pos": [
+    4800,
+    4180,
+    0
+   ],
+   "yaw": 180,
+   "size": [
+    60,
+    60,
+    180
+   ],
+   "solid": true,
+   "node": "new_room",
+   "slot": "enc_camp"
+  },
+  {
+   "id": "toll_hall_table_1",
+   "model": "table",
+   "kind": "static",
+   "pos": [
+    6250,
+    4150,
+    0
+   ],
+   "yaw": 270,
+   "size": [
+    120,
+    80,
+    90
+   ],
+   "solid": true,
+   "node": "toll_hall"
+  },
+  {
+   "id": "boss_room_bandit_boss",
+   "model": "bandit_boss",
+   "kind": "figure",
+   "pos": [
+    6400,
+    4800,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    60,
+    60,
+    180
+   ],
+   "solid": true,
+   "node": "boss_room"
+  },
+  {
+   "id": "boss_room_desk_1",
+   "model": "desk",
+   "kind": "static",
+   "pos": [
+    6200,
+    4800,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    120,
+    70,
+    95
+   ],
+   "solid": true,
+   "node": "boss_room"
+  },
+  {
+   "id": "boss_room_shelf_2",
+   "model": "shelf",
+   "kind": "static",
+   "pos": [
+    6650,
+    4550,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    100,
+    35,
+    180
+   ],
+   "solid": true,
+   "node": "boss_room"
+  },
+  {
+   "id": "descent_descent_stairs",
+   "model": "descent_stairs",
+   "kind": "static",
+   "pos": [
+    6400,
+    5600,
+    0
+   ],
+   "yaw": 180,
+   "size": [
+    300,
+    300,
+    200
+   ],
+   "solid": true,
+   "node": "descent"
+  },
+  {
+   "id": "descent_support_beam_1",
+   "model": "support_beam",
+   "kind": "static",
+   "pos": [
+    6650,
+    5850,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    30,
+    30,
+    300
+   ],
+   "solid": false,
+   "node": "descent"
+  },
+  {
+   "id": "descent_support_beam_2",
+   "model": "support_beam",
+   "kind": "static",
+   "pos": [
+    6150,
+    5350,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    30,
+    30,
+    300
+   ],
+   "solid": false,
+   "node": "descent"
+  },
+  {
+   "id": "c_1_0_ore_pile_1",
+   "model": "ore_pile",
+   "kind": "static",
+   "pos": [
+    550,
+    -250,
+    0
+   ],
+   "yaw": 270,
+   "size": [
+    100,
+    100,
+    60
+   ],
+   "solid": true,
+   "node": "c_1_0"
+  },
+  {
+   "id": "fig_enc_new_03_1",
+   "model": "mon_3",
+   "kind": "figure",
+   "pos": [
+    3450,
+    -100,
+    0
+   ],
+   "yaw": 45,
+   "size": [
+    60,
+    60,
+    180
+   ],
+   "solid": true,
+   "node": "room_4_0",
+   "slot": "enc_new_03"
+  },
+  {
+   "id": "room_4_0_ore_pile_1",
+   "model": "ore_pile",
+   "kind": "static",
+   "pos": [
+    3450,
+    250,
+    0
+   ],
+   "yaw": 270,
+   "size": [
+    100,
+    100,
+    60
+   ],
+   "solid": true,
+   "node": "room_4_0"
+  },
+  {
+   "id": "c_9_0_support_beam_1",
+   "model": "support_beam",
+   "kind": "static",
+   "pos": [
+    6950,
+    250,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    30,
+    30,
+    300
+   ],
+   "solid": false,
+   "node": "c_9_0"
+  },
+  {
+   "id": "c_0_1_rubble_1",
+   "model": "rubble",
+   "kind": "static",
+   "pos": [
+    0,
+    1000,
+    0
+   ],
+   "yaw": 180,
+   "size": [
+    100,
+    90,
+    50
+   ],
+   "solid": true,
+   "node": "c_0_1"
+  },
+  {
+   "id": "c_3_1_support_beam_1",
+   "model": "support_beam",
+   "kind": "static",
+   "pos": [
+    2400,
+    1000,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    30,
+    30,
+    300
+   ],
+   "solid": false,
+   "node": "c_3_1"
+  },
+  {
+   "id": "c_9_1_support_beam_1",
+   "model": "support_beam",
+   "kind": "static",
+   "pos": [
+    7000,
+    800,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    30,
+    30,
+    300
+   ],
+   "solid": false,
+   "node": "c_9_1"
+  },
+  {
+   "id": "c_10_1_rubble_1",
+   "model": "rubble",
+   "kind": "static",
+   "pos": [
+    8000,
+    600,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    100,
+    90,
+    50
+   ],
+   "solid": true,
+   "node": "c_10_1"
+  },
+  {
+   "id": "c_1_2_ore_pile_1",
+   "model": "ore_pile",
+   "kind": "static",
+   "pos": [
+    800,
+    1400,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    100,
+    100,
+    60
+   ],
+   "solid": true,
+   "node": "c_1_2"
+  },
+  {
+   "id": "room_3_2_ore_pile_1",
+   "model": "ore_pile",
+   "kind": "static",
+   "pos": [
+    3050,
+    1750,
+    0
+   ],
+   "yaw": 270,
+   "size": [
+    100,
+    100,
+    60
+   ],
+   "solid": true,
+   "node": "room_3_2"
+  },
+  {
+   "id": "room_3_2_bench_2",
+   "model": "bench",
+   "kind": "static",
+   "pos": [
+    2400,
+    1800,
+    0
+   ],
+   "yaw": 180,
+   "size": [
+    120,
+    40,
+    50
+   ],
+   "solid": true,
+   "node": "room_3_2"
+  },
+  {
+   "id": "loot_new_03_purse",
+   "model": "purse",
+   "kind": "static",
+   "pos": [
+    3350,
+    1450,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    25,
+    20,
+    15
+   ],
+   "solid": true,
+   "node": "room_3_2",
+   "slot": "loot_new_03"
+  },
+  {
+   "id": "barracks_purse",
+   "model": "purse",
+   "kind": "static",
+   "pos": [
+    6400,
+    3080,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    25,
+    20,
+    15
+   ],
+   "solid": false,
+   "node": "barracks"
+  },
+  {
+   "id": "room_4_3_ore_pile_1",
+   "model": "ore_pile",
+   "kind": "static",
+   "pos": [
+    2950,
+    2150,
+    0
+   ],
+   "yaw": 180,
+   "size": [
+    100,
+    100,
+    60
+   ],
+   "solid": true,
+   "node": "room_4_3"
+  },
+  {
+   "id": "room_4_3_bench_2",
+   "model": "bench",
+   "kind": "static",
+   "pos": [
+    3450,
+    2650,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    120,
+    40,
+    50
+   ],
+   "solid": true,
+   "node": "room_4_3"
+  },
+  {
+   "id": "c_9_3_rubble_1",
+   "model": "rubble",
+   "kind": "static",
+   "pos": [
+    7050,
+    2550,
+    0
+   ],
+   "yaw": 180,
+   "size": [
+    100,
+    90,
+    50
+   ],
+   "solid": true,
+   "node": "c_9_3"
+  },
+  {
+   "id": "c_10_3_rubble_1",
+   "model": "rubble",
+   "kind": "static",
+   "pos": [
+    7800,
+    2400,
+    0
+   ],
+   "yaw": 180,
+   "size": [
+    100,
+    90,
+    50
+   ],
+   "solid": true,
+   "node": "c_10_3"
+  },
+  {
+   "id": "c_3_4_ore_pile_1",
+   "model": "ore_pile",
+   "kind": "static",
+   "pos": [
+    2550,
+    3350,
+    0
+   ],
+   "yaw": 270,
+   "size": [
+    100,
+    100,
+    60
+   ],
+   "solid": true,
+   "node": "c_3_4"
+  },
+  {
+   "id": "c_7_4_ore_pile_1",
+   "model": "ore_pile",
+   "kind": "static",
+   "pos": [
+    5450,
+    3050,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    100,
+    100,
+    60
+   ],
+   "solid": true,
+   "node": "c_7_4"
+  },
+  {
+   "id": "fig_enc_new_bandit_01_1",
+   "model": "bandit",
+   "kind": "figure",
+   "pos": [
+    7150,
+    3250,
+    0
+   ],
+   "yaw": 45,
+   "size": [
+    60,
+    60,
+    180
+   ],
+   "solid": true,
+   "node": "c_9_4",
+   "slot": "enc_new_bandit_01"
+  },
+  {
+   "id": "fig_camp_bandit_3",
+   "model": "bandit",
+   "kind": "figure",
+   "pos": [
+    4644,
+    3910,
+    0
+   ],
+   "yaw": 300,
+   "size": [
+    60,
+    60,
+    180
+   ],
+   "solid": true,
+   "node": "new_room",
+   "slot": "enc_camp"
+  },
+  {
+   "id": "c_10_4_ore_pile_1",
+   "model": "ore_pile",
+   "kind": "static",
+   "pos": [
+    8200,
+    3200,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    100,
+    100,
+    60
+   ],
+   "solid": true,
+   "node": "c_10_4"
+  },
+  {
+   "id": "c_11_4_ore_pile_1",
+   "model": "ore_pile",
+   "kind": "static",
+   "pos": [
+    9050,
+    3450,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    100,
+    100,
+    60
+   ],
+   "solid": true,
+   "node": "c_11_4"
+  },
+  {
+   "id": "c_13_4_rubble_1",
+   "model": "rubble",
+   "kind": "static",
+   "pos": [
+    9550,
+    3225,
+    0
+   ],
+   "yaw": 180,
+   "size": [
+    100,
+    90,
+    50
+   ],
+   "solid": true,
+   "node": "c_13_4"
+  },
+  {
+   "id": "room_2_5_bunk_1",
+   "model": "bunk",
+   "kind": "static",
+   "pos": [
+    1800,
+    4000,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    200,
+    90,
+    60
+   ],
+   "solid": true,
+   "node": "room_2_5"
+  },
+  {
+   "id": "room_2_5_bench_2",
+   "model": "bench",
+   "kind": "static",
+   "pos": [
+    1750,
+    4150,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    120,
+    40,
+    50
+   ],
+   "solid": true,
+   "node": "room_2_5"
+  },
+  {
+   "id": "fig_enc_new_04_1",
+   "model": "mon_1",
+   "kind": "figure",
+   "pos": [
+    6950,
+    4250,
+    0
+   ],
+   "yaw": 225,
+   "size": [
+    60,
+    60,
+    180
+   ],
+   "solid": true,
+   "node": "room_9_5",
+   "slot": "enc_new_04"
+  },
+  {
+   "id": "room_9_5_bench_1",
+   "model": "bench",
+   "kind": "static",
+   "pos": [
+    7050,
+    4150,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    120,
+    40,
+    50
+   ],
+   "solid": true,
+   "node": "room_9_5"
+  },
+  {
+   "id": "room_6_6_bunk_1",
+   "model": "bunk",
+   "kind": "static",
+   "pos": [
+    4800,
+    5000,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    200,
+    90,
+    60
+   ],
+   "solid": true,
+   "node": "room_6_6"
+  },
+  {
+   "id": "room_6_6_bench_2",
+   "model": "bench",
+   "kind": "static",
+   "pos": [
+    4950,
+    4950,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    120,
+    40,
+    50
+   ],
+   "solid": true,
+   "node": "room_6_6"
+  },
+  {
+   "id": "loot_new_01_purse",
+   "model": "purse",
+   "kind": "static",
+   "pos": [
+    4950,
+    4650,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    25,
+    20,
+    15
+   ],
+   "solid": true,
+   "node": "room_6_6",
+   "slot": "loot_new_01"
+  },
+  {
+   "id": "fig_enc_new_bandit_02_1",
+   "model": "bandit",
+   "kind": "figure",
+   "pos": [
+    7350,
+    4850,
+    0
+   ],
+   "yaw": 135,
+   "size": [
+    60,
+    60,
+    180
+   ],
+   "solid": true,
+   "node": "c_9_6",
+   "slot": "enc_new_bandit_02"
+  },
+  {
+   "id": "fig_enc_new_bandit_02_2",
+   "model": "bandit",
+   "kind": "figure",
+   "pos": [
+    7600,
+    4850,
+    0
+   ],
+   "yaw": 135,
+   "size": [
+    60,
+    60,
+    180
+   ],
+   "solid": true,
+   "node": "c_9_6",
+   "slot": "enc_new_bandit_02"
+  },
+  {
+   "id": "fig_enc_new_08_1",
+   "model": "mon_2",
+   "kind": "figure",
+   "pos": [
+    8950,
+    4650,
+    0
+   ],
+   "yaw": 45,
+   "size": [
+    60,
+    60,
+    180
+   ],
+   "solid": true,
+   "node": "room_11_6",
+   "slot": "enc_new_08"
+  },
+  {
+   "id": "fig_enc_new_08_2",
+   "model": "mon_2",
+   "kind": "figure",
+   "pos": [
+    8550,
+    5050,
+    0
+   ],
+   "yaw": 225,
+   "size": [
+    60,
+    60,
+    180
+   ],
+   "solid": true,
+   "node": "room_11_6",
+   "slot": "enc_new_08"
+  },
+  {
+   "id": "room_11_6_rubble_1",
+   "model": "rubble",
+   "kind": "static",
+   "pos": [
+    8950,
+    4950,
+    0
+   ],
+   "yaw": 180,
+   "size": [
+    100,
+    90,
+    50
+   ],
+   "solid": true,
+   "node": "room_11_6"
+  },
+  {
+   "id": "fig_enc_new_06_1",
+   "model": "mon_3",
+   "kind": "figure",
+   "pos": [
+    950,
+    5450,
+    0
+   ],
+   "yaw": 45,
+   "size": [
+    60,
+    60,
+    180
+   ],
+   "solid": true,
+   "node": "room_1_7",
+   "slot": "enc_new_06"
+  },
+  {
+   "id": "fig_enc_new_06_2",
+   "model": "mon_3",
+   "kind": "figure",
+   "pos": [
+    650,
+    5750,
+    0
+   ],
+   "yaw": 225,
+   "size": [
+    60,
+    60,
+    180
+   ],
+   "solid": true,
+   "node": "room_1_7",
+   "slot": "enc_new_06"
+  },
+  {
+   "id": "room_1_7_table_1",
+   "model": "table",
+   "kind": "static",
+   "pos": [
+    1050,
+    5350,
+    0
+   ],
+   "yaw": 180,
+   "size": [
+    120,
+    80,
+    90
+   ],
+   "solid": true,
+   "node": "room_1_7"
+  },
+  {
+   "id": "fig_enc_new_02_1",
+   "model": "mon_2",
+   "kind": "figure",
+   "pos": [
+    3000,
+    5600,
+    0
+   ],
+   "yaw": 270,
+   "size": [
+    60,
+    60,
+    180
+   ],
+   "solid": true,
+   "node": "room_4_7",
+   "slot": "enc_new_02"
+  },
+  {
+   "id": "fig_enc_new_02_2",
+   "model": "mon_2",
+   "kind": "figure",
+   "pos": [
+    3450,
+    5350,
+    0
+   ],
+   "yaw": 45,
+   "size": [
+    60,
+    60,
+    180
+   ],
+   "solid": true,
+   "node": "room_4_7",
+   "slot": "enc_new_02"
+  },
+  {
+   "id": "room_4_7_rubble_1",
+   "model": "rubble",
+   "kind": "static",
+   "pos": [
+    3400,
+    5600,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    100,
+    90,
+    50
+   ],
+   "solid": true,
+   "node": "room_4_7"
+  },
+  {
+   "id": "c_10_7_support_beam_1",
+   "model": "support_beam",
+   "kind": "static",
+   "pos": [
+    8150,
+    5750,
+    0
+   ],
+   "yaw": 180,
+   "size": [
+    30,
+    30,
+    300
+   ],
+   "solid": false,
+   "node": "c_10_7"
+  },
+  {
+   "id": "c_11_7_ore_pile_1",
+   "model": "ore_pile",
+   "kind": "static",
+   "pos": [
+    8800,
+    5650,
+    0
+   ],
+   "yaw": 180,
+   "size": [
+    100,
+    100,
+    60
+   ],
+   "solid": true,
+   "node": "c_11_7"
+  },
+  {
+   "id": "c_2_8_ore_pile_1",
+   "model": "ore_pile",
+   "kind": "static",
+   "pos": [
+    1750,
+    6250,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    100,
+    100,
+    60
+   ],
+   "solid": true,
+   "node": "c_2_8"
+  },
+  {
+   "id": "fig_enc_new_09_1",
+   "model": "mon_3",
+   "kind": "figure",
+   "pos": [
+    3200,
+    6200,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    60,
+    60,
+    180
+   ],
+   "solid": true,
+   "node": "room_4_8",
+   "slot": "enc_new_09"
+  },
+  {
+   "id": "fig_enc_new_09_2",
+   "model": "mon_3",
+   "kind": "figure",
+   "pos": [
+    3450,
+    6650,
+    0
+   ],
+   "yaw": 135,
+   "size": [
+    60,
+    60,
+    180
+   ],
+   "solid": true,
+   "node": "room_4_8",
+   "slot": "enc_new_09"
+  },
+  {
+   "id": "room_4_8_desk_1",
+   "model": "desk",
+   "kind": "static",
+   "pos": [
+    3050,
+    6250,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    120,
+    70,
+    95
+   ],
+   "solid": true,
+   "node": "room_4_8"
+  },
+  {
+   "id": "fig_enc_new_05_1",
+   "model": "mon_2",
+   "kind": "figure",
+   "pos": [
+    7750,
+    6650,
+    0
+   ],
+   "yaw": 225,
+   "size": [
+    60,
+    60,
+    180
+   ],
+   "solid": true,
+   "node": "room_10_8",
+   "slot": "enc_new_05"
+  },
+  {
+   "id": "room_10_8_table_1",
+   "model": "table",
+   "kind": "static",
+   "pos": [
+    8800,
+    6200,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    120,
+    80,
+    90
+   ],
+   "solid": true,
+   "node": "room_10_8"
+  },
+  {
+   "id": "c_2_9_mine_cart_1",
+   "model": "mine_cart",
+   "kind": "static",
+   "pos": [
+    1800,
+    7200,
+    0
+   ],
+   "yaw": 270,
+   "size": [
+    120,
+    80,
+    90
+   ],
+   "solid": true,
+   "node": "c_2_9"
+  },
+  {
+   "id": "c_3_9_rubble_1",
+   "model": "rubble",
+   "kind": "static",
+   "pos": [
+    2250,
+    7350,
+    0
+   ],
+   "yaw": 180,
+   "size": [
+    100,
+    90,
+    50
+   ],
+   "solid": true,
+   "node": "c_3_9"
+  },
+  {
+   "id": "c_4_9_support_beam_1",
+   "model": "support_beam",
+   "kind": "static",
+   "pos": [
+    3450,
+    7450,
+    0
+   ],
+   "yaw": 270,
+   "size": [
+    30,
+    30,
+    300
+   ],
+   "solid": false,
+   "node": "c_4_9"
+  },
+  {
+   "id": "fig_enc_new_07_1",
+   "model": "mon_1",
+   "kind": "figure",
+   "pos": [
+    6400,
+    7400,
+    0
+   ],
+   "yaw": 180,
+   "size": [
+    60,
+    60,
+    180
+   ],
+   "solid": true,
+   "node": "room_8_9",
+   "slot": "enc_new_07"
+  },
+  {
+   "id": "fig_enc_new_07_2",
+   "model": "mon_1",
+   "kind": "figure",
+   "pos": [
+    6950,
+    7450,
+    0
+   ],
+   "yaw": 225,
+   "size": [
+    60,
+    60,
+    180
+   ],
+   "solid": true,
+   "node": "room_8_9",
+   "slot": "enc_new_07"
+  },
+  {
+   "id": "room_8_9_ore_pile_1",
+   "model": "ore_pile",
+   "kind": "static",
+   "pos": [
+    6150,
+    6950,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    100,
+    100,
+    60
+   ],
+   "solid": true,
+   "node": "room_8_9"
+  },
+  {
+   "id": "fig_enc_new_01_1",
+   "model": "mon_1",
+   "kind": "figure",
+   "pos": [
+    9350,
+    6950,
+    0
+   ],
+   "yaw": 315,
+   "size": [
+    60,
+    60,
+    180
+   ],
+   "solid": true,
+   "node": "room_12_9",
+   "slot": "enc_new_01"
+  },
+  {
+   "id": "fig_enc_new_01_2",
+   "model": "mon_1",
+   "kind": "figure",
+   "pos": [
+    9450,
+    7350,
+    0
+   ],
+   "yaw": 225,
+   "size": [
+    60,
+    60,
+    180
+   ],
+   "solid": true,
+   "node": "room_12_9",
+   "slot": "enc_new_01"
+  },
+  {
+   "id": "room_12_9_shelf_1",
+   "model": "shelf",
+   "kind": "static",
+   "pos": [
+    9850,
+    6950,
+    0
+   ],
+   "yaw": 270,
+   "size": [
+    100,
+    35,
+    180
+   ],
+   "solid": true,
+   "node": "room_12_9"
+  },
+  {
+   "id": "c_0_10_support_beam_1",
+   "model": "support_beam",
+   "kind": "static",
+   "pos": [
+    200,
+    8000,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    30,
+    30,
+    300
+   ],
+   "solid": false,
+   "node": "c_0_10"
+  },
+  {
+   "id": "room_2_10_shelf_1",
+   "model": "shelf",
+   "kind": "static",
+   "pos": [
+    1350,
+    8250,
+    0
+   ],
+   "yaw": 270,
+   "size": [
+    100,
+    35,
+    180
+   ],
+   "solid": true,
+   "node": "room_2_10"
+  },
+  {
+   "id": "room_2_10_desk_2",
+   "model": "desk",
+   "kind": "static",
+   "pos": [
+    2400,
+    8200,
+    0
+   ],
+   "yaw": 270,
+   "size": [
+    120,
+    70,
+    95
+   ],
+   "solid": true,
+   "node": "room_2_10"
+  },
+  {
+   "id": "loot_new_02_purse",
+   "model": "purse",
+   "kind": "static",
+   "pos": [
+    1750,
+    7850,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    25,
+    20,
+    15
+   ],
+   "solid": true,
+   "node": "room_2_10",
+   "slot": "loot_new_02"
+  },
+  {
+   "id": "c_5_10_mine_cart_1",
+   "model": "mine_cart",
+   "kind": "static",
+   "pos": [
+    4150,
+    7850,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    120,
+    80,
+    90
+   ],
+   "solid": true,
+   "node": "c_5_10"
+  },
+  {
+   "id": "c_8_10_rubble_1",
+   "model": "rubble",
+   "kind": "static",
+   "pos": [
+    6650,
+    8250,
+    0
+   ],
+   "yaw": 270,
+   "size": [
+    100,
+    90,
+    50
+   ],
+   "solid": true,
+   "node": "c_8_10"
+  },
+  {
+   "id": "room_7_11_mine_cart_1",
+   "model": "mine_cart",
+   "kind": "static",
+   "pos": [
+    5350,
+    8550,
+    0
+   ],
+   "yaw": 180,
+   "size": [
+    120,
+    80,
+    90
+   ],
+   "solid": true,
+   "node": "room_7_11"
+  },
+  {
+   "id": "room_7_11_table_2",
+   "model": "table",
+   "kind": "static",
+   "pos": [
+    5450,
+    8950,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    120,
+    80,
+    90
+   ],
+   "solid": true,
+   "node": "room_7_11"
+  },
+  {
+   "id": "loot_new_04_purse",
+   "model": "purse",
+   "kind": "static",
+   "pos": [
+    5750,
+    8650,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    25,
+    20,
+    15
+   ],
+   "solid": true,
+   "node": "room_7_11",
+   "slot": "loot_new_04"
+  },
+  {
+   "id": "c_8_11_ore_pile_1",
+   "model": "ore_pile",
+   "kind": "static",
+   "pos": [
+    6400,
+    9000,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    100,
+    100,
+    60
+   ],
+   "solid": true,
+   "node": "c_8_11"
+  },
+  {
+   "id": "c_12_11_ore_pile_1",
+   "model": "ore_pile",
+   "kind": "static",
+   "pos": [
+    9600,
+    8600,
+    0
+   ],
+   "yaw": 180,
+   "size": [
+    100,
+    100,
+    60
+   ],
+   "solid": true,
+   "node": "c_12_11"
+  },
+  {
+   "id": "c_6_12_mine_cart_1",
+   "model": "mine_cart",
+   "kind": "static",
+   "pos": [
+    4550,
+    9350,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    120,
+    80,
+    90
+   ],
+   "solid": true,
+   "node": "c_6_12"
+  },
+  {
+   "id": "c_7_12_support_beam_1",
+   "model": "support_beam",
+   "kind": "static",
+   "pos": [
+    5850,
+    9350,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    30,
+    30,
+    300
+   ],
+   "solid": false,
+   "node": "c_7_12"
+  },
+  {
+   "id": "c_13_12_rubble_1",
+   "model": "rubble",
+   "kind": "static",
+   "pos": [
+    10400,
+    9800,
+    0
+   ],
+   "yaw": 180,
+   "size": [
+    100,
+    90,
+    50
+   ],
+   "solid": true,
+   "node": "c_13_12"
+  },
+  {
+   "id": "c_7_15_ore_pile_1",
+   "model": "ore_pile",
+   "kind": "static",
+   "pos": [
+    5450,
+    12150,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    100,
+    100,
+    60
+   ],
+   "solid": true,
+   "node": "c_7_15"
+  },
+  {
+   "id": "from_town",
+   "model": "none",
+   "kind": "spawn",
+   "pos": [
+    5600,
+    0,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    0,
+    0,
+    0
+   ],
+   "solid": false
+  },
+  {
+   "id": "doorway_town",
+   "model": "door_plain",
+   "kind": "doorway",
+   "pos": [
+    5600,
+    -320,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    600,
+    60,
+    210
+   ],
+   "solid": false,
+   "to": "town"
+  },
+  {
+   "id": "door_e01",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    5200,
+    -55,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e01"
+  },
+  {
+   "id": "door_e02",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    5545,
+    600,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    110,
+    20,
+    210
+   ],
+   "solid": true,
+   "edge": "e02"
+  },
+  {
+   "id": "door_e03",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    5200,
+    1345,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e03"
+  },
+  {
+   "id": "door_e04",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    6000,
+    1345,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e04"
+  },
+  {
+   "id": "door_e05",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    4400,
+    1545,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e05"
+  },
+  {
+   "id": "door_e06",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    4745,
+    2000,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    110,
+    20,
+    210
+   ],
+   "solid": true,
+   "edge": "e06"
+  },
+  {
+   "id": "door_e07",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    4745,
+    2800,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    110,
+    20,
+    210
+   ],
+   "solid": true,
+   "edge": "e07"
+  },
+  {
+   "id": "door_e08",
+   "model": "door_locked",
+   "kind": "door",
+   "pos": [
+    4400,
+    3145,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e08"
+  },
+  {
+   "id": "door_e09",
+   "model": "door_secret",
+   "kind": "door",
+   "pos": [
+    4745,
+    3600,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    110,
+    20,
+    210
+   ],
+   "solid": true,
+   "edge": "e09"
+  },
+  {
+   "id": "door_e10",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    6345,
+    2000,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    110,
+    20,
+    210
+   ],
+   "solid": true,
+   "edge": "e10"
+  },
+  {
+   "id": "door_e11",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    6345,
+    2800,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    110,
+    20,
+    210
+   ],
+   "solid": true,
+   "edge": "e11"
+  },
+  {
+   "id": "door_e12",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    6345,
+    3600,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    110,
+    20,
+    210
+   ],
+   "solid": true,
+   "edge": "e12"
+  },
+  {
+   "id": "door_e13",
+   "model": "door_stuck",
+   "kind": "door",
+   "pos": [
+    6000,
+    3945,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e13"
+  },
+  {
+   "id": "door_e14",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    6345,
+    4400,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    110,
+    20,
+    210
+   ],
+   "solid": true,
+   "edge": "e14"
+  },
+  {
+   "id": "door_e15",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    6345,
+    5200,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    110,
+    20,
+    210
+   ],
+   "solid": true,
+   "edge": "e15"
+  },
+  {
+   "id": "door_e16",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    5200,
+    3945,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e16"
+  },
+  {
+   "id": "door_e17",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    6000,
+    2345,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e17"
+  },
+  {
+   "id": "door_e18",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    6800,
+    3945,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e18"
+  },
+  {
+   "id": "door_e19",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    3945,
+    1200,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    110,
+    20,
+    210
+   ],
+   "solid": true,
+   "edge": "e19"
+  },
+  {
+   "id": "door_e20",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    3800,
+    345,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e20"
+  },
+  {
+   "id": "door_e21",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    4745,
+    1200,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    110,
+    20,
+    210
+   ],
+   "solid": true,
+   "edge": "e21"
+  },
+  {
+   "id": "door_e22",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    7145,
+    3600,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    110,
+    20,
+    210
+   ],
+   "solid": true,
+   "edge": "e22"
+  },
+  {
+   "id": "door_e24",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    6000,
+    945,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e24"
+  },
+  {
+   "id": "door_e25",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    3000,
+    -55,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e25"
+  },
+  {
+   "id": "door_e28",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    3000,
+    1145,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e28"
+  },
+  {
+   "id": "door_e30",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    3600,
+    2345,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e30"
+  },
+  {
+   "id": "door_e31",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    3145,
+    2800,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    110,
+    20,
+    210
+   ],
+   "solid": true,
+   "edge": "e31"
+  },
+  {
+   "id": "door_e34",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    2600,
+    1145,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e34"
+  },
+  {
+   "id": "door_e35",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    2600,
+    1945,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e35"
+  },
+  {
+   "id": "door_e36",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    3145,
+    5200,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    110,
+    20,
+    210
+   ],
+   "solid": true,
+   "edge": "e36"
+  },
+  {
+   "id": "door_e37",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    3145,
+    6000,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    110,
+    20,
+    210
+   ],
+   "solid": true,
+   "edge": "e37"
+  },
+  {
+   "id": "door_e38",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    3145,
+    6800,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    110,
+    20,
+    210
+   ],
+   "solid": true,
+   "edge": "e38"
+  },
+  {
+   "id": "door_e39",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    3600,
+    6345,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e39"
+  },
+  {
+   "id": "door_e42",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    5200,
+    3145,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e42"
+  },
+  {
+   "id": "door_e43",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    7145,
+    4400,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    110,
+    20,
+    210
+   ],
+   "solid": true,
+   "edge": "e43"
+  },
+  {
+   "id": "door_e45",
+   "model": "door_locked",
+   "kind": "door",
+   "pos": [
+    7945,
+    4400,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    110,
+    20,
+    210
+   ],
+   "solid": true,
+   "edge": "e45"
+  },
+  {
+   "id": "door_e46",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    8400,
+    4745,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e46"
+  },
+  {
+   "id": "door_e47",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    6000,
+    -55,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e47"
+  },
+  {
+   "id": "door_e48",
+   "model": "door_stuck",
+   "kind": "door",
+   "pos": [
+    6800,
+    -55,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e48"
+  },
+  {
+   "id": "door_e51",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    2800,
+    5545,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e51"
+  },
+  {
+   "id": "door_e54",
+   "model": "door_secret",
+   "kind": "door",
+   "pos": [
+    2000,
+    745,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e54"
+  },
+  {
+   "id": "door_e57",
+   "model": "door_secret",
+   "kind": "door",
+   "pos": [
+    5200,
+    8745,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e57"
+  },
+  {
+   "id": "door_e58",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    5545,
+    8400,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    110,
+    20,
+    210
+   ],
+   "solid": true,
+   "edge": "e58"
+  },
+  {
+   "id": "door_e60",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    2600,
+    3945,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e60"
+  },
+  {
+   "id": "door_e61",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    2200,
+    4345,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e61"
+  },
+  {
+   "id": "door_e63",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    6800,
+    1545,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e63"
+  },
+  {
+   "id": "door_e69",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    4400,
+    4745,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e69"
+  },
+  {
+   "id": "door_e70",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    4745,
+    5200,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    110,
+    20,
+    210
+   ],
+   "solid": true,
+   "edge": "e70"
+  },
+  {
+   "id": "door_e74",
+   "model": "door_locked",
+   "kind": "door",
+   "pos": [
+    6800,
+    6345,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e74"
+  },
+  {
+   "id": "door_e75",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    7000,
+    6745,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e75"
+  },
+  {
+   "id": "door_e76",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    6200,
+    7145,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e76"
+  },
+  {
+   "id": "door_e80",
+   "model": "door_stuck",
+   "kind": "door",
+   "pos": [
+    400,
+    7145,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e80"
+  },
+  {
+   "id": "door_e81",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    9200,
+    4745,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e81"
+  },
+  {
+   "id": "door_e85",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    2600,
+    7945,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e85"
+  },
+  {
+   "id": "door_e87",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    1400,
+    3945,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e87"
+  },
+  {
+   "id": "door_e88",
+   "model": "door_locked",
+   "kind": "door",
+   "pos": [
+    745,
+    4400,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    110,
+    20,
+    210
+   ],
+   "solid": true,
+   "edge": "e88"
+  },
+  {
+   "id": "door_e89",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    745,
+    5200,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    110,
+    20,
+    210
+   ],
+   "solid": true,
+   "edge": "e89"
+  },
+  {
+   "id": "door_e90",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    745,
+    6000,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    110,
+    20,
+    210
+   ],
+   "solid": true,
+   "edge": "e90"
+  },
+  {
+   "id": "door_e98",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    400,
+    5545,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e98"
+  },
+  {
+   "id": "door_e104",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    2200,
+    3545,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e104"
+  },
+  {
+   "id": "door_e107",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    8745,
+    5200,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    110,
+    20,
+    210
+   ],
+   "solid": true,
+   "edge": "e107"
+  },
+  {
+   "id": "door_e109",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    7800,
+    6345,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e109"
+  },
+  {
+   "id": "door_e110",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    2200,
+    1545,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e110"
+  },
+  {
+   "id": "door_e122",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    9000,
+    6345,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e122"
+  },
+  {
+   "id": "door_e128",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    9545,
+    6800,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    110,
+    20,
+    210
+   ],
+   "solid": true,
+   "edge": "e128"
+  },
+  {
+   "id": "door_e129",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    9545,
+    7600,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    110,
+    20,
+    210
+   ],
+   "solid": true,
+   "edge": "e129"
+  },
+  {
+   "id": "door_e131",
+   "model": "door_secret",
+   "kind": "door",
+   "pos": [
+    9545,
+    9200,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    110,
+    20,
+    210
+   ],
+   "solid": true,
+   "edge": "e131"
+  },
+  {
+   "id": "door_e133",
+   "model": "door_secret",
+   "kind": "door",
+   "pos": [
+    3145,
+    8400,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    110,
+    20,
+    210
+   ],
+   "solid": true,
+   "edge": "e133"
+  },
+  {
+   "id": "door_e135",
+   "model": "door_locked",
+   "kind": "door",
+   "pos": [
+    8400,
+    -55,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e135"
+  },
+  {
+   "id": "door_e136",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    1400,
+    7945,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e136"
+  },
+  {
+   "id": "door_e137",
+   "model": "door_locked",
+   "kind": "door",
+   "pos": [
+    400,
+    7945,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e137"
+  },
+  {
+   "id": "door_e144",
+   "model": "door_stuck",
+   "kind": "door",
+   "pos": [
+    5545,
+    10000,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    110,
+    20,
+    210
+   ],
+   "solid": true,
+   "edge": "e144"
+  },
+  {
+   "id": "door_e148",
+   "model": "door_secret",
+   "kind": "door",
+   "pos": [
+    9200,
+    3945,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e148"
+  },
+  {
+   "id": "door_e152",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    1800,
+    8345,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e152"
+  },
+  {
+   "id": "door_e162",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    6600,
+    6745,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e162"
+  },
+  {
+   "id": "door_e165",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    2800,
+    2345,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e165"
+  },
+  {
+   "id": "door_e168",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    2200,
+    7545,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e168"
+  },
+  {
+   "id": "door_e169",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    1800,
+    3545,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e169"
+  },
+  {
+   "id": "door_e175",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    8745,
+    4400,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    110,
+    20,
+    210
+   ],
+   "solid": true,
+   "edge": "e175"
+  },
+  {
+   "id": "door_e177",
+   "model": "door_stuck",
+   "kind": "door",
+   "pos": [
+    745,
+    7600,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    110,
+    20,
+    210
+   ],
+   "solid": true,
+   "edge": "e177"
+  },
+  {
+   "id": "door_e179",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    1200,
+    5545,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e179"
+  },
+  {
+   "id": "door_e182",
+   "model": "door_plain",
+   "kind": "door",
+   "pos": [
+    8600,
+    6745,
+    0
+   ],
+   "yaw": 90,
+   "size": [
+    20,
+    110,
+    210
+   ],
+   "solid": true,
+   "edge": "e182"
+  }
+ ]
+}

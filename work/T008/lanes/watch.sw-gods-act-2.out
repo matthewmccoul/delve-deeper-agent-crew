@@ -1,0 +1,10 @@
+[T008-sw-gods-act-2] agent=development-software-engineer exit=0 error=False turns=278 cost_usd=0.4798578700000001 staged=False permission_denials=2
+_enemy-per-night cap (D-6/O-2) are not built. Owner: Systems Analyst decision, then Software Engineer.
+- JudgeOne check fallback still uses Day/3 where the spec says Day/4 (O-5). Owner: Software Engineer, once the team confirms.
+- A non-active hero's PlacedNode is not cleared at day advance (O-3). The hero stepping onto a placed node is not re-synced (O-4). AreaOfSpot for placed spots is unverified (O-6). Owner: Software Engineer.
+- `DebugSetWatcherScore` is a test-only setter that bypasses the judge. It is a test hook, not a rule. Owner: Producer, to retire it with T008.
+- Editor log: one warning, a TSR 16-bit VALU notice from the driver, not from this code.
+
+FACT-FINDERS: Development Systems Analyst - Should a placed god enemy that the hero walks onto (their own node) be taken to the next free node, and should only one place_enemy happen per night? Both are in the spec and the team's decisions D-5 and D-6 are open; the code currently does neither. This matters because it decides whether placement can stack onto the hero's position and whether two gods can place on the same night.
+
+FACT-FINDERS: reader squad - Please check `work/T008/design/gods-act-rules.md` sections 2 to 4 against `Source/DelveDeeperTest/DDGodsAct.cpp` and `JudgeOne` in `DDWatchers.cpp`, including the Day/4 check rotation in the spec against the Day/3 fallback in code. This matters because the drop and rotation rules are STATIC only, so a reader check is the cheapest way to catch a spec mismatch before QA.

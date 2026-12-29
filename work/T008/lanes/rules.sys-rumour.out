@@ -1,0 +1,17 @@
+T008-sys-rumour is waiting its turn. This hour (9:03 PM to 10:03 PM Eastern): $13.08 of $15.00. 5-hour window: $56.00 of $75.00 (75%), resets 10:03 PM. CRAWLING until 10:03 PM, 2 minutes between steps.
+[T008-sys-rumour] agent=development-systems-designer exit=0 error=False turns=13 cost_usd=0.6601106 staged=False permission_denials=0
+s "chosen at random", and that order starts over after a load.
+
+**What I recommend (a proposal for you to approve):** one rumour per character per in-game day, still free. Asking again the same day repeats that day's line word for word. The engineer can do this without a new save field by basing the roll on the character and the day. A friendly player then gets one blurred lead a day and an allied player one exact lead, and the seer stays the paid way to get a second. The review also has the adjustable values and the checks for QA.
+
+The allied path has still never been run in the editor.
+
+STATUS: built
+OUTPUTS: work/T008/reviews/systems-designer-rumour.md
+ISSUES:
+- The lead (through the Producer): approve the once-a-day rule, or keep rumours unlimited and free (then the blur does nothing and the split could be dropped). Should Hobb's rumours name bodies, or leave that to the paid seer? Should giving the day's coin be the condition for a useful rumour?
+- Software Engineer: if the rule is approved, base the rumour roll on the character and the day instead of a new random seed each ask.
+- QA: the allied useful path has not been run; the checks are in the review.
+- Narrative Designer (optional): an "already asked today" line for Hobb.
+
+REVIEW: reject - the friendly/allied blur split is sound as a proposal, but rumours are free, unlimited and re-rolled on every ask, so asking again cancels the blur and Hobb beats the paid once-a-day seer; fix with one rumour per character per day.

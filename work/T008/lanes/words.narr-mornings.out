@@ -1,0 +1,13 @@
+[T008-narr-mornings] agent=development-narrative-designer exit=0 error=False turns=21 cost_usd=0.04370063 staged=False permission_denials=0
+ lines could not be read. Owner: Producer, to supply the file or name its location.
+- Deed sign: the game must pick an up-deed that raised the score and a down-deed that lowered it, so a line never names the wrong sign. Owner: Software Engineer.
+- Neutral band (40-59): no morning line is written, since the mood is neutral. Whether to speak at all in that band is open. Owner: Systems Designer.
+- God key names: `watchers.json` uses `god_good.favour_line` / `disfavour_line`, but the lines sit at `gods.good.morning_after.*`. The matching name would be `god_good.morning_after.*`. Owner: AI Integration Engineer.
+- God identities (Brannoc, Quill, Vauthe) and the mood words are PROPOSAL until the user approves them. Owner: user, via the Producer.
+- Per-line mood tags are not included, because `DDWatchers.cpp` reads plain strings. Owner: AI Integration Engineer, if tags are needed later.
+
+FACT-FINDERS: CTP - Does the game pick up-deeds and down-deeds by sign, and is a line that names a deed of the other sign a real risk? I want the Who/What/How questions asked of the sign-matching rule before the Software Engineer builds it, because a wrong-sign line would undo the whole morning-after effect.
+
+STATUS: needs-revision
+OUTPUTS: work/T008/design/watcher_lines.json
+ISSUES: see the list above (Hobb file missing and Hobb lines not written — Producer; sign matching — Software Engineer; neutral band — Systems Designer; god key names — AI Integration Engineer; identities and mood words — user).

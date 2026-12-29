@@ -1,0 +1,17 @@
+[T008-sw-second-class-2] agent=development-software-engineer exit=0 error=False turns=148 cost_usd=0.20114255000000006 staged=False permission_denials=3
+tput.
+- My test script's failure text says requirements are "TBD in data". That is wrong; the numbers are in rules.json.
+
+OUTPUTS:
+- work/T008/software_report_sw-second-class-2.md
+- work/unreal_logs/build_20261227T065454Z.log (build, exit 0)
+- work/unreal_logs/shots/test_dd_second_class_20261227T070916Z/dd_second_class_results.txt
+- work/unreal_logs/shots/test_dd_second_class_20261227T070916Z/editor.log
+- work/unreal_logs/shots/test_dd_second_class_20261227T070916Z/shot_02-09-42.png
+- Game project: Source/DelveDeeperTest/DDGameStore_Play.cpp, DDGameStore.h, DDGameStore_World.cpp, DDTalk.cpp, DDAmbush.cpp; Tests/dd_second_class.py
+
+ISSUES:
+- Producer: the unfinished.md packet is missing; say where the list goes or create it. The test log is empty; check unreal_test.sh.
+- Systems Designer / team: decide the notice, negotiation and ambush rule, and confirm the Thief Dex 12 and Mage Int 12 requirement numbers.
+- QA: the rest page class choice is not driven; the race and alignment refusals, the XP cap and combat are not run.
+- FACT-FINDERS: Systems Analyst - check whether BestHeldLevel for notice, negotiation and ambush (PROPOSAL, in DDGameStore_World.cpp RollNotice, DDTalk.cpp TalkCan, DDAmbush.cpp HeroLevel) matches the GDD's class-derived rule ("the highest value any of their classes provides at its current level"), and whether the Thief Dex 12 and Mage Int 12 requirements in rules.json are approved or placeholders, since the GDD says "specific requirements are TBD in testing."

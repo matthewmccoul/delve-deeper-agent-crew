@@ -1,0 +1,41 @@
+{
+  "status": "PROPOSAL",
+  "version": 2,
+  "task": "T007",
+  "author": "development-systems-designer",
+  "note": "Three monster types and the bandit faction (GDD). Mood: hostile = attacks on sight; threatening = fights only when attacked. Melee reach in cm, walking speed in cm/s, sight in cm. Drops: gold roll is a chance per kill of gold_pct, then gold_min..gold_max (always under 5). Item roll is item_pct per kill, then a weighted pick from items. The weights are relative. Version 2 (T007 rules-2): new keys sit beside the old ones. con: max HP = hp + mod(con) (rules-2.md). wis: per-second chance to notice a hero in sight = clamp(25 + 5 x mod(wis), 5, 60). hp_r2 replaces hp where present. Old values are in design/_before/. int and cha are not used by monsters, so they are not added.",
+  "monsters": [
+    {
+      "id": "mon_1", "name": "Cave crawler", "hp": 14, "dmg_min": 2, "dmg_max": 5, "attack_s": 1.2, "reach_cm": 150,
+      "walk_cms": 250, "armor": 0, "str": 10, "dex": 14, "con": 10, "wis": 8, "sight_cm": 1200, "mood": "hostile", "xp": 40,
+      "afflict": {"kind": "poison", "base_pct": 15, "min_pct": 5, "max_pct": 40},
+      "drops": {"gold_pct": 33, "gold_min": 1, "gold_max": 4, "item_pct": 10,
+        "items": [{"id": "con_potion", "w": 5}, {"id": "wpn_knife", "w": 3}, {"id": "torch_dark", "w": 2}]}
+    },
+    {
+      "id": "mon_2", "name": "Ore golem", "hp": 30, "dmg_min": 4, "dmg_max": 8, "attack_s": 2.0, "reach_cm": 180,
+      "walk_cms": 120, "armor": 4, "str": 16, "dex": 6, "con": 10, "wis": 10, "sight_cm": 900, "mood": "hostile", "xp": 90,
+      "afflict": {"kind": "stun", "base_pct": 20, "min_pct": 5, "max_pct": 40, "seconds": 3},
+      "drops": {"gold_pct": 33, "gold_min": 1, "gold_max": 4, "item_pct": 10,
+        "items": [{"id": "wpn_hatchet", "w": 4}, {"id": "arm_leather", "w": 3}, {"id": "hlm_iron", "w": 3}]}
+    },
+    {
+      "id": "mon_3", "name": "Mine wraith", "hp": 18, "dmg_min": 3, "dmg_max": 6, "attack_s": 1.5, "reach_cm": 160,
+      "walk_cms": 300, "armor": 1, "str": 8, "dex": 16, "con": 10, "wis": 12, "sight_cm": 1100, "mood": "hostile", "xp": 60,
+      "drops": {"gold_pct": 33, "gold_min": 1, "gold_max": 4, "item_pct": 10,
+        "items": [{"id": "con_crystal", "w": 4}, {"id": "hlm_cap", "w": 3}, {"id": "shd_plank", "w": 3}]}
+    },
+    {
+      "id": "bandit", "name": "Bandit", "hp": 20, "dmg_min": 2, "dmg_max": 6, "attack_s": 1.2, "reach_cm": 150,
+      "walk_cms": 260, "armor": 2, "str": 12, "dex": 12, "con": 10, "wis": 10, "sight_cm": 1000, "mood": "threatening", "xp": 25,
+      "drops": {"gold_pct": 33, "gold_min": 1, "gold_max": 4, "item_pct": 10,
+        "items": [{"id": "wpn_sword", "w": 3}, {"id": "shd_round", "w": 3}, {"id": "arm_padded", "w": 4}]}
+    },
+    {
+      "id": "bandit_boss", "name": "Bandit boss", "hp": 60, "hp_r2": 45, "dmg_min": 5, "dmg_max": 10, "attack_s": 1.4, "reach_cm": 170,
+      "walk_cms": 240, "armor": 5, "str": 16, "dex": 12, "con": 10, "wis": 12, "sight_cm": 1000, "mood": "threatening", "xp": 200,
+      "drops": {"gold_pct": 100, "gold_min": 1, "gold_max": 4, "item_pct": 100,
+        "items": [{"id": "shd_dwarf", "w": 2}, {"id": "hlm_dwarf", "w": 2}, {"id": "con_key", "w": 3}]}
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+Run folder: C:/src/Rep-One/fact_finders/reader_squad/runs/2026-12-27_02-13-AM_ET
+7 readers assigned, 7 reader runs, $0.1525, 447 seconds
+Biggest step, in tokens: Manager 77656, reader run 1 30265, reader run 2 34801, reader run 3 22315, reader run 4 24437, reader run 5 23500, reader run 6 21807, reader run 7 4957
+
+# Mission 6: rule verdicts
+
+Short names: DW = DDWatchers.cpp, DWA = DDWatchersAll.cpp, DGS = DDGameStore_World.cpp, DC = DDChest.cpp, DM = DDMinimap.cpp, DMS = DDMenuShop.cpp, DSL = DDSceneLayout.cpp, DDC = DDDemoCharacter.cpp, DT = DDTraps.cpp, GDD = 08_Final_GDD_Extracted.txt. Code files are in /mnt/c/src/a8_freeform_unreal/DelveDeeperTest/Source/DelveDeeperTest/.
+
+Basis: seven squad-reader reports, each covering every assigned part to its last line. I also re-read DW 826–925, DWA 262–345, DGS 466–483, 530–550 and 1300–1311, and GDD 468–476 and 756–764.
+
+| Rule | Verdict | Main location |
+|---|---|---|
+| A1 drop rates | No | loot_bias stored at DWA 379, 431; no consumer in given files |
+| A2 stat bonuses/penalties | No | no stat action kind in given code |
+| A3 check success | Partial | DGS 1309, searching only |
+| A4 enemy/item placement | Partial (items only) | DW 789–821, 889–892; no enemy consumer |
+| B shopkeeper favor | Partial | DGS 817, 819, 820, 863, 865 |
+| C Mysterious Figure | No | none |
+| D NPC standing → god | Partial | DWA 324–332; DW 851–858 |
+| E alignment → gods | Partial | DW 849–850; DWA 315–323 |
+| F 7 chests | Partial | DC 600–642 (count not in given code) |
+| F 3 traps | Partial | DT 578–616 (count not in given code) |
+| F 20 hidden things | No (placement) | DGS 110–120, 1163 (lookup only) |
+| G creation | No | none in given files |
+| H wait after death | Partial | DGS 530–581 |
+| I hotbar keys | Yes (input) | DDC 127–130, 173–177, 224–228 |
+| I minimap, shared fog | Partial | DGS 1062–1070; DM 413–522 |
+| I floating text | No | none in given files |
+| I day shown | Partial | DMS 596 |
+| I help pages | No | none in given files |
+| J inn rest gold | Yes in code; conflicts with GDD | DGS 476–480 |
+| J fatigue | No | DGS 649, 665 (not built) |
+| K close during update | Partial | DW 689–692, 826–829, 1079–1164 |
+
+## Shared conditions for the god rules (A–E)
+
+- Actions (ActionId, CheckBonus/CheckName, gifts) are set only on the judge path. JudgeOne returns false when the judgment fails (DW 861–864), before the action is set (DW 895–903).
+- The anthropic path is a stub. DWA 276–282 fails at once when mind_setting is "anthropic", and DW 1036–1044 returns "not set up". No action is set on that path.
+- The stand-in AssessOne (DW 687–764) has no alignment or linked-NPC term (R1). It never clears ActionId or CheckBonus.
+- A failed night leaves the previous night's action in place, because the return at DW 866–868 comes before the clear at DW 895–897.
+- Which path runs is set by mind_setting in watchers.json, which is not given. The value is read at DW 103 and DWA 162.
+
+## A. Gods
+
+**A1 Drop rates: No.**
+- Runs only if the judge path runs and allowed_actions in watchers.json (not given) includes loot_bias. The amount is stored at DWA 379 and 431.
+- No consumer in given files. DGS has no drop-rate step; DropOnGround (DGS 1526–1548) and PickUpGround (1550–1609) only move piles.
+- The chest FavorMult (DC 799–802, applied at 426–427) is a fixed table from chests.json. It is not driven by the gods.
+- GDD 374–375 says favor "can temporarily modify drop rates". GDD 265–266, 320–321 and 363 say loot is "modified by divine favor".
+- Missing: the code that reads loot_bias and changes drop rolls. Not in given files; likely the loot or kill source, plus ResolveMonsterKill.
+
+**A2 Stat bonuses and penalties: No.**
+- No stat-bonus action kind exists in the given code (R1). The kinds seen are loot_bias, check_bonus, give_item and place_enemy.
+- GDD 374–375 and 783 say gods modify stats.
+- Missing: any stat change. The stat code is not in given files.
+
+**A3 Check success: Partial.**
+- The only live hook is RollTrapSearch (DGS 1300–1311). Its chance is BestSearchChance plus 5 × CheckBonusFor("searching") (call at 1309).
+- CheckBonusFor (DW 912–923) sums each watcher's CheckBonus where CheckName matches. Each CheckBonus is clamped to ±1 (DW 898–903), so several watchers can sum past ±5.
+- The bonus is set only on nights when Checks[Day % 3] is "searching" (DW 900–903), and only if the judgment succeeds. So it applies at most one day in three.
+- Haggling and negotiation are rotation names (DW 898–903), but no reader of CheckBonusFor for them appears in the given files.
+- No god term in: hidden search (DGS 1163), secret door (1262; kSecretDoorSearchDifficulty = 1 at 1251 is a PROPOSAL placeholder), notice (1295), pick, break and magic (943, 949, 977), disarm (1360), resist (1400).
+- GDD 374–375 names haggling, negotiation and searching. GDD 272–273 says higher favor makes negotiation more likely to succeed; no negotiation code is in the given files. GDD 289–290 says the search formula is "to be developed".
+
+**A4 Enemy and item placement: Partial (item side only).**
+- Item: give_item calls PlaceGift (DW 789–821) from JudgeOne (DW 889–892) when NewBand ≥ 3 and no gift is out. It excludes wpn_fist (795) and bandit/bandit_boss (804). The gift is saved at DW 1096–1097 and 1142–1143.
+- The gift is spent in ResolveMonsterKill, which is not in given files.
+- Enemy: place_enemy has no consumer in given files (R1). Respawn (DGS 312–317) and ambush spawn (DSL 614–632) show no god term. Creature spawn is gated only by IsMonsterDead (DSL 389–391).
+- GDD 375–377 says gods place enemies and put specific items in specific creatures' possession.
+- Run/off: give_item runs only on the judge path, and only if allowed_actions (not given) allows it.
+
+## B. Shopkeeper favor
+
+**Verdict: Partial.**
+- ShopBuy (DGS 768–830) records bought:<item> (817), bought:high when the haggle is not won (819), and bought:big when the price ≥ BigTradeGold (820). BigTradeGold = 14 is at DGS 16, marked PROPOSAL.
+- ShopSell (DGS 832–892) records sold:<item> (863) and sold:rare when the price ≥ 7 (865).
+- Deeds reach the judgment through AddDeed, which is in a DGS source file not given. The judgment scores points × count, with count clamped to max_per_night (DWA 287–301).
+- Conflict: max_per_night defaults to 0 at DWA 215 and to 1 at DW 145. Under a 0 default, deeds score nothing if the rule file omits the value.
+- DW NoteDeed (1278–1285) lacks the once-per-day check its comment claims. NoteDailyDeed (1287–1301) has it. Which one AddDeed calls is not in given files.
+- GDD 349–351 names four triggers: sells low, buys high, big purchases, and sells new/rare/valuable items. The code covers buys high (as a lost haggle), big purchases, and rare sales. There is no "sells low" key. "New" and "valuable" have no separate key; sold:rare is the only sell tier.
+- GDD 278–279 says buying does not lower favor. The deed point signs are in watchers.json (not given), so this cannot be checked.
+- The shop reads ShopkeeperStage (DMS 400, 476) but nothing in given files writes it.
+
+## C. Mysterious Figure
+
+**Verdict: No.**
+- Given code only maps figure ids to rooms: DGS CollectFigureRooms (192–225), BuildSpotAreas (229–285), and DW 423.
+- DSL AddFigure (376–426) spawns creatures. TalkIdFor (DSL 429–438) maps NPCs to dialogue only.
+- No task generation, task record, reward, or favor link appears in given files.
+- GDD 355–359 says the Figure asks for tasks (slay, bring an item, go to coordinates) and never states its purpose. It usually gives no reward and rarely gives rare items.
+- Missing: task and reward code, and the figure's dialogue data (talk_rules.json, not given).
+
+## D. NPC standing → matching god
+
+**Verdict: Partial.**
+- Judgment term: DWA 324–332 adds BandTerm(LinkedScore) when the rule lists "linked_npc" and bHasLinked is set. BandTerm is at DWA 82–88.
+- Input: DW 851–858 sets LinkedScore and bHasLinked.
+- The NPC-to-god mapping (linked_npc) is in watchers.json, which is not given.
+- Standing is kept per hero (Hero.Watchers, saved at DW 1079–1164). This matches GDD 347–348.
+- The stand-in AssessOne has no term (R1). Only the judge path uses it.
+- GDD 360–361 says standing "affects, but does not define" the god's opinion. The band values are in watchers.json (not given), so this cannot be checked. The total move is capped at GMaxMove (DWA 344).
+- GDD 352, 349 and 355 give Beggar, Shopkeeper and Figure alignments. The mapping in code is not given.
+
+## E. Hero alignment → gods
+
+**Verdict: Partial.**
+- DW 849–850 passes HeroAlignment and bHasAlignment into the report.
+- DWA 315–323 applies AlignmentTerm (DWA 91–100) when the rule lists "alignment".
+- Same gate as D: judge path only, and the stand-in has no term.
+- Where alignment is chosen and saved is not in given files (creation source, not given).
+- GDD 383 says alignment affects the gods' opinions. GDD 301 gives the alignment choices, and GDD 789 makes alignment a class requirement. No class requirement is in code for this.
+
+## F. Placement
+
+**7 chests: Partial.**
+- The count 7 is not in GDD. Chests are mentioned at GDD 254–255, 320 and 393–394, with no count.
+- The count is not in given code. It is set in chests.json (not given).
+- DC OnWorldBeginPlay (600–642) spawns chests from chests.json. LoadData is at 756–858. The DC header says "PROPOSAL code, not built, not run".
+- DSL gives chest piece kinds only a generic model or box (761–842). Whether a chest actor is placed in play depends on the level or caller, which is not given.
+- Hidden chests are revealed by sight: DC CheckSight (691–740), range 600 cm (line 46), 0.5 s timer (line 641).
+
+**3 traps: Partial.**
+- GDD line 56 says "three traps".
+- DT PlaceTraps (578–616) keeps only gust, pit and dart_volley types (587–588) and spawns plates at Spot.Position with yaw 0 (607–609).
+- The caller and the count (traps.json, not given) are not in given files. The DT header says "STATIC (build and picture run pending)".
+
+**20 hidden things: No (placement).**
+- The count 20 is not in GDD and not in given code. The count is in hidden.json (not given).
+- DGS has only lookups: HiddenSpotOf (110–120) and SearchHidden (1163).
+
+## G. Creation
+
+**Verdict: No.**
+- No creation code is in the given files.
+- Class requirements in code cover only chest picks: DC 320–325 (Thief may pick, per rules.json) and DGS CanPick (1137) with AnyHeldClassCanPick (34–43).
+- GDD 174–177 says creation happens in town. GDD 297–298 says point-buy but gives no total. GDD 299–300 says race sets min and max but gives no numbers. GDD 301 gives alignment choices. GDD 302–304 lists class requirements (min stats, eligible race, eligible alignment), marked "TBD in testing".
+- Missing: the creation source, plus the point-buy, race and class tables (rules.json and class data, not given).
+
+## H. Wait after death
+
+**Verdict: Partial.**
+- ChooseWait (DGS 530–581). Line 543 sets OutDays = FDDRules::Get().WaitDays(Rng), with no floor argument (checked). Line 545 sets ReturnDay = Game.Day + OutDays. Line 548 makes one AdvanceDay(OutDays, "wait") call, with the comment at 547 "One day update for the whole wait".
+- DMS Wait button calls ChooseWait (805). Comment at 794 says the same.
+- AdvanceDay runs AssessAll once after its day loop (DGS 345–349), passing only Game.Day. So the update happens once, but the length of the wait does not reach the judgments.
+- Floor dependence: the WaitDays body is in DDRules (not given). It cannot be shown in given code.
+- Revival: HealAtHealer (DGS 637–672) charges 5 + 3 × BestHeldLevel gold (657). The price is hard-coded (TODO at 636), not from talk_rules.json. If the dead character has too little gold, the body waits at the healer (DGS 550–551).
+- GDD 46–47 says the delay depends on floor depth and a random roll. GDD 224–226 says about ten days on floor one and more deeper, "not fixed balance values". GDD 230–232 says assessments run once for the whole interval, taking its length into account. GDD 755–756 says one update for the whole wait. GDD 744 leaves revival delays open.
+
+## I. Hotbar, minimap, floating text, day, help
+
+- **Hotbar keys: Yes (input).** Quick slots are created at DDC 127–130. Keys 1–6 are mapped at 173–177 and bound at 224–228. QuickKey is at 578–623. The bar drawing is in DDDemoHUD (not given). GDD 216 and 396 mention a hotbar but give no key list.
+- **Minimap with fog shared by all heroes: Partial.**
+  - Fog is one game-level store. SetMapFog (DGS 1062–1070) stores Game.MapFog, shared by all characters. This matches GDD 336.
+  - DM BuildFloor (261–380) and Reveal (465–522) run a BFS with SightSteps = 3 (line 44, 495). SideOpen is at 542–551.
+  - Fog is saved and loaded per floor: SaveFog (434–461), LoadFog (413–432), FogSep line 58.
+  - The map toggle is H (DDC MapKey 557–576, bLargeMapOpen at 575). The town shows the minimap through minimap.town_no_map (572).
+  - DrawSmall (706–727) and DrawLarge (730–851) have no callers in given files. The caller is in the HUD file, not given.
+  - Labels are English PROPOSAL defaults (DM 46–56, 807–850, 829).
+  - GDD 107, 206 and 399 say the minimap has fog.
+- **Floating text: No.** GDD 402–404 asks for "hit" and "miss" floating text. None is in the given files. Say (DC 742–754) calls ADDDemoDirector::AddMessage, which is a message path (GDD 405–407 is the message log). Whether it draws floating text is not shown. DDDemoDirector is not given.
+- **Day shown: Partial.** DMS 596 shows "Day %d - The town talks" in hard-coded English, on the town morning page. There is no date and no day display in the HUD in given files. GDD 398 says day and date are shown.
+- **Help pages: No.** No help or manual page is in given code. GDD 410–411 requires one. UDDMenu (the page system) is not given.
+
+## J. Rest
+
+- **Inn rest costs gold: Yes in code, conflicts with GDD.**
+  - InnRest (DGS 468–495). Town only (471). Tune = FDDRules::Get().Tuning() (475). If Gold < Tune.InnCostGold it returns false, and otherwise it deducts that amount (476–480).
+  - The amount is in rules data (DDRules, not given).
+  - Full HP and mana are restored, pending levels are applied, and sprung traps are cleared (483–487). AdvanceDay(Tune.InnDays) runs at 489.
+  - GDD 759–762 says "town services cost nothing", then that healer, revival and shop cost gold, and "rest stays free". GDD 221–223 says town rest always succeeds, with no cost given.
+  - The GDD does not say which rest "rest stays free" refers to. DungeonRest (DGS 497–528) charges no gold.
+  - GDD 161–167 says rest restores 10 + Con HP. The inn code restores full HP and mana. This is a second mismatch.
+- **Dungeon rest:** no gold (DGS 497–528). Ambush is possible. The action is logged as 'rest:dungeon'. DMS 977 calls DungeonRest, with outcomes Rested, Ambushed and Refused. An ambush calls DDAmbush::Begin (979–983). RestKey (DDC 532–555): town returns with no action (538–541), a hunted hero is refused (542–549), otherwise the rest page opens (550–554). GDD 221–223 says dungeon rest can be interrupted, which matches.
+- **Fatigue: No.** There is no fatigue code in given files. DGS 649 says fatigue is "not built", and 665 says healing leaves fatigue untouched. GDD 161–167 says rest restores fatigue. GDD 162 and 222 mention fatigue, and GDD lines 1–657 never define it.
+
+## K. Game closes during the nightly update
+
+**Verdict: Partial.**
+- Finished judgments stay: the skip check is at DW 689–692 (AssessOne) and 826–829 (JudgeOne, LastDay ≥ Day). DW 1079–1164 saves last_day, snapshot, pending_morning, action and gift.
+- Save callers, the autosave driver, and MarkChanged are not in given files (DGS has no save or load code).
+- GMorning (DW 315, 932) and GRumourTurn (DW 1175–1176) are memory only, so they are not persisted.
+- Rest resumes: No in given code. There is no in-progress marker or resume logic in DGS AdvanceDay (288–354) or in AssessAll.
+- GDD 658–659 says completed assessments are kept and unfinished ones resume on load. It also says the five-model fallback ladder applies. GDD 707–712 gives a 15-second timeout, one retry, five models, and an undecided all-fail case. The ladder is not in the given code, and the anthropic stub fails at once (DWA 276–282).
+- GDD 656–657 says autosave preserves day, action counters, encounter state and relationships. The sentence is cut off at "If the game closes".
+
+## Contradictions and defects in the given code
+
+1. Inn rest gold (DGS 476–480) against GDD 761–762 "rest stays free".
+2. Inn rest HP (DGS 483–487, full) against GDD 161–167 (10 + Con).
+3. max_per_night default: 0 at DWA 215, 1 at DW 145.
+4. The two judge-load paths (DW 778 and DWA 143) are not verified to agree. The judge config loads once (DW 770–783, static bTried).
+5. Stale action on a failed night (DW 866–868 before the clear at 895–897).
+6. NoteDeed (DW 1278–1285) lacks the once-per-day check its comment claims. NoteDailyDeed (1287–1301) has it.
+7. DDC 294 comment says F searches a focused secret door, but SearchKey (DDC 487–494) calls DDSearch::SearchHere with no focus check.
+8. Healer position: DGS 742 says (-250, -2050), but 744 sets (0, -2050).
+9. Locked and stuck doors are not enforced (DGS 913; unfinished.md, not given).
+10. Null checks missing in DMS at 981, 989 and 1007.
+11. DMS AddXpClassButtons appears twice (626–654 and 943–967).
+12. The healer price is hard-coded (DGS 657, TODO at 636).
+13. ParseAnswerJson (DWA 447–484) and CallLogLine (DWA 486–503) are unused in given code.
+
+## Open items (not resolved from given files)
+
+- Whether DWA:270 (Judge, where the 315–341 terms sit) is the same function DW:860 calls. The read did not show the namespace.
+- The mind_setting value and allowed_actions, which decide whether any god rule runs.
+- Whether AssessOne ever sets actions.
+- The number of watchers. GDD 608–612 says seven assessments per day; the count is set in watchers.json.
+- Floor dependence of WaitDays.
+- Whether the GDD's "rest stays free" means inn rest or dungeon rest.
+
+## Files not given that the answers depend on
+
+- **watchers.json:** mind_setting, allowed_actions, linked_npc, standing_terms, deed points, max_per_night, check names.
+- **DDRules (FDDRules):** WaitDays, Tuning (InnCostGold, InnDays), Percent.
+- **Data files:** chests.json, hidden.json, traps.json, rules.json (can_pick, PickChancePct), talk_rules.json.
+- **UDDGameStore source:** AddDeed, the save and autosave driver, MarkChanged, HaggleDay and bHaggleWon.
+- **DDServiceTown:** BuyItem and SellItem bodies (DMS 367, 385).
+- **Consumers:** ResolveMonsterKill (spends gifts, rolls loot), and whatever reads ActionId (loot_bias, place_enemy).
+- **Display and UI:** DDDemoHUD (hotbar bar, minimap draw), DDDemoDirector (AddMessage, floating text), UDDMenu (help pages).
+- **Placement callers:** whatever calls DC OnWorldBeginPlay and DT PlaceTraps.
+- **Creation:** the character creation source (point-buy, race, class and alignment choice and save).

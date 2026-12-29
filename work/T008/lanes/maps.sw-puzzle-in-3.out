@@ -1,0 +1,11 @@
+[T008-sw-puzzle-in-3] agent=development-software-engineer exit=0 error=False turns=67 cost_usd=0.12166161 staged=False permission_denials=1
+s file are the record. I corrected the report to say so.
+
+ISSUES:
+- Producer: the report path. The brief's text names `software_report_sw-puzzle.md`, a temp note names `software_report_puzzle.md`, and the brief's output line names `software_report_sw-puzzle-in.md`. I used the output-line path.
+- Producer: the run that ended at the doorway (052243Z) still has no confirmed cause. The focus-overlap hypothesis is not supported, since the 054508Z run also focused in the same second and reached DemoLevel. It is not known whether a person pressed Stop. See `work/T008/fact_finding/sw-puzzle-in-2.1-research.md`.
+- Producer: name an owner for the startup "LogTemp: Error test: UE::UnifiedErrorTest" lines at 05.45.42 in the editor log. I did not trace them.
+- Producer: name an owner for the DDTalker.cpp LabelText / LineKindText rename that cleared the C4458 errors. It was not me.
+- World Designer: minimap footprint overlaps at (5,2) foreman_office / puzzle_clue_site and (6,4) smelter_hall / puzzle_controls_site (DDEVENT warnings at 05.45.58). These are layout issues and do not block the puzzle.
+- Development Software Engineer, next test piece (low priority): change `TRACE_TYPE_QUERY1` to `ECC_VISIBILITY` at `Tests/storeroom_puzzle_test.py:191` (DeprecationWarning).
+- Not done, per the lead's "sloppy is fine" note: polish, a second run, walk-through tests, human keyboard and mouse play. Full-height wall checks were not built or run; the walls are a test setting, so no substitute was made.

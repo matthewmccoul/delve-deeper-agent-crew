@@ -1,0 +1,16 @@
+[T008-sw-night-resume-2] agent=development-software-engineer exit=0 error=False turns=177 cost_usd=0.30017947000000017 staged=False permission_denials=5
+ted but did not change.
+
+The DLL is newer than every edited source file, and the final test run used the current code.
+
+Two decisions are with the team as FACT-FINDERS requests: whether the compiled-in test hook for cutting a night should stay in shipped code, and whether the E08 door label should change.
+
+Report: `work/T008/software_report_sw-night-resume-2.md`
+Test log: `work/unreal_logs/test_t008_sw_night_resume_2_20261227T111755Z.log`
+Results: `Saved/Screenshots/T008/t008_sw_night_resume_2_results.txt`
+
+STATUS: built
+OUTPUTS: work/T008/software_report_sw-night-resume-2.md; game source DDWatchers, DDGameStore, DDGameStore_World, DDGameTypes, DDBodies; words.json; Tests/t008_sw_night_resume_2.py
+ISSUES: (a) test-only cut hook is compiled into shipped code, to keep or remove before release (Producer/design); (b) E08 "pick_lock" label, to decide (design); (c) body_carried line not yet seen in game (QA); (d) one screenshot landed in another run's folder, harmless.
+FACT-FINDERS: Critical Thinking Pipeline - Is a compiled-in, test-only "cut the night after N judgments" hook acceptable in the shipped game, or must it sit behind a build flag or be removed before release? It is the only way to test a closed window, and it lives in shipping code.
+FACT-FINDERS: Systems Analyst - Should the E08 door-open route label read "pick_lock" for key, magic, pick and break alike, and should the magic key get its own label? Nothing reads it today, but a later XP or deed rule would read it wrong.

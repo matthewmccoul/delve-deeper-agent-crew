@@ -1,0 +1,20 @@
+[T008-narr-talk] agent=development-narrative-designer exit=0 error=False turns=25 cost_usd=0.046318319999999996 staged=False permission_denials=2
+the numbers. The rule itself still needs fixing.
+
+- `work/T008/design/talk_lines.json`: greetings at all five standings, a yes and a no for each choice, likes and dislikes, and boss lines. Every number, price, item, place and name is a `{blank}`.
+- `work/T008/design/talk_lines.md`: the one-page note with the blank list and the open items.
+
+Evidence is STATIC: I inspected the file and checked that the JSON parses. Nothing was seen in game.
+
+STATUS: built
+OUTPUTS: work/T008/design/talk_lines.json, work/T008/design/talk_lines.md
+ISSUES:
+- Boss name: no name exists in lore or data, so the boss is `{boss_name}`. Owner: Producer with the user.
+- Gift price floor and the flat +15 gift bonus (from the CTP): gold gifts can reach allied cheaply. Owner: Systems Designer.
+- Loot "once" meaning is unclear (from the CTP); the loot lines state no count. Owner: Systems Designer.
+- Gifts during combat: lines assume only before the first blow. Owner: Systems Designer to confirm.
+- Approval: the CTP asks who approves game rules, since the GDD names a "human coordinator". Not decided here; the user decides.
+- Format: the GDD asks for CSV string tables and the brief asks for JSON. This is JSON as briefed; the Software Engineer converts it before wiring. Owner: Software Engineer.
+- Review: the Systems Designer (gates and gift lines) and the Critic (tone and voices) still need to look. I cannot start them. Owner: Producer.
+
+FACT-FINDERS: none requested. The CTP on talk has already run and was read.
